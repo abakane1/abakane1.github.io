@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <title>赵祖亮</title>
-  <subtitle>赵祖亮的个人文字书房，收录关于人工智能与算力的长文、工作短记、书影随笔，以及早至 2011 年的豆瓣文字。</subtitle>
+  <subtitle>赵祖亮的个人博客，收录人工智能与算力长文、工作短记、书影笔记和个人随笔，最早可翻到 2011 年。</subtitle>
   <link href="https://doubixie.com/zh/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://doubixie.com/zh/" rel="alternate" type="text/html"/>
   <id>https://doubixie.com/zh/</id>

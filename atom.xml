@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>Zuliang Zhao</title>
-  <subtitle>Zuliang Zhao’s home for essays on AI and compute and notes from work. The reading shelf gathers his book, film, and music reviews, reading notes, and diaries from Douban, going back to 2011. The 2013–2019 blog lives on at its original addresses.</subtitle>
+  <subtitle>Essays on AI and compute, notes from work, books and films, and personal writing by Zuliang Zhao. The archives go back to 2011.</subtitle>
   <link href="https://doubixie.com/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://doubixie.com/" rel="alternate" type="text/html"/>
   <id>https://doubixie.com/</id>
