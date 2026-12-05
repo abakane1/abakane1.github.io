@@ -1,0 +1,212 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Alibaba Interview Recap (LeetCode 21) · Zuliang Zhao</title><meta name="description" content="Reflecting on fumbling LeetCode 21 during an Alibaba second-round technical interview by overlooking the ListNode class definition."><link rel="canonical" href="https://doubixie.com/2019/08/14/alibaba-leetcode21/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="Alibaba Interview Recap (LeetCode 21) · Zuliang Zhao"><meta property="og:description" content="Reflecting on fumbling LeetCode 21 during an Alibaba second-round technical interview by overlooking the ListNode class definition."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2019/08/14/alibaba-leetcode21/"><meta property="article:published_time" content="2019-08-14T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Alibaba Interview Recap (LeetCode 21) · Zuliang Zhao"><meta name="twitter:description" content="Reflecting on fumbling LeetCode 21 during an Alibaba second-round technical interview by overlooking the ListNode class definition."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2019/08/14/alibaba-leetcode21/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="Table of contents" data-english-only="archive" data-pagefind-ignore> <p class="toc-title">Contents</p> <ul class="toc-list"> <li> <a href="#pseudocode-what-not-to-do">Pseudocode (What Not to Do)</a> </li><li> <a href="#solution">Solution</a> </li><li> <a href="#built-in-library-solutions">Built-in Library Solutions</a> </li><li> <a href="#overly-complicated-solution-when-i-forgot-whether-sort-is-ascending-or-descending">Overly Complicated Solution When I Forgot Whether sort Is Ascending or Descending</a> </li><li> <a href="#summary">Summary</a> </li> </ul> </aside> <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2019)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2019）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2019-08-14T00:00:00.000Z">Aug 14, 2019</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/Program/">Program</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="Alibaba Interview Recap (LeetCode 21)" data-title-zh="阿里面试总结（leetcode21）"> Alibaba Interview Recap (LeetCode 21) </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: 阿里面试总结（leetcode21） </p>  </header>  <div id="archive-en-view" class="prose"> <h1 id="20190804-alibaba-interview-coding-problem-recap">20190804 Alibaba Interview Coding Problem Recap</h1>
+<ul>
+<li>
+<p>Alibaba Database Engineer role, second technical interview, the final coding question:</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span># Merge two sorted linked lists and</span></span>
+<span class="line"><span># return it as a new list.The new list should be made</span></span>
+<span class="line"><span># by splicing together the nodes of the first two lists.</span></span>
+<span class="line"><span># Example:</span></span>
+<span class="line"><span># Input: 1->2->4, 1->3->4</span></span>
+<span class="line"><span># Output: 1->1->2->3->4->4</span></span></code></pre>
+</li>
+<li>
+<p>Doing this with a regular list is easy, but when the list appeared as a class, my mind went completely blank.</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span># Definition for singly-linked list.</span></span>
+<span class="line"><span>class ListNode(object):</span></span>
+<span class="line"><span>    def __init__(self, x):</span></span>
+<span class="line"><span>    self.val = x</span></span>
+<span class="line"><span>    self.next = None</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>class Solution(object):</span></span>
+<span class="line"><span>    def mergeTwoLists(self, l1, l2):</span></span></code></pre>
+</li>
+<li>
+<p>I didn’t look closely at how the class was defined—I only noticed the format of the sample input—and got stuck trying to figure out how to declare the test data using that class, so I didn’t solve it in time. Writing this down as a reminder.</p>
+</li>
+<li>
+<p>Later I found out it’s LeetCode #21. After reading the solution, I realized my core idea was right, and the whole mistake came from not reading the class definition, which threw everything off.</p>
+</li>
+</ul>
+<h2 id="pseudocode-what-not-to-do">Pseudocode (What Not to Do)</h2>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>11.next = 11.val</span></span>
+<span class="line"><span>if 11.next != None:</span></span>
+<span class="line"><span>    if 11.val > 12.val:</span></span>
+<span class="line"><span>    11.next = 12.val</span></span></code></pre>
+<h2 id="solution">Solution</h2>
+<ul>
+<li>
+<p>Because each Node stores val and next, you can simply compare the two lists directly to decide which is the head and which is the tail—I overcomplicated the problem.</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>if l1 == None:</span></span>
+<span class="line"><span>    return l2</span></span>
+<span class="line"><span>if l2 == None:</span></span>
+<span class="line"><span>    return l1</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>if l1.val &#x3C;= l2.val:</span></span>
+<span class="line"><span>    head = l1 </span></span>
+<span class="line"><span>    head.next = self.mergeTwoLists(l1.next, l2)</span></span>
+<span class="line"><span>else:</span></span>
+<span class="line"><span>    head = l2</span></span>
+<span class="line"><span>    head.next = self.mergeTwoLists(l1, l2.next)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>return head </span></span></code></pre>
+</li>
+</ul>
+<h2 id="built-in-library-solutions">Built-in Library Solutions</h2>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span># Solution 1</span></span>
+<span class="line"><span># using sorted()</span></span>
+<span class="line"><span># to combine two sorted lists</span></span>
+<span class="line"><span>res = sorted(test_list1 + test_list2)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>## Solution 2 heapq.merge</span></span>
+<span class="line"><span>from heapq import merge</span></span>
+<span class="line"><span># to combine two sorted lists</span></span>
+<span class="line"><span>res = list(merge(test_list1, test_list2))</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span># printing result</span></span>
+<span class="line"><span>print("The combined sorted list is : " + str(res))</span></span></code></pre>
+<h2 id="overly-complicated-solution-when-i-forgot-whether-sort-is-ascending-or-descending">Overly Complicated Solution When I Forgot Whether sort Is Ascending or Descending</h2>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>def two(list_a, list_b):</span></span>
+<span class="line"><span>list_c = []</span></span>
+<span class="line"><span>while len(list_a) > 0 and len(list_b) > 0:</span></span>
+<span class="line"><span>    if list_a[0] &#x3C; list_b[0]:</span></span>
+<span class="line"><span>        list_c.append(list_a[0])</span></span>
+<span class="line"><span>        del list_a[0]</span></span>
+<span class="line"><span>    else:</span></span>
+<span class="line"><span>        list_c.append(list_b[0])</span></span>
+<span class="line"><span>        del list_b[0]</span></span>
+<span class="line"><span>list_c.extend(list_a)</span></span>
+<span class="line"><span>list_c.extend(list_b)</span></span>
+<span class="line"><span>return list_c</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>ret = two([1, 2, 4], [1, 3, 4])</span></span>
+<span class="line"><span>print(ret)</span></span></code></pre>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>My coding fluency isn’t where it needs to be. Not reading the problem carefully—and missing the class definition—was the biggest issue.</li>
+<li>Can’t let my mindset collapse; once I panic, my IQ drops to zero. Need to stay calm.</li>
+</ul> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <h1 id="20190804-阿里面试编程题总结">20190804 阿里面试编程题总结</h1>
+<ul>
+<li>
+<p>阿里数据库岗，二面技术面，最后一题编程题</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span># Merge two sorted linked lists and</span></span>
+<span class="line"><span># return it as a new list.The new list should be made</span></span>
+<span class="line"><span># by splicing together the nodes of the first two lists.</span></span>
+<span class="line"><span># Example:</span></span>
+<span class="line"><span># Input: 1->2->4, 1->3->4</span></span>
+<span class="line"><span># Output: 1->1->2->3->4->4</span></span></code></pre>
+</li>
+<li>
+<p>用list很容易，但是重新把列表作为一个类出现得时候脑子开始空白。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span># Definition for singly-linked list.</span></span>
+<span class="line"><span>class ListNode(object):</span></span>
+<span class="line"><span>    def __init__(self, x):</span></span>
+<span class="line"><span>    self.val = x</span></span>
+<span class="line"><span>    self.next = None</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>class Solution(object):</span></span>
+<span class="line"><span>    def mergeTwoLists(self, l1, l2):</span></span></code></pre>
+</li>
+<li>
+<p>没有仔细看这个类是怎么定义得，只看到了示例数据得格式，结果陷入得怎么也没办法把测试数据声明成这样类得困境，在短时间内没有解决问题。记录一下。</p>
+</li>
+<li>
+<p>后来发现是Leetcode 的第21题，看完解法之后才发现自己思路是对的，但是错误就在没看类的定义导致自己全盘都乱了。</p>
+</li>
+</ul>
+<h2 id="伪代码错误示范">伪代码，错误示范</h2>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>11.next = 11.val</span></span>
+<span class="line"><span>if 11.next != None:</span></span>
+<span class="line"><span>    if 11.val > 12.val:</span></span>
+<span class="line"><span>    11.next = 12.val</span></span></code></pre>
+<h2 id="解法">解法</h2>
+<ul>
+<li>
+<p>因为Node 记录的是val和next，这两个列表其实直接比较大小，得出哪个是head，哪个是tail就可以解决问题，自己把问题复杂化。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>if l1 == None:</span></span>
+<span class="line"><span>    return l2</span></span>
+<span class="line"><span>if l2 == None:</span></span>
+<span class="line"><span>    return l1</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>if l1.val &#x3C;= l2.val:</span></span>
+<span class="line"><span>    head = l1 </span></span>
+<span class="line"><span>    head.next = self.mergeTwoLists(l1.next, l2)</span></span>
+<span class="line"><span>else:</span></span>
+<span class="line"><span>    head = l2</span></span>
+<span class="line"><span>    head.next = self.mergeTwoLists(l1, l2.next)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>return head </span></span></code></pre>
+</li>
+</ul>
+<h2 id="内置库的解法">内置库的解法</h2>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span># Solution 1</span></span>
+<span class="line"><span># using sorted()</span></span>
+<span class="line"><span># to combine two sorted lists</span></span>
+<span class="line"><span>res = sorted(test_list1 + test_list2)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>## Solution 2 heapq.merge</span></span>
+<span class="line"><span>from heapq import merge</span></span>
+<span class="line"><span># to combine two sorted lists</span></span>
+<span class="line"><span>res = list(merge(test_list1, test_list2))</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span># printing result</span></span>
+<span class="line"><span>print("The combined sorted list is : " + str(res))</span></span></code></pre>
+<h2 id="在我忘记sort是升序还是降序的情况下复杂解法">在我忘记sort是升序还是降序的情况下，复杂解法</h2>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>def two(list_a, list_b):</span></span>
+<span class="line"><span>list_c = []</span></span>
+<span class="line"><span>while len(list_a) > 0 and len(list_b) > 0:</span></span>
+<span class="line"><span>    if list_a[0] &#x3C; list_b[0]:</span></span>
+<span class="line"><span>        list_c.append(list_a[0])</span></span>
+<span class="line"><span>        del list_a[0]</span></span>
+<span class="line"><span>    else:</span></span>
+<span class="line"><span>        list_c.append(list_b[0])</span></span>
+<span class="line"><span>        del list_b[0]</span></span>
+<span class="line"><span>list_c.extend(list_a)</span></span>
+<span class="line"><span>list_c.extend(list_b)</span></span>
+<span class="line"><span>return list_c</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>ret = two([1, 2, 4], [1, 3, 4])</span></span>
+<span class="line"><span>print(ret)</span></span></code></pre>
+<h2 id="总结">总结</h2>
+<ul>
+<li>代码不够熟练度不够。读题不够仔细，没看清楚类的声明是最大的问题。</li>
+<li>心态不能崩，崩了之后智商为0。不够冷静。</li>
+</ul> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2019/08/27/ZJTD-alg/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">ByteDance 2020 Interview Problem: &quot;Douyou&quot; Bottles</span> </a> <a class="post-nav-item" href="/2019/07/02/DL-Maize-Seed/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">Identifying Haploid and Doubled Haploid Maize Seeds with Deep Learning</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

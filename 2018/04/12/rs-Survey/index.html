@@ -1,0 +1,158 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Deep Learning in Remote Sensing: A Survey of Theories, Tools, and Challenges (Part 1) · Zuliang Zhao</title><meta name="description" content="Notes on a 30-page survey of deep learning in remote sensing, covering CV foundations, CNN/LSTM applications, and domain-specific challenges."><link rel="canonical" href="https://doubixie.com/2018/04/12/rs-Survey/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="Deep Learning in Remote Sensing: A Survey of Theories, Tools, and Challenges (Part 1) · Zuliang Zhao"><meta property="og:description" content="Notes on a 30-page survey of deep learning in remote sensing, covering CV foundations, CNN/LSTM applications, and domain-specific challenges."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2018/04/12/rs-Survey/"><meta property="article:published_time" content="2018-04-12T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Deep Learning in Remote Sensing: A Survey of Theories, Tools, and Challenges (Part 1) · Zuliang Zhao"><meta name="twitter:description" content="Notes on a 30-page survey of deep learning in remote sensing, covering CV foundations, CNN/LSTM applications, and domain-specific challenges."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2018/04/12/rs-Survey/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2018)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2018）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2018-04-12T00:00:00.000Z">Apr 12, 2018</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/Machine%20Learning/">Machine Learning</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="Deep Learning in Remote Sensing: A Survey of Theories, Tools, and Challenges (Part 1)" data-title-zh="遥感中的深度学习综述：社区的理论，工具和挑战（上）"> Deep Learning in Remote Sensing: A Survey of Theories, Tools, and Challenges (Part 1) </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: 遥感中的深度学习综述：社区的理论，工具和挑战（上） </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/RS/">#RS</a><a class="badge badge-muted" href="/tags/DL/">#DL</a> </div> </header>  <div id="archive-en-view" class="prose"> <blockquote>
+<p>A survey paper on arXiv about deep learning in remote sensing—I’ve read several of these in a row.</p>
+</blockquote>
+<ul>
+<li>
+<p>Excluding references, the paper is 30 pages long. One point in the abstract is quite interesting:</p>
+<blockquote>
+<p>Whereas remote sensing (RS) possesses a number of unique challenges, primarily related to sensors and applications, inevitably RS draws from many of the same theories as CV; e.g., statistics, fusion, and machine learning, to name a few.</p>
+</blockquote>
+</li>
+<li>
+<p>It notes that many problems in RS focus on sensors and applications, yet it shares the same theoretical foundations as computer vision (CV): statistics, data fusion, machine learning, and so on.</p>
+<h3 id="cv-related-foundations">CV-Related Foundations</h3>
+</li>
+<li>
+<p>The paper starts from CV-related research, comparing deep learning and shallow learning, then introduces decoders, CNNs, DBNs, RNNs, and DeconvNet. It goes on to cover GPUs, DLNNs, big data, and related tools to show how deep learning is implemented and took off. The paper mentions that thanks to GPU characteristics, GPU speedups have been measured between 8.5x and 9x, or even higher. CNN operations like convolution, integration, and activation calculations can be easily ported to GPUs.</p>
+<h3 id="rs-and-dl">RS and DL</h3>
+</li>
+<li>
+<p>Next is the main course: deep learning in RS.</p>
+</li>
+<li>
+<p>The paper puts together a table summarizing existing deep learning applications in RS, including research domains, sensor types, and datasets. It also creates a tag set marking which data types each study uses—spectral, spatial, temporal/multi-temporal, HSI/multispectral, hyperspectral, aerial imagery (including satellite data), and RGB color images. See <a href="http://www.cs-chan.com/source/FADL/Online_Paper_Summary_Table.pdf">here</a> for details.</p>
+<h4 id="classification">Classification</h4>
+</li>
+<li>
+<p>Since I care most about CNNs, one paper here is quite interesting. Facing limited samples and spectral data, it uses dual-CNN joint learning and transfer learning (TL) to handle the small-sample problem: a model trained on low- or medium-resolution data is used for TL, and the final outputs connect to three fully connected (FC) layers with softmax to generate class labels. Very similar to what I’ve been trying lately—taking a pre-trained general model for TL and adding a spatial CNN—pretty neat. Reference: J. Yang, Y. Zhao, J. Cheung, et al., “Hyperspectral Image Classification Using Two-Channel<br>
+Deep Convolutional Neural Network,” in 2016 IEEE Geoscience and Remote Sensing Sym-posium (IGARSS), 5079–5082 (2016).)</p>
+<h4 id="3d-analysis">3D Analysis</h4>
+</li>
+<li>
+<p>Combining a CNN with an LSTM has become a fairly common approach. Similarly, augmenting training samples via rotations and other transforms tailored to RS data characteristics has become an essential step.</p>
+</li>
+</ul>
+<h4 id="segmentation-object-detection-and-tracking">Segmentation, Object Detection, and Tracking</h4>
+<ul>
+<li>This part is still built on VHR (very high resolution) imagery; whether multispectral or RGB, there isn’t much difference compared with CV.</li>
+</ul>
+<h4 id="weather-forecasting">Weather Forecasting</h4>
+<ul>
+<li>This is also a focus area for me. Again, CNN + LSTM combinations are quite interesting; one precipitation forecasting study uses FC layers with LSTM.</li>
+<li>Typhoon forecasting is also fun—because NOAA has very detailed typhoon tracking data, researchers use CNNs to recognize cloud changes in VHR imagery and fuse detection data to track and predict typhoons.</li>
+</ul>
+<h4 id="automated-labeling-and-object-detection">Automated Labeling and Object Detection</h4>
+<ul>
+<li>Transfer learning pretty much rules here, thanks to CV. The difficulty of training models for tasks like plant recognition drops dramatically. The data itself and training efficiency matter more than tuning parameters.</li>
+</ul>
+<h4 id="image-enhancement-and-semantic-labeling">Image Enhancement and Semantic Labeling</h4>
+<ul>
+<li>Since I’m less focused on these, feel free to check them out yourself if you’re interested.</li>
+</ul>
+<h4 id="change-detection">Change Detection</h4>
+<ul>
+<li>Building on object detection, adding a temporal sequence is a natural extension.</li>
+</ul>
+<h4 id="dimensionality-reduction">Dimensionality Reduction</h4>
+<ul>
+<li>I didn’t expect this to be listed separately, though thinking about it, it’s quite interesting. For spectral data, for example, the paper cites splitting 192 bands into correlated groups, applying a CNN to each group, and connecting the outputs to two FC layers for classification—solving the high-dimensionality problem of HSI data.</li>
+</ul>
+<h4 id="to-be-continued">To Be Continued</h4> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <blockquote>
+<p>arxiv.org 关于Remote Sensing 中 Deep learning 的一篇Survey， 这样的文章我连续看了好几篇。</p>
+</blockquote>
+<ul>
+<li>
+<p>文章不算参考文献30页， 摘要提个了点很有意思。</p>
+<blockquote>
+<p>Whereas remote sensing (RS) possesses a number of unique challenges, primarily related to sensors and applications, inevitably RS draws from many of the same theories as CV; e.g., statistics, fusion, and machine learning, to name a few.</p>
+</blockquote>
+</li>
+<li>
+<p>说RS很多的问题注重和传感器和应用。但是和机器视觉（CV）所采用的研究理论基础是相同的：统计，数据融合，机器学习等等。</p>
+<h3 id="cv相关">CV相关</h3>
+</li>
+<li>
+<p>文章首先从CV相关的研究入手，对比了深度学习和浅层学习（shallow learning），然后介绍了解码器，CNN,DBN,RNN，DeconvNet，然后从GPU, DLNN, 打数据和相关工具介绍了深度学习如何实现和火起来。文章提到，因为GPU的特性，GPU加速已经测得在8.5到9之间，甚至更高。 CNN卷积，积分和激活计算操作可轻松移植到GPU中。</p>
+<h3 id="rs-和-dl">RS 和 DL</h3>
+</li>
+<li>
+<p>接下来是正菜。也就是RS中的DL</p>
+</li>
+<li>
+<p>文章总结了一个表格，总结了目前已经开展过的RS中的deep learning 的应用。包括研究领域，传感器类型，数据集。还做了一个标记集，标记这些研究都采用哪些类型，包括（光谱，空间，时间/多时间，HSI/多光谱，超光谱，航空照片/航拍数据包括卫星数据，RGB彩色图像）。具体查看 <a href="http://www.cs-chan.com/source/FADL/Online_Paper_Summary_Table.pdf">这里</a></p>
+<h4 id="分类classification">分类（Classification）</h4>
+</li>
+<li>
+<p>由于我比较关关心cnn，有一篇还是很有意思，面对样本较少并且是光谱数据时候，采用了双cnn联合学习，transfer learning(TL) 来解决样本较少的问题:用一个低分辨率或者中分辨率训练好的模型坐TL,最后结果连接岛到三层全连接（FC）,用softmax 最终生成类标签。和我前段时间一直在尝试用general model训练好的模型做TL增加了一个spatial的cnn，很有意思。文献：J. Yang, Y. Zhao, J. Cheung, et al., “Hyperspectral Image Classification Using Two-Channel<br>
+Deep Convolutional Neural Network,” in 2016 IEEE Geoscience and Remote Sensing Sym-posium (IGARSS), 5079–5082 (2016).）</p>
+<h4 id="3d-分析部分">3D 分析部分</h4>
+</li>
+<li>
+<p>CNN 加一个LSTM 已经成为了一个比较常见的方法。同样通过根据RS数据的特点，通过旋转等手段增加train samples 也成为了一个必然的过程。</p>
+</li>
+</ul>
+<h4 id="segmentation物体识别和追踪">Segmentation，物体识别和追踪</h4>
+<ul>
+<li>这部分有还是建立在VHR(超高分辨率)图像上，无论是多光谱还是RGB和CV没有多大的差异。</li>
+</ul>
+<h4 id="天气预报">天气预报</h4>
+<ul>
+<li>这块也是我关注的重点，仍旧是CNN结合LSTM 比较有意思，有一个预测降水的研究就是用FC和LSTM。</li>
+<li>台风这块也很有趣，因为NOAA有很详尽的台风追逐数据，用CNN去识别VHR的云变化，然后融合检测数据追逐台风和预测。</li>
+</ul>
+<h4 id="自动标记和目标检测">自动标记和目标检测</h4>
+<ul>
+<li>这里基本就是transfer learning 的天下，得益于CV。识别植物这样的任务训练模型难度大大降低。数据本身和训练效率是反而比参数更需要考虑。</li>
+</ul>
+<h4 id="图像增加image-enhancement语义标签semantic-labeling">图像增加（Image Enhancement）语义标签（Semantic Labeling）</h4>
+<ul>
+<li>因为不太关注，这几块感兴趣大家可以自己查看</li>
+</ul>
+<h4 id="变化检测">变化检测</h4>
+<ul>
+<li>这个是在目标检测的基础下，加入时序是一个自然的拓展。</li>
+</ul>
+<h4 id="降维">降维</h4>
+<ul>
+<li>我没想到会把这个单独列出来，但是想想也很有趣，对于对光谱，例如文章举例的降192根据相关性分组然后每个组用一个cnn输出在连接两个FC做分类，解决HSI数据高维度的问题。</li>
+</ul>
+<h4 id="待续">待续</h4> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2018/04/23/1/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">Deep Learning in Remote Sensing Review: Theories, Tools, and Challenges (Part 2)</span> </a> <a class="post-nav-item" href="/2018/04/03/six-examples/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">Translation: Six Amazing Advances of Artificial Intelligence in Agriculture</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

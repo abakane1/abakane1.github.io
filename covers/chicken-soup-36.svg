@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Abstract light-blue editorial illustration of a roller coaster track climbing to a peak, dropping steeply, and smoothing into an open wave">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8f1ff"/>
+      <stop offset="100%" stop-color="#f5f9ff"/>
+    </linearGradient>
+    <linearGradient id="dropGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8fbbff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8fbbff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.5" fill="#bfd5f5"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect x="110" y="78" width="980" height="519" fill="url(#dots)" opacity="0.7"/>
+
+  <!-- Main paper card -->
+  <rect x="150" y="112" width="900" height="451" rx="28" fill="#ffffff" stroke="#c7dcf8" stroke-width="2"/>
+
+  <!-- Subtle horizon baseline -->
+  <line x1="210" y1="456" x2="990" y2="456" stroke="#e4eefc" stroke-width="2"/>
+
+  <!-- Neat planned route (dashed horizontal line on left) -->
+  <line x1="220" y1="360" x2="430" y2="360" stroke="#b4d2f5" stroke-width="3" stroke-dasharray="10 10" stroke-linecap="round"/>
+  <circle cx="220" cy="360" r="6" fill="#ffffff" stroke="#8fbbff" stroke-width="3"/>
+  <circle cx="325" cy="360" r="6" fill="#ffffff" stroke="#8fbbff" stroke-width="3"/>
+  <circle cx="430" cy="360" r="6" fill="#ffffff" stroke="#8fbbff" stroke-width="3"/>
+
+  <!-- Subtle support struts cleanly beneath the roller coaster track -->
+  <g stroke="#dceafb" stroke-width="2.5" stroke-linecap="round">
+    <line x1="360" y1="322" x2="360" y2="456"/>
+    <line x1="435" y1="246" x2="435" y2="456"/>
+    <line x1="505" y1="214" x2="505" y2="456"/>
+    <line x1="575" y1="304" x2="575" y2="456"/>
+    <line x1="760" y1="392" x2="760" y2="456"/>
+    <line x1="865" y1="330" x2="865" y2="456"/>
+  </g>
+
+  <!-- Soft shaded area under the curve -->
+  <path d="M 220 420 C 310 420, 390 200, 505 200 C 575 200, 600 432, 670 432 C 745 432, 780 318, 865 318 C 920 318, 955 344, 985 330 L 985 456 L 220 456 Z" fill="url(#dropGlow)"/>
+
+  <!-- Main roller coaster track -->
+  <path d="M 220 420 C 310 420, 390 200, 505 200 C 575 200, 600 432, 670 432 C 745 432, 780 318, 865 318 C 920 318, 955 344, 985 330" fill="none" stroke="#5b8cf0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Secondary parallel rail accent -->
+  <path d="M 220 432 C 316 432, 396 214, 505 214 C 566 214, 592 444, 670 444 C 752 444, 786 330, 865 330 C 918 330, 952 355, 985 342" fill="none" stroke="#b4d2f5" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Subtle wind/ease arcs on the right after surviving the drop -->
+  <g fill="none" stroke="#8fbbff" stroke-width="2.5" stroke-linecap="round" opacity="0.85">
+    <path d="M 760 250 Q 820 226 880 246"/>
+    <path d="M 815 274 Q 868 258 922 272"/>
+  </g>
+
+  <!-- Key moments along the track -->
+  <!-- Peak node (fear at the top) -->
+  <circle cx="505" cy="200" r="18" fill="#5b8cf0" opacity="0.14"/>
+  <circle cx="505" cy="200" r="9" fill="#ffffff" stroke="#1a2a40" stroke-width="3.5"/>
+
+  <!-- Bottom of drop node -->
+  <circle cx="670" cy="432" r="8" fill="#ffffff" stroke="#5b8cf0" stroke-width="3.5"/>
+
+  <!-- Glide crest node (enjoyment after the drop) -->
+  <circle cx="865" cy="318" r="14" fill="#5b8cf0" opacity="0.12"/>
+  <circle cx="865" cy="318" r="7" fill="#5b8cf0"/>
+</svg>

@@ -1,0 +1,178 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>从 0 读懂 AI 自我进化（四）：数据是怎么飞轮起来的 · 赵祖亮</title><meta name="description" content="上一篇停在定义上：现代 Agent 等于基础模型加 harness。"><link rel="canonical" href="https://doubixie.com/zh/essays/ai-self-evolution-04-data-flywheel/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/ai-self-evolution-04-data-flywheel/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/ai-self-evolution-04-data-flywheel/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/ai-self-evolution-04-data-flywheel/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="从 0 读懂 AI 自我进化（四）：数据是怎么飞轮起来的 · 赵祖亮"><meta property="og:description" content="上一篇停在定义上：现代 Agent 等于基础模型加 harness。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/ai-self-evolution-04-data-flywheel/"><meta property="og:image" content="https://doubixie.com/covers/ai-self-evolution-04-data-flywheel.jpg"><meta property="article:published_time" content="2026-09-11T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="从 0 读懂 AI 自我进化（四）：数据是怎么飞轮起来的 · 赵祖亮"><meta name="twitter:description" content="上一篇停在定义上：现代 Agent 等于基础模型加 harness。"><meta name="twitter:image" content="https://doubixie.com/covers/ai-self-evolution-04-data-flywheel.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/ai-self-evolution-04-data-flywheel/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-09-11T00:00:00.000Z">2026-09-11</time> <span>11 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">AI 自我进化</span> </div> <h1>从 0 读懂 AI 自我进化（四）：数据是怎么飞轮起来的</h1> <p class="entry-desc">上一篇停在定义上：现代 Agent 等于基础模型加 harness。</p>  <div class="entry-meta"><span class="badge badge-muted">AI Self-Evolution</span><span class="badge badge-muted">Training Data</span><span class="badge badge-muted">Feedback</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/ai-self-evolution-04-data-flywheel/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/ai-self-evolution-04-data-flywheel.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><blockquote>
+<p><strong>主线</strong>：概念迁移｜层级：锚点
+<a href="https://mp.weixin.qq.com/s/_6VzkbFRAo3N2e_WZY5CVQ">微信原文</a></p>
+</blockquote>
+<blockquote>
+<p>系列上一篇：19-系列第三篇发布稿</p>
+</blockquote>
+<p>你好，我是赵祖亮，论文继续往下读。</p>
+<p>上一篇停在定义上：现代 Agent 等于基础模型加 harness。</p>
+<p>〔上一篇链接卡片：从 0 读懂 AI 自我进化（三）〕</p>
+<p>自我改进，就是有一个更新机制，把经验写回参数，或者写回 harness。</p>
+<p>顺着图纸往下，论文先讲改参数那条路。</p>
+<p>改参数要解决的第一个问题不是算法，是原料：数据从哪来？</p>
+<p>现在训练大模型，数据比什么都金贵。请人一条条写示范，又慢又贵，量还上不去。</p>
+<p>论文给的答案听上去很省钱：让模型自己生成训练数据。</p>
+<p>我第一反应：自己出的题，自己不就会做吗？拿自己做过的题再训练一遍自己，能学到什么？</p>
+<p>这里面有很多巧思，希望你抽点时间，慢慢读。</p>
+<p>读完才发现，我一开始的这个疑问，恰好就是这一整节要回答的问题。</p>
+<p>● ● ●</p>
+<p>“会做”有两种意思</p>
+<p>模型自己出一道题、顺手写出答案，只证明这一次它得到了一个对的样本。</p>
+<p>同样的题换个问法，或者隔几天冷不丁再考一次，它未必答得上来。</p>
+<p>生成时的”会”是概率性的，十次对六次；</p>
+<p>考试意义上的”会”，是十次对九次。</p>
+<p>前者是可能性，后者才是能力。自训练做的事，就是把前者变成后者：生成证明可能性存在，训练把可能性固化下来。</p>
+<p>题目本身，还藏着另一层意思。</p>
+<p>一道好题，是一系列知识的组合。模型的权重里存着海量沉睡的知识。</p>
+<p>自己出题，等于在组合空间里采样，把人类训练数据里从来没出现过的组合，显式地摆出来。</p>
+<p>比如”读完一份统计公报，挑出最反常的那个数，再写一段话说清它为什么反常”。这种题教材里不会有，但读公报、做比较、写解释这几个知识和能力，模型都有。</p>
+<p>所以出题不只是复习，也是在探索。</p>
+<p>顺着 Evol-Instruct 往下读的时候，我心里冒出一个疑问：题越改越难，会不会从根上就是错的？</p>
+<p>不过，都不用考虑这层，如果没有任何筛选，模型在会做的题上反复刷，分布一代代收窄，题越出越平庸。</p>
+<p>〔观点金句卡 01：做过一次，不等于真的会了〕</p>
+<p>● ● ●</p>
+<p>一条流水线</p>
+<p>再往下读，我发现这一节罗列的方法，并不是各干各的发明。</p>
+<p>它们全挂在同一条流水线上。</p>
+<p>种子数据进去，先造题，再写答案，然后判卷，合格的样本编排成课程，送去微调，产出新模型，新模型再回到造题那一步。</p>
+<p>转起来就是飞轮。</p>
+<p>这一节讲的是论文三条信号通道里的第一条：模型自己写题、自己刷题。另外两条，一条是自己批作业，一条是现实环境批作业，后面几篇再说。</p>
+<p>产业界给这条流水线起的名字很直白：数据工厂。</p>
+<p>这不是比喻，各家实验室的生成组、验证组、数据整备组，基本就是照着工位设的。</p>
+<p>我干脆按参观工厂的顺序走一遍。每个流程看两样东西：一个巧点，一个故障。</p>
+<p>〔观点金句卡 02：这些方法，挂在同一条流水线上〕</p>
+<p>● ● ●</p>
+<p>题从哪里来</p>
+<p>最早的办法很朴素，给模型少量人写的种子题，让它照着仿造几万道（Self-Instruct，斯坦福，2022）。</p>
+<p>仿造能解决数量，解决不了难度。</p>
+<p>人写题，难度分布天然又低又平。</p>
+<p>例如：标注员愿意写”写一封请假邮件”这样的题目，没人愿意手造一道”写一份邮件，要给你不喜欢的领导请假，不能写出来讨厌和请假两个词”的这样怪题。</p>
+<p>微软 WizardLM 团队的办法（Evol-Instruct）是让模型当出题老师，把自己出的题逐步改写得更难。</p>
+<p>还是那封请假邮件：第一轮加约束，第二轮把收件人换成对你有偏见的领导，第三轮要求全文不出现”请假”两个字。</p>
+<p>每一轮都有淘汰，改得无解的题直接扔掉。</p>
+<p>除了加难，还有一条路是拆。</p>
+<p>论文里提到一个办法，把复杂问题递归拆成更简单的子问题，形成一棵问题树，再按依赖顺序去学。</p>
+<p>这站的巧点在这里：难度不用人发明，它藏在依赖结构里。拆解本身就把难度排序做了：离叶子越远越难，先学的必须是后面要用的。</p>
+<p>教材编排就是这个道理，微积分不会排在代数前面。</p>
+<p>缺点一样直白：当子问题的构造不再保持原任务的约束时，子题全做对，也不等于原题会做，熟悉吗，合成谬误。</p>
+<p>〔观点金句卡 03：难度不用发明〕</p>
+<p>● ● ●</p>
+<p>谁判对错</p>
+<p>题海造出来，下一个问题是：谁判对错？</p>
+<p>第一级判卷是投票：同一道题，让模型换不同角度独立推理十次做出答案，答案收敛才算数（自一致性，Google，2022）。</p>
+<p>随机错误会互相抵消，真本事不会。</p>
+<p>这招听着挺稳。但它有个前提。</p>
+<p>论文的原话是：自一致性建立在”正确推理往往自我一致”的假设上，当模型自信地错误时会失效——重复推理可能反复收敛到同一个错误结论。</p>
+<p>说白了，投票解决得了随机错误，解决不了系统性错误。</p>
+<p>错如果长在权重里，十条路共享同一个盲区，结果就是全票通过的错误。</p>
+<p>所以代码和数学领域还有第二级判卷：直接执行。</p>
+<p>模型对一道题采样上百个解，全部丢进单元测试，只留跑得通的去微调。 判卷人从模型换成执行环境，不循环，也不贵。</p>
+<p>这一招的巧，藏在成本结构里：想出一个正确的解很难，检查一个解对不对很容易。</p>
+<p>生成贵，验证便宜。自训练吃的就是这个不对称。</p>
+<p>今天大热的可验证奖励强化学习（RLVR），把强化学习的复杂装置拆掉，最简形态就是它。</p>
+<p>这个不对称，我自己工作里天天在用，不要去想正确答案，多试几次，排除错误答案，剩下就是对的。</p>
+<p>论文里还有一个更讲究的版本：测试本身也可能是模型生成的，那就在解和测试之间做双向交叉验证，互相筛。两个说谎者对供词，对上才相对可信。</p>
+<p>但是，只适合编程和数学，写邮件、开放问答，从根上对不对，没有自动裁判。</p>
+<p>所以能看到一个现象：头部实验室的合成数据，重仓在数学、代码、推理这些有尺子的地方；开放域的聊天能力，还是得靠真实用户的对话来喂。</p>
+<p>不是开放域不重要，是开放域的错，没有完全的对与错。</p>
+<p>回到开头记下的那个疑问：题越改越难，从根上错了怎么办？</p>
+<p>论文把这件事分了几层。</p>
+<p>加约束加过头，变成无解或者自相矛盾，淘汰步能处理，但检查者还是模型；有些约束看着难，其实答案更简单，那是伪难度；演化过程里注入了不存在的事实或制度，微调时就把错误内化进去了。</p>
+<p>最深的一层是方向。难度阶梯的”上”，是由模型自己觉得难来定义的。论文在这里给了一句警告原话：当某类错误超出模型的感知范围，改进的过程可能放大，而不是消除这些错误。</p>
+<p>可验证的领域有兜底，开放域只能靠人类基准垫底、抽样人审。</p>
+<p>演化这只手，目前只敢放在有尺子的地方。</p>
+<p>〔观点金句卡 04：生成贵，验证便宜〕</p>
+<p>● ● ●</p>
+<p>筛得太狠，也是一种病</p>
+<p>合格的样本攒多了，新的病来了。</p>
+<p>前面记下的那个病，在这里正式出场：每一代模型都在自己的输出上训练，分布每代收窄一点，尾巴上稀有的样本先掉。转几圈，模型出的题越来越像自己。</p>
+<p>论文管这叫知识气泡：反复生成数据，只是强化既有偏见，而不是生成真正的新能力。</p>
+<p>解法有点反直觉。</p>
+<p>不是少训，而是把样本池当基因库来管理：保留旧样本，定期注入新种子，选样本的时候做多样性感知，不只挑质量最高的，刻意留一些”差一点但不一样”的。</p>
+<p>育种业的种子库就是这个道理。不能只用最高产的品种代代留种，否则一场病虫害全灭。</p>
+<p>把质量优化做到极致，结果反而是单一化。这是整条流水线上最反直觉的一站。</p>
+<p>〔观点金句卡 05：质量优化的尽头是单一化〕</p>
+<p>● ● ●</p>
+<p>错题不是垃圾</p>
+<p>最后一个，把筛出来的样本训进参数。</p>
+<p>读到这里，我自己写下过一句话：能判断是错的，其实也是一种高质量。</p>
+<p>拧成行话就是：训练要的不是”正确的数据”，是”带可靠标签的数据”。</p>
+<p>标签为正为负都能用，“未知”才不能用。</p>
+<p>错，并且知道错，是高质量；错，还以为对，才是要舍弃。</p>
+<p>这样一来，被扔掉的错误答案就不是垃圾了。配上正确答案，一好一坏，就是偏好训练（DPO）的原料。没有负例，这种训练根本没法做。</p>
+<p>只见过好学生的老师，画不出对错的分界线。</p>
+<p>〔观点金句卡 06：带可靠标签的数据才有用〕</p>
+<p>● ● ●</p>
+<p>瓶颈会在工位之间搬家</p>
+<p>把几站串起来看，还能看出一层：瓶颈是会搬家的。</p>
+<p>最早，瓶颈是人工标注太贵。造题自动化之后，瓶颈搬给难度；难度能爬了，搬给判卷；判卷解决了，搬给多样性。</p>
+<p>这一节的每篇论文，都在拆当前那一站的瓶颈。拆完，瓶颈挪到下一站。</p>
+<p>读这节的方法史读到后面，读出来的其实是一部瓶颈接力史。</p>
+<p>这条流水线今天为什么这么紧要？背景是行业里常说的数据墙：互联网上高质量的文本快被用完了。</p>
+<p>人类数据见底，只好让模型自己造血。</p>
+<p>〔观点金句卡 07：瓶颈会在工位之间搬家〕</p>
+<p>● ● ●</p>
+<p>把工厂搬进现场</p>
+<p>这节快读完的时候，论文最后又给了一件东西：TT-SI，测试时自我改进。</p>
+<p>前面讲的全是工厂模式：离线、大批量，为所有可能的任务预先生产百万级样本。</p>
+<p>TT-SI 反过来：推理的时候，用不确定性估计探测，看这道题模型心里有没有底；然后针对这个盲点，现场自产几十条定向样本，做一次 LoRA 微调。</p>
+<p>LoRA 可以理解成在碑文上贴便利贴：基座模型冻住，只训旁边一小块补丁，不到全部参数的百分之一，几秒钟完事，不想要还能撕掉。</p>
+<p>正因为微调可以这么便宜，边考试边补课才在工程上成立。</p>
+<p>工厂囤货，变成了按需生产：只为遇到的盲点付几十条样本。</p>
+<p>于是变化发生了。不是下一版模型变强，是眼前这一单当场变强。训练和使用的边界，从这里开始模糊。</p>
+<p>每个用户的交互都在给自己的实例打补丁，模型从出厂时千人一面，开始走向千人千模。</p>
+<p>当然，它只能补”知道自己弱”的题。心里没底，仪表盘才亮；自信地错的那种，仪表盘不亮。那正是判卷那一站抓不住的系统性错误。</p>
+<p>转了一圈，两个毛病是同一个毛病。</p>
+<p>〔观点金句卡 08：从囤货到按需生产〕</p>
+<p>● ● ●</p>
+<p>写在最后</p>
+<p>这条流水线解决了数据的数量、难度、对错和多样性，但还剩一个东西没有免费的裁判：什么方向才算变得更好。</p>
+<p>判卷可以交给代码和投票，方向这一关，目前还攥在人手里。</p>
+<p>我自己做研究，其实也差不多。资料可以自己攒，方法可以自己迭代，最后那一步”这算不算更好”，还是得人来定。</p>
+<p>好像又回到了熟悉的起点。</p>
+<p>〔观点金句卡 09：方向没有免费的裁判〕</p>
+<p>● ● ●</p>
+<p>参考来源</p>
+<p>: Zhe Ren 等：《Self-Improvements in Modern Agentic Systems: A Survey》§5.1，arXiv，2026-07-14。arXiv 原文</p>
+<p>: Yizhong Wang 等：《Self-Instruct: Aligning Language Models with Self-Generated Instructions》，斯坦福，2022。</p>
+<p>: Can Xu 等：《WizardLM: Empowering Large Language Models to Follow Complex Instructions》（Evol-Instruct），微软，2023。</p>
+<p>: Xuezhi Wang 等：《Self-Consistency Improves Chain of Thought Reasoning in Language Models》，Google，ICLR 2023。</p>
+<p>: 其余方法（执行验证的拒绝采样、样本池扩展、课程式递归分解）按系列惯例只标引文号与团队，arXiv 编号错位问题见第一篇译注。</p>
+<hr></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485493&idx=1&sn=b7d3cf4dec0d1051662d4107495b904d" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/ai-self-evolution-03-modern-agent-to-rsi/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">从 0 读懂 AI 自我进化（三）：我终于看懂了现代 Agent，RSI 是顺着这张图纸自然出现的下一步</span> </a><a class="post-nav-item" href="/zh/essays/ai-self-evolution-05-learning-from-self-generated-feedback/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">从 0 读懂 AI 自我进化（五）：AI 怎么教会自己</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/ai-self-evolution-04-data-flywheel/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Weekly Paper Roundup — Week 2 · Zuliang Zhao</title><meta name="description" content="My second weekly paper roundup covering taxi color safety, wheat modeling, GOES insolation, urban growth, and global crop evaluation."><link rel="canonical" href="https://doubixie.com/2017/08/27/papers-per-week-2/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="Weekly Paper Roundup — Week 2 · Zuliang Zhao"><meta property="og:description" content="My second weekly paper roundup covering taxi color safety, wheat modeling, GOES insolation, urban growth, and global crop evaluation."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2017/08/27/papers-per-week-2/"><meta property="article:published_time" content="2017-08-27T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Weekly Paper Roundup — Week 2 · Zuliang Zhao"><meta name="twitter:description" content="My second weekly paper roundup covering taxi color safety, wheat modeling, GOES insolation, urban growth, and global crop evaluation."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2017/08/27/papers-per-week-2/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="Table of contents" data-english-only="archive" data-pagefind-ignore> <p class="toc-title">Contents</p> <ul class="toc-list"> <li class="toc-depth-3"> <a href="#choosing-the-color-of-taxis">Choosing the Color of Taxis</a> </li><li class="toc-depth-3"> <a href="#modeling-the-spatial-distribution-of-plants-on-the-row-for-wheat-crops-consequences-on-the-green-fraction-at-the-canopy-level">Modeling the spatial distribution of plants on the row for wheat crops: Consequences on the green fraction at the canopy level</a> </li><li class="toc-depth-3"> <a href="#investigations-of-improvements-to-an-operational-goes-satellite-data-based-insolation-system-using-pyranometer-data-from-the-us-climate-reference-network-uscrn---sciencedirect">Investigations of improvements to an operational GOES-satellite-data-based insolation system using pyranometer data from the U.S. Climate Reference Network (USCRN) - ScienceDirect</a> </li><li class="toc-depth-3"> <a href="#coupling-machine-learning-tree-based-and-statistical-models-with-cellular-automata-to-simulate-urban-growth---sciencedirect">Coupling machine learning, tree-based and statistical models with cellular automata to simulate urban growth - ScienceDirect</a> </li><li class="toc-depth-3"> <a href="#gmd---abstract---global-gridded-crop-model-evaluation-benchmarking-skills-deficiencies-and-implications">GMD - Abstract - Global gridded crop model evaluation: benchmarking, skills, deficiencies and implications</a> </li> </ul> </aside> <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2017)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2017）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2017-08-27T00:00:00.000Z">Aug 27, 2017</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/Papers/">Papers</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="Weekly Paper Roundup — Week 2" data-title-zh="本周论文总结-week2"> Weekly Paper Roundup — Week 2 </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: 本周论文总结-week2 </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/RS/">#RS</a><a class="badge badge-muted" href="/tags/GIS/">#GIS</a><a class="badge badge-muted" href="/tags/Ago/">#Ago</a> </div> </header>  <div id="archive-en-view" class="prose"> <ol start="0">
+<li>Just as I expected, it has already been two months since my last update.</li>
+<li>I gave myself an excuse—it was summer break.</li>
+<li>Now that the new semester has started, it’s time to stick with it. That said, motivation is always a bit low during the first week, and I haven’t quite gotten back into reading mode yet.</li>
+</ol>
+<h3 id="choosing-the-color-of-taxis"><a href="http://www.pnas.org/content/114/12/3074.full">Choosing the Color of Taxis</a></h3>
+<ol start="2">
+<li><code>Yellow has been a popular color for taxis since 1907, when the Chicago Yellow Cab Company chose the color based on a survey conducted at the University of Chicago.</code><br>
+Yellow was originally chosen because of a 1907 survey conducted at the University of Chicago, which found that yellow was the easiest color to spot—making it easy for potential passengers to pick out yellow cabs amid the sea of black mass-produced cars popular at the time (until 1914, “Japan black” was the only paint color able to dry fast enough for Ford’s mass-production process).</li>
+<li>The paper’s analysis of why yellow is safer is quite interesting.<br>
+Could it be that safer drivers prefer driving yellow taxis, or that yellow taxis attract safer drivers? For instance, Newman and Willis found that drivers of certain car colors are more likely to get speeding tickets. To rule out this hypothesis, the authors asked the company to provide a supplementary dataset of hourly average speeds for yellow and blue taxis across 168 hourly pairs. They found that the difference in average speed between the two colors was almost always within ±1 km/h.</li>
+<li>This figure is based on the hourly average driving speeds of all yellow and blue taxis in the supplementary dataset provided by the company. A paired-sample t-test gave a p-value of 0.8498 for the mean difference, so we cannot reject the hypothesis that yellow and blue taxis have the same average driving speed.</li>
+</ol>
+<h3 id="modeling-the-spatial-distribution-of-plants-on-the-row-for-wheat-crops-consequences-on-the-green-fraction-at-the-canopy-level"><a href="http://www.sciencedirect.com/science/article/pii/S0168169916302496?_rdoc=1&#x26;_fmt=high&#x26;_origin=gateway&#x26;_docanchor=&#x26;md5=b8429449ccfc9c30159a5f9aeaa92ffb">Modeling the spatial distribution of plants on the row for wheat crops: Consequences on the green fraction at the canopy level</a></h3>
+<ol>
+<li>This study investigates the spatial distribution of wheat plants and its impact on canopy structure.</li>
+<li>A set of 14 nadir RGB images was captured across a range of sowing densities, cultivars, and environmental conditions, from which plant coordinates were extracted. The results show that plant spacing along the row follows a gamma distribution with no dependence between distances, whereas plant positions across the row follow a Gaussian distribution with strong interdependence.</li>
+<li>Accordingly, a statistical model was proposed to simulate possible plant distribution patterns. By coupling this statistical model with the 3D Adel-Wheat model, the effect of plant distribution patterns on canopy structure was evaluated using emergent properties such as green fraction (GF), which drives light interception efficiency.</li>
+<li>Simulation results show that the effect varies substantially across developmental stages, though it is generally small. At intermediate developmental stages, large zenith angles, and directions parallel to the row, deviations in plant position increased GF by more than 0.1. These results were obtained using a functional-structural wheat model, which does not represent a plant’s ability to adapt to its local environment. Nevertheless, this work expands the potential of functional-structural plant models for estimating optimal spatial distribution patterns under given conditions and guiding field management practices accordingly.</li>
+</ol>
+<h3 id="investigations-of-improvements-to-an-operational-goes-satellite-data-based-insolation-system-using-pyranometer-data-from-the-us-climate-reference-network-uscrn---sciencedirect"><a href="http://www.sciencedirect.com/science/article/pii/S0034425717301529">Investigations of improvements to an operational GOES-satellite-data-based insolation system using pyranometer data from the U.S. Climate Reference Network (USCRN) - ScienceDirect</a></h3>
+<ol>
+<li>Solar radiation (insolation) at the Earth’s surface is a driving force for Earth’s atmospheric and land-surface systems, including biogeochemical processes such as photosynthesis and the terrestrial hydrological cycle.</li>
+<li>This study details insolation estimates over four consecutive seasons using a simple radiative transfer model driven by visible imagery from the geostationary GOES satellite series—a model originally developed in the 1980s and continuously upgraded and tested ever since.</li>
+<li>After introducing the physics and physical assumptions behind the model, the paper details recent improvements in spatial and temporal resolution alongside other model modifications.</li>
+<li>Initially, a current set of satellite insolation results from 2014–2015 was compared against a 2003–2004 set of 11 pyranometer measurement sites from the U.S. Climate Reference Network (USCRN) (Otkin et al., 2005). The model improvements and modifications were found to increase the accuracy of satellite insolation estimates on average. Next, insolation estimates from this satellite system were compared against USCRN solar radiation measurements in 2014 and 2015 across an additional 34 USCRN sites in the contiguous United States, using data from both GOES-East and GOES-West to compare error statistics between the two satellite sources. Differences among USCRN sites were further distinguished by terrain and other relevant physical characteristics. Finally, plans for further refining and improving the model are discussed.</li>
+<li>Lastly, the transition to the GOES-R series of geostationary satellites offers potential opportunities for simple insolation models. The GOES-R Advanced Baseline Imager (ABI) features 16 channels spanning wavelengths from 0.47 to 13.6 μm. ABI Channel 2 has roughly the same central wavelength as GOES-Imager Channel 1 visible data from GOES-13 and GOES-15 used in this study, but with significantly higher spatial resolution (0.5 km vs. 1 km) and more frequent imaging (as short as 5 minutes under certain conditions). Hopefully, the similarity in visible-channel characteristics between GOES-R and earlier GOES satellites will allow a relatively seamless transition to the newer instrument. For all satellite insolation models using GOES visible data, the need for vicarious calibration has been an ongoing issue. Unlike earlier GOES instruments, all ABI channels feature onboard calibration, making vicarious calibration—thankfully—a thing of the past.</li>
+</ol>
+<h3 id="coupling-machine-learning-tree-based-and-statistical-models-with-cellular-automata-to-simulate-urban-growth---sciencedirect"><a href="http://www.sciencedirect.com/science/article/pii/S0198971516302265">Coupling machine learning, tree-based and statistical models with cellular automata to simulate urban growth - ScienceDirect</a></h3>
+<p>Compared changes across six land-use models to simulate urban growth.</p>
+<blockquote>
+<p>Might as well not have written a conclusion at all.</p>
+</blockquote>
+<ol>
+<li>A wide variety of models have been used over the years to simulate land-use change (LUC). In this paper, we compare the spatial accuracy and performance of six hybrid models (ANN-CA, SVR-CA, RF-CA, CART-CA, MARS-CA, and LR-CA) for simulating urban growth in Tehran, the capital of Iran. The selected models span both cutting-edge and traditional LUC modeling techniques, with the same spatial factors fed into all of them. We found that despite differences in how they approximate functions, all selected models achieved acceptable accuracy. However, the findings of this study may vary when applied to other regions depending on environmental complexity and changes in driving factors.</li>
+<li>While model comparison is strongly recommended, model selection and producing accurate simulation maps are no easy tasks. Calibrating a model like LR-CA is relatively straightforward, whereas tuning and calibrating SVR-CA is much more complex. It is therefore crucial to ensure that model parameters are optimally tuned and carefully calibrated. Overall, optimal calibration of advanced techniques and thorough identification of influencing factors play a major role in the spatial accuracy of maps simulated by LUC models. To generate more realistic and accurate maps, relevant master plans and urban policy decisions must also be taken into account when building LUC models.</li>
+</ol>
+<h3 id="gmd---abstract---global-gridded-crop-model-evaluation-benchmarking-skills-deficiencies-and-implications"><a href="https://www.geosci-model-dev.net/10/1403/2017/">GMD - Abstract - Global gridded crop model evaluation: benchmarking, skills, deficiencies and implications</a></h3>
+<ol>
+<li>
+<p><code>Crop models are increasingly used to simulate crop yields at the global scale, but so far there is no general framework on how to assess model performance.</code></p>
+<p>Crop models are increasingly being used to simulate crop yields globally, yet there is still no general framework for evaluating model performance.</p>
+</li>
+</ol>
+<blockquote>
+<p>This sentence upended my general mental picture of crop models—the key shift really comes down to spatial scale.</p>
+</blockquote> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <ol start="0">
+<li>果然不出自己所料，离上一次更新已经是两个月之前。</li>
+<li>自己给自己招了一个理由，是因为暑假的缘故。</li>
+<li>既然如此，开学了，就开始坚持起来。不过第一周总是情绪不高,还没有完全恢复阅读的状态。</li>
+</ol>
+<h3 id="出租车颜色的选择"><a href="http://www.pnas.org/content/114/12/3074.full">出租车颜色的选择</a></h3>
+<ol start="2">
+<li><code>Yellow has been a popular color for taxis since 1907, when the Chicago Yellow Cab Company chose the color based on a survey conducted at the University of Chicago.</code><br>
+选择黄色最初是因为芝加哥大学在1907做的一个调查，发现换色是一个最容易引起注意的颜色，这将使潜在的乘客容易在当时流行已经大规模生产的黑色车流中发现黄色的出租车（直到1914年，“日本黑”是唯一能够快速干燥以用于福特的质量的油漆颜色 生产过程）。</li>
+<li>文章分析黄色更安全，这点有点意思<br>
+也许更安全的司机喜欢驾驶黄色的士，或是黄色的的士是吸引更安全的司机？ 例如，Newman和Willis发现，某些颜色的汽车司机更有可能获得超速罚单。 为了排除这个假设，我们要求公司提供一个补充数据集，平均速度为黄色和蓝色的士，每1小时1小时，平均速度为168对。 我们发现两种颜色之间的平均速度差异几乎总是在±1 km / h的范围内。</li>
+<li>该数字是根据公司提供的补充数据集中所有黄色和蓝色出租车的小时平均行车速度。 配对样本t检验的平均差值P值为0.8498，所以我们不能拒绝黄色和蓝色出租车的平均驾驶速度相同的假设。</li>
+</ol>
+<h3 id="modeling-the-spatial-distribution-of-plants-on-the-row-for-wheat-crops-consequences-on-the-green-fraction-at-the-canopy-level"><a href="http://www.sciencedirect.com/science/article/pii/S0168169916302496?_rdoc=1&#x26;_fmt=high&#x26;_origin=gateway&#x26;_docanchor=&#x26;md5=b8429449ccfc9c30159a5f9aeaa92ffb">Modeling the spatial distribution of plants on the row for wheat crops: Consequences on the green fraction at the canopy level</a></h3>
+<ol>
+<li>这项工作调查小麦植物的空间分布及其对冠层结构的影响。</li>
+<li>一组RGB图像从最低点拍摄，共14幅，显示播种密度，品种和环境条件的范围。从RGB图像中提取植物的坐标。结果表明，沿着行的植物距离遵循伽马分布规律，距离之间没有依赖关系。相反，跨越行的植物的位置遵循高斯分布，具有强相互依赖性。</li>
+<li>因此，提出了一种统计模型来模拟可能的植物分布模式。通过将统计模型与3D Adel-Wheat模型耦合，使用诸如驱动光截取效率的绿色分数（GF）等新兴特性来评估植物分布模式对冠层结构的影响。</li>
+<li>模拟结果表明，不同发育阶段的效果差异很大，但一般较小。对于中间开发阶段，大的天顶角和平行于行的方向，工厂位置的偏差使GF增加了0.1以上。这些结果是用小麦功能结构模型获得的，这不表示植物适应当地环境的能力。然而，我们的工作将扩大功能结构工厂模型的潜力，以估计给定条件的最优分配模式，并随后指导实地管理实践。</li>
+</ol>
+<h3 id="investigations-of-improvements-to-an-operational-goes-satellite-data-based-insolation-system-using-pyranometer-data-from-the-us-climate-reference-network-uscrn---sciencedirect"><a href="http://www.sciencedirect.com/science/article/pii/S0034425717301529">Investigations of improvements to an operational GOES-satellite-data-based insolation system using pyranometer data from the U.S. Climate Reference Network (USCRN) - ScienceDirect</a></h3>
+<ol>
+<li>地球表面的太阳辐射（日照）是地球大气和地表系统的驱动力，包括光合作用和陆地水文循环等生物化学过程。</li>
+<li>本研究通过简单的辐射传递模型详细介绍了四个连续季节的日照估算，采用了地球静止GOES系列卫星的图像可见数据，这是20世纪80年代开发的，自那时起经过不断升级和测试的模型。</li>
+<li>在介绍了该模型的物理和物理假设的介绍之后，详细介绍了空间和时间分辨率以及其他模型修改的近期改进。</li>
+<li>最初，将2014-2015年期间的一组目前的卫星隔离结果与2003-2004年美国气候研究网络（USCRN）的一组11个测温仪测量位置相比较（Otkin等，2005年） ）。发现模型改进和修改平均提高了卫星日照估计的准确性。随后，将该卫星系统的日照估计与2014年和2015年的USCRN太阳辐射测量值进行比较，并在连续美国的另外34个USCRN测量位置使用USCRN位置，使用来自GOES-East和GOES-West的数据，比较两个卫星源的误差统计。 USCRN位置之间的区别在不同的地形和其他相关的物理特征之间进行区分。最后，讨论了进一步改进和改进模型的计划。</li>
+<li>最后，向GOES-R系列地球静止卫星的过渡可能为简单的日照模式提供潜在的机会。 GOES-R高级基线成像仪（ABI）具有16个通道，波长范围为0.47至13.6μm。有一个与本研究中使用的GOES-13和GOES-15的GOES-Imager通道1数据可见的大致相同的中心波长的ABI通道（2），但具有显着增强的空间分辨率（0.5公里对1公里）和更频繁的成像时间（在特定条件下短至5分钟）。希望GOES-R和以前的GOES卫星之间的可视通道特性的相似性意味着相对无缝地过渡到较新的卫星仪器。使用GOES-可见数据的所有卫星日照模型，替代校准的必要性是一个持续的问题。与以前的GOES的卫星仪器不同，ABI的所有通道都将进行车载校准，使得替代校准令人遗憾的是过去的事情。</li>
+</ol>
+<h3 id="coupling-machine-learning-tree-based-and-statistical-models-with-cellular-automata-to-simulate-urban-growth---sciencedirect"><a href="http://www.sciencedirect.com/science/article/pii/S0198971516302265">Coupling machine learning, tree-based and statistical models with cellular automata to simulate urban growth - ScienceDirect</a></h3>
+<p>对比了六种土地利用模型的变化，来模拟城市增长变化</p>
+<blockquote>
+<p>结论等于没写</p>
+</blockquote>
+<ol>
+<li>多年来已经使用大量的模型来模拟LUC。在本文中，我们比较了六种混合模型（ANN-CA，SVRCA，RF-CA，CART-CA，MARS-CA和LR-CA）的空间精度和性能，目的是模拟德黑兰的城市增长，伊朗首都。所选模型包括前沿和传统的LUC建模技术，但相同的空间因素被添加到所有模型。我们发现，尽管在功能近似方面有不同的结构，所有选定的模型都产生了可接受的准确度。然而，这项研究的结果可能会因应环境复杂性和影响因素的变化而在其他地区应用。</li>
+<li>虽然强烈建议模型比较，模型选择和精确模拟地图的制作是不容易的任务。模型的校准，如LR-CA，更直观，而SVRCA的调整和校准要复杂得多。因此，确保所使用的参数被最佳地调整和仔细校准是很重要的。总之，先进技术的最佳校准和影响因素的彻底识别在LUC模型模拟的地图空间精度方面具有重要意义。为了制作更加逼真和更准确的地图，当建立LUC模型时，必须考虑相关的总体规划和城市的决策。</li>
+</ol>
+<h3 id="gmd---abstract---global-gridded-crop-model-evaluation-benchmarking-skills-deficiencies-and-implications"><a href="https://www.geosci-model-dev.net/10/1403/2017/">GMD - Abstract - Global gridded crop model evaluation: benchmarking, skills, deficiencies and implications</a></h3>
+<ol>
+<li>
+<p><code>Crop models are increasingly used to simulate crop yields at the global scale, but so far there is no general framework on how to assess model performance.</code></p>
+<p>作物模型越来越多地用于模拟全球范围内的作物产量，但到目前为止，还没有关于如何评估模型绩效的总体框架。</p>
+</li>
+</ol>
+<blockquote>
+<p>这句话推翻了我对作物模型的总体描述，主要在于空间尺度上的变化</p>
+</blockquote> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2017/09/03/python-rader/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">python-rader</span> </a> <a class="post-nav-item" href="/2017/07/24/powerful-tools-01/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">Handy Tools 01: Doit</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

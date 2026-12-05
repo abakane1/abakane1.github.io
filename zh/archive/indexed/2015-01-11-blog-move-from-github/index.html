@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2015/01/11/blog-move-from-github/"><title>jelly迁移hexo</title><meta http-equiv="refresh" content="0;url=/2015/01/11/blog-move-from-github/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>jelly迁移hexo</h1> <span data-pagefind-meta="result_url:/2015/01/11/blog-move-from-github/?lang=zh"></span> <h1 id="hexo-安装">hexo 安装</h1>
+<ul>
+<li>官网很清楚了，就不再多述了 <a href="http://hexo.io/">hexo</a></li>
+<li>中文的，我参照的是这个哥们 <a href="http://zipperary.com/2013/05/28/hexo-guide-2/">hexo系列教程：（二）搭建hexo博客</a></li>
+<li>迁移的教程 <a href="http://hexo.io/docs/migration.html">migration</a></li>
+<li>模板目前用 <a href="http://yangjian.me/workspace/introducing-pacman-theme/">Pacman</a></li>
+</ul>
+<h1 id="centos-seafile-同步备份">Centos seafile 同步备份</h1>
+<ul>
+<li>
+<p>centos x32 I choose the <a href="http://seafile.com/download/">teminal</a> clent</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>tar -xvf seafile</span></span></code></pre>
+</li>
+<li>
+<p>seafile need the python 2.7, if the python in the server is 2.6 (like me), update python or download the <a href="https://pypi.python.org/pypi/argparse#downloads">argparse</a> module</p>
+</li>
+<li>
+<p>update the python</p>
+<ol>
+<li>
+<p>download</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>wget http://li.nux.ro/download/nux/dextop/el6/i386/nux-dextop-release-0-2.el6.nux.noarch.rpm</span></span>
+<span class="line"><span>rpm -ivh nux-dextop-release-0-2.el6.nux.noarch.rpm</span></span>
+<span class="line"><span>yum -y install python27</span></span>
+<span class="line"><span>yum -y install python27-devel</span></span></code></pre>
+</li>
+<li>
+<p>update</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>cd /usr/bin/</span></span>
+<span class="line"><span>rm -rf python</span></span>
+<span class="line"><span>cp python2.7 python</span></span></code></pre>
+</li>
+<li>
+<p>test</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>python --version</span></span></code></pre>
+</li>
+</ol>
+</li>
+<li>
+<p>install the seafile client in centos</p>
+<ol>
+<li>
+<p>wegt my centos is x86_64</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>wget https://bitbucket.org/haiwen/seafile/downloads/seafile-cli_4.0.4_x86-64.tar.gz</span></span>
+<span class="line"><span>tar -xvf seafile-cli_4.0.4_x86-64.tar.gz</span></span>
+<span class="line"><span>mkdir ~/seafile-client</span></span>
+<span class="line"><span>cd seafile-cli_4.0.4</span></span>
+<span class="line"><span>./seaf-cli init -d ~/seafile-client</span></span></code></pre>
+</li>
+<li>
+<p>Start seafile client</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>./seaf-cli start</span></span></code></pre>
+</li>
+<li>
+<p>Download a library from a server</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>seaf-cli download</span></span>
+<span class="line"><span>-l "the id of the library"</span></span>
+<span class="line"><span>-s  "the url + port of server"</span></span>
+<span class="line"><span>-d "the folder where the library folder will be downloaded"</span></span>
+<span class="line"><span>-u "username on server"</span></span>
+<span class="line"><span>-p "password"</span></span></code></pre>
+</li>
+</ol>
+</li>
+</ul>
+<h1 id="大致如此">大致如此</h1> </article> <p data-pagefind-ignore><a href="/2015/01/11/blog-move-from-github/?lang=zh">前往博客原网址 →</a></p> </body></html>

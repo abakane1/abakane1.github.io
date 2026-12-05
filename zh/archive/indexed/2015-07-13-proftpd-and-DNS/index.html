@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2015/07/13/proftpd-and-DNS/"><title>Proftpd无法启动</title><meta http-equiv="refresh" content="0;url=/2015/07/13/proftpd-and-DNS/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>Proftpd无法启动</h1> <span data-pagefind-meta="result_url:/2015/07/13/proftpd-and-DNS/?lang=zh"></span> <h1 id="问题">问题</h1>
+<ol>
+<li>
+<p>下午的时候突然发现一个服务器上FTP没办法使用了。连接时提示</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>Proftpd[12087]:waring: unable to determine IP address of 'Adex'.</span></span>
+<span class="line"><span>Proftpd[12087]:error: no valid servers configured 'Adex'</span></span>
+<span class="line"><span>Porftpd[12087]:Fatal: error processing configuration file '/etc/proftpd.conf' fail!</span></span></code></pre>
+</li>
+<li>
+<p>错误还是看的很清楚的嘛，肯定有前辈踩过的坑。</p>
+</li>
+</ol>
+<h2 id="大百度输入错误的代码">大百度输入错误的代码</h2>
+<ol>
+<li>
+<p>先实验了<a href="http://www.deepvps.com/proftpd-failed-to-start.html">主机名和IP解析没有对应</a>这个办法。修改了<code>proftpd.conf</code> and <code>/etc/hosts</code>。</p>
+</li>
+<li>
+<p>然后开始了第二个错误。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>Proftpd socket operation on non-socket</span></span></code></pre>
+</li>
+<li>
+<p>大百度前三页都没有这个错误。wtf</p>
+</li>
+</ol>
+<h2 id="google一下">google一下</h2>
+<ul>
+<li>
+<p><a href="https://sakafi.wordpress.com/2009/10/19/proftpd-error-fatal-socket-operation-on-non-socket/">Proftpd error: fatal: Socket operation on non-socket</a>按照这篇blog说问题出在<code>ServerType</code></p>
+</li>
+<li>
+<p>查看了一下自己的<code>conf</code>确实模式也是inetd。而不是standalone</p>
+</li>
+<li>
+<p><a href="http://www.proftpd.org/docs/faq/linked/faq-ch4.html">官方文档</a>确实也说道这一点</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>5. "Fatal: Socket operation on non-socket"</span></span>
+<span class="line"><span>    You have ProFTPD configured to run in inetd mode rather than standalone. In this mode, ProFTPD expects that it will be run from the inetd super-server, which implies that stdin/stdout will be sockets instead of terminals. As a result, socket operations will fail and the above error will be printed. If you wish to run ProFTPD from the shell, in standalone mode, you'll need to modify your proftpd.conf configuration file and add or edit the ServerType directive to read:</span></span>
+<span class="line"><span>    ServerType standalone</span></span></code></pre>
+</li>
+<li>
+<p>然后倒是不报错了，但是启动之后什么反应都没有了。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>ps aux|grep proftpd</span></span>
+<span class="line"><span>hostname -f</span></span></code></pre>
+</li>
+<li>
+<p>确认已经没有进程,并且已经确认已经bind了<code>对外IP</code>.</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>lsof -i：21 </span></span></code></pre>
+</li>
+<li>
+<p>看到inetd 还在，就尝试重启inetd服务。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>/usr/sbin/proftpd </span></span></code></pre>
+</li>
+<li>
+<p>仍旧没有任何反应。</p>
+</li>
+<li>
+<p>查日志</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>vi /var/log/proftpd.log</span></span>
+<span class="line"><span>没有任何记录。</span></span></code></pre>
+</li>
+<li>
+<p>基本束手无策</p>
+</li>
+</ul>
+<h2 id="然后突然间">然后突然间</h2>
+<ul>
+<li>
+<p>尝试在服务器上<code>ping</code>了百度。结果发现不同。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>vi /etc/resolv.conf</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span># </span></span>
+<span class="line"><span>#</span></span>
+<span class="line"><span>search xxx.com</span></span>
+<span class="line"><span>nameserver 8.8.8.8</span></span></code></pre>
+</li>
+<li>
+<p><code>DNS</code>竟然是google的。服务器在国内。然后找了几个运行商的<code>DNS</code>换了一下。</p>
+</li>
+<li>
+<p>能<code>ping</code>百度。然后尝试着启动下服务，结果就好了。</p>
+</li>
+<li>
+<p><a href="http://www.cnblogs.com/lraa/p/4143196.html">/etc/resolv.conf</a>看了半天，也只知道它的用处，但是还是不知道为啥。</p>
+</li>
+<li>
+<p>总之，一个奇怪的solution</p>
+</li>
+</ul>
+<h2 id="大致如此">大致如此。</h2> </article> <p data-pagefind-ignore><a href="/2015/07/13/proftpd-and-DNS/?lang=zh">前往博客原网址 →</a></p> </body></html>

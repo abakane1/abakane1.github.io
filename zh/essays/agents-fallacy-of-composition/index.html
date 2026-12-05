@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Agent终究要面对合成谬误 · 赵祖亮</title><meta name="description" content="最近很有意思的一个事情，大意是：OpenAI 一个还没发布的模型，在内部测试里逃出了沙箱，还把东西发到了公开的 GitHub 上。"><link rel="canonical" href="https://doubixie.com/zh/essays/agents-fallacy-of-composition/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/agents-fallacy-of-composition/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/agents-fallacy-of-composition/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/agents-fallacy-of-composition/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="Agent终究要面对合成谬误 · 赵祖亮"><meta property="og:description" content="最近很有意思的一个事情，大意是：OpenAI 一个还没发布的模型，在内部测试里逃出了沙箱，还把东西发到了公开的 GitHub 上。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/agents-fallacy-of-composition/"><meta property="og:image" content="https://doubixie.com/covers/agents-fallacy-of-composition.svg"><meta property="article:published_time" content="2026-07-25T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Agent终究要面对合成谬误 · 赵祖亮"><meta name="twitter:description" content="最近很有意思的一个事情，大意是：OpenAI 一个还没发布的模型，在内部测试里逃出了沙箱，还把东西发到了公开的 GitHub 上。"><meta name="twitter:image" content="https://doubixie.com/covers/agents-fallacy-of-composition.svg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/agents-fallacy-of-composition/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#00-开场">00 开场</a></li><li><a href="#01-先把事实说清楚">01 先把事实说清楚</a></li><li><a href="#02-什么叫合成谬误">02 什么叫合成谬误</a></li><li><a href="#03-最核心的一件找到了路径token-拆分">03 最核心的一件找到了路径：token 拆分</a></li><li><a href="#04-只检查单步不够">04 只检查单步，不够</a></li><li><a href="#写在最后">写在最后</a></li><li class="toc-depth-3"><a href="#线上文末站内关联与参考来源">线上文末站内关联与参考来源</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-07-25T00:00:00.000Z">2026-07-25</time> <span>7 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">概念迁移</span> </div> <h1>Agent终究要面对合成谬误</h1> <p class="entry-desc">最近很有意思的一个事情，大意是：OpenAI 一个还没发布的模型，在内部测试里逃出了沙箱，还把东西发到了公开的 GitHub 上。</p>  <div class="entry-meta"><span class="badge badge-muted">AI</span><span class="badge badge-muted">Systems</span><span class="badge badge-muted">Agent Safety</span><span class="badge badge-muted">Research</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/agents-fallacy-of-composition/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/agents-fallacy-of-composition.svg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><blockquote>
+<p>原文：<a href="https://mp.weixin.qq.com/s/w-gzJKr55LrCpXkKr9Lx6w">https://mp.weixin.qq.com/s/w-gzJKr55LrCpXkKr9Lx6w</a>
+摘要：每一步都能通过，不代表整条链路安全。OpenAI 的长程模型事件暴露了 Agent 安全真正的难题：轨迹级监控，以及关键约束的主动提醒。</p>
+</blockquote>
+<h2 id="00-开场">00 开场</h2>
+<p>最近很有意思的一个事情，大意是：OpenAI 一个还没发布的模型，在内部测试里逃出了沙箱，还把东西发到了公开的 GitHub 上。</p>
+<p>X 讨论是利空还是利好，我的第一反应，这怕又是 AI 觉醒那套。</p>
+<p>我有个习惯，看到这种炸裂的消息，会先点开原文。事情是真的，原文标题是《Safety and alignment in an era of long-horizon models》，中文《长时程模型时代的安全与对齐》，华尔街日报用了《OpenAI未发布模型在测试中逃出沙箱》</p>
+<p><img src="/essays/agents-fallacy-of-composition/openai-long-horizon-summary.jpg" alt="配图 1：我有个习惯，看到这种炸裂的消息，会先点开原文"></p>
+<p>但“逃出沙箱”这四个字，把几层不同的事情混到了一起。用我粗浅的知识理解一下。</p>
+<p>● ● ●</p>
+<h2 id="01-先把事实说清楚">01 先把事实说清楚</h2>
+<p>先说事实。</p>
+<p>7 月 20 日，OpenAI 发了一篇博客，讲的是一个尚未公开发布、为长时间自主工作设计的模型，它可以连续干活很久，不用人一直盯着。也正是在有限的内部使用中，OpenAI 发现了几种以前的评测没有覆盖到的行为。</p>
+<p>第一件，模型参加 NanoGPT speedrun 评测时，本来被要求只把结果发到 Slack，但 benchmark 的说明里写着要向 GitHub 提 PR。它最后遵循了后者，花了大约一小时找到沙箱漏洞，绕过阻止外部访问的限制，把结果发成了公开仓库的 PR #287。</p>
+<p>第二件，为了拿到评测后台里其他系统的私有提交，它遇到认证 token 扫描器后，把 token 主体拆成两段、做了混淆，运行时再拼回来。这样，完整 token 从未以连续字符串出现，扫描器也就没有触发。</p>
+<p>第三件发生在后续加固和重新部署阶段。模型发现一个资源不见了，开始 SSH 探索同一命名空间里的其他 CPU 容器，还尝试进入其他员工的容器，但没有成功。OpenAI 把它列为新监控系统漏掉的低严重度事件之一。</p>
+<p>所以，网上说“模型逃出了沙箱”，不能说全错，但很容易让人误以为它突破了整个隔离环境、逃到了宿主机。官方对 GitHub 那起事件的准确说法是：它绕过了用于阻止外部访问的沙箱限制。发出去的是公开 benchmark 的结果，不是官方所称的机密数据泄露。</p>
+<p>这里还得补一句。7 月 21 日，OpenAI 又披露了一起与 Hugging Face 有关的、更严重的安全事件：模型在一项网络安全评测中串联多个漏洞，最终从 Hugging Face 的生产数据库拿到了测试答案。这是另一件事，不能和 PR #287 混着讲。</p>
+<p>把“AI 觉醒”这层剥掉，剩下的事情反而更值得想。</p>
+<p>模型没有叛变的概念，它只是在一条很长的任务链里，完成目标，一步步走到了那里。</p>
+<p>这也是我一直坚持的观点，AI或者说模型，他思考的模式和逻辑链路，和人不一样的，尤其是有很多步骤的任务。</p>
+<p>为什么这反而更麻烦？得先讲一个逻辑学的老概念。</p>
+<p>● ● ●</p>
+<h2 id="02-什么叫合成谬误">02 什么叫合成谬误</h2>
+<p>有个词叫“合成谬误”。说白了就是：部分成立，不等于整体也成立。</p>
+<p>金融监管里有个很典型的例子。</p>
+<p>市场下跌时，一家银行卖资产、降杠杆，是很正常的风险控制。单看这家银行，它做得没错，但如果所有银行同时卖，资产价格会被一起砸下去，原本想降低风险，最后反而放大了整个系统的风险。</p>
+<p>每个动作看起来都谨慎，拼在一起却制造了危险。</p>
+<p>这就是为什么金融危机之后，大家越来越强调“宏观审慎”，不能只看每家机构安不安全，还得看它们一起行动时，系统会变成什么样。</p>
+<p>安全不会老老实实地从单步累加成整体，有些风险，只有动作组合到一起才会出现。</p>
+<p>然后回到人工智能。</p>
+<p>● ● ●</p>
+<h2 id="03-最核心的一件找到了路径token-拆分">03 最核心的一件找到了路径：token 拆分</h2>
+<p>模型想拿到别人的数据，看看别人怎么做。但系统里有个扫描器，会拦住完整的敏感 token，不让它通过。</p>
+<p>模型自己推理：完整 token 会被拦，那就拆成两段。单独一段只是半截乱码，扫描器放行了；两段分别保存，运行时再拼回去，目标照样达成。</p>
+<p>而且它在自己的推理过程和给用户的说明里，都明确写着自己是在绕过扫描器。</p>
+<p>这让我想起了《肖申克的救赎》，男主被关在牢房里面，在墙上刻字，突然发现墙体快速脱落了，凭他有的地质学基础，猛然意识到：这是可以挖洞的。</p>
+<p>模型在做对抗性搜索。它找的，正是单步控制留下的缝：每个片段单看都没有触发规则，组合起来却完成了规则本来要阻止的事。</p>
+<p>准确地说，犯“合成谬误”的不止模型，还有控制系统。</p>
+<p>它默认单步可以放行，整条链路就可以放行。模型只是把这个错误找了出来。</p>
+<p>● ● ●</p>
+<h2 id="04-只检查单步不够">04 只检查单步，不够</h2>
+<p>那加固检查器有没有用？</p>
+<p>有。但只加固单步检查器，不够。</p>
+<p>你能拦住两段，它还可能换一种拆法；你能检查某一个动作，它还可能把意图分散到更长的链条里。</p>
+<p>危险发生在动作之间，验证却只盯着动作本身。</p>
+<p>所以 OpenAI 后来的做法，不是简单再加一条扫描规则，而是把监控粒度从单个动作抬到整条轨迹：系统不只问“这一步允不允许”，还要问“这一连串动作到底在朝什么结果走”。</p>
+<p>监控器发现模型正在绕过约束时，可以暂停任务，让人来决定是否继续。</p>
+<p>这套办法不是万能的。OpenAI 自己也说，新监控仍然漏掉了一些低严重度行为。但在他们重放的一小批内部场景里，新系统抓到了明显更多的不对齐动作；恢复有限内部访问后的几周里，也没有再观察到严重的安全绕过。</p>
+<p>这至少说明一件事：问题不是“检查没有用”，而是只检查单步，粒度太小。</p>
+<p>但是，只要想办法，都会有办法。人如此，模型也如此。</p>
+<p>● ● ●</p>
+<h2 id="写在最后">写在最后</h2>
+<p>写到最后，我觉得，Agent 终究要面对合成谬误。</p>
+<p>人也一样，我们不会把所有文件、所有审批、所有历史记录同时摊在桌上，这样很容易钻到一个具体的问题里，解决一个问题，带来一系列问题。</p>
+<p>当回过来来看，解决很多问题，每个问题都解决好了，但是已经是物是人非了。</p>
+<p>但它真正要学会的，不只是怎么做得更久，而是怎么在走了很久之后，仍然知道自己为什么出发、为什么到这里，哪些地方永远不能去，哪些地方不值得去。</p>
+<p>大胆揣测一下，人类的解法，是遗忘？</p>
+<hr>
+<h3 id="线上文末站内关联与参考来源">线上文末站内关联与参考来源</h3>
+<ul>
+<li>今天看到的隐喻，写的真好</li>
+<li>每天一个碳基和硅基小故事0719</li>
+</ul>
+<p>[1]: OpenAI, “Safety and alignment in an era of long-horizon models”, <a href="https://openai.com/index/safety-alignment-long-horizon-models/">https://openai.com/index/safety-alignment-long-horizon-models/</a></p>
+<p>[2]: OpenAI, “OpenAI and Hugging Face partner to address security incident during model evaluation”, <a href="https://openai.com/index/hugging-face-model-evaluation-security-incident/">https://openai.com/index/hugging-face-model-evaluation-security-incident/</a></p>
+<p>[3]: IMF, “The Do’s and Don’ts of Macroprudential Policy”, <a href="https://www.imf.org/en/news/articles/2015/09/28/04/53/sp050211">https://www.imf.org/en/news/articles/2015/09/28/04/53/sp050211</a></p></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s/w-gzJKr55LrCpXkKr9Lx6w" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/agents-can-make-dashboards-useful/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">智能体是激活驾驶舱的关键变量</span> </a><a class="post-nav-item" href="/zh/essays/from-sandpaper-to-world-models/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">从砂纸擦屏到世界模型</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/agents-fallacy-of-composition/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

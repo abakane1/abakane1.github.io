@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>三星把内存摞到了GPU头顶上，芯片的边界开始消失 · 赵祖亮</title><meta name="description" content="往GPU的头顶上摞东西，可能会彻底改变存储厂在产业链里的位置。"><link rel="canonical" href="https://doubixie.com/zh/essays/samsung-stacks-memory-over-the-gpu/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/samsung-stacks-memory-over-the-gpu/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/samsung-stacks-memory-over-the-gpu/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/samsung-stacks-memory-over-the-gpu/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="三星把内存摞到了GPU头顶上，芯片的边界开始消失 · 赵祖亮"><meta property="og:description" content="往GPU的头顶上摞东西，可能会彻底改变存储厂在产业链里的位置。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/samsung-stacks-memory-over-the-gpu/"><meta property="og:image" content="https://doubixie.com/covers/samsung-stacks-memory-over-the-gpu.svg"><meta property="article:published_time" content="2026-09-05T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="三星把内存摞到了GPU头顶上，芯片的边界开始消失 · 赵祖亮"><meta name="twitter:description" content="往GPU的头顶上摞东西，可能会彻底改变存储厂在产业链里的位置。"><meta name="twitter:image" content="https://doubixie.com/covers/samsung-stacks-memory-over-the-gpu.svg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/samsung-stacks-memory-over-the-gpu/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-09-05T00:00:00.000Z">2026-09-05</time> <span>6 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>   </div> <h1>三星把内存摞到了GPU头顶上，芯片的边界开始消失</h1> <p class="entry-desc">往GPU的头顶上摞东西，可能会彻底改变存储厂在产业链里的位置。</p>  <div class="entry-meta"><span class="badge badge-muted">Memory</span><span class="badge badge-muted">Semiconductors</span><span class="badge badge-muted">Samsung</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/samsung-stacks-memory-over-the-gpu/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/samsung-stacks-memory-over-the-gpu.svg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><blockquote>
+<p><a href="https://mp.weixin.qq.com/s/9oYBcXt8pkH8T9AU4BF04A">原文链接</a></p>
+</blockquote>
+<hr>
+<p>（以下是正文）</p>
+<p>往GPU的头顶上摞东西，可能会彻底改变存储厂在产业链里的位置。</p>
+<p>在我们已经熟悉的AI芯片里，HBM和计算芯片（xPU）是并排摆放的。内存的演进主线是：在同样的PCB面积上，通过2.5D、3D封装等立体化手段，在**“计算芯片的旁边”**尽可能多地叠出层数和容量，多塞”一口”是一口。内存负责得越多，计算越流畅，这套分工是过去十几年存储和逻辑阵营相互成就的基本盘。</p>
+<p><img src="/essays/samsung-stacks-memory-over-the-gpu/figure-01.jpg" alt="配图 1：在我们已经熟悉的AI芯片里，HBM和计算芯片（xPU）是并排摆放的"></p>
+<p>图1｜今天的”并排”格局，大家同吃一碗饭，说话都客气。来源：TrendForce</p>
+<p>但三星在Flash Memory Summit 2026（2026年8月4日-6日）上发布了一个概念方案：<strong>zHBM</strong>，堆叠的位置变了。不再往计算芯片的”旁边”塞内存，而是直接将内存<strong>沿Z轴堆叠在xPU的正上方</strong>[1]。三星同时发布了NAND侧的”zNAND-O”方案，思路与之类似[1]。以下以zHBM为例。</p>
+<p><img src="/essays/samsung-stacks-memory-over-the-gpu/figure-02.png" alt="配图 2：不再往计算芯片的&#x22;旁边&#x22;塞内存，而是直接将内存沿Z轴堆叠在xPU的正上方1"></p>
+<p>图2｜内存的”新座位”。从并排到骑到头顶，只是示意图（我自己重绘的，比例经不起推敲，只看意思）。来源：三星FMS 2026官方资料</p>
+<p>“芯片：我以为你是想我做同桌，没想到你竟然想骑到头上。”</p>
+<p>（[萌娘百科]：兄弟，你好香。）</p>
+<p><strong>一、为什么要往上摞？</strong></p>
+<p>在”并排”格局下，HBM的性能抬升要靠两边同时进步：xPU接口按照英伟达、AMD们的下一代规格做适配，HBM自己按照内存厂的时间表堆叠、扩容。三星说，大约以3年为一代[2]。</p>
+<p>用官方的说法，zHBM把接口的距离缩短到微米级，减少接口物理资源占用、提升数据传输效率[2]。同时三星展示了效果预估，以HBM5为基准，性能提升大约4—8倍，能效约3倍，热阻降低超过50%[2]。</p>
+<p>图3｜看前景的zHBM模型：内存在上，计算芯片xPU在下。这是展会概念模型。来源：三星FMS 2026官方资料</p>
+<p>有一说一，这只是概念方案，连产品定义都还没有。而且基准其实相当遥远：三星2026年量产的是HBM4，HBM4E大约在2027年，HBM5大约要到2028年[3]——而zHBM更远，是给2029年以后准备的[2]。字面意思上的”画饼”。</p>
+<p><img src="/essays/samsung-stacks-memory-over-the-gpu/figure-03.png" alt="配图 3：有一说一，这只是概念方案，连产品定义都还没有"></p>
+<p><strong>二、摞上去以后，就更难各管各的了</strong></p>
+<p>三星的发布材料里有一句话：“内存和计算芯片的协同设计（co-design）“[2]。我认为这句话才是这个概念方案的重点。摞上去以后，如果继续各管各的，就太浪费头顶这块”新土地”了。</p>
+<p>想象一下，内存在楼上，计算在楼下。内存怕热，楼下的计算芯片却是整个系统里的”火炉”，这栋”小楼”的散热就必须作为一个整体来设计；带宽要拉满，就必须以两家的深度融合为前提，内存的die、接口、供电都要根据xPU的具体形状来定制。牵扯这么多，慢慢地，三星们和英伟达们就不能只做”供应商和客户”了，而要变成”共同开发”的关系。就像SK海力士和台积电在2024年就开始整合HBM与逻辑制程的整合包装服务[4]，都是一个台阶一个台阶往上走。</p>
+<p>在”并排”时代，内存厂的定价能力其实有限，只能”尽力适配”计算阵营的下一代接口规格，哪怕那个规格并不是自己定的。主动权和定价权，在别人手里。</p>
+<p>而在”骑头”时代，内存厂能参与的东西变多了。从接口到封装到散热，多一层物理接触，就多一点参与分工的机会，也多一份话语权的筹码。每一个新的分工机会，都可能带来一段新的利润，从而改变存储厂在产业链里的位置。</p>
+<p><strong>三、存储厂能多参与什么？</strong></p>
+<p><img src="/essays/samsung-stacks-memory-over-the-gpu/figure-04.jpg" alt="配图 4：而在&#x22;骑头&#x22;时代，内存厂能参与的东西变多了"></p>
+<p>具体一点说，所谓”参与更多”，我认为有两个维度。</p>
+<p>第一个是<strong>定制化的价值</strong>。在”并排”时代，HBM的定制化相对有限，规格基本跟着JEDEC标准和计算阵营的接口走，可发挥的空间不大。而在”骑头”时代，内存die的设计、接口的物理形态、供电和散热的整体方案，都需要跟xPU深度协同设计。这时候存储厂的工艺能力、设计能力、甚至对系统的理解，都会直接反映到最终产品的性能上。<strong>定制化的价值，在于”时间”和”配合方式”</strong>。共同开发的时间，验证过的配合方式，都会成为客户换不掉你的理由。</p>
+<p>第二个是<strong>绑定后的位置</strong>。如果这种深度绑定一旦形成，“换供应商”就不再是商务谈判里的一句话，而是牵一发动全身的系统重设计。对存储厂来说，这是梦寐以求的护城河：客户离不开，订单稳定，议价能力显著提升。</p>
+<p>当然，这里有两个修正：第一，绑定是双向的。xPU厂商同样会深度绑定内存厂，深度协同意味着两家命运绑定，一荣俱荣，一损俱损。第二，<strong>参与更多，未必等于多拿利润</strong>。新的分工蛋糕怎么切，还是要看双方的话语权，看谁更离不开谁。存储厂拿到了参与分配的”资格”，但分配比例，依然要在谈判桌上谈出来。</p>
+<p><strong>四、结语：边界在变，分工没定下来</strong></p>
+<p>zHBM还是个概念方案，它甚至没有产品定义。在通往它的路上，要过散热关、良率关、成本关，还要过”账要能算得过来”这一关——它承诺的性能提升，要能以真实产品交付，而不是只出现在展会的概念模型里。</p>
+<p>但这不影响我们理解它。zHBM代表的方向是：<strong>芯片的边界在变</strong>。内存和计算的边界，从”标准接口”变成”共同开发”，再变成”长在一起”。从并排到堆叠，位置的变化，终将带来分工的变化，而分工的变化，往往意味着利润分配的变化。</p>
+<p>芯片的江湖里，谁也不是生来就是链主。当年存储厂跟着别人定的规格走，如今也想在别人的头顶上，给自己摞出一个新位置。</p>
+<p>没有不想当将军的士兵不是好士兵，同理，没有不想当链主的供应商不是好供应商。三星们的尝试，就是这句玩笑话的现实版本。</p>
+<p>（个人研究记录，不构成投资建议。数据核对由AI协助完成，来源如下。）</p>
+<p>[1] Samsung Newsroom, “Samsung Unveils Next-Gen HBM and NAND Innovations at FMS 2026”, news.samsung.com, 2026-08-04
+[2] Samsung Semiconductor Official Blog, “The Evolution of AI-Era Memory”, semiconductor.samsung.com, 2026-08
+[3] Samsung Electronics, “HBM Roadmap and Production Schedule (Investor / Analyst Briefing)”, 2026-07
+[4] SK hynix Newsroom, “SK hynix and TSMC to Strengthen Collaboration on AI Chips and HBM”, news.skhynix.com, 2024-04</p></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485445&idx=1&sn=ad63aa0037806202b6f12b56aa40e66a" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/dont-get-too-attached-to-local-deployment/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">不要过分迷恋本地部署</span> </a><a class="post-nav-item" href="/zh/essays/why-the-us-government-backed-openai-in-court/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">美国政府为 OpenAI 背书，这场官司不简单</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/samsung-stacks-memory-over-the-gpu/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

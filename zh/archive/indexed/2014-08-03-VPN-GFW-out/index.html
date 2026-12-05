@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2014/08/03/VPN-GFW-out/"><title>稳定翻墙小计</title><meta http-equiv="refresh" content="0;url=/2014/08/03/VPN-GFW-out/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>稳定翻墙小计</h1> <span data-pagefind-meta="result_url:/2014/08/03/VPN-GFW-out/?lang=zh"></span> <h2 id="遇到的问题">遇到的问题</h2>
+<ul>
+<li>GFW其实对我来说一直都是偶尔出去看一下，直到前几天突然发现dropbox也惨遭墙，作为自己云存储的主力。这让人有点无法工作。没有dropbox，多环境下同步确实是一个很头疼的问题。</li>
+<li>首先考虑国内的网盘，有一个百度的网盘，但是一般都用来存一些film和pic文件，曾近尝试将qq聊天记录msc文件放在百度云盘上，竟然发现百度的同步策略无法做增，我每和人聊天一次，就会生成一个日期的冲突版本，反观dropbox的增策略很棒，完美识别。如果要用百度盘，则需要在qq开启的时候把同步关了，关了qq之后统一同步。</li>
+<li>反人类啊，再加上我还是不太信任国内的网盘，所以我还是想着用dropbox</li>
+<li>开始考虑的使用goagent做dropbox的代理，但是无奈更新不了，频频报错，而且goangent越来越不稳定。</li>
+<li>在月光blog上看到用opendns的方式，确实能实现更新，但是改了校园网的dns，直接导致校园网内都上不了。无奈放弃。</li>
+<li>最后考虑zhihu上的某个大神的做法，买一个国外的vps搭建一个个人的vpn，一劳永逸。由实验室的师弟推荐digital ocean 家的ssd vps。 一个月5刀。512 ram 20g ssd 1T流量。完全够用。最后采取这个方案。</li>
+</ul>
+<h3 id="digital-ocean">digital ocean</h3>
+<ul>
+<li>这一步没啥注意的。注册的时候如果没有国外的信用卡，那就不要在注册的时候填写card信息了，我有一张双币卡，结果在commite之后不识别。</li>
+<li>机智的我还是用信用卡注册了一个palpay。因为digital ocean是支持palpay的。顺利购买。创建的时候买个最低配置就是那个每个月5刀的。</li>
+<li>配置的时候我选的是centos 6.4 x64 其实应该选32位的，因为ram有限，但是考虑只做一个vpn，也无所谓了。</li>
+</ul>
+<h3 id="vpn篇">VPN篇</h3>
+<ul>
+<li>用的是pptp协议的vpn，这个协议下最不好的是就一个ip只能做一个连接，但是貌似如果用了路由器都是做了优化。。我用的tp-link最简单的路由器就可以实现多台机器一个ip连接刀vpn</li>
+<li>具体的教程就不贴了。网上google 一大把。几个注意点就是linux防火墙和转发策略。</li>
+</ul>
+<h3 id="尤其有一些运行商的东西xx通">尤其有一些运行商的东西（xx通）</h3>
+<ul>
+<li>搭建vpn的时候如果你用的是pppoe ，也就是拨号的话，会遇到一些奇怪的问题，例如开了vpn就断网的情况，我们在摸索了三天+无数google百度之后才发觉其实是运营商做了一些手脚。这里有两个解决方案提供。
+<ul>
+<li>使用ccproxy，这个国内的软件确实厉害，验证了各个运营商下的宽带都是可以用的。</li>
+<li>如果你还是喜欢vpn的模式，我们也有一个解决思路，就是使用虚拟机，把vpn 架设在虚拟机里面，通过nat 和共享上网的思路也能骗过运营商，其实就是将vpn作为主机的一个进程。目前完美解决了pppoe的限制。</li>
+<li>当然你也可以用openvpn这些现成的解决方案。</li>
+</ul>
+</li>
+</ul>
+<h3 id="大致如此">大致如此~</h3> </article> <p data-pagefind-ignore><a href="/2014/08/03/VPN-GFW-out/?lang=zh">前往博客原网址 →</a></p> </body></html>

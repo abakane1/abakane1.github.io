@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Notes on Setting Up a Reliable VPN · Zuliang Zhao</title><meta name="description" content="Why I gave up on proxies and domestic cloud drives after Dropbox got blocked, and set up a personal PPTP VPN on a $5 DigitalOcean VPS."><link rel="canonical" href="https://doubixie.com/2014/08/03/VPN-GFW-out/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="Notes on Setting Up a Reliable VPN · Zuliang Zhao"><meta property="og:description" content="Why I gave up on proxies and domestic cloud drives after Dropbox got blocked, and set up a personal PPTP VPN on a $5 DigitalOcean VPS."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2014/08/03/VPN-GFW-out/"><meta property="article:published_time" content="2014-08-03T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Notes on Setting Up a Reliable VPN · Zuliang Zhao"><meta name="twitter:description" content="Why I gave up on proxies and domestic cloud drives after Dropbox got blocked, and set up a personal PPTP VPN on a $5 DigitalOcean VPS."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2014/08/03/VPN-GFW-out/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="Table of contents" data-english-only="archive" data-pagefind-ignore> <p class="toc-title">Contents</p> <ul class="toc-list"> <li> <a href="#the-problem">The Problem</a> </li><li class="toc-depth-3"> <a href="#digitalocean">DigitalOcean</a> </li><li class="toc-depth-3"> <a href="#setting-up-the-vpn">Setting Up the VPN</a> </li><li class="toc-depth-3"> <a href="#watch-out-for-isp-quirks-especially-certain-broadband-providers">Watch Out for ISP Quirks (Especially Certain Broadband Providers)</a> </li><li class="toc-depth-3"> <a href="#thats-pretty-much-it">That’s Pretty Much It~</a> </li> </ul> </aside> <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2014)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2014）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2014-08-03T00:00:00.000Z">Aug 3, 2014</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/Linux/">Linux</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="Notes on Setting Up a Reliable VPN" data-title-zh="稳定翻墙小计"> Notes on Setting Up a Reliable VPN </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: 稳定翻墙小计 </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/linux/">#linux</a><a class="badge badge-muted" href="/tags/VPN/">#VPN</a><a class="badge badge-muted" href="/tags/VPS/">#VPS</a> </div> </header>  <div id="archive-en-view" class="prose"> <h2 id="the-problem">The Problem</h2>
+<ul>
+<li>To me, the GFW used to just mean occasionally hopping over to take a look around—until a few days ago, when Dropbox suddenly got blocked too. As my main cloud storage tool, losing it basically brought my workflow to a halt. Without Dropbox, keeping files synced across multiple environments is a massive headache.</li>
+<li>I first considered domestic cloud drives. I have a Baidu Netdisk account, which I normally just use for movies and photos. I once tried putting my QQ chat history <code>.msc</code> files on Baidu Cloud, only to discover its sync strategy can’t handle incremental updates properly: every single time I chatted with someone, it created a dated conflict file. By contrast, Dropbox’s incremental sync is awesome and handles it seamlessly. With Baidu Cloud, I’d have to turn off sync whenever QQ was open and manually sync everything after closing QQ.</li>
+<li>That’s completely anti-human—and besides, I don’t really trust domestic cloud drives anyway—so I still wanted to stick with Dropbox.</li>
+<li>At first I tried routing Dropbox through GoAgent as a proxy, but it wouldn’t update, kept throwing errors, and GoAgent itself was getting more and more unstable.</li>
+<li>On Moonlight Blog I saw a workaround using OpenDNS. That actually did let Dropbox update, except changing the DNS on the campus network broke access to internal campus sites. Had to give up on that too.</li>
+<li>Finally, I went with an approach shared by some guru on Zhihu: buy an overseas VPS and set up a personal VPN once and for all. A junior labmate recommended DigitalOcean’s SSD VPS: $5/month for 512MB RAM, a 20GB SSD, and 1TB of bandwidth—more than enough for my needs. That’s the route I took.</li>
+</ul>
+<h3 id="digitalocean">DigitalOcean</h3>
+<ul>
+<li>Nothing too tricky on this step. If you don’t have a foreign credit card, don’t enter your card info directly during sign-up—I have a dual-currency card, and it got rejected upon submission.</li>
+<li>Cleverly, I used my credit card to register a PayPal account instead, since DigitalOcean accepts PayPal. Payment went right through. When spinning up the droplet, just pick the lowest tier—the $5/month plan.</li>
+<li>For the OS, I picked CentOS 6.4 x64. Given the limited RAM, 32-bit probably would’ve been better, though since it’s only running a VPN, it doesn’t really matter.</li>
+</ul>
+<h3 id="setting-up-the-vpn">Setting Up the VPN</h3>
+<ul>
+<li>I went with a PPTP VPN. The main downside of this protocol is that one IP normally only supports a single connection, though most routers seem to handle this better—even my basic TP-Link router lets multiple devices connect to the VPN through one IP.</li>
+<li>I won’t paste a full tutorial here; a quick Google search brings up tons of guides. The main things to watch out for are the Linux firewall rules and packet forwarding settings.</li>
+</ul>
+<h3 id="watch-out-for-isp-quirks-especially-certain-broadband-providers">Watch Out for ISP Quirks (Especially Certain Broadband Providers)</h3>
+<ul>
+<li>When setting up a VPN on PPPoE (dial-up broadband), you might hit weird issues like losing internet completely the moment the VPN connects. After three days of troubleshooting and endless Googling and Baidu searches, we realized the ISP was tampering with the traffic. Here are two workarounds:
+<ul>
+<li>Use CCProxy. This domestic tool is surprisingly solid and has been verified to work across different broadband ISPs.</li>
+<li>If you prefer sticking with a regular VPN, there’s another trick: install the VPN inside a virtual machine using NAT and shared networking to get past the ISP’s restrictions. Essentially, it disguises the VPN connection as a regular process from the host machine. So far, this completely bypasses the PPPoE limitation.</li>
+<li>Of course, you can also just use out-of-the-box solutions like OpenVPN.</li>
+</ul>
+</li>
+</ul>
+<h3 id="thats-pretty-much-it">That’s Pretty Much It~</h3> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <h2 id="遇到的问题">遇到的问题</h2>
+<ul>
+<li>GFW其实对我来说一直都是偶尔出去看一下，直到前几天突然发现dropbox也惨遭墙，作为自己云存储的主力。这让人有点无法工作。没有dropbox，多环境下同步确实是一个很头疼的问题。</li>
+<li>首先考虑国内的网盘，有一个百度的网盘，但是一般都用来存一些film和pic文件，曾近尝试将qq聊天记录msc文件放在百度云盘上，竟然发现百度的同步策略无法做增，我每和人聊天一次，就会生成一个日期的冲突版本，反观dropbox的增策略很棒，完美识别。如果要用百度盘，则需要在qq开启的时候把同步关了，关了qq之后统一同步。</li>
+<li>反人类啊，再加上我还是不太信任国内的网盘，所以我还是想着用dropbox</li>
+<li>开始考虑的使用goagent做dropbox的代理，但是无奈更新不了，频频报错，而且goangent越来越不稳定。</li>
+<li>在月光blog上看到用opendns的方式，确实能实现更新，但是改了校园网的dns，直接导致校园网内都上不了。无奈放弃。</li>
+<li>最后考虑zhihu上的某个大神的做法，买一个国外的vps搭建一个个人的vpn，一劳永逸。由实验室的师弟推荐digital ocean 家的ssd vps。 一个月5刀。512 ram 20g ssd 1T流量。完全够用。最后采取这个方案。</li>
+</ul>
+<h3 id="digital-ocean">digital ocean</h3>
+<ul>
+<li>这一步没啥注意的。注册的时候如果没有国外的信用卡，那就不要在注册的时候填写card信息了，我有一张双币卡，结果在commite之后不识别。</li>
+<li>机智的我还是用信用卡注册了一个palpay。因为digital ocean是支持palpay的。顺利购买。创建的时候买个最低配置就是那个每个月5刀的。</li>
+<li>配置的时候我选的是centos 6.4 x64 其实应该选32位的，因为ram有限，但是考虑只做一个vpn，也无所谓了。</li>
+</ul>
+<h3 id="vpn篇">VPN篇</h3>
+<ul>
+<li>用的是pptp协议的vpn，这个协议下最不好的是就一个ip只能做一个连接，但是貌似如果用了路由器都是做了优化。。我用的tp-link最简单的路由器就可以实现多台机器一个ip连接刀vpn</li>
+<li>具体的教程就不贴了。网上google 一大把。几个注意点就是linux防火墙和转发策略。</li>
+</ul>
+<h3 id="尤其有一些运行商的东西xx通">尤其有一些运行商的东西（xx通）</h3>
+<ul>
+<li>搭建vpn的时候如果你用的是pppoe ，也就是拨号的话，会遇到一些奇怪的问题，例如开了vpn就断网的情况，我们在摸索了三天+无数google百度之后才发觉其实是运营商做了一些手脚。这里有两个解决方案提供。
+<ul>
+<li>使用ccproxy，这个国内的软件确实厉害，验证了各个运营商下的宽带都是可以用的。</li>
+<li>如果你还是喜欢vpn的模式，我们也有一个解决思路，就是使用虚拟机，把vpn 架设在虚拟机里面，通过nat 和共享上网的思路也能骗过运营商，其实就是将vpn作为主机的一个进程。目前完美解决了pppoe的限制。</li>
+<li>当然你也可以用openvpn这些现成的解决方案。</li>
+</ul>
+</li>
+</ul>
+<h3 id="大致如此">大致如此~</h3> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2014/08/05/ubuntu-server-install-note/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">Ubuntu Server 12.04.01 Installation Notes</span> </a> <a class="post-nav-item" href="/2014/07/23/css-note/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">CSS Notes: Image Grid Spacing &amp; Alignment</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

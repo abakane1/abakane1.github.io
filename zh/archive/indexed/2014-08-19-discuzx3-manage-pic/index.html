@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2014/08/19/discuzx3-manage-pic/"><title>discuz x3 门户改造手册1-图片翻页</title><meta http-equiv="refresh" content="0;url=/2014/08/19/discuzx3-manage-pic/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>discuz x3 门户改造手册1-图片翻页</h1> <span data-pagefind-meta="result_url:/2014/08/19/discuzx3-manage-pic/?lang=zh"></span> <h2 id="遇到的问题">遇到的问题</h2>
+<ul>
+<li>x3 门户其实就是一个cms系统，作为一个cms，对内容的优化还是不够。遇到的一个问题就是内容页（view）点击图片都只是在新窗口打开这个图片。添加一个点击图片就跳转到下一页的话，不但能减少用户的操作，同时能增加展示和pv，结果你懂得。</li>
+<li>这里不得不提下discuz自带的js还是和jq有冲突的。之前的文章里面有一个很好的解决方法</li>
+<li>但是考虑到还是原生的js试试。</li>
+</ul>
+<h3 id="思路">思路</h3>
+<ul>
+<li>
+<p>两个思路，前端和后端</p>
+</li>
+<li>
+<p>后端思路，在编辑器里面保存的时候修改discuz存入数据库的逻辑，在图片里面加入链接。为此耗费了大量时间看了不少discuz源码，无奈php学的还是太少，尝试多次之后放弃。</p>
+</li>
+<li>
+<p>前端思路，既然页面dom都在了。看到页面文章内容展现的<code>&#x3C;td></code>是带id，那就是可以获取到里面的<code>&#x3C;a></code>和<code>&#x3C;img></code>。在看了下分页的部分有<code>&#x3C;div class="pg"></code>。那获取到需要的<code>href</code>也有了，拼接的问题，同样带来的好处是最有一页的图片链接可以任意指定。又是一个你懂得。</p>
+</li>
+<li>
+<p>ie兼容性是需要考虑的。因为是原生js。</p>
+</li>
+<li>
+<p>废话少说，放马出来。随便找一个内容页加入一个<code>diy</code>模块就可以调试。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>// ie6-8 has not the method of getElementsByClassName. So we need one;</span></span>
+<span class="line"><span>if(!document.getElementsByClassName){</span></span>
+<span class="line"><span>    document.getElementsByClassName = function(className, element){</span></span>
+<span class="line"><span>        var children = (element || document).getElementsByTagName('*');</span></span>
+<span class="line"><span>        var elements = new Array();</span></span>
+<span class="line"><span>        for (var i=0; i&#x3C;children.length; i++){</span></span>
+<span class="line"><span>            var child = children[i];</span></span>
+<span class="line"><span>            var classNames = child.className.split(' ');</span></span>
+<span class="line"><span>            for (var j=0; j&#x3C;classNames.length; j++){</span></span>
+<span class="line"><span>                if (classNames[j] == className){ </span></span>
+<span class="line"><span>                    elements.push(child);</span></span>
+<span class="line"><span>                break;</span></span>
+<span class="line"><span>            }</span></span>
+<span class="line"><span>        }</span></span>
+<span class="line"><span>        } </span></span>
+<span class="line"><span>        return elements;</span></span>
+<span class="line"><span>    };</span></span>
+<span class="line"><span>}</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>//last pic</span></span>
+<span class="line"><span>var new_href="your website";</span></span>
+<span class="line"><span>var pg = document.getElementsByClassName('pg');</span></span>
+<span class="line"><span>if (pg.length != 0){</span></span>
+<span class="line"><span>    var pg_children = pg[0].children || pg[0].childNodes;</span></span>
+<span class="line"><span>    for (var i = 0; i &#x3C; pg_children.length; i++) {</span></span>
+<span class="line"><span>        //strong标签是当下页，下一个a则是目标链接</span></span>
+<span class="line"><span>        if (pg_children[i].nodeName == 'STRONG')</span></span>
+<span class="line"><span>            //判断是不是a标签</span></span>
+<span class="line"><span>            if(pg_children[i+1].nodeName =='A')</span></span>
+<span class="line"><span>                new_href =  pg_children[i+1];</span></span>
+<span class="line"><span>    };</span></span>
+<span class="line"><span>}</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>//获取内容中所有的图片。更换href</span></span>
+<span class="line"><span>var td_name = document.getElementById('article_content').getElementsByTagName('a'); </span></span>
+<span class="line"><span>for (var i = 0; i &#x3C; td_name.length; i++) {</span></span>
+<span class="line"><span>    var td_name_img = td_name[i].getElementsByTagName('img');</span></span>
+<span class="line"><span>    if (td_name_img.length != 0){</span></span>
+<span class="line"><span>        td_name[i].href = new_href;</span></span>
+<span class="line"><span>    }</span></span>
+<span class="line"><span>};</span></span></code></pre>
+</li>
+</ul>
+<h3 id="测试结果">测试结果</h3>
+<ul>
+<li>安全运行 IE6-8 chrome ff Safari</li>
+</ul>
+<h3 id="大致如此">大致如此。</h3> </article> <p data-pagefind-ignore><a href="/2014/08/19/discuzx3-manage-pic/?lang=zh">前往博客原网址 →</a></p> </body></html>

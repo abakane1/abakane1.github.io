@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2013/03/28/Add-VPN-in-centos/"><title>在 CentOS 上配置 VPN</title><meta http-equiv="refresh" content="0;url=/2013/03/28/Add-VPN-in-centos/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>在 CentOS 上配置 VPN</h1> <span data-pagefind-meta="result_url:/2013/03/28/Add-VPN-in-centos/?lang=zh"></span> <h1 id="step-1">Step 1</h1>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>1. http://pptpclient.sourceforge.net/#download download the latest version of pptp Client</span></span>
+<span class="line"><span>2. Upload your server.</span></span></code></pre>
+<h1 id="step-2">Step 2</h1>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>1. tar -zxvf your path</span></span>
+<span class="line"><span>2. your path/pptpsetup --creat &#x3C;vpnname> --server &#x3C;vpn-ip> --username&#x3C;> --password&#x3C;></span></span></code></pre>
+<h1 id="connect">Connect</h1>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>your path/pppd call &#x3C;vpnname></span></span></code></pre>
+<h1 id="disconnect">Disconnect</h1>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>killall pppd</span></span></code></pre>
+<h1 id="some-note">Some note</h1>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>1. make sure that your serve has installed the ppp</span></span>
+<span class="line"><span>    #rpm -qa|grep ppp</span></span>
+<span class="line"><span>2. ppp is in the disk of centos</span></span>
+<span class="line"><span>    #rpm -ivh ./ppp-2.4.4-2.el5.i386.rpm</span></span></code></pre> </article> <p data-pagefind-ignore><a href="/2013/03/28/Add-VPN-in-centos/?lang=zh">前往博客原网址 →</a></p> </body></html>

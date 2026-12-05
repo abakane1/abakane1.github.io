@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2017/03/06/Python-Client-for-Google-Maps-Services/"><title>Google 地图服务的 Python 客户端</title><meta http-equiv="refresh" content="0;url=/2017/03/06/Python-Client-for-Google-Maps-Services/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>Google 地图服务的 Python 客户端</h1> <span data-pagefind-meta="result_url:/2017/03/06/Python-Client-for-Google-Maps-Services/?lang=zh"></span> <ul>
+<li>
+<p>Python Client for Google Maps Services is not worked very well in Python 2.7.8 My Python was installed by ArcGIS and the version is 2.7.8. When I try to use the Google Maps API and some APIs did not work.</p>
+</li>
+<li>
+<p>Such as distance_matrix</p>
+</li>
+<li>
+<p>If you found any of the warnings or errors followed:</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>SNIMissingWarning: An HTTPS request has been made, but the SNI (Subject Name Indication) extension to TLS is not available on this platform. This may cause the server to present an incorrect TLS certificate, which can cause validation failures. You can upgrade to a newer version of Python to solve this. For more information, see https://urllib3.readthedocs.io/en/latest/security.html#snimissingwarning.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>InsecurePlatformWarning: A true SSLContext object is not available. This prevents urllib3 from configuring SSL appropriately and may cause certain SSL connections to fail. You can upgrade to a newer version of Python to solve this. For more information, see https://urllib3.readthedocs.io/en/latest/security.html#insecureplatformwarning.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>googlemaps.exceptions.TransportError: [Errno 1]_ssl.c:510: error:14090086:SSL routines:SSL3_GET_SERVER_CERTIFICATE:certificate verify failed</span></span></code></pre>
+</li>
+<li>
+<p>You need to upgrade your Python</p>
+</li>
+<li>
+<p>I have downloaded the newest version and the APIs works very well</p>
+</li>
+</ul> </article> <p data-pagefind-ignore><a href="/2017/03/06/Python-Client-for-Google-Maps-Services/?lang=zh">前往博客原网址 →</a></p> </body></html>

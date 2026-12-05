@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2015/03/05/blog-backup-byDropbox/"><title>hexo用dropbox备份和自动更新</title><meta http-equiv="refresh" content="0;url=/2015/03/05/blog-backup-byDropbox/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>hexo用dropbox备份和自动更新</h1> <span data-pagefind-meta="result_url:/2015/03/05/blog-backup-byDropbox/?lang=zh"></span> <h1 id="hexo-安装">hexo 安装</h1>
+<ul>
+<li>官网很清楚了，就不再多述了 <a href="http://hexo.io/">hexo</a></li>
+<li>中文的，我参照的是这个哥们 <a href="http://zipperary.com/2013/05/28/hexo-guide-2/">hexo系列教程：（二）搭建hexo博客</a></li>
+<li>模板目前用 <a href="http://yangjian.me/workspace/introducing-pacman-theme/">Pacman</a></li>
+</ul>
+<h1 id="centos-dropbox-同步备份">Centos Dropbox 同步备份</h1>
+<ul>
+<li>
+<p>Centos Dropbox 安装</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>32位系统</span></span>
+<span class="line"><span>$ cd ~ &#x26;&#x26; wget -O - "https://www.dropbox.com/download?plat=lnx.x86" | tar xzf -</span></span>
+<span class="line"><span>启动dropbox</span></span>
+<span class="line"><span>$ ~/.dropbox-dist/dropboxd</span></span></code></pre>
+<ul>
+<li>如果你是第一次在你的服务器上运行Dropbox，复制提示的链接在浏览器中打开，用你的Dropbx用户登录即可完成对服务器的授权。完成授权后，Ctrol+C中断这个脚本。</li>
+</ul>
+</li>
+<li>
+<p><strong>可能会有一个bug</strong> ：第一次启动之后莫名就不同步。这时候需要重启一下。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>ps aux|grep dropbox</span></span>
+<span class="line"><span>kill</span></span>
+<span class="line"><span>~/.dropbox-dist/dropboxd</span></span></code></pre>
+</li>
+<li>
+<p>通过ln 来把hecto public文件夹同步到www里面 e.g</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>ln -s /Dropbox/hexo-blog/public /wwwroot/www/web</span></span></code></pre>
+</li>
+<li>
+<p>根据你的server的用户名和组配置源文件权限。如果偷懒就直接吧dropbox整个文件夹chmod 755</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>chmod 755 ~</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>chmod 755 ~/Dropbox</span></span></code></pre>
+</li>
+</ul>
+<h1 id="大致如此">大致如此</h1> </article> <p data-pagefind-ignore><a href="/2015/03/05/blog-backup-byDropbox/?lang=zh">前往博客原网址 →</a></p> </body></html>

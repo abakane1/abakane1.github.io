@@ -1,0 +1,199 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>深入浅出高质量数据集（1）：认识四对概念 · 赵祖亮</title><meta name="description" content="我最早听到&#34;高质量数据集&#34;这五个字时，想到的是 ImageNet。"><link rel="canonical" href="https://doubixie.com/zh/essays/high-quality-datasets-01-four-distinctions/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/high-quality-datasets-01-four-distinctions/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/high-quality-datasets-01-four-distinctions/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/high-quality-datasets-01-four-distinctions/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="深入浅出高质量数据集（1）：认识四对概念 · 赵祖亮"><meta property="og:description" content="我最早听到&#34;高质量数据集&#34;这五个字时，想到的是 ImageNet。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/high-quality-datasets-01-four-distinctions/"><meta property="og:image" content="https://doubixie.com/covers/high-quality-datasets-01-four-distinctions.jpg"><meta property="article:published_time" content="2026-07-30T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="深入浅出高质量数据集（1）：认识四对概念 · 赵祖亮"><meta name="twitter:description" content="我最早听到&#34;高质量数据集&#34;这五个字时，想到的是 ImageNet。"><meta name="twitter:image" content="https://doubixie.com/covers/high-quality-datasets-01-four-distinctions.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/high-quality-datasets-01-four-distinctions/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#01-原始数据和高质量数据集">01 原始数据和高质量数据集</a></li><li><a href="#02-行业通识和行业专识">02 行业通识和行业专识</a></li><li><a href="#03-技术质量和应用价值">03 技术质量和应用价值</a></li><li><a href="#04-建设和使用">04 建设和使用</a></li><li><a href="#写在最后">写在最后</a></li><li><a href="#footnote-label">Footnotes</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-07-30T00:00:00.000Z">2026-07-30</time> <span>10 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">高质量数据集</span> </div> <h1>深入浅出高质量数据集（1）：认识四对概念</h1> <p class="entry-desc">我最早听到&quot;高质量数据集&quot;这五个字时，想到的是 ImageNet。</p>  <div class="entry-meta"><span class="badge badge-muted">High-Quality Datasets</span><span class="badge badge-muted">Industrial AI</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/high-quality-datasets-01-four-distinctions/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/high-quality-datasets-01-four-distinctions.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><blockquote>
+<p>“高质量数据集”听起来像一个技术名词，实际牵着数据加工、行业知识、模型应用和市场价值。想看懂这一轮政策，得先把几对关系理清楚。</p>
+</blockquote>
+<p>我最早听到”高质量数据集”这五个字时，想到的是 ImageNet。</p>
+<p>李飞飞团队做的那个。</p>
+<p>1400 多万张图片、两万多个类别。后来又通过图像识别挑战赛，成为计算机视觉研究的重要基准。2012 年，AlexNet 在 ImageNet 相关任务上的表现，让深度卷积网络的优势被更多人看见。<sup><a href="#user-content-fn-1" id="user-content-fnref-1" data-footnote-ref="" aria-describedby="footnote-label">1</a></sup></p>
+<p><img src="/essays/high-quality-datasets-01-four-distinctions/figure-01.png" alt="配图 1：1400 多万张图片、两万多个类别"></p>
+<p>所以，今年 6 月国家数据局发布《关于推进行业高质量数据集建设行动的实施方案》时，</p>
+<p>我的第一反应是：</p>
+<p>是不是要要组织建设一批的 ImageNet 了。<sup><a href="#user-content-fn-2" id="user-content-fnref-2" data-footnote-ref="" aria-describedby="footnote-label">2</a></sup></p>
+<p>最近终于有时间空下来，读完文件，我发现这个判断不能算错，但不够。</p>
+<p>我一开始甚至想把文章写成一句很有传播力的话：</p>
+<p><strong>叫：中国不需要第二个 ImageNet。</strong></p>
+<p>查完以后发现，也不能这么写。</p>
+<p>因为这份方案明确包含行业通识数据集，也鼓励基础性、公益性数据集作为公共产品开放，还专门提到了开源社区。通用、公共、可以被反复使用的数据集，当然需要。</p>
+<p>真正的问题是，不能拿 ImageNet 这一种形态，去理解所有行业数据集。</p>
+<p>ImageNet 是一个公共基准。</p>
+<p>国家数据局要推动的，是一整套分行业、分场景的数据供给和应用体系。</p>
+<p>这两者到底差在哪？</p>
+<p>我把政策、案例和地方措施重新放在一起看，觉得可以先理清四对概念。</p>
+<p><img src="/essays/high-quality-datasets-01-four-distinctions/figure-02.png" alt="配图 2：我把政策、案例和地方措施重新放在一起看，觉得可以先理清四对概念"></p>
+<p>● ● ●</p>
+<h2 id="01-原始数据和高质量数据集">01 原始数据和高质量数据集</h2>
+<p>先看定义。</p>
+<p>国家数据局对”行业高质量数据集”的表述是：</p>
+<blockquote>
+<p>经过采集、加工等数据处理，可直接用于开发和训练人工智能模型，能有效提升模型性能的行业数据的集合。<sup><a href="#user-content-fn-2" id="user-content-fnref-2-2" data-footnote-ref="" aria-describedby="footnote-label">2</a></sup></p>
+</blockquote>
+<p>这里其实说了三层意思。</p>
+<p>经过处理，模型能用，用了有效。</p>
+<p>一家工厂每天都在产生设备日志、振动数据、温度数据和维修工单。数据当然很多。</p>
+<p>但时间戳对不上，故障原因没有标注，设备编号各用一套规则，缺失数据也没有处理。这样的数据可以留档，可以查记录，却不一定能直接拿去训练模型，</p>
+<p>因为模型也看不懂。</p>
+<p>所以，原始数据和高质量数据集，不是”少”和”多”的关系。</p>
+<p>是记录业务，和服务任务的关系。</p>
+<p>高质量数据集还要回答：你希望模型学会什么，</p>
+<p>为了这个任务，数据应该怎么整理、标注、对齐和验证。</p>
+<p>这也是为什么文件没有只写准确性、完整性。</p>
+<p>它还写了模型适配性，写了”数据质量验证+模型应用反馈”，写了通过实际应用来评估数据集效果。</p>
+<p>换句话说，<strong>“高质量”不是数据自己带着的形容词。它是数据和任务之间的一种关系。</strong></p>
+<p>脱离模型、任务和应用场景，只说”我有一套高质量数据”，这是不完整的。</p>
+<p>● ● ●</p>
+<h2 id="02-行业通识和行业专识">02 行业通识和行业专识</h2>
+<p>再看第二对。</p>
+<p>政策把行业高质量数据集分成两类：行业通识和行业专识。</p>
+<p>可以粗略理解为，一类解决行业共同问题，一类解决具体企业、具体场景的问题。</p>
+<p>比如电力行业的基础术语、通用规则、公共标准，可以被很多企业和模型反复使用。</p>
+<p>但具体到某一家工厂，某一条生产线的设备参数、故障模式、维修记录，又和别的工厂不完全一样。</p>
+<p>这不是”大数据集”和”小数据集”的区别。</p>
+<p>也不是”公开数据”和”私有数据”的简单区别。</p>
+<p>真正的区别，是复用范围不同。</p>
+<p>浙江省 2026 年第一批人工智能行业高质量数据集典型案例一共 30 个。</p>
+<p>里面有化纤行业高质量数据集、钢铁企业多模态数据集、电力电气行业专利数据集，也有万向钱潮的汽车零部件生产设备运行数据集、方太的智慧厨房数据集、迪安诊断的间接免疫荧光数据集。<sup><a href="#user-content-fn-3" id="user-content-fnref-3" data-footnote-ref="" aria-describedby="footnote-label">3</a></sup></p>
+<p>我原来想写：这 30 个全是行业专识，再对一下清单，也不能写这么满。</p>
+<p><img src="/essays/high-quality-datasets-01-four-distinctions/figure-03.jpg" alt="配图 3：我原来想写：这 30 个全是行业专识，再对一下清单，也不能写这么满"></p>
+<p>案例名称能说明它们都有很强的行业属性，但没有足够信息把每一项都归为专识。像行业专利、医学知识、全球气象重建，本身就可能有更大的复用范围。</p>
+<p>更准确的判断是：</p>
+<p><strong>这轮建设既需要大家共用的行业底座，也需要扎进具体业务的场景数据。</strong></p>
+<p>只有通识，没有专识，模型懂行业，但未必懂这家企业。</p>
+<p>只有专识，没有通识，每家企业都从头做一遍，成本又会很高。</p>
+<p>所以文件里既有公共数据、链主企业和开源社区，也有联合产业链上下游共建，还有数据托管、授权使用和合规流通。</p>
+<p>它想处理的，不是哪一种数据更重要。</p>
+<p>是哪些东西应该共建，哪些东西需要自己做，哪些东西可以在安全的前提下拿出来复用。</p>
+<p>● ● ●</p>
+<h2 id="03-技术质量和应用价值">03 技术质量和应用价值</h2>
+<p>我第一次看到”高质量数据集”，觉得这肯定是个技术活。</p>
+<p>清洗得够不够干净，标注得够不够准，格式是不是统一。</p>
+<p>这些当然重要。</p>
+<p>国家方案写了结构完整性、内容多样性、标注准确性和模型适配性，还提出”一次测评、全国互认”。<sup><a href="#user-content-fn-2" id="user-content-fnref-2-3" data-footnote-ref="" aria-describedby="footnote-label">2</a></sup></p>
+<p><img src="/essays/high-quality-datasets-01-four-distinctions/figure-04.jpg" alt="浙江高质量数据集名单第二部分"></p>
+<p>但读到后面，会发现它又花了很大篇幅讲另一件事：</p>
+<p>订阅、定制、API 调用、词元交易、质押融资、作价入股、资产证券化、数据信托、数据保险。</p>
+<p>甚至明确提出，推动政府部门、国有企业和模型企业把数据采购纳入预算。</p>
+<p>我以为：“高质量数据集最重要的标准，是有没有企业愿意付钱”。</p>
+<p>这也不对。</p>
+<p>政策不是拿市场标准替代技术标准。</p>
+<p>它是在把两件事接起来。</p>
+<p>数据首先得能用，能提升模型效果，能解决实际问题，然后才谈得上持续运营、交易和资产化。</p>
+<p>反过来，一套数据集技术指标很好，建完以后没有模型使用，没有业务反馈，也没有人继续维护，它很快又会变成一批静态文件。</p>
+<p>苏州的政策设计很典型。</p>
+<p>对可流通交易、符合国家标准的高质量数据集，给予数源单位最高 200 万元奖励；对购买非关联方数据集并用于研发和应用的主体，按照不超过合同额的 20%，给予最高 200 万元采购补贴。<sup><a href="#user-content-fn-4" id="user-content-fnref-4" data-footnote-ref="" aria-describedby="footnote-label">4</a></sup></p>
+<p>一个支持供给。</p>
+<p>一个支持需求。</p>
+<p>它没有假设”数据集建出来，市场自然就会形成”，它在两边都推了一把。</p>
+<p>但有没有发生交易，仍然不是最后的裁决。</p>
+<p>企业用自己的设备数据降低故障率，是价值。</p>
+<p>医院用临床数据提高辅助诊断效果，是价值。</p>
+<p>基础性数据作为公共产品开放，让更多研究者和企业使用，也是价值。</p>
+<p><strong>有人买，是一种直接验证。有人真正用，才是更底层的验证。</strong></p>
+<p>● ● ●</p>
+<h2 id="04-建设和使用">04 建设和使用</h2>
+<p>最后一对，也是前三对最后都要落到的地方。</p>
+<p>建设和使用。</p>
+<p>很多企业不是政策发布以后，才突然开始有数据。</p>
+<p>设备一直在运行，工单一直在积累，生产线一直在产生记录。</p>
+<p>缺的不是”有没有”。</p>
+<p>缺的是能不能围绕一个具体任务，把这些数据组织起来。</p>
+<p>万向钱潮披露，它的设备运行监测及设备检测数据集，整合了设备运行文本、高频振动、温度传感、运维工单和设备知识文档，用来支撑预测、诊断和优化模型。</p>
+<p>企业公布的应用结果包括设备综合效率提升 5%、故障率下降 10%—15%、故障修复时间减少 15%—20%。<sup><a href="#user-content-fn-5" id="user-content-fnref-5" data-footnote-ref="" aria-describedby="footnote-label">5</a></sup></p>
+<p>这些数字来自企业披露，还需要更多独立评估。</p>
+<p>但这个案例至少能说明一件事：</p>
+<p>高质量数据集建设，往往不是从零开始采数据。是从一个实际问题出发，把原有业务数据重新治理、标注和组织，再放进模型里验证。</p>
+<p>这也是国家方案为什么反复强调”以应用为牵引""以模引数、用数赋模”。</p>
+<p>不是先把数据集建完，再到处找谁愿意用。</p>
+<p>是先知道要解决什么问题，再决定需要什么数据；模型跑起来以后，又用新的业务反馈继续修正数据。</p>
+<p>文件把这个过程叫”数据飞轮”：</p>
+<blockquote>
+<p>场景牵引数据、数据驱动模型、模型赋能应用、应用创造价值。<sup><a href="#user-content-fn-2" id="user-content-fnref-2-4" data-footnote-ref="" aria-describedby="footnote-label">2</a></sup></p>
+</blockquote>
+<p>这里最难的，其实不是把前半圈转起来。</p>
+<p>补贴、项目、评选，可以在短时间内增加很多数据集供给。</p>
+<p>难的是后半圈：模型是不是真用了，业务是不是真改善了，使用过程有没有产生新的数据，数据集有没有继续更新。</p>
+<p>所以方案在最后专门提醒：</p>
+<blockquote>
+<p>避免一哄而上，防止同质化、低水平重复建设。<sup><a href="#user-content-fn-2" id="user-content-fnref-2-5" data-footnote-ref="" aria-describedby="footnote-label">2</a></sup></p>
+</blockquote>
+<p>国家数据发展研究院副院长姜江也提到，目前高质量数据集建设仍面临”经营主体为数据’买单’持观望态度”等问题，并认为这一领域存在一定程度的市场失灵。<sup><a href="#user-content-fn-6" id="user-content-fnref-6" data-footnote-ref="" aria-describedby="footnote-label">6</a></sup></p>
+<p>供给可以靠政策加快。</p>
+<p>真实需求没法靠文件写出来。</p>
+<p>补贴可以降低第一次使用的门槛，也不能替代模型效果和业务效果。</p>
+<p>所以到 2028 年回头看，不能只数建了多少个、多少 PB，也不能只看交易额。</p>
+<p>还得看这些数据集有没有真的进入模型，有没有解决问题，有没有在使用中继续更新。</p>
+<p>只建不用，数据飞轮还是没有转起来。</p>
+<p>● ● ●</p>
+<h2 id="写在最后">写在最后</h2>
+<p>现在再看，ImageNet 还是理解高质量数据集的一个好起点。</p>
+<p>但它只解释了一种形态。</p>
+<p>这轮行业高质量数据集建设，要处理的是一组更复杂的关系。</p>
+<p>原始数据，怎么变成模型能用的数据。</p>
+<p>行业共同知识，怎么和企业场景数据配合。</p>
+<p>技术质量，怎么走到应用价值。</p>
+<p>数据集建出来以后，怎么真的被用起来、继续更新。</p>
+<p>四对关系，少了哪一对，“高质量”都立不住。</p>
+<p>所以以后再看到一套号称高质量的数据集，我觉得可以先不问它有多大。</p>
+<p>先问四个问题。</p>
+<p>给谁用？</p>
+<p>解决什么任务？</p>
+<p>用了有没有效果？</p>
+<p>效果能不能反过来，让这套数据继续变好？</p>
+<p>这几个问题能回答，高质量数据集这件事，才算真的开始了。</p>
+<hr>
+<section data-footnotes="" class="footnotes"><h2 class="sr-only" id="footnote-label">Footnotes</h2>
+<ol>
+<li id="user-content-fn-1">
+<p>ImageNet 官网显示，数据库收录 14,197,122 张图片、21,841 个 synset。<a href="https://www.image-net.org/">https://www.image-net.org/</a> ；Krizhevsky、Sutskever、Hinton，《ImageNet Classification with Deep Convolutional Neural Networks》，NIPS 2012。<a href="https://proceedings.neurips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html">https://proceedings.neurips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html</a> <a href="#user-content-fnref-1" data-footnote-backref="" aria-label="Back to reference 1" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-2">
+<p>国家数据局《关于推进行业高质量数据集建设行动的实施方案》（国数科基〔2026〕25号），2026 年 6 月 3 日印发。<a href="https://www.nda.gov.cn/sjj/zwgk/tzgg/0608/20260608172117399715004_pc.html">https://www.nda.gov.cn/sjj/zwgk/tzgg/0608/20260608172117399715004_pc.html</a> <a href="#user-content-fnref-2" data-footnote-backref="" aria-label="Back to reference 2" class="data-footnote-backref">↩</a> <a href="#user-content-fnref-2-2" data-footnote-backref="" aria-label="Back to reference 2-2" class="data-footnote-backref">↩<sup>2</sup></a> <a href="#user-content-fnref-2-3" data-footnote-backref="" aria-label="Back to reference 2-3" class="data-footnote-backref">↩<sup>3</sup></a> <a href="#user-content-fnref-2-4" data-footnote-backref="" aria-label="Back to reference 2-4" class="data-footnote-backref">↩<sup>4</sup></a> <a href="#user-content-fnref-2-5" data-footnote-backref="" aria-label="Back to reference 2-5" class="data-footnote-backref">↩<sup>5</sup></a></p>
+</li>
+<li id="user-content-fn-3">
+<p>浙江省数据局 2026 年第一批人工智能行业高质量数据集典型案例，共 30 个。<a href="https://www.smartcity.team/news/zhejiangaigaodataji/">https://www.smartcity.team/news/zhejiangaigaodataji/</a> <a href="#user-content-fnref-3" data-footnote-backref="" aria-label="Back to reference 3" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-4">
+<p>苏州市人民政府，《苏州市进一步加快建设”人工智能+“城市的若干措施（2026年版）》。<a href="https://sst.suzhou.gov.cn/ndaservplat/Apps/psp/index.php?s=%2FHome%2FPolicySearch%2Fpolicydetail%2Fid%2F113143%2Frecordfrom%2Findex">https://sst.suzhou.gov.cn/ndaservplat/Apps/psp/index.php?s=%2FHome%2FPolicySearch%2Fpolicydetail%2Fid%2F113143%2Frecordfrom%2Findex</a> <a href="#user-content-fnref-4" data-footnote-backref="" aria-label="Back to reference 4" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-5">
+<p>万向集团，《万向钱潮数据治理实践获浙江省第一批工业领域重点行业高质量数据集认定》。<a href="https://www.wanxiang.com.cn/index.php/news/info/2583">https://www.wanxiang.com.cn/index.php/news/info/2583</a> <a href="#user-content-fnref-5" data-footnote-backref="" aria-label="Back to reference 5" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-6">
+<p>姜江，《科学谋划高质量数据集建设》，《国家治理》2026 年第 7 期。<a href="https://www.rmlt.com.cn/2026/0421/749535.shtml">https://www.rmlt.com.cn/2026/0421/749535.shtml</a> <a href="#user-content-fnref-6" data-footnote-backref="" aria-label="Back to reference 6" class="data-footnote-backref">↩</a></p>
+</li>
+</ol>
+</section></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s/tCPoX1sdzuYZPsAz2vk9IA" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/jensen-huang-x-open-weights/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">老黄的 X 首秀，没有聊 GPU，却替“开放权重”站台</span> </a><a class="post-nav-item" href="/zh/essays/high-quality-datasets-02-transformation/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">深入浅出高质量数据集（2）：理数据不难，转化才难</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/high-quality-datasets-01-four-distinctions/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2018/06/04/paper-per-week-6/"><title>本周论文总结-week6</title><meta http-equiv="refresh" content="0;url=/2018/06/04/paper-per-week-6/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>本周论文总结-week6</h1> <span data-pagefind-meta="result_url:/2018/06/04/paper-per-week-6/?lang=zh"></span> <p>20180525<br>
+<a href="https://arxiv.org/pdf/1704.02965.pdf">Using convolutional networks and satellite imagery to identify patterns in urban environments at a large scale</a></p>
+<blockquote>
+<p>速读 deep learning 在城市应用<br>
+Urban planning applications (energy audits, investment, etc.) require an understanding of built infrastructure and its environment,<br>
+i.e., both low-level, physical features (amount of vegetation, building area and geometry etc.), as well as higher-level concepts such as land use classes (which encode expert understanding of socioeconomic end uses).</p>
+<ul>
+<li>微观层面 和宏观层面 看法不同</li>
+<li>imageNet transfer learning 过来到自己的数据上。已经有了label</li>
+</ul>
+</blockquote>
+<p>Benchmark 数据集再调试模型的时候很有用。文章提供两个数据集还是很有用。(Existing land use benchmark datasets)</p>
+<ul>
+<li>UC Merced. is dataset was published in 2010 and contains 2100 256 × 256, 1m/px aerial RGB images over 21 land use classes. It is considered a “solved problem”, as modern neural network based classifiers have achieved > 95% accuracy on it.</li>
+<li>DeepSat.DeepSat dataset1 was released in 2015. It contains two benchmarks: the Sat-4 data of 500, 000 images over 4 land use classes (barren land, trees, grassland, other), and the Sat-6 data of 405, 000 images over 6 land use classes (barren land, trees, grassland, roads, buildings, water bodies). All the samples are 28×28 in size at a 1m/px spatial resolution and contain 4 channels (red, green, blue, and NIR - near infrared). Currently less than two years old, this dataset is already a “solved problem”, with previous studies (and our own experiments) achieving classification accuracies</li>
+</ul>
+<p><a href="https://www.sciencedirect.com/science/article/pii/S0167880917301962?_rdoc=1&#x26;_fmt=high&#x26;_origin=gateway&#x26;_docanchor=&#x26;md5=b8429449ccfc9c30159a5f9aeaa92ffb&#x26;ccp=y">Spatio-temporal patterns of soil organic carbon and pH in relation to environmental factors—A case study of the Black Soil Region of Northeastern China - ScienceDirect</a></p>
+<blockquote>
+<p>速读 结论<br>
+The principal factors impacting SOC and pH included: precipitation, gully density, forested land and grain yield. There was significant covariation between natural and human factors in forming these spatial patterns. Anthropogenic disturbance had a larger influence on the distribution of SOC than on the distribution of pH.</p>
+</blockquote>
+<p>根据制图分析了人在环境分布中起到了很大的作用。</p>
+<p>20170526<br>
+<a href="https://arxiv.org/abs/1512.00567">Rethinking the Inception Architecture for Computer Vision</a></p>
+<blockquote>
+<p>深读</p>
+</blockquote>
+<p>5x5 比3x3 快了2.78倍，但是用两个2x2 代替3x3只减少了11%的工作量</p>
+<p>一个 feature map 通过一个卷积计算 所谓的共享权重和偏置项</p>
+<p>两个3x3 代替一个5x5 可以理解为在一个5x5的区域先用一个3x3 再接着一个fc.</p>
+<p><a href="https://www.sciencedirect.com/science/article/pii/S0168169916302460?_rdoc=1&#x26;_fmt=high&#x26;_origin=gateway&#x26;_docanchor=&#x26;md5=b8429449ccfc9c30159a5f9aeaa92ffb">Fine crop mapping by combining high spectral and high spatial resolution remote sensing data in complex heterogeneous areas - ScienceDirect</a></p>
+<p>> 速读</p>
+<p>多数据集合解决土地分类的问题</p>
+<ol>
+<li>仅使用高空间分辨率或仅高光谱分辨率的遥感数据很难高精度地绘制作物。</li>
+<li>由于高空间分辨率数据的光谱分辨率太低，在高空间分辨率数据中，不同植被类型的光谱分辨率非常小。使用高空间分辨率数据很难区分不同的植被类型。</li>
+<li>对于高光谱分辨率的遥感数据，由于这些数据的空间分辨率低，很难排除作物中的道路，桥梁和排水沟等线状物体。</li>
+<li>针对这一问题，提出并结合江苏省苏州市将高空域和高光谱分辨率遥感数据结合用于异构地区的基于对象的精细作物制图方法。首先，纯农作物多边形是从0.5米的土地数据中获得的。由于空间分辨率高，非耕地可以很容易地从耕地中分离出来。然后，使用Hyperion数据为每个纯农作物多边形的作物分类。</li>
+<li>结果表明，该方法可以对复杂异构地区的作物进行地图定位，总体精度高于95％，远高于仅使用高空间分辨率数据或只有高光谱分辨率数据进行分类的地图的准确度，分别为58.78％和77.54％。</li>
+</ol>
+<p><a href="http://iopscience.iop.org/article/10.1088/1748-9326/aa6cb9/meta;jsessionid=BAD1384B621DE19286885CDF704A9CF0.c3.iopscience.cld.iop.org">Using climate model simulations to assess the current climate risk to maize production - IOPscience</a></p>
+<blockquote>
+<p>速读</p>
+</blockquote>
+<ol>
+<li>对气候变率相关的收益冲击的研究相对较少。</li>
+<li>短观测产量记录不足以对自然年际变率进行抽样，从而限制了概率评估的准确性。</li>
+<li>美国和中国玉米种植地区提供了全球60％的玉米。</li>
+<li>两个地区同时发生重大影响事件的可能性估计高达每10年6％，并且出现在物理可信的气候状态。</li>
+<li>宏观尺度联合分析全球玉米产量</li>
+</ol> </article> <p data-pagefind-ignore><a href="/2018/06/04/paper-per-week-6/?lang=zh">前往博客原网址 →</a></p> </body></html>

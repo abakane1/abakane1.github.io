@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2015/10/21/dedecms-ClickPicNext/"><title>dedecms 点击图片进入下一页</title><meta http-equiv="refresh" content="0;url=/2015/10/21/dedecms-ClickPicNext/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>dedecms 点击图片进入下一页</h1> <span data-pagefind-meta="result_url:/2015/10/21/dedecms-ClickPicNext/?lang=zh"></span> <h2 id="问题">问题</h2>
+<ol>
+<li>
+<p>本来不想写，度娘上一大堆，但是抄来抄去都是错得代码，还是记录下自己改得代码.其实是一个很简单的功能，就是织梦系统点击图片浏览下一个帖子。</p>
+<h2 id="步骤">步骤</h2>
+<ol>
+<li>
+<p>首先找到<code>include/arc.archives.class.php</code>文件，添加一个<code>ClickPicNext</code>函数</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>function ClickPicNext($ismake,$aid,&#x26;$body) </span></span>
+<span class="line"><span>{ </span></span>
+<span class="line"><span>global $cfg_rewrite; </span></span>
+<span class="line"><span>if($this->NowPage!=$this->TotalPage) </span></span>
+<span class="line"><span>{ </span></span>
+<span class="line"><span>$PageList="";</span></span>
+<span class="line"><span>$lPage=$this->NowPage+1; </span></span>
+<span class="line"><span>if($ismake==0) //基本语法没注意，写成了=浑然不知唉...</span></span>
+<span class="line"><span>{ </span></span>
+<span class="line"><span>    //动态页 主要是这个判断</span></span>
+<span class="line"><span>    $PageList="&#x3C;a href='view.php?aid=$aid&#x26;pageno=$lPage'>"."\${0}"."&#x3C;/a>";                 </span></span>
+<span class="line"><span>} </span></span>
+<span class="line"><span>else </span></span>
+<span class="line"><span>{</span></span>
+<span class="line"><span>    //静态页</span></span>
+<span class="line"><span>    $PageList="&#x3C;a href='".$this->NameFirst."_".$lPage.".".$this->ShortName."'>"."\${0}"."&#x3C;/a>";        </span></span>
+<span class="line"><span>}</span></span>
+<span class="line"><span>if($cfg_rewrite == 'Y') </span></span>
+<span class="line"><span>    { </span></span>
+<span class="line"><span>        $PageList = str_replace(".php?aid=","-",$PageList); </span></span>
+<span class="line"><span>        $PageList = preg_replace("/&#x26;pageno=(\d+)/i",'-\\1.html',$PageList); </span></span>
+<span class="line"><span>    } </span></span>
+<span class="line"><span>$body=preg_replace("/&#x3C;(img|IMG)(.*)(src|SRC)=[\"|'| ]{0,}((.*)>)/isU",$PageList,$body); </span></span>
+<span class="line"><span>} </span></span>
+<span class="line"><span>else </span></span>
+<span class="line"><span>{</span></span>
+<span class="line"><span>$body=preg_replace("/&#x3C;(img|IMG)(.*)(src|SRC)=[\"|'| ]{0,}((.*)>)/isU",$this->GetPreNext('imgnext'),$body); </span></span>
+<span class="line"><span>}</span></span>
+<span class="line"><span>return $body; </span></span>
+<span class="line"><span>}</span></span></code></pre>
+</li>
+<li>
+<p>查找</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>$this->Fields[$this->SplitPageField] = $this->SplitFields[$pageNo - 1];</span></span></code></pre>
+</li>
+<li>
+<p>在其下面添加</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>if($ClickPicNext){ </span></span>
+<span class="line"><span>$this->Fields[$this->SplitPageField]=$this->Fields[$this->SplitPageField]; </span></span>
+<span class="line"><span>}else{ </span></span>
+<span class="line"><span>$this->Fields[$this->SplitPageField]=$this->ClickPicNext($ismake,$this->Fields['id'],$this->Fields[$this->SplitPageField]);</span></span>
+<span class="line"><span>}</span></span></code></pre>
+</li>
+<li>
+<p>查找</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>$this->PreNext['next'] = "下一篇：&#x3C;a href='$mlink'>{$nextRow['title']}&#x3C;/a> ";</span></span></code></pre>
+</li>
+<li>
+<p>在其下面添加</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>$this->PreNext['imgnext'] ="&#x3C;a href='$mlink'>"."\${0}"."&#x3C;/a>";</span></span></code></pre>
+</li>
+<li>
+<p>查找</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>$this->PreNext['next'] = "下一篇：没有了 ";</span></span></code></pre>
+</li>
+<li>
+<p>在其下面添加</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>$this->PreNext['imgnext'] ="\${0}";</span></span></code></pre>
+</li>
+<li>
+<p>查找</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>else if($gtype=='next') </span></span>
+<span class="line"><span>{ </span></span>
+<span class="line"><span>$rs =  $this->PreNext['next']; </span></span>
+<span class="line"><span>}</span></span></code></pre>
+</li>
+<li>
+<p>在其下面添加</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>else if($gtype=='imgnext')                  </span></span>
+<span class="line"><span>{   </span></span>
+<span class="line"><span>$rs =  $this->PreNext['imgnext'];     </span></span>
+<span class="line"><span>}</span></span></code></pre>
+</li>
+</ol>
+</li>
+</ol>
+<h1 id="大致如此">大致如此</h1> </article> <p data-pagefind-ignore><a href="/2015/10/21/dedecms-ClickPicNext/?lang=zh">前往博客原网址 →</a></p> </body></html>

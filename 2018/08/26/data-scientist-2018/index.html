@@ -1,0 +1,170 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The 2018 Data Scientist Report · Zuliang Zhao</title><meta name="description" content="Reflections on the 2018 Data Scientist Report from Hacker News, covering data cleaning, Python libraries, AI ethics, and self-driving cars."><link rel="canonical" href="https://doubixie.com/2018/08/26/data-scientist-2018/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="The 2018 Data Scientist Report · Zuliang Zhao"><meta property="og:description" content="Reflections on the 2018 Data Scientist Report from Hacker News, covering data cleaning, Python libraries, AI ethics, and self-driving cars."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2018/08/26/data-scientist-2018/"><meta property="article:published_time" content="2018-08-26T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The 2018 Data Scientist Report · Zuliang Zhao"><meta name="twitter:description" content="Reflections on the 2018 Data Scientist Report from Hacker News, covering data cleaning, Python libraries, AI ethics, and self-driving cars."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2018/08/26/data-scientist-2018/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2018)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2018）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2018-08-26T00:00:00.000Z">Aug 26, 2018</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/Machine%20Learning/">Machine Learning</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="The 2018 Data Scientist Report" data-title-zh="数据科学家报告 2018（The 2018 Data Scientist Report）"> The 2018 Data Scientist Report </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: 数据科学家报告 2018（The 2018 Data Scientist Report） </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/DL/">#DL</a> </div> </header>  <div id="archive-en-view" class="prose"> <h3 id="the-2018-data-scientist-report">The 2018 Data Scientist Report</h3>
+<ul>
+<li>
+<p>Came across a report on Hacker News. Sharing a few interesting takeaways</p>
+<h4 id="taking-a-stand-first">Taking a Stand First</h4>
+</li>
+<li>
+<p><img src="https://ws4.sinaimg.cn/large/006tNbRwly1fumwoh3wxsj30sm0lgdh8.jpg" alt=""></p>
+</li>
+<li>
+<p>I really like this line. The report says that in 2015, 69% of data scientists felt satisfied and thought their work was important; by 2017 that figure reached 88%, and in 2018 it hit 89%.</p>
+</li>
+</ul>
+<h4 id="what-draws-data-scientists-in-the-data-not-the-science">What Draws Data Scientists In? The Data, Not the Science</h4>
+<ul>
+<li>Original text: What holds Data Scientist back? The data, Not the science.</li>
+<li>Personally I think the headline is a bit clickbaity: 70% of working time goes into data cleaning, 25% into building models, and the remaining 5% into modeling, running, and validating them. Still, a large enough, high-quality dataset really does have a fatal attraction for a data scientist—that part rings true.</li>
+</ul>
+<h4 id="let-machines-do-the-learning">Let Machines Do the Learning</h4>
+<p><img src="https://ws4.sinaimg.cn/large/006tNbRwly1fumwxssa8qj30os0xwwge.jpg" alt=""></p>
+<ul>
+<li>You can see where AI stands in data scientists’ minds, with 90% involved in machine learning projects to some degree. There’s still plenty of anxiety, though. If AI takes over the modeling part, I bet 95% of our time will be spent on data cleaning…</li>
+</ul>
+<h4 id="tools">Tools</h4>
+<ul>
+<li>61% of data scientists in the community primarily use Python—life is short, I learn Python.</li>
+<li>Let’s also look at the individual libraries<br>
+<img src="https://ws4.sinaimg.cn/large/006tNbRwly1fumx1poug0j312g0zs0wl.jpg" alt=""></li>
+<li>Pandas and NumPy are undisputed fundamentals for data cleaning and scientific computing. Scikit-learn is a workhorse for ML, Matplotlib for visualization, and TensorFlow’s momentum is fierce—especially as an actively updated project; Google really is…</li>
+<li>Still, you can see the fierce momentum of open source: every single popular tool is open-source. I’ve thought about this question before—why share your own work selflessly? Over the past few years I’ve come up with a bit of an answer: building something is one thing, but when you can explain it clearly and teach it to others, your understanding of that same thing rises to a different level. Only when you can answer other people’s questions about it does it truly become yours.</li>
+</ul>
+<h4 id="data-types">Data Types</h4>
+<p><img src="https://ws3.sinaimg.cn/large/006tNbRwly1fumxa5wl2ej314y0u2mz1.jpg" alt=""></p>
+<ul>
+<li>Text is still awesome—no wonder NLP is so hot. Also, 71% of data scientists mainly work with structured data.</li>
+</ul>
+<h4 id="ethics-in-data-science">Ethics in Data Science</h4>
+<h5 id="on-the-relationship-between-ai-and-the-world-dark-shade--beneficial-to-the-world">On the relationship between AI and the world (dark shade = beneficial to the world)</h5>
+<ul>
+<li>
+<p>Data scientists’ view.<br>
+<img src="https://ws4.sinaimg.cn/large/006tNbRwly1fumxbl0205j30x210c411.jpg" alt=""></p>
+</li>
+<li>
+<p>Professionals in other industries<br>
+<img src="https://ws3.sinaimg.cn/large/006tNbRwly1fumxddssgaj30te0ykgo0.jpg" alt=""></p>
+</li>
+<li>
+<p>No comment—judge for yourself.</p>
+<h5 id="ai-bias-vs-human-bias-which-is-greater">AI bias vs. human bias: which is greater?</h5>
+</li>
+<li>
+<p>Humans have biases, like survivorship bias; AI systems do too, like big-data price discrimination against loyal users.<br>
+<img src="https://ws3.sinaimg.cn/large/006tNbRwly1fumxffnv3ej30ty0kuwfk.jpg" alt=""></p>
+</li>
+<li>
+<p>No comment.</p>
+</li>
+</ul>
+<h4 id="a-soul-searching-question">A Soul-Searching Question</h4>
+<ul>
+<li>If self-driving were statistically proven to be safer than driving yourself, would you adopt it?<br>
+<img src="https://ws4.sinaimg.cn/large/006tNbRwly1fumxkerqfaj30wk0eit9d.jpg" alt=""></li>
+<li>The outcome is obvious, though that 75% figure is pretty telling.</li>
+<li>So, would you?</li>
+</ul> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <h3 id="数据科学家报告-2018the-2018-data-scientist-report">数据科学家报告 2018（The 2018 Data Scientist Report）</h3>
+<ul>
+<li>
+<p>在hack news 上看到一个报告。分享一些有趣的点</p>
+<h4 id="先站立场">先站立场</h4>
+</li>
+<li>
+<p><img src="https://ws4.sinaimg.cn/large/006tNbRwly1fumwoh3wxsj30sm0lgdh8.jpg" alt=""></p>
+</li>
+<li>
+<p>这句话我真的很喜欢，报告说在2015年，69%的数据科学家对自己感到满意，觉得自己的工作很重要,2017年这个数据达到了88%，而在2018年达到了89%</p>
+</li>
+</ul>
+<h4 id="什么能吸引数据科学家是数据不是科学">什么能吸引数据科学家，是数据，不是科学</h4>
+<ul>
+<li>原文：What holds Data Scientist back? The data, Not the science.</li>
+<li>个人觉得标题是有点唬人，70%的工作时间都在做数据清洗工作，用25%的时间构建模型，然后剩下的5%建模跑模型验证。所以一份足够大的高质量数据对一个数据科学家是一种致命的吸引力，这个到不错。</li>
+</ul>
+<h4 id="让机器学习">让机器学习</h4>
+<p><img src="https://ws4.sinaimg.cn/large/006tNbRwly1fumwxssa8qj30os0xwwge.jpg" alt=""></p>
+<ul>
+<li>可以看到AI在数据科学家心理站的地位，同时90%的数据科学家或多或少涉及机器学习的项目。数据科学家担忧还是很大的。如果建模的部分可以由ai分担，估计95%的时间都会在做data clean…</li>
+</ul>
+<h4 id="工具">工具</h4>
+<ul>
+<li>社区种61%数据科学家主要使用python，人生哭短，我学python啊。</li>
+<li>在看看各个libs<br>
+<img src="https://ws4.sinaimg.cn/large/006tNbRwly1fumx1poug0j312g0zs0wl.jpg" alt=""></li>
+<li>Pandas 和 Numpy，数据清理和科学计算基础好无争议。Scikit-learn 做ml神奇，matplotlib可视化，TF的势头真是猛，尤其还是一个在不断更新的项目，Google实在是…</li>
+<li>但是可以看到开源（open-source）的猛列势头，流行的无一不是开源的。我曾经思考过这个问题，为什么要把自己的成果无私的分享出来呢？这几年有一点小小的感悟回答了一些：你做的东西是一方面，当你能把这个事情说明白并且教会别人的适合，同样的东西会上升一个不一样的理解。当你能根据别人的提问回答的时候，那才是你自己的东西。</li>
+</ul>
+<h4 id="数据类型">数据类型</h4>
+<p><img src="https://ws3.sinaimg.cn/large/006tNbRwly1fumxa5wl2ej314y0u2mz1.jpg" alt=""></p>
+<ul>
+<li>文本还是牛逼，难怪NLP那么火热。同样，71%的数据科学家主要和结构化数据（structured）打交道。</li>
+</ul>
+<h4 id="数据科学的伦理问题">数据科学的伦理问题</h4>
+<h5 id="针对ai和世界的关系深色代表对世界有利">针对AI和世界的关系，深色代表对世界有利</h5>
+<ul>
+<li>
+<p>数据科学家的观点。<br>
+<img src="https://ws4.sinaimg.cn/large/006tNbRwly1fumxbl0205j30x210c411.jpg" alt=""></p>
+</li>
+<li>
+<p>其他行业的专业人士<br>
+<img src="https://ws3.sinaimg.cn/large/006tNbRwly1fumxddssgaj30te0ykgo0.jpg" alt=""></p>
+</li>
+<li>
+<p>不发表任何评论，自己判断。</p>
+<h5 id="ai的偏见和人自身的偏见那个更多一些">AI的偏见和人自身的偏见,那个更多一些</h5>
+</li>
+<li>
+<p>人会由偏见，例如幸存者偏差；同样AI系统也会有，比如大数据杀熟。<br>
+<img src="https://ws3.sinaimg.cn/large/006tNbRwly1fumxffnv3ej30ty0kuwfk.jpg" alt=""></p>
+</li>
+<li>
+<p>不发表任何评论。</p>
+</li>
+</ul>
+<h4 id="拷问人心的问题">拷问人心的问题</h4>
+<ul>
+<li>如果自动驾驶在统计学上证明比你自己驾驶更加安全,你会采用自动驾驶么？<br>
+<img src="https://ws4.sinaimg.cn/large/006tNbRwly1fumxkerqfaj30wk0eit9d.jpg" alt=""></li>
+<li>结果显然，不过75%这个比例很意味深长。</li>
+<li>那么你会么？</li>
+</ul> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2019/07/02/DL-Maize-Seed/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">Identifying Haploid and Doubled Haploid Maize Seeds with Deep Learning</span> </a> <a class="post-nav-item" href="/2018/08/13/ubers/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">A Quick Story from an Uber Pool Ride</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

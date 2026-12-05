@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>从 0 读懂 AI 自我进化（八）：记忆里面，还有这么多自我优化 · 赵祖亮</title><meta name="description" content="上篇讲提示词从 0 读懂 AI 自我进化（七）：AI 怎样改进自己的提示词，这次读到记忆。"><link rel="canonical" href="https://doubixie.com/zh/essays/ai-self-evolution-008-memory/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/ai-self-evolution-008-memory/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/ai-self-evolution-008-memory/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/ai-self-evolution-008-memory/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="从 0 读懂 AI 自我进化（八）：记忆里面，还有这么多自我优化 · 赵祖亮"><meta property="og:description" content="上篇讲提示词从 0 读懂 AI 自我进化（七）：AI 怎样改进自己的提示词，这次读到记忆。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/ai-self-evolution-008-memory/"><meta property="og:image" content="https://doubixie.com/covers/ai-self-evolution-008-memory.jpg"><meta property="article:published_time" content="2026-10-15T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="从 0 读懂 AI 自我进化（八）：记忆里面，还有这么多自我优化 · 赵祖亮"><meta name="twitter:description" content="上篇讲提示词从 0 读懂 AI 自我进化（七）：AI 怎样改进自己的提示词，这次读到记忆。"><meta name="twitter:image" content="https://doubixie.com/covers/ai-self-evolution-008-memory.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/ai-self-evolution-008-memory/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#一次错误要留下什么">一次错误，要留下什么</a></li><li><a href="#记忆一定要写成文字吗">记忆一定要写成文字吗</a></li><li><a href="#ai怎么知道什么时候该用记忆">AI怎么知道，什么时候该用记忆</a></li><li><a href="#通用的办法也得学会什么时候停手">通用的办法，也得学会什么时候停手</a></li><li><a href="#一个环节接一个环节慢慢成为系统">一个环节接一个环节，慢慢成为系统</a></li><li><a href="#参考来源与事实边界">参考来源与事实边界</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-10-15T00:00:00.000Z">2026-10-15</time> <span>10 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">AI 自我进化</span> </div> <h1>从 0 读懂 AI 自我进化（八）：记忆里面，还有这么多自我优化</h1> <p class="entry-desc">上篇讲提示词从 0 读懂 AI 自我进化（七）：AI 怎样改进自己的提示词，这次读到记忆。</p>  <div class="entry-meta"><span class="badge badge-muted">AI Agents</span><span class="badge badge-muted">Memory</span><span class="badge badge-muted">Self-Improvement</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/ai-self-evolution-008-memory/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/ai-self-evolution-008-memory.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><blockquote>
+<p><a href="https://mp.weixin.qq.com/s/LqhF19Giq1rTbjdqvGA1vw">微信原文</a>
+系列上一篇（已发布）：33-系列第七篇发布稿（§6.1 提示词）——本篇进入 §6.2 记忆；即原”提示词/记忆/工具”合篇拆分后的记忆独立成篇，篇次第八</p>
+</blockquote>
+<blockquote>
+<p>骨架素材：Q58–Q66（三分框架出处／隐式对象／可读性-效率洞见〔Q60 原话入文〕／创建三模式／MemGen 机制／触发器判断／LoRA 台阶／结构感知检索／检索门控）；Q67 已入工具章，本篇未用</p>
+</blockquote>
+<blockquote>
+<p>已补登全局已发布文章清单（2026-11-27，累计 136 篇）</p>
+</blockquote>
+<p>你好，我是赵祖亮，论文继续往下读。</p>
+<p>上篇讲提示词从 0 读懂 AI 自我进化（七）：AI 怎样改进自己的提示词，这次读到记忆。</p>
+<p>记忆这块，我已经写过不少。</p>
+<p>Agent 还没决出胜负，你应该先把记忆独立出来</p>
+<p>我眼中在 AI 时代，个人知识库怎么玩</p>
+<p>为什么给人看的知识库未必适合 AI，都是我自己用 Agent 时关心的问题。</p>
+<p>这次顺着自我改进综述往下读，我觉得有意思的是：原来以为是RSI中最为成熟的”记忆”，拆开以后，里面还有这么多可以优化的环节。</p>
+<p>论文认为，记忆分成三个部分。</p>
+<p>第一是记忆的对象。记哪些东西，以什么形式留下来？原始材料、提炼出的教训，甚至人读不懂的表示，都可以成为记忆。</p>
+<p>第二是记忆的结构。这些东西怎样组织？可以分层、排成树，也可以关联成网，让具体经历和概括出的经验各有位置。</p>
+<p>第三是记忆的处理，也就是增删改查。什么时候新增，什么时候取用，哪些要更新，哪些可以删掉。[1]</p>
+<p>每个部分还有自己的方法。自我优化已经细到了这些环节里：怎样留下教训，怎样找到有用的经验，什么时候需要它，做完以后又该改哪里。</p>
+<p>下面这几个点，是我读到这里觉得比较有趣、想记录下来的。</p>
+<p>图1｜记忆的三个维度及其反馈关系。依据综述图8和第6.2节中文重绘，AI辅助绘制；三个维度共同工作，不是固定先后步骤。[1]</p>
+<p>● ● ●</p>
+<h2 id="一次错误要留下什么">一次错误，要留下什么</h2>
+<p>还是判断项目公告的例子。</p>
+<p>公告写”拟于年底开工”，AI 判断成了”已经开工”。你指出错误，它完成了修改。</p>
+<p>这时，记忆可以留下整段对话，也可以只留一句：“用户指出开工判断有误。”</p>
+<p>两种都记下了发生过什么。</p>
+<p>然后又来了一个信息，写成”计划明年动工”，这条记录能帮上多少忙？</p>
+<p>我们希望留下的，是一条能用于下一次判断的教训：判断项目进度时，要区分计划和已经发生的事实，这些都需要。</p>
+<p>ReasoningBank 就在研究这样的事情。它从成功和失败的任务经历里提炼可复用的推理策略，后续任务取来使用，再把新经验整理回去。[3]</p>
+<p>失败也有价值。关键是，能不能从失败里提炼出具体的避错办法。</p>
+<p>图2｜从经历到可复用教训的记忆回路。依据 ReasoningBank 图2中文重绘，AI辅助绘制；成功和失败都可提供材料，非本文公告实验。[3]</p>
+<p>接下来还有个麻烦：同一条教训，反复存十次，未必更有效。</p>
+<p>Mem0 在写入前对照已有记忆，让模型选择新增、更新、删除，或者不作修改。[2]</p>
+<p>放到这个例子里，第一次把”拟开工”判断错，留下教训；第二次碰到”计划动工”，可以补进同一条，没必要再存一份几乎相同的记录。</p>
+<p>整理的时候，也可以把教训和原始公告分开放。下次先取判断办法，需要核对细节，再找具体案例。</p>
+<p>结构感知检索，可以用地图缩放来理解：先找到大致方向，再往具体位置走。判断公告时，先找”项目进度判断”这一类经验，再取有关计划与事实的教训，必要时继续找原始公告。</p>
+<p>这就是记忆结构和读取方式一起发挥作用。组织得好，后面就不用每次在一堆流水账里重新归纳。[1]</p>
+<p>这样，过去的经历才逐渐变成了能用的经验。</p>
+<p>● ● ●</p>
+<h2 id="记忆一定要写成文字吗">记忆一定要写成文字吗</h2>
+<p>读到隐式记忆时，我回想到了一个问题：</p>
+<p>“记忆存储的内容不一定是人类可读的，可能效率更好。”</p>
+<p>前面我们一直在讲语言。模型用语言解释错误，用语言提出修改办法，再用语言调整指令。</p>
+<p>到了记忆这里，却不一定非得如此。</p>
+<p>综述把记忆表示分成显式和隐式。显式是人能读、能改的文字与材料；隐式可以是潜在向量、隐藏状态，或者对模型缓存的增补。它们可能更紧凑，但更难检查和定向纠正。[1]</p>
+<p>这让我觉得，给人看的笔记只是其中一种格式。</p>
+<p>图3｜文字记忆与生成式潜在记忆的路径对照。依据综述及 MemGen 图1、方法部分中文重绘，AI辅助绘制；隐式表示不等于免费或普遍更优。[1][4]</p>
+<p>判断公告时，我们把教训写成一句话，是因为这句话方便自己检查，也方便交给另一个模型。机器在计算过程中需要的，却未必是一句完整的人话。</p>
+<p>语言适合沟通，也方便共同修改。但要把经验留给机器自己用，只要机器能读懂就行了，不需要人再转译。</p>
+<p>当然，省掉文字并不等于没有成本。还有计算、缓存和训练的开销。</p>
+<p>而且，人看不懂以后，出了错也更难找到具体是哪条记忆有问题。</p>
+<p>我主张把记忆独立出来，便于自己掌握和使用，依然有意义。</p>
+<p>● ● ●</p>
+<h2 id="ai怎么知道什么时候该用记忆">AI怎么知道，什么时候该用记忆</h2>
+<p>MemGen 给了一个有意思的例子。主模型保持不变，旁边训练两个小模块：触发器决定调不调记忆，织入器生成供模型使用的潜在表示。</p>
+<p>在逗号、句号等边界，触发器读取模型的隐藏状态，输出调用概率。触发后，织入器把生成的表示加入推理过程，模型接着往下写。[4]</p>
+<p>于是，我的问题就变成了：这个触发器，怎么判断？什么都能判断吗？</p>
+<p>它负责的事情其实很窄，就是此刻调用还是跳过。训练用任务结果提供奖励，也惩罚不必要的频繁调用。织入器则学习怎样生成有助于任务的表示；积累的长期经验主要保存在它的可训练参数中。[4]</p>
+<p>所以，主模型没有重新训练，不代表整套系统没有学习。</p>
+<p>图4｜主模型、触发器与织入器的分工。依据 MemGen 图2及第4节中文重绘，AI辅助绘制；主模型冻结，小型记忆模块仍需要训练。[4]</p>
+<p>拿刚才的公告作类比，我们期待它在容易混淆计划与事实的地方得到帮助，在已经有充分依据的地方顺利往下做。</p>
+<p>但是也要注意：能预测什么时候调用有帮助，和能保证发现所有错误，是两回事。</p>
+<p>● ● ●</p>
+<h2 id="通用的办法也得学会什么时候停手">通用的办法，也得学会什么时候停手</h2>
+<p>我读到检索门控时，还有一个疑问：决定查不查、查多少，不是和具体场景强绑定吗？能有通用的做法？</p>
+<p>如果全靠人写规则，确实容易绑定场景。遇到代码查文档，遇到政策查原文，每换一类任务就补一套规则。</p>
+<p>另一条路，是训练模型判断，当前这一步是否需要额外信息。</p>
+<p>Self-RAG 通过反思标记，让模型学习按需调用检索，并评价取回材料的相关性和生成内容的质量。它检索的是外部材料，并非专门的个人记忆库；这里值得借鉴的是”是否调用也能学习”这个机制。[5]</p>
+<p>这就不必把所有判断都写成固定流程。但它仍然需要训练，换了任务，也可能失灵。</p>
+<p>图5｜固定检索与按需检索的区别。依据 Self-RAG 图1中文重绘，AI辅助绘制；这里是外部材料检索，不等同个人长期记忆库。[5]</p>
+<p>我觉得有意思的地方就在这里：记忆系统不只需要会找，还需要判断这次找来的东西有没有帮助。</p>
+<p>还是那份公告。如果它已经清楚写着”今日正式开工”，再找来十份以前的”拟开工”材料，可能只会增加干扰。</p>
+<p>一个字人看多了也会怀疑写错了，机器也一样。</p>
+<p>记忆用得好，也包括知道什么时候够用了。</p>
+<p>● ● ●</p>
+<h2 id="一个环节接一个环节慢慢成为系统">一个环节接一个环节，慢慢成为系统</h2>
+<p>回过头看，我觉得这体现了一种和人学习很相似的规律。</p>
+<p>我们学会一项工作，也要逐渐弄清楚哪些东西值得记，怎样整理，遇到什么情况该拿出来用，旧经验什么时候需要修正。做久了，这些细节慢慢接在一起，才形成比较稳定的做事能力。</p>
+<p>AI 的一项任务也能拆成许多细节和环节。记忆只是其中一部分，里面又能继续往下拆，每个环节都有优化的方法。</p>
+<p>把教训提炼得更具体，保留它的适用条件，再让检索在需要时找到它，任务结束以后检查这条教训有没有帮助，几个环节配合起来，才有可能让下次的判断更可靠。</p>
+<p>单量变到质变，在这样的任务里就有了一个具体的样子。</p>
+<p>当然，这里有”合成谬误”的问题：局部各自变好，不保证整体一定变好。</p>
+<p>比如，摘要更短了，却丢掉教训的适用条件；清理让记忆库更干净，却删掉了少用但关键的证据；调用次数更少了，却在该查的时候没查。单看某个指标都像进步，接起来反而可能判断错。</p>
+<p>所以，每个环节优化以后，还得放回完整任务里看。能否把事做对，遇到新情况能否继续适用，出了错能否找到原因，再据此调整。</p>
+<p><img src="/essays/ai-self-evolution-008-memory/figure-06.png" alt="配图 1：所以，每个环节优化以后，还得放回完整任务里看"></p>
+<p>图6｜局部优化与整体检验。AI辅助绘制，依据本文教学例；不保证每轮整体表现都上升，非论文实验结果。</p>
+<p>这也让我对递归自我改进，RSI，有了更具体的期待。如果经验不仅帮助下一次做任务，还能帮助系统调整它总结、组织和使用经验的办法，改进过程本身就进入了改进对象。</p>
+<p>每一个环节往前走一点，彼此接得更顺一点，一年一年积累下来，有机会从零散的方法，慢慢长成一个越来越能把事做成的系统。</p>
+<p>智能就不经意间出现去。</p>
+<p>● ● ●</p>
+<h2 id="参考来源与事实边界">参考来源与事实边界</h2>
+<p>[1] Ren 等，2026，Self-Improvements in Modern Agentic Systems: A Survey，第6.2节。对象、结构、处理为该综述的组织框架，隐式表示的效率与可读性是设计权衡。（<a href="https://arxiv.org/html/2607.13104v1%EF%BC%89">https://arxiv.org/html/2607.13104v1）</a></p>
+<p>[2] Chhikara 等，2025，Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory，方法部分。新增、更新、删除或不作修改，是依据候选事实与已有记忆作出的选择。（<a href="https://arxiv.org/html/2504.19413v1%EF%BC%89">https://arxiv.org/html/2504.19413v1）</a></p>
+<p>[3] Ouyang 等，2025，ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory，第3节、第5.2节。成败判断包含模型自评，经验积累不等于完整 RSI。（<a href="https://arxiv.org/html/2509.25140v1%EF%BC%89">https://arxiv.org/html/2509.25140v1）</a></p>
+<p>[4] Zhang、Fu、Yan，2025，MemGen: Weaving Generative Latent Memory for Self-Evolving Agents，第4节。主推理器冻结，可训练的记忆模块仍更新参数。（<a href="https://arxiv.org/html/2509.24704v1%EF%BC%89">https://arxiv.org/html/2509.24704v1）</a></p>
+<p>[5] Asai 等，2023，Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection。本篇借其按需检索机制，不将外部检索等同个人长期记忆。（<a href="https://arxiv.org/html/2310.11511v1%EF%BC%89">https://arxiv.org/html/2310.11511v1）</a></p>
+<p>项目公告及其记忆修订方式均为教学示例。文中关于 RSI 的连接为作者理解。配图依据论文机制中文重绘，由AI协助制作。</p></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s/LqhF19Giq1rTbjdqvGA1vw" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/ai-self-evolution-07-prompt-optimization/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">从 0 读懂 AI 自我进化（七）：AI 怎样改进自己的提示词</span> </a><a class="post-nav-item" href="/zh/essays/how-far-should-we-trust-ai-building-ai/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">当AI开始写AI，我该信几分？</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/ai-self-evolution-008-memory/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

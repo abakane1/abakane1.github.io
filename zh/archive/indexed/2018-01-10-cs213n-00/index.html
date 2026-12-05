@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2018/01/10/cs213n-00/"><title>cs213n Lecture 0-1</title><meta http-equiv="refresh" content="0;url=/2018/01/10/cs213n-00/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>cs213n Lecture 0-1</h1> <span data-pagefind-meta="result_url:/2018/01/10/cs213n-00/?lang=zh"></span> <h1 id="cs213n">cs213n</h1>
+<ul>
+<li><a href="http://cs231n.github.io/">CS231n: Convolutional Neural Networks for Visual Recognition</a></li>
+<li>大神FeiFei Li 开的一门关于计算机视觉的课。因为最近一直在写一篇相关的paper，用了相关的模型。实验做完了，有很多基础的概念还是模糊，刚好这个课时时间比较合适，把重点的CNN再重新过一边。</li>
+</ul>
+<h1 id="data-driven-approach">Data Driven Approach</h1>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>- Collect the Data</span></span>
+<span class="line"><span>- Use Machine Learning to train a classifier</span></span>
+<span class="line"><span>- Evaluate the classifier on the new data</span></span></code></pre>
+<ul>
+<li>如果还有疑问对与Machine Learning 和 Deep learning，可以参照<a href="http://www.uegeek.com/171206DLNote1-ML-DL-Basic.html">00的这篇blog</a></li>
+</ul>
+<h1 id="knn">KNN</h1>
+<ul>
+<li>train 的复杂度是O(1),而prediction则是O(n)，意味着对一个新的事物作出判断的时候需要比学习更久的时间。所以很少用于images</li>
+<li>个人理解，如果脑海中抽象了一只猫的概念，那么人才可能对于瞬间闪过的猫能判断。如果判断的速度比学习还慢，学习了有啥用？所以不合理。</li>
+</ul>
+<h1 id="cross-validation">Cross-Validation</h1>
+<ul>
+<li>看到这次参数还是因为看到自己用tensorflow train的一个模型才发现这个参数。看了这个ppt才大概明白具体在讲什么。</li>
+<li><img src="/2018/01/10/cs213n-00/1.png" alt="1"></li>
+<li>对一个已经tag好的数据建立模型
+<ol>
+<li>用所有的数据做train</li>
+<li>用大部分数据做train，然后小部分数据（通常8:2）来做test</li>
+<li>用大部分数据做train，在用小部分数据validation，在小部分数据做test。</li>
+<li>用大部分数据做train，结合小部分1数据分割成一个一个folds 做validation，取这些folds的均值来代表整个model的validation，成为cross-validation，然后小部分数据做test。</li>
+</ol>
+</li>
+</ul> </article> <p data-pagefind-ignore><a href="/2018/01/10/cs213n-00/?lang=zh">前往博客原网址 →</a></p> </body></html>

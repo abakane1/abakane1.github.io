@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2013/12/29/svn-update-linux-nignx/"><title>nginx svn 服务器出现的无法update问题</title><meta http-equiv="refresh" content="0;url=/2013/12/29/svn-update-linux-nignx/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>nginx svn 服务器出现的无法update问题</h1> <span data-pagefind-meta="result_url:/2013/12/29/svn-update-linux-nignx/?lang=zh"></span> <p>svn 无法获取的问题</p>
+<p>64win7 svn 客户端TSVN 服务器 Debian nginx</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>可以checkout</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>无法update add</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>无法check log</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>svn 报错远程强迫一个现有链接</span></span></code></pre>
+<p>##nginx error_log</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>client sent "Transfer-Encoding: chunked" header while reading client    </span></span>
+<span class="line"><span>request headers, client: xxx, server: xxx,</span></span>
+<span class="line"><span>request: "OPTIONS /xxx/xxx HTTP/1.1", host: "xxx"</span></span></code></pre>
+<p>说明nginx已经收到了svn 的请求，不知道为啥会变成chuncked</p>
+<p>用一个32位的客户端访问，完全没有任何问题。</p>
+<p>用x64 svn 访问几个svn server 都是可以的</p>
+<p>貌似是因为我们的用的nginx 是无法接受chunked 的原因</p>
+<p>so 貌似是第一次查的那么仔细，第一次有种要看源码的冲动。如果真的想明白什么问题，估计要查看x64 TSVN的源码，看提交的时候内容，然后看nginx 1.2.1 对chunk的处理方式。当然这些都要在搞清楚什么是chunk的基础上。</p>
+<p>#Update<br>
+果然升级了nginx1.4.1就没有任何问题了。</p>
+<p>有好多东西要看。<br>
+<a href="http://www.vnsecurity.net/2013/05/analysis-of-nginx-cve-2013-2028/">http://www.vnsecurity.net/2013/05/analysis-of-nginx-cve-2013-2028/</a></p>
+<p>不过tsvn x32和x64竟然是不同的commit的方法，不知道为啥。</p> </article> <p data-pagefind-ignore><a href="/2013/12/29/svn-update-linux-nignx/?lang=zh">前往博客原网址 →</a></p> </body></html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2015/01/15/bigdata-conf/"><title>Bigdata 手册（1）-配置</title><meta http-equiv="refresh" content="0;url=/2015/01/15/bigdata-conf/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>Bigdata 手册（1）-配置</h1> <span data-pagefind-meta="result_url:/2015/01/15/bigdata-conf/?lang=zh"></span> <h1 id="bigdata-手册配置">Bigdata 手册配置</h1>
+<h2 id="基本配置">基本配置</h2>
+<ul>
+<li>
+<p>1:3 分布式部署 Ubuntu server</p>
+<h3 id="查看ubuntu-版本">查看Ubuntu 版本</h3>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>cat /etc/issue</span></span>
+<span class="line"><span>uname -a</span></span></code></pre>
+<h3 id="hbase-and-hadoop">hbase and hadoop</h3>
+</li>
+<li>
+<p><a href="http://hadoop.apache.org/releases.html">hbase 0.96-2</a></p>
+</li>
+<li>
+<p><a href="http://hbase.apache.org/book.html">hadoop 2.4.0</a></p>
+</li>
+<li>
+<p>端口 dfs 50070 yarn 8080 hase 60010 <a href="http://www.aboutyun.com/thread-7513-1-1.html">完整端口</a></p>
+<h3 id="etcprofile">/etc/profile</h3>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>vi /etc/profile</span></span>
+<span class="line"><span>export JAVA_HOME=/usr/java</span></span>
+<span class="line"><span>export JRE_HOME=/usr/java/jre</span></span>
+<span class="line"><span>export PATH=$PATH:$JAVA_HOME/bin:$JRE_HOME/bin</span></span>
+<span class="line"><span>export CLASSPATH=.:$JAVA_HOME/lib/jt.jar:$JAVA_HOME/lib/tools.jar:$JRE_HOME/lib</span></span>
+<span class="line"><span>export HADOOP_HOME=/usr/hadoop</span></span>
+<span class="line"><span>export PATH=$PATH:$HADOOP_HOME/bin</span></span>
+<span class="line"><span>export HBASE_HOME=/usr/hbase</span></span>
+<span class="line"><span>export PATH=$PATH:$HBASE_HOME/bin</span></span>
+<span class="line"><span>export HIVE_HOME=/usr/hive</span></span>
+<span class="line"><span>export PATH=$PATH:$HIVE_HOME/bin</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>source /etc/profile</span></span></code></pre>
+</li>
+</ul>
+<h2 id="hbase-问题">hbase 问题</h2>
+<h3 id="regionserver-不启动">regionserver 不启动</h3>
+<ul>
+<li>
+<p>看一下系统时间，这个是最大的可能性。用date命令解决</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>sudo data -s 20150115 // yaer/month/day</span></span>
+<span class="line"><span>sudo data -s 14:00 // hours/minutes</span></span></code></pre>
+</li>
+</ul>
+<h2 id="hive">hive</h2>
+<ul>
+<li>由于要装一个关系型数据库作为元数据。选择mysql</li>
+<li><code>百度害人！</code>我的server是内部的，所以只能通过下载的方式安装mysql，目前百度的离线安装mysql前一页都是错的！</li>
+<li>正确的办法
+<ol>
+<li><a href="http://dev.mysql.com/downloads/mysql/">mysql下载中心</a>选择一个合适的版本</li>
+<li>我的ubuntu是12.04,下载是deb的包mysql-server_5.6.22-1ubuntu12.04_i386.deb-bundle.tar</li>
+<li>需要libaio的包，离线下载地址<a href="http://ftp.sjtu.edu.cn/ubuntu/pool/main/liba/libaio/">libaio</a></li>
+<li>先下libaio1 然后再装个libaio-dev就行了。</li>
+<li>我装的是mysql-commuty的版本，有server 和client两个。</li>
+</ol>
+</li>
+</ul> </article> <p data-pagefind-ignore><a href="/2015/01/15/bigdata-conf/?lang=zh">前往博客原网址 →</a></p> </body></html>

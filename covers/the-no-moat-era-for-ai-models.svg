@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#f8faff"/>
+      <stop offset="1" stop-color="#dceaff"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="#8fbbff" stroke-opacity=".38"/>
+    </pattern>
+    <g id="core">
+      <rect width="124" height="124" rx="25" fill="#b4d2f5"/>
+      <rect y="-9" width="124" height="124" rx="25" fill="#f8faff" stroke="#5b8cf0" stroke-width="4"/>
+      <rect x="30" y="21" width="64" height="64" rx="14" fill="#8fbbff" stroke="#5b8cf0" stroke-width="2"/>
+      <path d="M41 54h42M62 32v42" stroke="#f8faff" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="62" cy="54" r="10" fill="#1a2a40"/>
+    </g>
+    <circle id="contact" r="7" fill="#f8faff" stroke="#5b8cf0" stroke-width="3"/>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h1200v675H0z"/>
+  <rect x="100" y="95" width="1000" height="485" rx="30" fill="url(#grid)"/>
+  <path d="M550 328h100" fill="none" stroke="#5b8cf0" stroke-width="4" stroke-dasharray="4 13" stroke-linecap="round"/>
+  <path d="M421 283h-45v-81h-70M421 328h-91v72h-86M421 374h-45v108h-70m473-199h45v-81h70m-115 126h91v72h86m-177-26h45v108h70" fill="none" stroke="#5b8cf0" stroke-width="4" stroke-linejoin="round"/>
+  <use href="#core" x="421" y="275"/>
+  <use href="#core" x="655" y="275"/>
+  <g fill="#f8faff" stroke="#5b8cf0" stroke-width="3">
+    <rect x="198" y="161" width="108" height="82" rx="18"/>
+    <circle cx="200" cy="400" r="44"/>
+    <rect x="198" y="441" width="108" height="82" rx="18"/>
+    <rect x="894" y="161" width="108" height="82" rx="18"/>
+    <circle cx="1000" cy="400" r="44"/>
+    <rect x="894" y="441" width="108" height="82" rx="18"/>
+  </g>
+  <g fill="none" stroke="#1a2a40" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M228 190h48m-48 12h48m-48 12h32m-67 172-10 14 10 14m14-28 10 14-10 14m28 68 12 12 23-24"/>
+    <path d="M924 214v-10m16 10v-24m16 24v-17m16 17v-31m12 217 16-16 16 16-16 16Zm-59 82h46m-35-11v22m24-22v22"/>
+  </g>
+  <use href="#contact" x="376" y="283"/><use href="#contact" x="330" y="328"/><use href="#contact" x="376" y="482"/>
+  <use href="#contact" x="824" y="283"/><use href="#contact" x="870" y="328"/><use href="#contact" x="824" y="482"/>
+</svg>

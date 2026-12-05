@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2015/01/31/hive-to-mysql-by-sqoop/"><title>Bigdata 手册（2）-mysql 数据迁入hive</title><meta http-equiv="refresh" content="0;url=/2015/01/31/hive-to-mysql-by-sqoop/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>Bigdata 手册（2）-mysql 数据迁入hive</h1> <span data-pagefind-meta="result_url:/2015/01/31/hive-to-mysql-by-sqoop/?lang=zh"></span> <h1 id="hive-and-mysql">Hive and mysql</h1>
+<ol>
+<li>使用的数据是气象的数据，使用php写的定时器每15分钟从气象局的网站上抓取全国的数据存入到mysql之中。</li>
+<li>这样的话，要把这数据从mysql导入到hive。用的工具是sqoop</li>
+<li>我用的是1.4 的<a href="http://sqoop.apache.org/">sqoop</a>;</li>
+</ol>
+<h2 id="sqoop-配置">sqoop 配置</h2>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>#Set path to where bin/hadoop is available</span></span>
+<span class="line"><span>export HADOOP_COMMON_HOME=/usr/hadoop/</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#Set path to where hadoop-*-core.jar is available</span></span>
+<span class="line"><span>export HADOOP_MAPRED_HOME=/usr/hadoop</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#set the path to where bin/hbase is available</span></span>
+<span class="line"><span>export HBASE_HOME=/usr/hbase</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#Set the path to where bin/hive is available</span></span>
+<span class="line"><span>export HIVE_HOME=/usr/hive</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#Set the path for where zookeper config dir is</span></span>
+<span class="line"><span>#export ZOOCFGDIR=/usr/local/zk</span></span></code></pre>
+<ul>
+<li>我的zookeper用的是默认的，这里就没有让sqoop配置了zookeper</li>
+<li>the conf of <code>sqoop-site.xml</code> is mainly for the extention of sqoop. I don’t use any of them. so keep it.</li>
+</ul>
+<h1 id="sqoop-sql">Sqoop SQL</h1>
+<h3 id="将关系型数据的表结构复制到hive中">将关系型数据的表结构复制到hive中</h3>
+<ol>
+<li>
+<p>mysql 存数据的表叫做weather_info 放在一台地址为192.0.2.10上的机器上。</p>
+</li>
+<li>
+<p>我的sqoop放在了master上。我把数据放入到hive 的一张叫做weatherinfo里面。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>/usr/sqoop/bin/sqoop create-hive-table </span></span>
+<span class="line"><span>--connect jdbc:mysql://192.0.2.10:3306/weather </span></span>
+<span class="line"><span>--table weather_info </span></span>
+<span class="line"><span>--username root </span></span>
+<span class="line"><span>--P </span></span>
+<span class="line"><span>--hive-table weatherinfo  </span></span>
+<span class="line"><span>--fields-terminated-by "\0001"  </span></span>
+<span class="line"><span>--lines-terminated-by "\n"</span></span></code></pre>
+<ol>
+<li>如果懒得每次输入密码，把–P换成 –password <strong>*</strong></li>
+<li>–fields-terminated-by “\0001” 是设置每列之间的分隔符，”\0001”是ASCII码中的1，它也是hive的默认行内分隔符， 而sqoop的默认行内分隔符为”，”</li>
+<li>–lines-terminated-by “\n” 设置的是每行之间的分隔符，此处为换行符，也是默认的分隔符；</li>
+</ol>
+</li>
+</ol>
+<h3 id="复制数据">复制数据</h3>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>/usr/sqoop/bin/sqoop import </span></span>
+<span class="line"><span>--connect jdbc:mysql://192.0.2.10:3306/weather </span></span>
+<span class="line"><span>--table weather_info </span></span>
+<span class="line"><span>--username root </span></span>
+<span class="line"><span>--P </span></span>
+<span class="line"><span>--hive-import</span></span>
+<span class="line"><span>--hive-table weatherinfo </span></span>
+<span class="line"><span>-m 1 </span></span>
+<span class="line"><span>--fields-terminated-by "\0001"</span></span></code></pre>
+<ol>
+<li>-m 是由几个map一起做。</li>
+<li>–fields-terminated-by “\0001” 需同创建hive表时保持一致；</li>
+</ol>
+<h3 id="问题no-primary-key-could-be-found-for-table">问题：No primary key could be found for table</h3>
+<ol>
+<li>
+<p>如果原表示没有主键的，只有能采取如下两种方法。</p>
+<ol>
+<li>
+<p>开一个map来做</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>/usr/sqoop/bin/sqoop import </span></span>
+<span class="line"><span>--connect jdbc:mysql://192.0.2.10:3306/weather </span></span>
+<span class="line"><span>--table weather_info </span></span>
+<span class="line"><span>--username root </span></span>
+<span class="line"><span>--P </span></span>
+<span class="line"><span>--hive-import</span></span>
+<span class="line"><span>--hive-table weatherinfo </span></span>
+<span class="line"><span>-m 1 </span></span>
+<span class="line"><span>--fields-terminated-by "\0001"</span></span></code></pre>
+</li>
+<li>
+<p>使用<code>--split-by</code>，我的数据里面有一个存入时间（date），可做固定值区分数据。这样的话复制语句就可以写成如下</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>/usr/sqoop/bin/sqoop import </span></span>
+<span class="line"><span>--connect jdbc:mysql://192.0.2.10:3306/weather </span></span>
+<span class="line"><span>--table weather_info </span></span>
+<span class="line"><span>--username root </span></span>
+<span class="line"><span>--P </span></span>
+<span class="line"><span>--hive-import </span></span>
+<span class="line"><span>--hive-table weatherinfo </span></span>
+<span class="line"><span>-m 5 </span></span>
+<span class="line"><span>--fields-terminated-by "\0001"</span></span>
+<span class="line"><span>--direct </span></span>
+<span class="line"><span>--split-by date</span></span></code></pre>
+</li>
+</ol>
+</li>
+</ol>
+<h3 id="问题does-not-contain-a-valid-hostport-authority">问题：Does not contain a valid host:port authority</h3>
+<ol>
+<li>看端口，我报的错是10020。是mapred.site.xml。然后仔细一看发现多写了一个括号。</li>
+<li>9000的话，有可能是/etc/hosts hosts有下划线。这个是不认的。去掉就好了。</li>
+</ol>
+<h3 id="问题cannot-run-program-mysqldump">问题：Cannot run program “mysqldump”</h3>
+<ol>
+<li>这个问题是开多个map的时候出现，因为datanode上没有装mysql。然后没有mysqldump。再每一个机器上都装一个mysql就好了</li>
+</ol> </article> <p data-pagefind-ignore><a href="/2015/01/31/hive-to-mysql-by-sqoop/?lang=zh">前往博客原网址 →</a></p> </body></html>

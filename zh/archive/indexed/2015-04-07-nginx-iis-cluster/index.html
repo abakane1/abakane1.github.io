@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2015/04/07/nginx-iis-cluster/"><title>iis使用nginx做反向代理，下划线问题</title><meta http-equiv="refresh" content="0;url=/2015/04/07/nginx-iis-cluster/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>iis使用nginx做反向代理，下划线问题</h1> <span data-pagefind-meta="result_url:/2015/04/07/nginx-iis-cluster/?lang=zh"></span> <h1 id="方案">方案</h1>
+<ol>
+<li>如果你和我一样，大量内网的iis服务器，但是对外只有一个ip，可以考虑这样的解决方案。</li>
+<li>具体解决我参照如下的解决 <a href="http://blog.csdn.net/luxiaoyu_sdc/article/details/6777500">IIS server集群（nginx方案）</a>。</li>
+</ol>
+<h1 id="nginx下划线的问题">nginx下划线的问题</h1>
+<ol>
+<li>
+<p>html，js，css都是相当的顺利，网站里面有几个restful 的API请求打死都过不去。只能查nginx error_log</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>client sent invalid request while reading client request line</span></span></code></pre>
+</li>
+<li>
+<p>网上查了一下，发现是nginx对header name 字符做了限制，如果header name 中包含下划线，则忽略掉。</p>
+</li>
+<li>
+<p>确实几个无法访问的API都是带了下划线的。有两个解决方案，最粗暴的就是重定义下接口，去掉那些下划线。</p>
+</li>
+<li>
+<p>当然还有给出改nginx源码的方法</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>在ngx_http_parse_header_line() 函数中</span></span>
+<span class="line"><span>f  (ch == ‘_’) {</span></span>
+<span class="line"><span>        if (</span></span>
+<span class="line"><span>                allow_underscores  // 问题所在</span></span>
+<span class="line"><span>            )</span></span>
+<span class="line"><span>开启 underscores_in_headers on</span></span>
+<span class="line"><span>可以加到http或者server中。</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>语法：underscores_in_headers on|off</span></span>
+<span class="line"><span>默认值：off</span></span>
+<span class="line"><span>使用字段：http, server</span></span>
+<span class="line"><span>是否允许在header的字段中带下划线</span></span></code></pre>
+</li>
+</ol>
+<h1 id="大致如此">大致如此</h1> </article> <p data-pagefind-ignore><a href="/2015/04/07/nginx-iis-cluster/?lang=zh">前往博客原网址 →</a></p> </body></html>

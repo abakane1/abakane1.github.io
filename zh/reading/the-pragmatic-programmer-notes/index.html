@@ -1,0 +1,99 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>《程序员修炼之道》全书笔记 · 赵祖亮</title><meta name="description" content="从责任、重构到理解用户，记下读《程序员修炼之道》时想到的项目经验。"><link rel="canonical" href="https://doubixie.com/zh/reading/the-pragmatic-programmer-notes/"><link rel="alternate" hreflang="en" href="https://doubixie.com/reading/the-pragmatic-programmer-notes/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/reading/the-pragmatic-programmer-notes/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/reading/the-pragmatic-programmer-notes/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="《程序员修炼之道》全书笔记 · 赵祖亮"><meta property="og:description" content="从责任、重构到理解用户，记下读《程序员修炼之道》时想到的项目经验。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/reading/the-pragmatic-programmer-notes/"><meta property="og:image" content="https://doubixie.com/covers/the-pragmatic-programmer-notes.svg"><meta property="article:published_time" content="2012-05-21T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="《程序员修炼之道》全书笔记 · 赵祖亮"><meta name="twitter:description" content="从责任、重构到理解用户，记下读《程序员修炼之道》时想到的项目经验。"><meta name="twitter:image" content="https://doubixie.com/covers/the-pragmatic-programmer-notes.svg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/reading/the-pragmatic-programmer-notes/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/" aria-current="page"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:书影"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/reading/">书影</a> <time datetime="2012-05-21T00:00:00.000Z">2012-05-21</time> <span>3 分钟</span> <span class="source-label">豆瓣</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span> <span class="badge">读书</span>  </div> <h1>《程序员修炼之道》全书笔记</h1> <p class="entry-desc">从责任、重构到理解用户，记下读《程序员修炼之道》时想到的项目经验。</p> <p class="reading-subject">程序员修炼之道 ·  <span class="badge" aria-label="评分 5 / 5"><span aria-hidden="true">★★★★★</span></span></p>  <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/reading/the-pragmatic-programmer-notes/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/the-pragmatic-programmer-notes.svg" alt="" width="960" height="540"></figure> <div class="prose"><p>编程的哲学</p>
+<p>负责：</p>
+<p>我们能承诺某件事情的正确完成，但是不能保证每个方面。对于某些不可能的事情或者风险过大的事情，有权不负责。</p>
+<p>如果确定为某个结果负责。坦诚。在告诉一个坏消息之前提供选择。</p>
+<p>不要说事情做不到，要说明能够做什么来挽回局面</p>
+<p>破窗机制：不要容忍“破窗”不修。</p>
+<p>人总是有惰性，但是如果自己容忍自己的错误，则会让整个系统都开始不稳定。</p>
+<p>管理我的知识资产</p>
+<p>1.严肃的投资者定期的投资</p>
+<p>2.多元化是长期成功的关键</p>
+<p>3.聪明的投资者在保守的投资和高风险、高回报的投资之间平衡他们的资产</p>
+<p>4.投资者设法低买高卖，以获取最大回报。</p>
+<p>5.应周期性地重新评估和平衡资产。</p>
+<p>目标：</p>
+<p>1.每年学新语言</p>
+<p>2.读技术书籍。</p>
+<p>3.读非技术书籍。</p>
+<p>4.上课</p>
+<p>5.参加领域外的项目组织</p>
+<p>6.跟上潮流。</p>
+<p>7.上网。</p>
+<p>批判的思考</p>
+<p>critical thinking</p>
+<p>交流</p>
+<p>1.know what you plan to talk about</p>
+<p>提纲的使用，规划。</p>
+<p>2.了解你的听众</p>
+<p>3.选择时机</p>
+<p>4.选择风格</p>
+<p>5.让文档美观</p>
+<p>6.让听众参与</p>
+<p>7.listen first</p>
+<p>8.answer others’s question</p>
+<p>DRY 原则</p>
+<p>系统中的每一项知识都必须具有单一、无歧义、权威的表示。</p>
+<p>Don’t Repeat Yourself.</p>
+<p>正交性</p>
+<p>在设计良好的系统中，界面和数据库是正交的，你可以改动界面，但是不用动数据库，也可以修改数据库，不用动界面。</p>
+<p>局部修正（local fix）</p>
+<p>不要依赖你无法控制的事物属性。</p>
+<p>委托的概念？</p>
+<p>薛定谔的猫</p>
+<p>重构</p>
+<p>1.不要试图在重构的时候增加功能。</p>
+<p>2.尽可能的测试。在重构之前</p>
+<p>3.采取短小，深思熟虑的步骤。</p>
+<p>不知道代码为什么会失败，因为一开始就不知道为什么能工作。</p>
+<p>做了一年的项目，我一直在思考为什么我们会那么累却老是写不出能让客户满意的程序。起初我们归结于用户不断变化的需求和没有缘由的反复。但是在项目即将收工的时候我在想，即使我自己做的让我自己去用我都会不满意，更甚至我做一个玉米生产信息化的项目我都不知道一个整体的玉米生产的过程，单凭用户提供的需求，怎么优化代码都不会做的游刃有余。因为根本不知道你做的东西是为什么服务的。</p>
+<p>总是要意识到你在做什么</p>
+<p>不要盲目编程</p>
+<p>按照计划行事</p>
+<p>依靠可靠的事物</p>
+<p>为你的假定建立文档</p>
+<p>不要只是测试你的代码，还要测试你的假定</p>
+<p>为你的工作划分优先级</p>
+<p>不要做历史的奴隶</p>
+<p>GUI</p>
+<p>what you see is what you get, but what you see is all you get</p>
+<p>Fix the Problem, Not the Blame.</p>
+<p>在一个基本的事情下，死计算机室不会错的前提下，我们应该花更多的时间在于解决问题，而不是追求谁的责任。</p>
+<p>按合约办事</p>
+<p>在需要办的事情做到合约办事，但是对于我们所感兴趣的事情，极致和完美主义是促使我们进步的法则。</p>
+<p>Work with a User to Think Like a User</p></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://book.douban.com/annotation/18415915/" target="_blank" rel="noopener noreferrer">豆瓣 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/reading/here-to-vent/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">我是来吐槽的！</span> </a><a class="post-nav-item" href="/zh/reading/looking-back-why-do-research/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">再回首，想想为什么科研</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/reading/the-pragmatic-programmer-notes/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

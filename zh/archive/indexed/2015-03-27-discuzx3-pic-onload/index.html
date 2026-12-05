@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2015/03/27/discuzx3-pic-onload/"><title>discuz x3 门户改造手册2-图片本地的问题</title><meta http-equiv="refresh" content="0;url=/2015/03/27/discuzx3-pic-onload/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>discuz x3 门户改造手册2-图片本地的问题</h1> <span data-pagefind-meta="result_url:/2015/03/27/discuzx3-pic-onload/?lang=zh"></span> <ul>
+<li>
+<p>用了一个远程图片本地化的插件，主要就是把内容页里面的外链图片都自动下载到本地存储。结果在批量存储的时候总是 504 nginx time-out。</p>
+</li>
+<li>
+<p>首先想到是不是fastcgi的问题，设置了参数之后不会报504了，但是图片并没有存储下来。看来不是fastcgi的问题。</p>
+</li>
+<li>
+<p>困扰了几天，ssh上看了看目录，图片目录的命名规则是按照时间来的，忽然发现需要本地化的图片连文件夹都没有建立。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>ls -l</span></span></code></pre>
+</li>
+<li>
+<p>然后就发现原来存图片的文件夹是<code>root：root</code>的，而我的<code>www</code>用户是<code>nginx:nginx</code>。难怪</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>chmod -R nginx:ginx /</span></span>
+<span class="line"><span>chmod -R 777 /</span></span></code></pre>
+</li>
+<li>
+<p>果然还是777最好Ⅹ。但是比较奇怪的是php的程序都是执行了，也不会报错，也没有任何提示，估计是因为是正式环境里面把php的error给关了的缘故。</p>
+</li>
+<li>
+<p>大致如此。</p>
+</li>
+<li>
+<p>测试个图床</p>
+</li>
+</ul>
+<p><em>[Archived image unavailable in 2013–2019 mirror: <a href="http://www.doubixie.com/images/st0-452.jpg">http://www.doubixie.com/images/st0-452.jpg</a>]</em></p> </article> <p data-pagefind-ignore><a href="/2015/03/27/discuzx3-pic-onload/?lang=zh">前往博客原网址 →</a></p> </body></html>

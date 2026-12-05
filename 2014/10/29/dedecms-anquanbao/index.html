@@ -1,0 +1,106 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ops Log: DedeCMS and Anquanbao CDN Issue · Zuliang Zhao</title><meta name="description" content="Debugging why a DedeCMS site went down behind Anquanbao CDN—tracing it to a hardware firewall triggered by CC attacks."><link rel="canonical" href="https://doubixie.com/2014/10/29/dedecms-anquanbao/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="Ops Log: DedeCMS and Anquanbao CDN Issue · Zuliang Zhao"><meta property="og:description" content="Debugging why a DedeCMS site went down behind Anquanbao CDN—tracing it to a hardware firewall triggered by CC attacks."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2014/10/29/dedecms-anquanbao/"><meta property="article:published_time" content="2014-10-29T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Ops Log: DedeCMS and Anquanbao CDN Issue · Zuliang Zhao"><meta name="twitter:description" content="Debugging why a DedeCMS site went down behind Anquanbao CDN—tracing it to a hardware firewall triggered by CC attacks."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2014/10/29/dedecms-anquanbao/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="Table of contents" data-english-only="archive" data-pagefind-ignore> <p class="toc-title">Contents</p> <ul class="toc-list"> <li class="toc-depth-3"> <a href="#the-problem">The Problem</a> </li><li class="toc-depth-3"> <a href="#troubleshooting-without-clear-visibility">Troubleshooting Without Clear Visibility</a> </li><li class="toc-depth-3"> <a href="#tools-used">Tools Used</a> </li> </ul> </aside> <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2014)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2014）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2014-10-29T00:00:00.000Z">Oct 29, 2014</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/Web/">Web</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="Ops Log: DedeCMS and Anquanbao CDN Issue" data-title-zh="dedecms和安全宝运维的记录"> Ops Log: DedeCMS and Anquanbao CDN Issue </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: dedecms和安全宝运维的记录 </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/cdn/">#cdn</a><a class="badge badge-muted" href="/tags/dedecms/">#dedecms</a> </div> </header>  <div id="archive-en-view" class="prose"> <h3 id="the-problem">The Problem</h3>
+<ul>
+<li>On a DedeCMS system, everything worked fine without Anquanbao CDN, but once I put both <code>@</code> and <code>www</code> behind Anquanbao for acceleration, the site stopped loading. Without a CDN, however, our bandwidth couldn’t keep up with demand. Meanwhile, several Discuz! sites running alongside it had no issues with the CDN at all.</li>
+</ul>
+<h3 id="troubleshooting-without-clear-visibility">Troubleshooting Without Clear Visibility</h3>
+<ul>
+<li>
+<p>First, I ruled out an iptables issue.</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>centos 6.5</span></span>
+<span class="line"><span>》/etc/init.d/iptables status </span></span>
+<span class="line"><span>打印 防火墙，全空配置。</span></span></code></pre>
+</li>
+<li>
+<p>After turning off Anquanbao, aside from maxing out bandwidth, site access and online user sessions were completely normal.</p>
+</li>
+<li>
+<p>Another Discuz! site also used Anquanbao with basically the same node allocation and ran fine.</p>
+</li>
+<li>
+<p>Switching to another CDN, Baidu Cloud Acceleration (Yunjiasu), worked without any problems. Gotta give credit to Baidu Cloud here—currently in public beta with no restrictions, rock-solid speed, and a free CC firewall that blocks massive traffic spikes from eating up bandwidth.</p>
+</li>
+</ul>
+<h4 id="a-breakthrough">A Breakthrough</h4>
+<ul>
+<li>I noticed that after enabling the service, the online user count slowly dropped, and traffic on other sites assigned to the same nodes also started dropping. Support reported that for the first ten minutes after connecting Anquanbao, nodes could reach the origin IP, and then it gradually stopped working.</li>
+<li>Connecting that with the CC attacks detected by Baidu Cloud Acceleration, the high request volume must have triggered the server’s hardware firewall, causing it to block the CDN nodes. Notifying the data center to whitelist the IPs solved the problem.</li>
+<li>Hats off to Baidu once again—their technology has really advanced by leaps and bounds over the past few years.</li>
+</ul>
+<h3 id="tools-used">Tools Used</h3>
+<ul>
+<li>Used 360’s speed testing tool for site checks: <a href="http://ce.cloud.360.cn/">Qiyunce</a></li>
+<li><a href="http://yunjiasu.baidu.com/">Baidu Cloud Acceleration</a></li>
+<li>The Pro tier of Anquanbao actually performed quite impressively overall—probably has some built-in protections <a href="http://www.anquanbao.com/">Anquanbao</a></li>
+</ul> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <h3 id="问题">问题</h3>
+<ul>
+<li>dedecms的系统，不用安全宝cdn什么问题都没，把@和www的域名使用安全包加速之后就出现打不开的情况。由于不使用cdn的话，带宽是满足不了需求的。同期还有几个discuz的站也在运行，用的cdn没有任何问题。</li>
+</ul>
+<h3 id="完全无法可见的解决">完全无法可见的解决</h3>
+<ul>
+<li>
+<p>首先排除是iptables的问题。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>centos 6.5</span></span>
+<span class="line"><span>》/etc/init.d/iptables status </span></span>
+<span class="line"><span>打印 防火墙，全空配置。</span></span></code></pre>
+</li>
+<li>
+<p>关闭安全宝之后除了带宽被占满，访问和在线都很正常。</p>
+</li>
+<li>
+<p>另一个discuz站也是用了安全宝，基本一致的节点分配。运行情况良好。</p>
+</li>
+<li>
+<p>使用另外一家cdn 百度云加速没有任何问题，这里不得不赞美下百度云，目前公测阶段，没有任何限制。速度稳定杠杠带，还有免费的cc防火墙使用，能阻挡大量站带宽的情况。</p>
+</li>
+</ul>
+<h4 id="一些转机">一些转机</h4>
+<ul>
+<li>注意开启服务之后在线人数是慢慢下降，同时分配了相同站点的站量也开始下降。客服反馈在接入安全宝的前十分钟是可以通过节点访问到原始ip，然后慢慢不行。</li>
+<li>联想到百度云加速检查出来的cc攻击，应该是量太大的访问触发了服务器的硬件防火墙，做了阻拦。然后把节点给阻拦了。通知机房加IP解决问题。</li>
+<li>再次膜拜下百度，这几年的技术完全是突发猛进。</li>
+</ul>
+<h3 id="工具记录">工具记录</h3>
+<ul>
+<li>网站测试用的360的测速工具。<a href="http://ce.cloud.360.cn/">奇云测</a></li>
+<li><a href="http://yunjiasu.baidu.com/">百度云加速</a></li>
+<li>高级版的安全宝在整个表现确实抢眼，估计内置了一些保护 <a href="http://www.anquanbao.com/">安全宝</a></li>
+</ul> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2014/11/08/Mac-windows-keyboards-and-mouse/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">Sharing a Keyboard and Mouse Between Mac and Windows</span> </a> <a class="post-nav-item" href="/2014/08/19/discuzx3-manage-pic/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">Discuz! X3 Portal Customization Guide 1: Click-to-Next-Page Images</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

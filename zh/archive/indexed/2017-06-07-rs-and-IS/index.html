@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2017/06/07/rs-and-IS/"><title>RS和IS，复杂影响下的土地利用</title><meta http-equiv="refresh" content="0;url=/2017/06/07/rs-and-IS/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>RS和IS，复杂影响下的土地利用</h1> <span data-pagefind-meta="result_url:/2017/06/07/rs-and-IS/?lang=zh"></span> <blockquote>
+<p>一篇很有意思的文章阅读，选取IS夺取的土地利用（叙利亚和伊拉克）情况来研究社会经济冲突和武装冲突对农业土地利用的影响。以RS为主要获取数据来源发现一些和原来研究方法完全不一样的结论。</p>
+</blockquote>
+<h2 id="背景知识">背景知识</h2>
+<ol>
+<li>陆面系统可以缓慢变化也可以能突然变化，耕地也是如此。</li>
+<li>通过时间序列上的NVDI指数变化发现耕地的开发和弃用。</li>
+<li>地区军事冲突，在一方面导致人民死亡和逃亡，导致农业生成的下降；而另外一方面，军队为了获取收入，也会想办法增加农业产量，人民也会因为食物的需求增加而加大农业生产，从而带来农业生产的上升。</li>
+<li>对于冲突区域，数据天然缺失。而如果无法正确分析农业生产，则无法确定给予的援助是否足够。而RS从根本上解决这个问题，因为RS的出现就是为了解决获取无法通过其他观测手段获取数据的一个技术。尤其针对人类无法到达和存在危险的区域。</li>
+<li>选取的研究区域属于IS占领区（叙利亚和伊拉克部分地区），IS 税收 30% 来自农业。据报道，叙利亚2000年至2013年期间，Orontes流域的灌溉农业生产已下降了15％至30％。另外一项研究虽然观察到IS控制地区农业生产的稳定性，尽管由于冲突地区的人口流出而预计耕地面积有所下降（Jaafar和Woertz，2016年）。因此，叙利亚和伊拉克部分地区的土地扣押对农业生产的影响仍不清楚。</li>
+</ol>
+<h2 id="数据方法">数据方法</h2>
+<ol>
+<li>
+<p>用的边界底图来自战争研究中心（ISW），主要把区域分成三类，IS控制区，攻击区，后勤区<br>
+<img src="https://ws4.sinaimg.cn/large/006tNbRwly1fw3eanbshtj30hj07y0v0.jpg" alt="map"></p>
+</li>
+<li>
+<p>MOD09 250M 8天合成。计算NDVI</p>
+</li>
+<li>
+<p>地表识别，用于区分农用地和其他的土地类型。训练数据选取2003，2007，2013和2015.训练数据用MODIS LANDSAT ETM和OLI</p>
+</li>
+<li>
+<p>用GRASS GIS 跑随机森林树的方法获取农用地分布。</p>
+</li>
+<li>
+<p>66%数据用来建模，剩下的数据做交叉验证。</p>
+</li>
+<li>
+<p>同时也采用了TRMM的数据来跟踪土地变化。</p>
+<h2 id="图可以看原文">图可以看原文</h2>
+</li>
+</ol>
+<h2 id="分析">分析</h2>
+<ol>
+<li>至到2015年6月，IS控制了伊拉克15%和叙利亚三分之一农业区。</li>
+<li>其中近5％的IS区域在2015年已经从休耕/裸露的土地转变为农田。这种变化在尼尼瓦北部尤为普遍在伊拉克境内，IS区内外均有区域。</li>
+<li>但是，由于冲突造成1500多万人因叙利亚和伊拉克而被迫离开家园，预计会放弃土地。 2000 - 2013年，7％的农田从遗弃在2015年改为休耕/裸露的土地。 而IS控制区域只有5％的农田被转化为休耕/裸土。</li>
+<li>非IS区域高强度的农田 52%又原本的两次收获变成一次收获。表面收到战争影响，但是IS控制区内并没有发生明显的变化。</li>
+<li>因为结合了降雨数据，但是发现仅用降雨数据无法解释IS区域内农田变化的情况。这证明在冲突背景下，关系变得极其复杂。</li>
+</ol>
+<h2 id="结论">结论</h2>
+<ol>
+<li>按照本文的结论，叙利亚和伊拉克的农田随着时间推移，已经开始出现休耕，这个和FAO所述这两国基础建设不足导致产量减少不同。而且，由于IS的出现，在IS占领区内，由于需要长期的食物补给和经济支持，反而推进了高效农业的前进。而在非占领区，低效率的农田生产有扩张的趋势。</li>
+<li>武装冲突对土地利用影响可能是多样化的。从而发现RS对获取和建立武装冲突和土地利用之间关系起到了极大的推进作用，在另外一方面也推翻了一些常规认知。</li>
+</ol>
+<h2 id="原文如下">原文如下</h2>
+<p><a href="http://iopscience.iop.org/article/10.1088/1748-9326/aa673a/meta#erlaa673as3">How conflict affects land use: agricultural activity in areas seized by the Islamic State - IOPscience</a></p> </article> <p data-pagefind-ignore><a href="/2017/06/07/rs-and-IS/?lang=zh">前往博客原网址 →</a></p> </body></html>

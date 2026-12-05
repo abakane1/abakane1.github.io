@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2018/04/12/rs-Survey/"><title>遥感中的深度学习综述：社区的理论，工具和挑战（上）</title><meta http-equiv="refresh" content="0;url=/2018/04/12/rs-Survey/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>遥感中的深度学习综述：社区的理论，工具和挑战（上）</h1> <span data-pagefind-meta="result_url:/2018/04/12/rs-Survey/?lang=zh"></span> <blockquote>
+<p>arxiv.org 关于Remote Sensing 中 Deep learning 的一篇Survey， 这样的文章我连续看了好几篇。</p>
+</blockquote>
+<ul>
+<li>
+<p>文章不算参考文献30页， 摘要提个了点很有意思。</p>
+<blockquote>
+<p>Whereas remote sensing (RS) possesses a number of unique challenges, primarily related to sensors and applications, inevitably RS draws from many of the same theories as CV; e.g., statistics, fusion, and machine learning, to name a few.</p>
+</blockquote>
+</li>
+<li>
+<p>说RS很多的问题注重和传感器和应用。但是和机器视觉（CV）所采用的研究理论基础是相同的：统计，数据融合，机器学习等等。</p>
+<h3 id="cv相关">CV相关</h3>
+</li>
+<li>
+<p>文章首先从CV相关的研究入手，对比了深度学习和浅层学习（shallow learning），然后介绍了解码器，CNN,DBN,RNN，DeconvNet，然后从GPU, DLNN, 打数据和相关工具介绍了深度学习如何实现和火起来。文章提到，因为GPU的特性，GPU加速已经测得在8.5到9之间，甚至更高。 CNN卷积，积分和激活计算操作可轻松移植到GPU中。</p>
+<h3 id="rs-和-dl">RS 和 DL</h3>
+</li>
+<li>
+<p>接下来是正菜。也就是RS中的DL</p>
+</li>
+<li>
+<p>文章总结了一个表格，总结了目前已经开展过的RS中的deep learning 的应用。包括研究领域，传感器类型，数据集。还做了一个标记集，标记这些研究都采用哪些类型，包括（光谱，空间，时间/多时间，HSI/多光谱，超光谱，航空照片/航拍数据包括卫星数据，RGB彩色图像）。具体查看 <a href="http://www.cs-chan.com/source/FADL/Online_Paper_Summary_Table.pdf">这里</a></p>
+<h4 id="分类classification">分类（Classification）</h4>
+</li>
+<li>
+<p>由于我比较关关心cnn，有一篇还是很有意思，面对样本较少并且是光谱数据时候，采用了双cnn联合学习，transfer learning(TL) 来解决样本较少的问题:用一个低分辨率或者中分辨率训练好的模型坐TL,最后结果连接岛到三层全连接（FC）,用softmax 最终生成类标签。和我前段时间一直在尝试用general model训练好的模型做TL增加了一个spatial的cnn，很有意思。文献：J. Yang, Y. Zhao, J. Cheung, et al., “Hyperspectral Image Classification Using Two-Channel<br>
+Deep Convolutional Neural Network,” in 2016 IEEE Geoscience and Remote Sensing Sym-posium (IGARSS), 5079–5082 (2016).）</p>
+<h4 id="3d-分析部分">3D 分析部分</h4>
+</li>
+<li>
+<p>CNN 加一个LSTM 已经成为了一个比较常见的方法。同样通过根据RS数据的特点，通过旋转等手段增加train samples 也成为了一个必然的过程。</p>
+</li>
+</ul>
+<h4 id="segmentation物体识别和追踪">Segmentation，物体识别和追踪</h4>
+<ul>
+<li>这部分有还是建立在VHR(超高分辨率)图像上，无论是多光谱还是RGB和CV没有多大的差异。</li>
+</ul>
+<h4 id="天气预报">天气预报</h4>
+<ul>
+<li>这块也是我关注的重点，仍旧是CNN结合LSTM 比较有意思，有一个预测降水的研究就是用FC和LSTM。</li>
+<li>台风这块也很有趣，因为NOAA有很详尽的台风追逐数据，用CNN去识别VHR的云变化，然后融合检测数据追逐台风和预测。</li>
+</ul>
+<h4 id="自动标记和目标检测">自动标记和目标检测</h4>
+<ul>
+<li>这里基本就是transfer learning 的天下，得益于CV。识别植物这样的任务训练模型难度大大降低。数据本身和训练效率是反而比参数更需要考虑。</li>
+</ul>
+<h4 id="图像增加image-enhancement语义标签semantic-labeling">图像增加（Image Enhancement）语义标签（Semantic Labeling）</h4>
+<ul>
+<li>因为不太关注，这几块感兴趣大家可以自己查看</li>
+</ul>
+<h4 id="变化检测">变化检测</h4>
+<ul>
+<li>这个是在目标检测的基础下，加入时序是一个自然的拓展。</li>
+</ul>
+<h4 id="降维">降维</h4>
+<ul>
+<li>我没想到会把这个单独列出来，但是想想也很有趣，对于对光谱，例如文章举例的降192根据相关性分组然后每个组用一个cnn输出在连接两个FC做分类，解决HSI数据高维度的问题。</li>
+</ul>
+<h4 id="待续">待续</h4> </article> <p data-pagefind-ignore><a href="/2018/04/12/rs-Survey/?lang=zh">前往博客原网址 →</a></p> </body></html>

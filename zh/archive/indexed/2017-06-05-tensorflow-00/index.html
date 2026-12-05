@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2017/06/05/tensorflow-00/"><title>tensorflow折腾小计-00</title><meta http-equiv="refresh" content="0;url=/2017/06/05/tensorflow-00/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>tensorflow折腾小计-00</h1> <span data-pagefind-meta="result_url:/2017/06/05/tensorflow-00/?lang=zh"></span> <h2 id="pycuda">PyCUDA</h2>
+<p><a href="http://www.glophy.com/glophy2/index.php?option=com_content&#x26;task=view&#x26;id=156&#x26;Itemid=41">Glophy Zone Backup</a> 和这篇文章一样，以为会用python的情况下，只需要学会pycuda就可以入门GPU。看到入门的时候发现一段module的时候才发现其实提供的数据交换，真正运用到了还是需要学习CUDA。</p>
+<h2 id="安装的问题">安装的问题</h2>
+<p>GPU版本import的时候报错<br>
+<a href="https://stackoverflow.com/questions/42011070/on-windows-running-import-tensorflow-generates-no-module-named-pywrap-tenso">On Windows, running “import tensorflow” generates No module named “_pywrap_tensorflow” error - Stack Overflow</a></p>
+<p><a href="https://www.urlteam.org/2017/03/tensorflow-%e8%b5%84%e6%ba%90%e5%a4%a7%e5%85%a8-%e4%b8%ad%e6%96%87%e7%89%88/">TensorFlow 资源大全–中文版 | | URl-team</a></p>
+<p><a href="https://en.wikipedia.org/wiki/CUDA#Version_features_and_specifications">CUDA - Wikipedia</a> 详细介绍了cuda各个版本的区别。实验室的GTX 480版本支持2.0。可惜的并不是在支持的版本之上，换了一块780。家里还有一块1060 6G。不知道计算显卡和游戏显卡的对比</p>
+<p><a href="https://developer.nvidia.com/cudnn">NVIDIA cuDNN | NVIDIA Developer</a><br>
+CUDNN DNN(deep neural networks)<br>
+训练模型需要这个模块。</p>
+<p>Raising pool_size_limit_ from 的意义，对于GPU入门的人解释的比较清楚<br>
+<a href="https://stackoverflow.com/questions/35151207/how-to-interpret-poolallocator-messages-in-tensorflow">machine learning - How to interpret Poolallocator messages in tensorflow? - Stack Overflow</a></p>
+<p><a href="http://www.linuxdiyf.com/linux/29530.html">ubuntu 16.04 LTS降级安装gcc 4.8 - Linux系统教程</a><br>
+16.04 的ubuntu gcc版本是6，其实降到5一下就可以。</p>
+<p><a href="https://segmentfault.com/a/1190000008234390">Ubuntu16.04 下安装GPU版TensorFlow（包括Cuda和Cudnn） - 苏州谷歌开发者社区 - SegmentFault</a></p>
+<p>Pip3 install nltk 需要root才能安装。setuptools也是 必须是sudo su<br>
+<a href="https://stackoverflow.com/questions/7446187/no-module-named-pkg-resources">python - No module named pkg_resources - Stack Overflow</a></p>
+<p><a href="https://github.com/Conchylicultor/DeepQA">Conchylicultor/DeepQA: My tensorflow implementation of “A neural conversational model”, a Deep learning based chatbot</a></p>
+<p><a href="https://gist.github.com/dangbiao1991/7825db1d17df9231f4101f034ecd5a2b">Ubuntu 16.04 安装英伟达（Nvidia）显卡驱动</a>如果遇到无限返回登录的问题，卸载驱动之后就可以。</p>
+<p>比较好的是ubuntu server不要图形界面。跑起来飞快。</p> </article> <p data-pagefind-ignore><a href="/2017/06/05/tensorflow-00/?lang=zh">前往博客原网址 →</a></p> </body></html>

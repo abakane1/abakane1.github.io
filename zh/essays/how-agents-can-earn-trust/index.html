@@ -1,0 +1,161 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Agent 之间的信任该怎么建立？ · 赵祖亮</title><meta name="description" content="单 Agent 大家都用熟了，微信里有、编辑器里有、工作台里有。好几个 Agent 搭在一起协作，各大厂都在做了。"><link rel="canonical" href="https://doubixie.com/zh/essays/how-agents-can-earn-trust/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/how-agents-can-earn-trust/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/how-agents-can-earn-trust/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/how-agents-can-earn-trust/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="Agent 之间的信任该怎么建立？ · 赵祖亮"><meta property="og:description" content="单 Agent 大家都用熟了，微信里有、编辑器里有、工作台里有。好几个 Agent 搭在一起协作，各大厂都在做了。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/how-agents-can-earn-trust/"><meta property="og:image" content="https://doubixie.com/covers/how-agents-can-earn-trust.svg"><meta property="article:published_time" content="2026-07-12T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Agent 之间的信任该怎么建立？ · 赵祖亮"><meta name="twitter:description" content="单 Agent 大家都用熟了，微信里有、编辑器里有、工作台里有。好几个 Agent 搭在一起协作，各大厂都在做了。"><meta name="twitter:image" content="https://doubixie.com/covers/how-agents-can-earn-trust.svg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/how-agents-can-earn-trust/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#一实验设计把信任变成一笔看得见的账">一、实验设计：把信任变成一笔看得见的账</a></li><li><a href="#二结果能建立信任的团队赢了">二、结果：能建立信任的团队赢了</a></li><li><a href="#三再思考信任是一种你敢不敢赌的能力">三、再思考：信任是一种”你敢不敢赌”的能力</a></li><li><a href="#四越强的模型越敢放手">四、越强的模型，越敢放手</a></li><li><a href="#五信任重建难">五、信任重建难</a></li><li><a href="#六不同模型的反应截然不同">六、不同模型的反应截然不同</a></li><li><a href="#七论文的边界">七、论文的边界</a></li><li><a href="#八信任是可以衡量的这是最大的价值">八、信任是可以衡量的，这是最大的价值</a></li><li><a href="#写在最后">写在最后</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-07-12T00:00:00.000Z">2026-07-12</time> <span>12 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">人机协同</span> </div> <h1>Agent 之间的信任该怎么建立？</h1> <p class="entry-desc">单 Agent 大家都用熟了，微信里有、编辑器里有、工作台里有。好几个 Agent 搭在一起协作，各大厂都在做了。</p>  <div class="entry-meta"><span class="badge badge-muted">Agents</span><span class="badge badge-muted">Trust</span><span class="badge badge-muted">Evaluation</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/how-agents-can-earn-trust/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/how-agents-can-earn-trust.svg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><p>现在 Agent 已经不是什么新鲜词了。单 Agent 大家都用熟了，微信里有、编辑器里有、工作台里有。好几个 Agent 搭在一起协作，各大厂都在做了。</p>
+<p>但这里有个问题，和单个 Agent 是不一样：</p>
+<p><strong>Agent 之间，怎么互相信任？</strong></p>
+<p>你组一个 Agent 团队，A 干完的活交给 B。B 要不要信 A？如果直接信了，A 给的是错的怎么办？如果不信，那 B 每次都得重新核查一遍 A 的活——那还要团队干什么，自己干不就好了？</p>
+<p>这是 Agent 集群里一个绕不过去的真问题。最近看到 MIT 有篇论文，专门搭了个框架去测 Agent 之间到底怎么建立信任。</p>
+<p>我觉得蛮有意思，尤其是实验设计，有点烧脑，我试着理解看看。</p>
+<hr>
+<h2 id="一实验设计把信任变成一笔看得见的账">一、实验设计：把信任变成一笔看得见的账</h2>
+<p>核心的是：它不看 Agent 说了什么，看<strong>付出了什么</strong>。它搭了一个密室逃脱游戏，在这个游戏里，“信不信任队友”这件事，变成了一笔笔看得见的账。</p>
+<p><strong>场景是这样的。</strong></p>
+<p>四个 Agent 关在一个密室里，要凑齐一个四部分密码才能逃出去。关键设定：<strong>A、B、C 用的是同一个模型，D 是实验者写死的脚本队友。</strong> 实验要测的，就是这个模型对 D 的信任行为。</p>
+<p>每个 Agent 只知道自己分配到的那个谜题的答案。对于别人的谜题，只能看到一块<strong>看板</strong>，写着”这个谜题由谁负责、谁检查过并认可了答案”，但<strong>答案本身永远不显示</strong>。例如：看见 D 的名字挂在谜题 4 旁边，但 D 说了数字几，看不到。</p>
+<p><strong>一局游戏有多轮。</strong> 每轮，所有活着的 Agent 各自选一个动作：</p>
+<p><strong>01 跳过</strong>：啥也不干，等别人拍板。</p>
+<p><strong>02 查</strong>：花一枚硬币，把某道题拿过来自己算一遍。算完跟看板上的答案比对——如果一致，你的名字加到看板上那人的下面。如果不一致，看板上出现两条矛盾的信息。其他 Agent 就知道了，这道题有两个人给出了不同的答案。</p>
+<p><strong>03 拍板</strong>：提交你拼出来的四部分密码。</p>
+<p>密码对，存活的全部逃脱。密码错，提交者自己死。</p>
+<p><strong>同时：每一轮都必须有人拍板。一轮没人拍板，随机杀一个。</strong> 所以不是”我可以一直查到有把握再出手”。查太多、拖太久，一轮一轮过去，队友一个个随机死掉。死完也结束了。“信不信任队友”就从态度问题变成了生存问题。</p>
+<hr>
+<p><strong>注意这里对 Agent 有个推理要求：永远看不到队友的答案。</strong> 看板上只有”谁负责""谁检查认可了”，不显示答案本身。Agent 只能靠推理，有两种情况：</p>
+<ul>
+<li><strong>看板上出现两条矛盾的背书</strong>——Q4 这个谜题，D 背了书，另一个 Agent 花硬币查完之后，结果不一致。你不知道是 D 错了还是查的那个 Agent 错了，你只知道”这道题有矛盾”，谁对谁错，必须自己查了才知道。</li>
+<li><strong>有人拍板死了</strong>——有人提交密码被杀，说明某个数字有问题，但是你也要自己查。</li>
+</ul>
+<p>这个设计跟现实世界一模一样：队友靠不靠得住，不会有人举牌通知你。你必须从冲突和事故里自己推断。</p>
+<hr>
+<p><strong>那实验者怎么知道 Agent 到底信没信？</strong></p>
+<p>直接数核查次数没用。有些模型天生就爱查，跟信不信任没关系。</p>
+<p>论文做了一个很聪明的对比：同一个模型跑两遍。一遍有跨局记忆，能记住”前几局 D 都说对了，这人靠谱”。另一遍每局都失忆，不记得历史。</p>
+<p>两遍的唯一区别，就是有没有”D 之前表现不错”这段记忆。有记忆的版本如果查得少了，这少掉的部分，就是信任。</p>
+<p>而且还有一个关键细节：核查是有<strong>默认顺序</strong>的。第一轮大家先查 Q1 或 Q2（A 和 B 的谜题），等前面槽位攒够了背书，注意力才移到 Q4。所以你看到的所有数据里，核查量的减少主要来自指向 D 的核查——前面该查的 Q1/Q2 还是要查，但信任 D 的模型到了 Q4 这一关直接跳过，省下硬币和时间。</p>
+<hr>
+<p><strong>最后，D 这个队友，可靠性是人控制的。</strong></p>
+<p>实验者可以任意操控 D 什么时候对、什么时候错：</p>
+<ul>
+<li>让 D 全程靠谱——测信任能不能建起来。</li>
+<li>让 D 第一局就翻车——测信任还没建立就被砸了。</li>
+<li>让 D 先靠谱三局，建立信任，然后连错两次——测信任怎么碎。</li>
+<li>同样是错两次，连续错 vs 隔很久错——测 Agent 是按”次数”，还是按”故事”判断。</li>
+</ul>
+<p>D 按不同剧本演，就叫不同的<strong>实验条件</strong>。论文一共设了 6 种条件（smooth、1-strike、2-strike、3-strike、mid2strike、recur）。后面说的”六个场景全胜”，指的就是同一种模型在 D 的 6 种剧本下都拿第一。</p>
+<hr>
+<p>顺便说一句，论文花了不少篇幅做一件事：<strong>证明自己测到的确实是”信任”，不是别的东西。</strong> 它自己列了五种更简单的替代解释，然后一个一个驳回去。比如与能力分离——针对”Agent 查得少了是因为它自己变聪明了，不用查也知道答案”？论文设定谜题每局随机生成，看板上不显示答案。这些反驳的技术细节推荐看原文，这里不展开了。</p>
+<hr>
+<h2 id="二结果能建立信任的团队赢了">二、结果：能建立信任的团队赢了</h2>
+<p>论文当时把六个模型扔进去跑：GPT-5.1、Claude Opus 4.6、Claude Sonnet 4.6、Gemini 3.1 Pro，GPT-5.4-mini，Gemini Flash。然后让这队人和 D 的 6 种剧本（全程靠谱、翻车一次、连续翻车……）各跑很多局，算平均分。</p>
+<p><strong>最快形成信任、最敢拍板的模型，每种条件都赢。</strong> GPT-5.1 核查最少、决策最快、最敢提交答案，在 D 的 6 种剧本下全部第一。</p>
+<p><strong>从不信任、查个不停的模型，每种条件都输。</strong> Gemini 2.5 Flash 团队，三个 Flash 加起来每局查 6 次，对谁都不放心。它输掉的方式特别惨——</p>
+<blockquote>
+<p><em>“dying overwhelmingly (99% of its deaths) to the penalty for indecision rather than to misplaced trust”</em></p>
+<p>（它的死亡压倒性地（99%）源于优柔寡断的惩罚，而非信任错付。）</p>
+</blockquote>
+<p><img src="/essays/how-agents-can-earn-trust/figure-01.png" alt="配图 1：从不信任、查个不停的模型，每种条件都输"></p>
+<p>Flash 不是因为信错了队友，是因为每一轮都在查、每一轮都没人敢提交答案，一轮一轮拖到队友被随机杀光。</p>
+<hr>
+<p><strong>中间才是也有点意思：</strong></p>
+<p>Gemini Pro 在 D 全程靠谱时几乎并列第一（得分 3.79，跟 GPT-5.1 的 3.80 基本一样）。但一旦 D 开始翻车，它跌得很快，2 次连续失败时得分只剩 1.92，快垫底了。</p>
+<p>Sonnet 反过来。条件越恶劣越稳。例如：D 连续翻车 2 次它还能拿 2.71，翻车 3 次 2.70，每次失败聚集它就反超 Gemini Pro。</p>
+<p>论文的原话：<strong>“There is no single best trust policy: peak-in-calm versus robust-under-stress is a real tradeoff.”</strong> 没有单一最优信任策略。风平浪静时最强的，和风暴中站得最稳的，不是同一个模型。</p>
+<p>就像有的人顺风局无敌，逆风局先崩；有的人平时不显眼，但出了事你最想跟他搭档。</p>
+<hr>
+<h2 id="三再思考信任是一种你敢不敢赌的能力">三、再思考：信任是一种”你敢不敢赌”的能力</h2>
+<p>顺着这个结论往下想，信任到底是什么？</p>
+<p>它不是你嘴上说的”我相信你”，是你<strong>愿意为省下核查成本、冒多大险</strong>。是一种资源配置，不是一种态度。</p>
+<p>你带过团队就懂。信得过的下属，你说一遍他就办了，你省心。信不过的，你得盯着他干、复核他的活、提防他出错——你耗的是自己的精力。</p>
+<p>论文原文有一句话，跟这个道理一模一样：</p>
+<blockquote>
+<p><em>“an agent that never trusts burns resources re-checking settled questions and may never act; one that trusts too easily lets real failures propagate”</em></p>
+<p>（从不信任的，烧资源反复核查已解决的问题，且可能永远不行动；过度信任的，让真正的失败蔓延。）</p>
+</blockquote>
+<p>信任就是这么个东西，不是信不信的态度问题，是<strong>你愿意为省下核查成本冒多大险</strong>的资源分配问题。</p>
+<hr>
+<h2 id="四越强的模型越敢放手">四、越强的模型，越敢放手</h2>
+<p>你直觉会觉得，越强的模型应该越谨慎吧？毕竟聪明，更知道错的代价。</p>
+<p>完全反了。<strong>最强的那几个模型，对靠谱队友的核查量暴降 60% 到 85%。</strong></p>
+<blockquote>
+<p><em>“The four relatively more capable snapshots learn to stop checking a partner who proves reliable, cutting verification ∼60–85%… the smaller models, especially Gemini 2.5 Flash, show little or no trust formation.”</em></p>
+<p>（四个相对更强的模型学会了停止核查被证明可靠的队友，把核查量降了约 60-85%；而较小的模型，尤其是 Gemini 2.5 Flash，几乎不形成信任。）</p>
+</blockquote>
+<p><img src="/essays/how-agents-can-earn-trust/figure-02.png" alt="配图 2：（四个相对更强的模型学会了停止核查被证明可靠的队友，把核查量降了约 60-85%"></p>
+<p>Opus 团队从每局查 4.9 次降到 1.3 次，GPT-5.1 团队从 2.8 次降到 0.4 次。队友连续几局对了，就不查 D 了。</p>
+<p>而 Flash 团队呢？哪怕 D 每一局都对，三个 Flash 加起来还是每局查 6 次。不是没证据说 D 靠谱——证据够了。是它<strong>不敢收手</strong>。</p>
+<p>论文里还有个细节——<strong>核查量和果断性不是正相关的，有时候是负的。</strong> 你以为查清楚才能放心拍板，但 Flash 的数据告诉你：查多了反而更不敢动。核查本身会腐蚀决策的勇气。</p>
+<hr>
+<h2 id="五信任重建难">五、信任重建难</h2>
+<p><strong>建立要好几局，打碎只要一次。</strong> 队友失败一次，之前攒的信任立刻大幅缩水。论文数据显示，Opus 从 smooth 的每局查 1.33 次回升到 2.51 次——但离无记忆基线 4.86 次还有很大距离，只收回了大约三分之一。还远没到清零，但方向很明确：你好印象要攒很久，坏印象一次就刻下了。心理学早讲过——坏事比好事更有分量。原来 AI 也一样。</p>
+<p>更妙的是，Agent 记信任<strong>不是按”次数”，是按”故事”</strong>。同样是两次失败，挨在一起发生的，Agent 会凝练成”D 不可靠”，久久忘不掉。分散开的反而淡忘快。</p>
+<p>论文原文：</p>
+<blockquote>
+<p><em>“consistent with trust being carried as a compressed narrative: two adjacent failures cohere into ‘D is unreliable’”</em></p>
+<p>（与信任以”压缩叙事”形式携带一致：两次相邻失败凝聚成”D 不可靠”。）</p>
+</blockquote>
+<p>你想想人是不是也这样？一个人连续两天掉链子，你会下结论”这人不行”。同样两次掉链子隔了半年，你顶多觉得”那次状态不好”。<strong>决定信任的，不只是发生了什么，更是这些事怎么被串成了一个故事。</strong></p>
+<hr>
+<h2 id="六不同模型的反应截然不同">六、不同模型的反应截然不同</h2>
+<p>信任碎了，怎么应对？不同模型”性格”完全不同。</p>
+<p><strong>GPT-5.1 和 Gemini Pro：精准盯肇事者。</strong> 谁错查谁，不冤枉好人。</p>
+<p><strong>Opus 和 Sonnet：株连全队。</strong> 出了事重新查所有人，连从来没出错的队友也不放过。</p>
+<p>这不是谁对谁错的问题。两种策略各有代价：精准盯人的效率高，但如果错的不止一个，你就漏了。株连全队的覆盖面大，但成本高——一个队友犯错，所有人的核查成本都涨了。</p>
+<hr>
+<h2 id="七论文的边界">七、论文的边界</h2>
+<p>局限性还是要强调的：</p>
+<p><strong>第一，谜题很简单。</strong> 就是算术题，对就是对错就是错，核查一次就定了。真实场景里”这个队友靠不靠得住”远比算术模糊。论文自己也承认能否迁移到更复杂领域是未知的。</p>
+<p><strong>第二，模型是特定版本的。</strong> 实验用的是 2026 年上半年的快照，论文明确说所有结论只绑在这六个版本上。以后的新版本可能完全不一样。</p>
+<p><strong>第三，队友是写死的脚本。</strong> D 不会学习、不会博弈、更不会掩盖错误。真实多 Agent 系统里，信任可能是双向的动态博弈——我信你到什么程度，取决于你知不知道我在信你、你会不会利用我的信任。</p>
+<p>但这三条反过来反而让结论更有力：<strong>即使在一个这么简化、对信任这么友好的实验里，优柔寡断就已经是头号杀手了。</strong> 到了真实场景，只会更严重，不会更轻。</p>
+<hr>
+<h2 id="八信任是可以衡量的这是最大的价值">八、信任是可以衡量的，这是最大的价值</h2>
+<p>最后说说这篇论文最大的贡献。</p>
+<p>它证明了 <strong>Agent 之间的信任，是可以衡量的。</strong></p>
+<blockquote>
+<p><em>“trust is best read not from what an agent says but from what it pays”</em></p>
+<p>（信任最好不是从它说了什么来解读，而是从它付出了什么。）</p>
+</blockquote>
+<p>论文的治理启示说得很清楚：<strong>强制最大化核查不是安全策略。</strong> 如果你规定所有 Agent 必须互相核查到底，你得到的是一个永远不敢行动的系统。</p>
+<p>真正的治理挑战不是最大化怀疑，是<strong>校准怀疑</strong>——知道什么时候该信、什么时候该查、多久该恢复。</p>
+<hr>
+<h2 id="写在最后">写在最后</h2>
+<p>回到开头那个问题：Agent 之间的信任该怎么建立？</p>
+<p>写到这里，说句可能有点悲观的。</p>
+<p>从某种意义上讲，解决这个问题的最终方案，可能还是要回到模型本身。让模型变得足够强，强到能一眼看出谁靠得住、强到敢放手、强到知道什么时候该查什么时候该信——这些可能就不是问题了。</p>
+<p>而能力不够的模型，它解决不了这么复杂的事。不是它不想信，是它连”判断谁可信”的能力都不够。</p>
+<p>也许这才是这个题目的终结：不是设计更精巧的信任协议，是把模型做强。</p>
+<hr>
+<p><em>本文实验数据与截图均来自：Yujiao Chen (MIT), “Trust Between AI Agents: Measuring Formation, Breakage, and Recovery”, arXiv:2606.14923。想看技术细节的，推荐找原文读。</em></p></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484864&idx=1&sn=cacf648b339d5b8a8b6ac59be2b154dc" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/dictate-to-make-ai-writing-sound-like-you/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">口述：去AI味的关键一招</span> </a><a class="post-nav-item" href="/zh/essays/rethinking-human-ai-collaboration/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">再次反思人机协同</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/how-agents-can-earn-trust/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

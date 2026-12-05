@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2017/03/17/ubuntun-hyper-v/"><title>ubuntu on hyper-v</title><meta http-equiv="refresh" content="0;url=/2017/03/17/ubuntun-hyper-v/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>ubuntu on hyper-v</h1> <span data-pagefind-meta="result_url:/2017/03/17/ubuntun-hyper-v/?lang=zh"></span> <ol start="0">
+<li>实在不想用windows 开发spark 的程序。</li>
+<li>手里用hyper-v 搭建了一个测试的hdfs+spark集群。</li>
+<li>那就想着在装一个desktop 用来开发。结果折腾了好几天。</li>
+</ol>
+<h1 id="分辨率问题">分辨率问题</h1>
+<ol start="0">
+<li>win 10 自带hyper-v ubuntu desktop 16.10，16.04 都是只有800x600 一个选项。</li>
+<li>试过这个方案<a href="http://superuser.com/questions/518484/how-can-i-increase-the-hyper-v-display-resolution">How can I increase the Hyper-V display resolution?</a> 失败</li>
+<li>用VNC 后来发现还是不能懂分辨率[Install VNC on Ubuntu 16.04]<a href="https://www.linode.com/docs/applications/remote-desktop/install-vnc-on-ubuntu-16-04">https://www.linode.com/docs/applications/remote-desktop/install-vnc-on-ubuntu-16-04</a></li>
+<li>VNC 解决不全屏的问题，装server 版的ubuntu然后装gnome 跑桌面环境。也没有解决 vnc 分辨率不行</li>
+<li>更换16.04 到16.10 试试 仍旧不行</li>
+<li>可能是gnome 然后没有显卡驱动，<a href="https://ubuntuforums.org/showthread.php?t=1297271">I can’t set screen resolution above 800x600</a>，还是不行</li>
+<li>用google remote desktop 配置如下<a href="https://superuser.com/questions/778028/configuring-chrome-remote-desktop-with-ubuntu-gnome-14-04/850359#850359">Configuring Chrome Remote Desktop with Ubuntu Gnome 14.04</a></li>
+<li>换centos kd 试试<br>
+优化方案用的这个<br>
+<a href="https://note.xdq.me/centosan-zhuang-hou-you-hua/">hyper-v centos安装后优化</a></li>
+</ol>
+<p>终于找到问题了关闭remote 3d就可以<br>
+<em>[Archived image unavailable in 2013–2019 mirror: 1.jpg]</em><br>
+<a href="http://askubuntu.com/questions/498485/ubuntu-14-04-desktop-under-windows-8-1-hyper-v">graphics - Ubuntu 14.04 Desktop under Windows 8.1 Hyper-V - Ask Ubuntu</a><br>
+看文章应该是我选的1代的虚拟机而这个功能是为2代设计的。所以一直不行。</p>
+<ol start="8">
+<li>正确的配置方法参看——<a href="https://blogs.msdn.microsoft.com/virtual_pc_guy/2014/09/19/changing-ubuntu-screen-resolution-in-a-hyper-v-vm/">Changing Ubuntu Screen Resolution in a Hyper-V VM | Ben Armstrong’s Virtualization Blog</a></li>
+</ol> </article> <p data-pagefind-ignore><a href="/2017/03/17/ubuntun-hyper-v/?lang=zh">前往博客原网址 →</a></p> </body></html>

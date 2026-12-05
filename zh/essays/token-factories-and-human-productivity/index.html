@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Token工厂来了，你的&quot;人效&quot;是否该换个算法？ · 赵祖亮</title><meta name="description" content="词元工厂把 AI 基础设施的产出放到 API 上卖。我不用自己租 GPU、管服务器，也能拿模型干活。"><link rel="canonical" href="https://doubixie.com/zh/essays/token-factories-and-human-productivity/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/token-factories-and-human-productivity/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/token-factories-and-human-productivity/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/token-factories-and-human-productivity/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="Token工厂来了，你的&#34;人效&#34;是否该换个算法？ · 赵祖亮"><meta property="og:description" content="词元工厂把 AI 基础设施的产出放到 API 上卖。我不用自己租 GPU、管服务器，也能拿模型干活。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/token-factories-and-human-productivity/"><meta property="og:image" content="https://doubixie.com/covers/token-factories-and-human-productivity.jpg"><meta property="article:published_time" content="2026-05-15T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Token工厂来了，你的&#34;人效&#34;是否该换个算法？ · 赵祖亮"><meta name="twitter:description" content="词元工厂把 AI 基础设施的产出放到 API 上卖。我不用自己租 GPU、管服务器，也能拿模型干活。"><meta name="twitter:image" content="https://doubixie.com/covers/token-factories-and-human-productivity.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/token-factories-and-human-productivity/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#人效再添一项">人效再添一项</a></li><li><a href="#定个目标再定预算">定个目标，再定预算</a></li><li><a href="#token-该花在哪">Token 该花在哪</a></li><li><a href="#一笔竞品分析的帐">一笔竞品分析的帐</a></li><li><a href="#原文所用数据">原文所用数据</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-05-15T00:00:00.000Z">2026-05-15</time> <span>4 分钟</span> <span class="source-label">公众号「AI新个体研究」</span> <span class="source-label" data-pagefind-ignore>据英文版重构</span>  <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">Token 经济学</span> </div> <h1>Token工厂来了，你的&quot;人效&quot;是否该换个算法？</h1> <p class="entry-desc">词元工厂把 AI 基础设施的产出放到 API 上卖。我不用自己租 GPU、管服务器，也能拿模型干活。</p>  <div class="entry-meta"><span class="badge badge-muted">Token Economics</span><span class="badge badge-muted">AI Productivity</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/token-factories-and-human-productivity/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/token-factories-and-human-productivity.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><p>词元工厂把 AI 基础设施的产出放到 API 上卖。我不用自己租 GPU、管服务器，也能拿模型干活。像给桌边接一条电线，接下来要看用多少，又换回来什么。</p>
+<h2 id="人效再添一项">人效再添一项</h2>
+<p>旧算法拿产出除以人数和时间。十个人干八小时，把交付的东西除以这些工时，有它的用处。现在第一遍活常由模型做，这一份投入没算进去。</p>
+<p>过去写份竞品分析，两个人做两周。智能体组成的小队，两小时能把初稿交给一个人。这个东西有多好还得验。只看省了几个人的时间，既看不出模型替大家做了多少，也看不出最后那一遍判断多值钱。</p>
+<p>我想在原来的数旁边再放一个，<strong>有用的产出，对应多少人、多少 Token</strong>。模型花多少钱，最后支持的决定怎么样。一队用 100 万 Token 得到的答案，可能比另一队用 1,000 万所得的还好。500 万 Token 跑了一夜，早上没人用得上，就只是开销。</p>
+<h2 id="定个目标再定预算">定个目标，再定预算</h2>
+<p>我给智能体小队先定要到的地方。研究员、作者这种称呼可以用，真正干活还是得先想做到什么、做到这儿要花多大力气。</p>
+<p>投放广告的人算每次点击成本，还得算有没有回报。假设 80 万 Token 花约 30 元，做出的分析帮忙拿下一份 10 万元合同，两者量级差了三千多倍。分析只是签合同的一环，不能把 10 万元全算在模型头上。相同的钱做出一份花哨却没人用的报告，回报可以接近零。</p>
+<p>团队可以定总预算、每件活的上限，也可以约定产出到什么水平值得再跑一次。</p>
+<h2 id="token-该花在哪">Token 该花在哪</h2>
+<p>智能体容易在最先遇到的地方花太多。我可能给竞品调研 50 万，分析 10 万，写清楚报告 5 万，共 65 万。要是它在细枝末节上抠了 80 万，只剩 5 万做分析，活做得很勤，点还可能没抓住。把各段要用的力气分好，也是管 AI 项目的一部分。</p>
+<p>人自己还要会用结果。五分钟能不能从长文里找出三条关键结论？能不能把任务交代清楚，用 5 万 Token 拿到含混的需求要花 50 万才拿到的东西？用量大、文档长，和以前漂亮的幻灯片一样，也可能藏着没做出的判断。</p>
+<h2 id="一笔竞品分析的帐">一笔竞品分析的帐</h2>
+<p>旧流程里，找材料三天，整数据两天，写报告改报告又一周。三到五个人转两周，产品经理至少搭进去 20 小时，直接人工至少几千元。需求听错了，或者证据少了一截，往往到最后才发现。</p>
+<p>给智能体交代一件具体的事：看 A、B、C 三家定价和客户反馈，给证据和行动建议。约两小时出稿。产品经理半小时审，圈出一处太乐观、一组缺比较、一条和公司资源不合的建议，重跑几分钟。在这笔示例帐里，人不到一小时，Token 不到 100 元，直接复核和模型合起来不到 200 元，旧流程的人工至少 5,000 元。产品经理得真的能纠正它漏掉的地方，才能拿到这种好处。</p>
+<p>我也碰到过反面。目标含糊，跑出 500 万 Token，几百元的账单配一份谁都用不上的报告。没人验，三个月前的数据还在里头，结论和公司不沾边。给它一个坏目标，智能体也能很快走到坏答案那里。</p>
+<p>有词元工厂，起步便宜了。目标、回报和怎么分算力，仍要自己定。以后我想养个习惯，知道花了多少、拿到什么，下回从哪儿改。</p>
+<h2 id="原文所用数据">原文所用数据</h2>
+<ul>
+<li>国家数据局公布，全国日均 Token 调用从 2024 年初约 1,000 亿，增至 2025 年底 100 万亿，2026 年 3 月超过 140 万亿。刘烈宏把 Token 视作智能经济的计量单位。</li>
+<li>黄仁勋在 GTC 2026 把数据中心称为生产 Token 的工厂。</li>
+<li>高盛 2026 年 5 月预计，2030 年全球 Token 消耗量为 2026 年的 24 倍。</li>
+<li>中国信通院已启动全栈词元工厂服务评估。原文同时引用了部分云服务最高涨价 34%，以及 2026 年 2 月 H200 租金环比升 15%–30% 的报道。</li>
+</ul></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247483993&idx=1&sn=8e33563516ccb1d4942452dd56719e9d" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/token-factories-are-getting-real/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">Token工厂正在走进现实</span> </a><a class="post-nav-item" href="/zh/essays/hainan-puts-token-exports-on-the-policy-map/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">Token出海：海南写了四个字，各省都该兴奋</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/token-factories-and-human-productivity/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

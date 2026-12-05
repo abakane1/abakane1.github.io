@@ -1,0 +1,168 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Deep Learning in Remote Sensing Review: Theories, Tools, and Challenges (Part 2) · Zuliang Zhao</title><meta name="description" content="Notes on 11 open challenges for deep learning in remote sensing, from scarce labeled data to transfer learning and training cost."><link rel="canonical" href="https://doubixie.com/2018/04/23/1/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="Deep Learning in Remote Sensing Review: Theories, Tools, and Challenges (Part 2) · Zuliang Zhao"><meta property="og:description" content="Notes on 11 open challenges for deep learning in remote sensing, from scarce labeled data to transfer learning and training cost."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2018/04/23/1/"><meta property="article:published_time" content="2018-04-23T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Deep Learning in Remote Sensing Review: Theories, Tools, and Challenges (Part 2) · Zuliang Zhao"><meta name="twitter:description" content="Notes on 11 open challenges for deep learning in remote sensing, from scarce labeled data to transfer learning and training cost."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2018/04/23/1/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2018)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2018）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2018-04-23T00:00:00.000Z">Apr 23, 2018</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/Machine%20Learning/">Machine Learning</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="Deep Learning in Remote Sensing Review: Theories, Tools, and Challenges (Part 2)" data-title-zh="遥感中的深度学习综述：社区的理论，工具和挑战（下）"> Deep Learning in Remote Sensing Review: Theories, Tools, and Challenges (Part 2) </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: 遥感中的深度学习综述：社区的理论，工具和挑战（下） </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/RS/">#RS</a><a class="badge badge-muted" href="/tags/DL/">#DL</a> </div> </header>  <div id="archive-en-view" class="prose"> <blockquote>
+<p>Continued from the previous post</p>
+</blockquote>
+<h3 id="challenges-facing-dl-in-rs">Challenges Facing DL in RS</h3>
+<ul>
+<li>The paper summarizes 9 areas, covering 11 open questions in total.</li>
+</ul>
+<h4 id="1-can-deep-learning-systems-still-perform-well-with-limited-datasets">1. Can Deep Learning Systems Still Perform Well with Limited Datasets?</h4>
+<p>Two points are raised here:</p>
+<ul>
+<li>Although the volume of RS data is huge, the amount of trainable (labeled) data is actually limited. Moreover, most RS studies do not make their labeled datasets public.</li>
+<li>There is a lack of a benchmark dataset like ImageNet.</li>
+</ul>
+<p>That said, the paper does mention a dataset called “NWPU-RESISC45” designed specifically to address these two issues. It also compiles existing available datasets into a table posted online.</p>
+<h4 id="2-how-can-deep-learning-improve-rs-based-models">2. How Can Deep Learning Improve RS-Based Models?</h4>
+<ul>
+<li>Many current RS-based studies rely on very complex models (e.g., crop models) with complicated, nonlinear inputs and outputs.</li>
+<li>In my view, though, this is actually where deep learning shines—for instance, the paper notes that DBNs can handle most nonlinear modeling problems. Feature extraction in crop analysis is also a strong suit of ANNs. The potential impact here should be quite significant, though building and experimenting with the networks themselves remains a challenge.</li>
+</ul>
+<h4 id="3-what-tools-should-we-use-to-understand-how-deep-learning-actually-works">3. What Tools Should We Use to Understand How Deep Learning Actually Works?</h4>
+<ul>
+<li>This is a very common problem: as networks get deeper, they can solve problems, yet explaining <em>how</em> they solve them has become difficult—especially when you need to articulate it in writing. Likewise, training and hyperparameter selection sometimes feel full of luck and dark magic to me.</li>
+</ul>
+<h4 id="4-deep-learning-and-big-data">4. Deep Learning and Big Data</h4>
+<ul>
+<li>In my view, Big Data’s biggest achievement is highlighting the importance of strong correlations—in many cases it’s actually hard to establish causality.</li>
+<li>The paper focuses more on data scale: high-dimensional, high-resolution RS data is already hard to process, while most studies only have a very short time series or just a handful of scenes. How to deal with this data regime leaves plenty of room for research.</li>
+</ul>
+<h4 id="5-how-to-integrate-non-traditional-data-sources">5. How to Integrate Non-Traditional Data Sources</h4>
+<ul>
+<li>Non-traditional data sources mentioned in the paper include social media, video data, and the like. Quite a bit of RS research already combines these sources; figuring out how to pair them with deep learning is another promising research direction.</li>
+</ul>
+<h4 id="6-how-to-use-deep-learning-for-heterogeneous-data-extraction-data-fusion">6. How to Use Deep Learning for Heterogeneous Data Extraction (Data Fusion)</h4>
+<ul>
+<li>This has always been a major focus for me: classification algorithms like CNNs and SVMs, combined with multi-scale data fusion, to provide a data-driven foundation for final decision-making.</li>
+</ul>
+<h4 id="7-how-to-scale-deep-learning-frameworks-for-complex-rs-problems">7. How to Scale Deep Learning Frameworks for Complex RS Problems</h4>
+<ul>
+<li>Because different RS applications have their own specific requirements, bringing a general-purpose framework into concrete applications is somewhat like the idea of customized deep learning.</li>
+</ul>
+<h4 id="8-how-to-successfully-apply-transfer-learning">8. How to Successfully Apply Transfer Learning</h4>
+<ul>
+<li>This is another key area I’ve been watching. Learning itself is all about generalization—just like a child confronting something new will probe and master it using the most familiar actions (grabbing, pinching, etc.). Similarly, transferring features, parameters, and knowledge from already-trained models to quickly adapt to a new domain strikes me as the most fitting and sensible way to get around the “dark magic” of parameter tuning and network training. You can almost think of it as an alternative kind of prior.</li>
+<li>Several points the paper raises are really interesting:
+<ul>
+<li>How to transfer models trained on high-resolution imagery to low-resolution imagery.</li>
+<li>Different time series, or different atmospheric conditions?</li>
+<li>Different spectral band selections?</li>
+</ul>
+</li>
+<li>The CNN case studies listed in the paper are worth a look—for example, combining AlexNet, GoogLeNet, and VGGNet for crop classification, using nighttime light remote sensing models to analyze poverty, or applying models trained on mid-wave infrared to long-wave infrared.</li>
+</ul>
+<h4 id="9-what-new-advances-could-help-researchers-understand-and-advance-deep-learning-systems">9. What New Advances Could Help Researchers Understand and Advance Deep Learning Systems?</h4>
+<ul>
+<li>The paper cites algorithms like BP and SGD that brought revolutionary breakthroughs to deep learning systems. I’m also curious whether combining DL and RS might uncover similar advances.</li>
+</ul>
+<h4 id="10-how-to-cope-with-the-high-barrier-to-entry-in-deep-learning">10. How to Cope with the High Barrier to Entry in Deep Learning</h4>
+<ul>
+<li>Deep learning really does demand a strong mathematical background in theory, and the learning curve is steep. At the same time, training costs are usually huge. Taking GPUs as an example—even setting aside time costs, assembling a usable GPU cluster requires major investment, not to mention the integration headaches. These are all formidable challenges.</li>
+</ul>
+<h4 id="11-how-to-train-better">11. How to Train Better</h4>
+<ul>
+<li>Reading up to this point, my personal takeaway is still: get your hands dirty and try it. All the fancy techniques in the world don’t beat running experiments yourself, because building a network is an evolutionary process. Who knows—maybe the network you train yourself will turn out to be that singularity.</li>
+</ul>
+<h3 id="end-of-series">End of Series</h3> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <blockquote>
+<p>承接上文</p>
+</blockquote>
+<h3 id="dl-in-rs-所面临的挑战">DL in RS 所面临的挑战</h3>
+<ul>
+<li>文章总结了9个点，一共11个开放问题。</li>
+</ul>
+<h4 id="1-有限的数据集下深度学习系统是否还能发挥作用">1. 有限的数据集下深度学习系统是否还能发挥作用</h4>
+<p>这里说到了两点</p>
+<ul>
+<li>虽然RS数据量很大，但是可以训练的（带标记的数据）其实是有限的。而且大多数RS研究并没有公开标记数据。</li>
+<li>缺乏一个像ImageNet这样的可以作为benchmark的数据集。</li>
+</ul>
+<p>不过文章有提到一个数据集“NWPU-RESISC45”就是为了解决这两个问题所设计的。同样文章把先用的可用数据集也做成了表格online了。</p>
+<h4 id="2-深度学习如何改进-基于rs的模型">2. 深度学习如何改进 基于RS的模型</h4>
+<ul>
+<li>目前很多基于RS的研究都有很复杂的模型（典型：作物模型），输入输出复杂，而且是非线性的。</li>
+<li>但是在我看来这其实正是深度学习的强项，例如文章举例到DBN就可以解决绝大数非线性模型问题。作物分析中的特征提取也是ANN的强项。这块的应该应该是非常显著。但是网络的建立和试验反而是一个难点。</li>
+</ul>
+<h4 id="3-应该使用怎么用的工具去理解深度学习到底是怎么工作的">3. 应该使用怎么用的工具去理解深度学习到底是怎么工作的。</h4>
+<ul>
+<li>这应该是一个非常共性的问题，随着网络的深入，能解决问题的同时，说明如何解决这个问题已经成为难题，尤其是需要通过写作的方式表达。同样训练和参数选择有的时候在我看来充满着运气和玄学。</li>
+</ul>
+<h4 id="4-深度学习和大数据big-data">4. 深度学习和大数据（Big Data）</h4>
+<ul>
+<li>其实在我看来，大数据（Big Data）最大的成就在于强调了强相关性的重要性，很多时候其实很难找到因果。</li>
+<li>文章主要还是强调数据的大，毕竟高维和高分辨率的RS数据本身处理就很困难，大多数研究的数据可能是一个很短的时间序列，或者根本就是几幅数据。如何面对这个数据量本身就有很大的研究空间。</li>
+</ul>
+<h4 id="5-如何结合非传统数据源">5. 如何结合非传统数据源</h4>
+<ul>
+<li>文章说的非传统数据源比如社交媒体，视频数据等。目前在RS领域结合这些数据研究已经有不少，如何把这些数据与深度学习结合，也是一个可以研究的点。</li>
+</ul>
+<h4 id="6-如何使用深度学习进行异构数据提取数据融合">6. 如何使用深度学习进行异构数据提取（数据融合）</h4>
+<ul>
+<li>这块一直是我关注的重点，CNN,SVM等这些分类算法，多尺度数据融合，为最终决策提供一个数据驱动。</li>
+</ul>
+<h4 id="7-深度学习框架如何扩展才能适应rs复杂的问题">7. 深度学习框架如何扩展才能适应RS复杂的问题</h4>
+<ul>
+<li>因为RS的各种应用不同，每个应用都有自己的特定的要求，如何将一个通用的框架带入到具体的应用，类似于定制化深度学习的概念。</li>
+</ul>
+<h4 id="8-如何成功使用迁移学习-transfer-learning">8. 如何成功使用迁移学习 transfer learning</h4>
+<ul>
+<li>这块也是我关注的重点。学习本身就是为了泛化能力。就像孩子面对新的事物会用最熟悉的手段（抓，捏等）去试探和掌握。同样，如何把一些已经训练好的模型，通过特征，参数，知识的迁移，快速的熟悉一个新的领域，个人觉得是解决参数获取和网络训练是一个玄学最合适也最合理的方法。其实可以想象成一个另类的先验。</li>
+<li>文章提到的几个点都很有趣：
+<ul>
+<li>从高分辨率训练的模型如何迁移到低分辨率。</li>
+<li>不同时间序列，不同的大气环境？</li>
+<li>不同的光谱选择？</li>
+</ul>
+</li>
+<li>文章所列的几个CNN的案例都值得一看，比如用结合AlexNet， GgooleNet 和VGGNet 来做作物识别。用夜光遥感的模型来分析贫困。比如中波红外训练的模型用到长波红外上等等。</li>
+</ul>
+<h4 id="9-哪些新的进展可以让研究者理解和促进深度学习系统">9. 哪些新的进展可以让研究者理解和促进深度学习系统。</h4>
+<ul>
+<li>文章举例BP和SGD这些让深度学习系统取得革命性进展的算法。其实还想从DL和RS的结合去发现有没有可能取得一些这样的进步。</li>
+</ul>
+<h4 id="10-如何应对深度学习的高门槛">10. 如何应对深度学习的高门槛。</h4>
+<ul>
+<li>确实深度学习从理论上就要求研究者很高的数学背景。而且学习曲线机器陡峭。同时训练的成本通常都很巨大。文章举例GPU,先不说时间消耗，组建一个可以用的GPU集群就需要很大的投入。更不用说如何集成的问题。这些都是巨大的挑战。</li>
+</ul>
+<h4 id="11-如何更好的训练">11. 如何更好的训练。</h4>
+<ul>
+<li>看到这里其实我个人的观点还是动手去试试，各种方法天花乱坠都不如自己动手试验，毕竟网络这个东西是一个进化的过程。保不齐你自己训练的网络就是那个奇点。</li>
+</ul>
+<h3 id="全文完">全文完</h3> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2018/05/01/deep-learning-in-deep-learning/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">&quot;Deep Learning&quot; Your Deep Learning Models</span> </a> <a class="post-nav-item" href="/2018/04/12/rs-Survey/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">Deep Learning in Remote Sensing: A Survey of Theories, Tools, and Challenges (Part 1)</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

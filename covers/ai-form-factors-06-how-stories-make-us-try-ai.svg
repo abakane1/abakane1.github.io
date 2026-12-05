@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <defs>
+    <radialGradient id="paper"><stop stop-color="#fff"/><stop offset="1" stop-color="#edf5ff"/></radialGradient>
+    <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#b4d2f5"/><stop offset="1" stop-color="#5b8cf0"/></linearGradient>
+    <filter id="lift" x="-20%" y="-20%" width="140%" height="145%"><feDropShadow dx="0" dy="13" stdDeviation="12" flood-color="#5b8cf0" flood-opacity=".14"/></filter>
+  </defs>
+  <path d="M0 0h960v540H0z" fill="url(#paper)"/>
+  <path d="M90 369c192-127 448 142 779-24" fill="none" stroke="#b4d2f5" stroke-width="2" stroke-dasharray="6 10" opacity=".58"/>
+  <ellipse cx="480" cy="280" rx="320" ry="161" fill="#e1eeff" opacity=".4"/>
+<g filter="url(#lift)"><circle cx="478" cy="262" r="111" fill="#e0efff" stroke="#5b8cf0" stroke-width="3"/><path d="M222 266h62l27-33 28 69 33-87 32 50h144l28-34 34 71 28-89 39 53h54" fill="none" stroke="#5b8cf0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="480" cy="262" r="43" fill="#b4d2f5" stroke="#5b8cf0" stroke-width="3"/></g>
+</svg>

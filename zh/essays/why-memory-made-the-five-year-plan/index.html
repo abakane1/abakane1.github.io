@@ -1,0 +1,147 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>先进存力：五年规划为什么给存储单列一行 · 赵祖亮</title><meta name="description" content="看工信部这份《信息通信行业发展“十五五”规划》时，我注意到了一个名词：先进存力。"><link rel="canonical" href="https://doubixie.com/zh/essays/why-memory-made-the-five-year-plan/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/why-memory-made-the-five-year-plan/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/why-memory-made-the-five-year-plan/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/why-memory-made-the-five-year-plan/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="先进存力：五年规划为什么给存储单列一行 · 赵祖亮"><meta property="og:description" content="看工信部这份《信息通信行业发展“十五五”规划》时，我注意到了一个名词：先进存力。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/why-memory-made-the-five-year-plan/"><meta property="og:image" content="https://doubixie.com/covers/why-memory-made-the-five-year-plan.jpg"><meta property="article:published_time" content="2026-09-12T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="先进存力：五年规划为什么给存储单列一行 · 赵祖亮"><meta name="twitter:description" content="看工信部这份《信息通信行业发展“十五五”规划》时，我注意到了一个名词：先进存力。"><meta name="twitter:image" content="https://doubixie.com/covers/why-memory-made-the-five-year-plan.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/why-memory-made-the-five-year-plan/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#一从30到1700-eb变的是什么">一、从30%到1700 EB，变的是什么</a></li><li><a href="#二先进存力是什么">二、先进存力是什么</a></li><li><a href="#三nand和dram在同一套系统里干不同的活">三、NAND和DRAM，在同一套系统里干不同的活</a></li><li><a href="#四投资总额没扩多少重点在调结构">四、投资总额没扩多少，重点在调结构</a></li><li><a href="#五这次读的是一张表里的取舍">五、这次，读的是一张表里的取舍</a></li><li><a href="#footnote-label">Footnotes</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-09-12T00:00:00.000Z">2026-09-12</time> <span>11 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>   </div> <h1>先进存力：五年规划为什么给存储单列一行</h1> <p class="entry-desc">看工信部这份《信息通信行业发展“十五五”规划》时，我注意到了一个名词：先进存力。</p>  <div class="entry-meta"><span class="badge badge-muted">Memory</span><span class="badge badge-muted">Policy</span><span class="badge badge-muted">Computing Infrastructure</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/why-memory-made-the-five-year-plan/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/why-memory-made-the-five-year-plan.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><blockquote>
+<p>以下为个人研究判断，不构成投资建议。资料由AI协助整理。</p>
+</blockquote>
+<p>看工信部这份《信息通信行业发展“十五五”规划》时，我注意到了一个名词：先进存力。</p>
+<p>它在主要指标表的第10行。2025年，540 EB；2030年，1700 EB。五年要达到现在的三倍多。<sup><a href="#user-content-fn-1" id="user-content-fnref-1" data-footnote-ref="" aria-describedby="footnote-label">1</a></sup></p>
+<p>存储我一直在跟踪。但“先进存力”放进规划里，具体算什么？为什么要单独列出来？</p>
+<p>于是顺着这个词往回查。</p>
+<p>这一查，发现需要读的东西还不只在这一行。它跟以前政策里的“先进存储容量占比”有什么关系，跟NAND、DRAM有什么关系，再放回整张表里，又是另一层意思。</p>
+<p>● ● ●</p>
+<p><img src="/essays/why-memory-made-the-five-year-plan/figure-01.png" alt="配图 1：这一查，发现需要读的东西还不只在这一行"></p>
+<h2 id="一从30到1700-eb变的是什么">一、从30%到1700 EB，变的是什么</h2>
+<p>2023年，六部门印发《算力基础设施高质量发展行动计划》。其中关于2025年的目标，原文是：</p>
+<blockquote>
+<p>存储总量超过1800EB，先进存储容量占比达到30%以上。<sup><a href="#user-content-fn-2" id="user-content-fnref-2" data-footnote-ref="" aria-describedby="footnote-label">2</a></sup></p>
+</blockquote>
+<p>注意这里的指标名称：<strong>先进存储容量占比。</strong></p>
+<p>这次写的是：<strong>先进存力规模。</strong></p>
+<p>一个用百分比，一个用EB。前者看全部存储容量里，先进存储占多少；后者直接列出先进存力有多大。技术上有联系，指标上不能混成一回事，更不能把30%和1700接成一条增长曲线。</p>
+<p>2023年的文件，是把总量和占比搭配起来，既要求扩容，也要求改善存储结构。这次则把先进存力的规模直接列入了行业五年规划。</p>
+<p>再对照上一轮《“十四五”信息通信行业发展规划》，它的主要指标表中有数据中心算力，没有单列存力。这一轮，先进存力与智能算力一起进入基础设施指标。<sup><a href="#user-content-fn-3" id="user-content-fnref-3" data-footnote-ref="" aria-describedby="footnote-label">3</a></sup></p>
+<p>所以，这个词的分量，并不在于今年才有人提出它。变化在于：行业在安排未来五年的建设时，给这类存储能力单列了一行，还给出了明确的规模目标。</p>
+<p>540到1700，折算成年均复合增速，约25.8%。</p>
+<p>这个数字背后，究竟要增加什么设备、补什么能力，得先把“先进存力”解释清楚。</p>
+<p>● ● ●</p>
+<h2 id="二先进存力是什么">二、先进存力是什么</h2>
+<p>可以先这样理解：先进存力，是面向企业和数据中心应用，依靠先进存储介质与系统架构，提供大容量、高性能、安全可靠、绿色低碳的数据存储能力。</p>
+<p>这是对《中国存力白皮书（2023年）》概念的概括。它讲的是一套能力，涉及容量、读写性能、架构和可靠性。<sup><a href="#user-content-fn-4" id="user-content-fnref-4" data-footnote-ref="" aria-describedby="footnote-label">4</a></sup></p>
+<p><img src="/essays/why-memory-made-the-five-year-plan/figure-02.png" alt="配图 2：这是对《中国存力白皮书（2023年）》概念的概括"></p>
+<p>日常用电脑，硬盘能装下文件，通常就算解决了存储问题。数据中心还得面对另一种要求：很多任务同时读写，数据得及时送到，设备出了故障，业务也不能轻易停下来。</p>
+<p>这时，容量一样大的两套存储，实际能支撑的业务可能差很多。</p>
+<p>这里就会遇到“全闪存阵列”这个术语。</p>
+<p>闪存是一种断电后仍能保留数据的存储介质，常见的固态硬盘，也就是SSD，主要使用NAND闪存。**全闪存阵列，就是一套用闪存介质承担全部持久数据存储的阵列系统。**它区别于使用机械硬盘，或机械硬盘与闪存混用的阵列。<sup><a href="#user-content-fn-5" id="user-content-fnref-5" data-footnote-ref="" aria-describedby="footnote-label">5</a></sup></p>
+<p>“全闪”说的是介质配置。它能帮助提升读写性能，是建设先进存力的一种重要技术方案，但不是“先进存力”的另一个名字。</p>
+<p>从概念走到统计，还有一步。</p>
+<p>中国信通院2024年的《数字基础设施评估体系研究报告》，给过一个很具体的测算办法：把数据中心企业级存储和服务器存储中的SSD裸容量加起来，作为先进存力规模。所谓裸容量，就是设备本身的物理容量。<sup><a href="#user-content-fn-6" id="user-content-fnref-6" data-footnote-ref="" aria-describedby="footnote-label">6</a></sup></p>
+<p>这份较早的评估报告，可以帮助我们理解指标落在什么设备上；2026年规划是否完整沿用这一口径，还要以其统计说明为准。</p>
+<p>至少有一点清楚了：看这项规模指标，要重点追到数据中心的存储设备，尤其是SSD这一层。不能只听见一个“存”字，就把所有存储芯片装进来。</p>
+<p>● ● ●</p>
+<h2 id="三nand和dram在同一套系统里干不同的活">三、NAND和DRAM，在同一套系统里干不同的活</h2>
+<p>存储半导体里，两大类经常被一起提到：NAND和DRAM。</p>
+<p>NAND是闪存，适合把大量数据保存下来。DRAM是运行内存，读写快，主要放计算过程中正在使用的数据，通常需要持续供电才能维持内容。我们熟悉的HBM，也属于DRAM这一类。<sup><a href="#user-content-fn-7" id="user-content-fnref-7" data-footnote-ref="" aria-describedby="footnote-label">7</a></sup></p>
+<p>借用一个简单的比喻：NAND更像资料库，DRAM更像工作台。</p>
+<p>资料可以长时间放在库里。真正开始干活时，要把当前需要的部分取出来，放到工作台上，反复读取和修改。HBM则是为了高带宽计算，把这张工作台布置到更贴近GPU的位置。</p>
+<p>这不是谁替代谁。资料库和工作台都得够用，中间搬资料也得跟得上。</p>
+<p>AI训练要读取数据，运行中的模型要访问参数和中间结果，训练进度还要保存。不同环节，落在不同层级的内存和存储上。一个环节慢了，其他设备再快，也可能得等。</p>
+<p>因此，AI带来的存储需求，不能只用“HBM紧缺”概括。</p>
+<p>当数据中心增加高性能持久存储，需求会沿企业级SSD、存储系统，传向NAND、主控和相关软件；当服务器增加运行内存，或者加速器提高内存带宽，又会带来不同种类的DRAM需求。<sup><a href="#user-content-fn-8" id="user-content-fnref-8" data-footnote-ref="" aria-describedby="footnote-label">8</a></sup></p>
+<p><strong>同样叫存储，需求从哪里来，决定了最后买的是什么。</strong></p>
+<p>放到国内企业身上，就容易理解了。长江存储的NAND，可以帮助我们认识“资料库”这一侧；长鑫的DRAM，则可以帮助我们认识“工作台”这一侧。它们是两条产业链上的典型企业。<sup><a href="#user-content-fn-9" id="user-content-fnref-9" data-footnote-ref="" aria-describedby="footnote-label">9</a></sup></p>
+<p>这次先进存力的规模目标，与SSD及其背后的NAND联系更直接。DRAM也参与整个数据中心系统，但它的需求要结合服务器配置、计算架构和具体应用来分析。</p>
+<p>再往前一步，NAND需求增长，也不等于所有做NAND的企业都能同样受益。</p>
+<p>客户采购的是能稳定运行的设备。芯片要进入设备，设备要通过验证，再进入客户的业务系统。2023年的行动计划已经提出，用全闪存储整机带动关键存储部件的国产化应用，走的正是这条路。<sup><a href="#user-content-fn-2" id="user-content-fnref-2-2" data-footnote-ref="" aria-describedby="footnote-label">2</a></sup></p>
+<p>这意味着，芯片厂的机会还取决于它和下游设备、软件、客户的配合。能生产出颗粒只是其中一环，能在什么系统里持续供货，才决定它能分到多少需求。</p>
+<p>● ● ●</p>
+<h2 id="四投资总额没扩多少重点在调结构">四、投资总额没扩多少，重点在调结构</h2>
+<p>把视线从第10行往上移，会看到另一个数字。</p>
+<p>信息基础设施五年累计投资，“十四五”是3.7万亿元，“十五五”是3.8万亿元。按这张表的口径，只增加了约2.7%。<sup><a href="#user-content-fn-1" id="user-content-fnref-1-2" data-footnote-ref="" aria-describedby="footnote-label">1</a></sup></p>
+<p>总投资没有大幅扩张。</p>
+<p>但同一张表里，智能算力规模要达到原来的约6.2倍，先进存力约3.1倍；支撑万兆光网的50G-PON端口，要从2万个增加到100万个。</p>
+<p><strong>总盘子增长不大，几类重点设施的能力却要大幅增加。我的理解，这份规划的重点在调结构。</strong></p>
+<p>资金、设备和建设重点，要随着需求变化重新安排。同时，还得靠技术进步和效率提升，让同样的投入提供更多能力。</p>
+<p>这也符合工信部对行业的判断：当前增长有所放缓，新的增长动能尚未有效形成。规划要解决的，是下一阶段靠什么继续发展。<sup><a href="#user-content-fn-10" id="user-content-fnref-10" data-footnote-ref="" aria-describedby="footnote-label">10</a></sup></p>
+<p>存储放在这里看，意义就不一样了。</p>
+<p>如果算力设施投入增加，数据却读不出来、送不过去，昂贵的计算设备就会被其他环节拖住。补存储、补网络，有时恰恰是在提高已有算力投资的回报。</p>
+<p>因此，先进存力的扩张，可以从整套基础设施的使用效率来理解。它服务于越来越多的数据密集型应用，也决定已经建起来的计算能力能发挥多少。</p>
+<p>这里没有存储专项投资的分项金额，不能据此算出多少资金从别处转了过来。但建设重点已经可以从几组数字的差别里看出来。</p>
+<p>对产业研究而言，这种差别比“全行业投资大增”更有用。同在一个行业，有的环节已经有很大的存量，有的环节还得加快补齐。机会不会按行业名称平均分配。</p>
+<p>● ● ●</p>
+<h2 id="五这次读的是一张表里的取舍">五、这次，读的是一张表里的取舍</h2>
+<p>以前分析“超大规模智算集群”，我沿着政策动词的变化，观察它从探索、攻关走向建设的过程。</p>
+<p>那套方法，适合看一件事推进到了哪一步。</p>
+<p>这次查“先进存力”，多出来的问题是：当许多事情都要推进，资源准备优先放在哪里？</p>
+<p>只看1700 EB，容易得出存储要扩容。把它与投资总额、智能算力、网络升级放在一起，才能看到更完整的政策判断：有限的投入，要支撑更大规模的计算和数据应用，因此需要重新配好这套基础设施。</p>
+<p>一个原来容易被当作配套的环节，也可能因为影响整套系统的效率，被放到更重要的位置。</p>
+<p>这给读政策多了一种办法。遇到新名词，查清定义之后，还可以把它放回同一份文件的资源约束中，看看它相对于其他事项，获得了怎样的安排。</p>
+<p><strong>这张表最值得读的，是有限的投资准备拿来解决什么问题。</strong></p>
+<hr>
+<section data-footnotes="" class="footnotes"><h2 class="sr-only" id="footnote-label">Footnotes</h2>
+<ol>
+<li id="user-content-fn-1">
+<p>工信部《信息通信行业发展“十五五”规划》，2026-09-07公开：<a href="https://www.miit.gov.cn/jgsj/txs/wjfb/art/2026/art_f55fe09a1e26411fa6926e5195850990.html">官方通知</a>、<a href="https://s.secrss.com/anquanneican/b8530016d4049eeea34f33f5a2d2e6a7.png">工信微报内容转载的指标表原图</a>。本轮承接此前逐行核查；倍数和增速由表内端点计算。投资比较是两个连续五年的累计值，能力倍数不等于采购金额倍数。 <a href="#user-content-fnref-1" data-footnote-backref="" aria-label="Back to reference 1" class="data-footnote-backref">↩</a> <a href="#user-content-fnref-1-2" data-footnote-backref="" aria-label="Back to reference 1-2" class="data-footnote-backref">↩<sup>2</sup></a></p>
+</li>
+<li id="user-content-fn-2">
+<p>工信部等六部门《算力基础设施高质量发展行动计划》，2023-10-08：<a href="https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20238/1f932a10298244da844cacef2baa63c7.pdf">官方PDF</a>，第3页目标、第6页存储任务、第15页名词解释、第18页指标表。“先进存储容量占比”与“先进存力规模”不是同一个统计指标。 <a href="#user-content-fnref-2" data-footnote-backref="" aria-label="Back to reference 2" class="data-footnote-backref">↩</a> <a href="#user-content-fnref-2-2" data-footnote-backref="" aria-label="Back to reference 2-2" class="data-footnote-backref">↩<sup>2</sup></a></p>
+</li>
+<li id="user-content-fn-3">
+<p>工信部《“十四五”信息通信行业发展规划》，2021-11-01：<a href="https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20226/37cbcbf260914e6f9dd52c70b69c5bb8.pdf">官方PDF</a>，第7页主要指标表。本文只比较两轮同类规划，不泛称所有政策文件中的首次。 <a href="#user-content-fnref-3" data-footnote-backref="" aria-label="Back to reference 3" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-4">
+<p>新华网《中国存力白皮书（2023年）发布，阐明先进存力特征》，2023-08-19：<a href="https://www.news.cn/tech/20230819/dbbdb05c4fbb4bf4965e0e5dc4e52cce/c.html">白皮书发布报道</a>。正文是概括，不作为白皮书逐字引文。 <a href="#user-content-fnref-4" data-footnote-backref="" aria-label="Back to reference 4" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-5">
+<p>IBM：<a href="https://www.ibm.com/cn-zh/think/topics/all-flash-array">什么是全闪存阵列</a>、<a href="https://www.ibm.com/cn-zh/think/topics/flash-storage">闪存存储</a>。采用其全闪存阵列基本定义；“全闪”指持久存储介质全用闪存，不意味着系统不含DRAM缓存，也不意味着整个数据中心所有存储均为闪存。 <a href="#user-content-fnref-5" data-footnote-backref="" aria-label="Back to reference 5" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-6">
+<p>中国信通院《数字大动脉 未来新底座——数字基础设施评估体系研究报告（2024年）》，正文第46—47页、第65/66项：<a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202403/P020240329487465477187.pdf">官方PDF</a>、<a href="https://13115299.s21i.faiusr.com/61/1/ABUIABA9GAAgnPqksAYo4JCNJg.pdf">同版PDF镜像</a>。本次通过官方域名索引与同版PDF文本交叉核对。报告把规模定义为SSD裸容量之和，把占比定义为该容量占总存力规模的比例。这是2024年的研究测算方法，尚未据此认定2026年规划完整沿用。 <a href="#user-content-fnref-6" data-footnote-backref="" aria-label="Back to reference 6" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-7">
+<p>IBM：<a href="https://www.ibm.com/cn-zh/think/topics/flash-memory">什么是闪存</a>；美光：<a href="https://www.micron.com/about/blog/applications/data-center/hbm2e-fastest-memory-modern-data-center">HBM技术介绍</a>。资料库/工作台是功能类比，不是芯片物理结构描述。 <a href="#user-content-fnref-7" data-footnote-backref="" aria-label="Back to reference 7" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-8">
+<p>三星：<a href="https://semiconductor.samsung.com/ssd/enterprise-ssd/">企业级SSD</a>；美光：<a href="https://www.micron.com/products/memory/hbm">HBM产品介绍</a>；中国信通院：<a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202509/P020250918564680901586.pdf">先进存力中心研究报告（2025年）</a>。采购传导和系统瓶颈部分为基于技术分工的本文分析，不作企业业绩预测。 <a href="#user-content-fnref-8" data-footnote-backref="" aria-label="Back to reference 8" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-9">
+<p><a href="https://www.ymtc.com/cn/products/66.html?cat=35">长江存储NAND产品</a>、<a href="https://www.cxmt.com/">长鑫存储官网</a>。仅用作NAND、DRAM两类产品的中国企业案例，不预设订单、份额与股价表现。 <a href="#user-content-fnref-9" data-footnote-backref="" aria-label="Back to reference 9" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-10">
+<p>工信部《〈信息通信行业发展“十五五”规划〉解读》，2026-09-07：<a href="https://www.miit.gov.cn/jgsj/txs/gzdt/art/2026/art_d96033a8e4df47bc9748af39be5e181d.html">官方解读</a>。资源取舍与结构调整为本文判断，不冒充政策原话或已发生的资金划拨。 <a href="#user-content-fnref-10" data-footnote-backref="" aria-label="Back to reference 10" class="data-footnote-backref">↩</a></p>
+</li>
+</ol>
+</section></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485516&idx=1&sn=4b5c3f8b5ed3ffde0757456b47d93c0e" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/ai-self-evolution-04-data-flywheel/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">从 0 读懂 AI 自我进化（四）：数据是怎么飞轮起来的</span> </a><a class="post-nav-item" href="/zh/essays/personal-five-year-plan-with-ai/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">我用三个月，让 AI 陪我写一份个人五年规划</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/why-memory-made-the-five-year-plan/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>太空算力008：把芯片上的热搬走，只完成了散热的一半 · 赵祖亮</title><meta name="description" content="Google这次把TPU送上太空，刚好给了我观察的小切口。"><link rel="canonical" href="https://doubixie.com/zh/essays/space-compute-008-rejecting-heat-in-orbit/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/space-compute-008-rejecting-heat-in-orbit/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="太空算力008：把芯片上的热搬走，只完成了散热的一半 · 赵祖亮"><meta property="og:description" content="Google这次把TPU送上太空，刚好给了我观察的小切口。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/space-compute-008-rejecting-heat-in-orbit/"><meta property="og:image" content="https://doubixie.com/covers/space-compute-008-rejecting-heat-in-orbit.jpg"><meta property="article:published_time" content="2026-10-11T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="太空算力008：把芯片上的热搬走，只完成了散热的一半 · 赵祖亮"><meta name="twitter:description" content="Google这次把TPU送上太空，刚好给了我观察的小切口。"><meta name="twitter:image" content="https://doubixie.com/covers/space-compute-008-rejecting-heat-in-orbit.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/space-compute-008-rejecting-heat-in-orbit/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#一从最简单的说起热怎么散">一、从最简单的说起，热怎么散？</a></li><li><a href="#二三种传热方式到了太空还能用哪种">二、三种传热方式，到了太空还能用哪种？</a></li><li><a href="#三为什么散热板很大">三、为什么散热板很大？</a></li><li><a href="#四再看那15分钟">四、再看那15分钟</a></li><li><a href="#写在最后">写在最后</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-10-11T00:00:00.000Z">2026-10-11</time> <span>9 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">太空算力</span> </div> <h1>太空算力008：把芯片上的热搬走，只完成了散热的一半</h1> <p class="entry-desc">Google这次把TPU送上太空，刚好给了我观察的小切口。</p>  <div class="entry-meta"><span class="badge badge-muted">Space Compute</span><span class="badge badge-muted">Thermal Control</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/space-compute-008-rejecting-heat-in-orbit/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/space-compute-008-rejecting-heat-in-orbit.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><p>你好，我是赵祖亮。</p>
+<p>在太空算力领域，散热是个麻烦事。但具体麻烦在哪里，还真没有具体研究过。</p>
+<p>Google这次把TPU送上太空，刚好给了我观察的小切口。</p>
+<p>10月1日，Google与Planet合作的原型星随SpaceX的Transporter-18任务入轨。Google确认，已经与卫星建立联系，卫星运行符合预期。[1]</p>
+<p>图1｜Suncatcher原型星在Planet实验室中的实物照片，非在轨拍摄。图源：Planet Labs PBC，经NPR报道提供。</p>
+<p><img src="/essays/space-compute-008-rejecting-heat-in-orbit/figure-01.jpg" alt="配图 1：图1｜Suncatcher原型星在Planet实验室中的实物照片，非在轨拍摄"></p>
+<p>NPR的报道提到，星上带了四颗TPU，计划用Gemma模型回答简单问题，<strong>每次运行约15分钟，受到热管理限制。</strong>[2]</p>
+<p>这个细节引起了我的注意：为什么还要停下来，而且是热管理限制？</p>
+<p>● ● ●</p>
+<h2 id="一从最简单的说起热怎么散">一、从最简单的说起，热怎么散？</h2>
+<p>先从电脑说起。</p>
+<p>芯片工作时会发热，导热材料把热传出去，经过热管和散热器，再由风扇把热带进周围空气。</p>
+<p>数据中心也是如此：热空气、冷却水、空调和室外换热设备接力，把热排到机房外部环境。</p>
+<p>所以，散热这件事有两个环节：把热从芯片上搬走，再把热排出整个系统。</p>
+<p><strong>热离开芯片，只完成了前面的搬运。</strong></p>
+<p>图2｜地面与太空散热路径的简化对照。AI辅助绘制，原理示意；实际设备的中间环节会有差别。</p>
+<p>题目里的”一半”，说的就是这两个环节，不是热量或难度各占50%。</p>
+<p><img src="/essays/space-compute-008-rejecting-heat-in-orbit/figure-02.png" alt="配图 2：图2｜地面与太空散热路径的简化对照"></p>
+<p>聪明的你，肯定就意识到了。</p>
+<p>在地面上，最后总有周围的环境接手。</p>
+<p>到了太空，问题就出在这里，真空怎么办。</p>
+<p>● ● ●</p>
+<h2 id="二三种传热方式到了太空还能用哪种">二、三种传热方式，到了太空还能用哪种？</h2>
+<p>热从一个地方传到另一个地方，基本有三种方式：导热、对流和辐射。</p>
+<p><strong>第一种，导热：热沿着接触的材料传过去。</strong></p>
+<p>金属勺放进热汤里，过一会儿，露在外面的勺柄也会变热。热沿着金属，从较热的一端传到了较冷的一端。</p>
+<p>芯片的热通过导热材料传到金属底板，也是这个道理。</p>
+<p>图3｜导热示意。AI辅助绘制；箭头表示热量传递，不表示材料流动。</p>
+<p><img src="/essays/space-compute-008-rejecting-heat-in-orbit/figure-03.png" alt="热量经接触面传递，箭头标出热流方向"></p>
+<p>到了太空，导热仍然能用。只要材料相连，热就能从芯片传到卫星的其他部件。但卫星外面是真空，没有一条相连的材料，替它把热导到外部环境。</p>
+<p><strong>第二种，对流：空气或液体流动，把热带走。</strong></p>
+<p>电脑风扇吹动空气，空气流过散热器，接走热量，再流向周围。冷却水流经发热设备，把热带到别处，也是在利用流体搬热。</p>
+<p>图4｜以风扇散热为例说明对流。AI辅助绘制；卫星内部若有空气或液体，仍可利用流动搬热。</p>
+<p>问题在最后一棒：卫星外面没有空气，也没有周围的水。因此，不能靠一台风扇，把热吹进外部真空。</p>
+<p><strong>第三种，辐射：以电磁波的形式，把能量发出去。</strong></p>
+<p><img src="/essays/space-compute-008-rejecting-heat-in-orbit/figure-04.png" alt="配图 4：问题在最后一棒：卫星外面没有空气，也没有周围的水"></p>
+<p>太阳的能量能够穿过真空到达地球，就是通过辐射。卫星上的辐射板则向外发出红外光，把热排出去。</p>
+<p>图5｜辐射示意。AI辅助绘制；红外光不可见，波线仅用于说明传能方向。</p>
+<p>这条路不需要空气，也不需要接触外界物体，能够穿过真空。</p>
+<p>所以，卫星内部仍然可以用导热、液体循环等办法搬热；最后向太空持续排热，主要靠辐射。[4]</p>
+<p>Google公开介绍的方案，就包括热管和辐射器的组合。[3]</p>
+<p>热管是密封的，里面装着少量液体。靠近热源的一端，液体受热蒸发；蒸气到了较冷的一端，凝结成液体，把热释放出来。液体再沿管内的毛细结构回到热端，继续循环。[4]</p>
+<p><img src="/essays/space-compute-008-rejecting-heat-in-orbit/figure-05.png" alt="配图 5：热管是密封的，里面装着少量液体"></p>
+<p>它把材料导热、液体蒸发和凝结等过程接在一起，将热送到辐射板。里面的液体是循环使用的，并不向太空排出去。</p>
+<p>图6｜FlexCool微型热管实物。它帮助理解热管的形态，不代表Google原型星采用这一产品。图源：Redwire Space，NASA热控资料图7.9。</p>
+<p>图7｜Q-Rad可展开辐射器技术示例，非Google原型星部件。左图英文依次标出辐射板、柔性铰链与安装结构。图源：Redwire Space，NASA热控资料图7.7。</p>
+<p>真空里没有冷空气贴着设备，把热带走。卫星还会吸收太阳光，以及来自地球的反光和红外辐射。它得靠自己的表面，把内部产生的热排出去。[4]</p>
+<p><strong>热管负责把热送到出口，辐射板负责把热排出去。</strong></p>
+<p>● ● ●</p>
+<h2 id="三为什么散热板很大">三、为什么散热板很大？</h2>
+<p>热到了辐射板上，还没有离开卫星。它得通过板子的表面，一点点向外辐射出去。</p>
+<p>能排多快，和这块表面有多大有关。</p>
+<p>在相同温度、材料和外部条件下，面积增加一倍，向外排热的能力也大约增加一倍。想排掉更多的热，就需要更大的表面。</p>
+<p>算一个简单的例子。</p>
+<p>假设一块辐射面温度约27℃，很善于向外辐射，充分面向冷空间，也暂不考虑太阳和地球带来的吸热。按热辐射定律计算，一平方米向外排热的功率约为413瓦。[5]</p>
+<p>如果要持续排掉1000瓦废热，单面排热就需要约2.4平方米。</p>
+<p>大致是一张长2米、宽1.2米的桌面。</p>
+<p>图8｜室温附近的理想面积算例，非Google原型星参数。AI辅助绘制。图中面积指单面有效辐射面积；芯片未按比例绘制。</p>
+<p>这里的差别就很直观了：芯片可以在很小的地方，集中产生大量热；要把这些热排到太空，却得摊到大得多的表面上。</p>
+<p>当然，板子热一点，排热会更快。但在热管这样的被动热路里，热要从较热的芯片流向较冷的辐射板。板子的温度不能随便往上加，还得顾着芯片允许的工作温度。</p>
+<p>那就把板子做大一些。</p>
+<p>可是板子本身有重量，把热送到各处的热管有重量，支撑、固定它们的结构也有重量。需要折叠着发射、到了太空再展开的，还得有相应的机构。</p>
+<p>图9｜面积背后的硬件。AI辅助绘制，分层仅为解释，真实部件通常紧密集成；非Google原型星结构图。</p>
+<p>这些东西，都要一起运上去。</p>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&#x26;mid=2247485650&#x26;idx=1&#x26;sn=e5e4bfa7f5b61c004f246c172d895f07&#x26;scene=21#wechat_redirect">太空算力007：SpaceX的星舰入轨，为什么重要</a>，在这里又接上了。给卫星增加计算能力时，也得安排新增的热量怎样排出去。散热器会占据空间、增加重量，影响整颗卫星的设计。</p>
+<p><img src="/essays/space-compute-008-rejecting-heat-in-orbit/figure-08.png" alt="配图 6：给卫星增加计算能力时，也得安排新增的热量怎样排出去"></p>
+<p>太阳能板需要面向阳光，辐射面又要尽量少吸热。它们怎么摆，也得一起考虑。[4]</p>
+<p>所以，太空数据中心要运上去的，远不止芯片。</p>
+<p>● ● ●</p>
+<h2 id="四再看那15分钟">四、再看那15分钟</h2>
+<p>现在回头看Google的试验安排，就好理解一些了。</p>
+<p>可以借浴缸打个比方：芯片产生热，就像不断往浴缸里加水；辐射板向外排热，就像从排水口放水。</p>
+<p><img src="/essays/space-compute-008-rejecting-heat-in-orbit/figure-09.png" alt="配图 7：可以借浴缸打个比方：芯片产生热，就像不断往浴缸里加水"></p>
+<p>进水比排水快，水位就会上升。同样，如果产生的热比排出去的多，多出的部分就会积存，设备逐渐升温。暂停计算，减少新增热量，辐射板还在继续排热，温度才有机会降下来。</p>
+<p>这个比喻解释的是运行和冷却为什么需要配合。Google原型星的具体温度变化和冷却时间，仍要看在轨数据。</p>
+<p>NPR报道的”15分钟”，是受到热管理限制的试验运行安排，还不能当作已经公布的在轨实测极限。[2]</p>
+<p>Google说，冷却系统已在模拟太空热环境和真空条件的舱内测试过。接下来要看它到了太空究竟怎样工作，再根据结果改进设计。[3]</p>
+<p>图10｜原型星的热真空测试照片。图源：Google，经NPR报道提供。</p>
+<p>把芯片送上去，是开始。它能在怎样的负载下运行、温度如何变化、能持续多久，才会逐步告诉我们，这套散热设计能支撑多少计算。</p>
+<p>● ● ●</p>
+<h2 id="写在最后">写在最后</h2>
+<p>一颗原型星，让一个遥远的设想，变成了可以在轨道上继续观察、验证和改进的设备。</p>
+<p>这只是太空算力向前走的一小步。但是至少，已经又往前面走了一步。</p>
+<p>从一颗芯片，到一根热管，再到一块辐射板，每个环节都得想清楚、做出来，还要接在一起接受真实环境的检验。</p>
+<p>这些技术，真的让人赞叹。</p>
+<p>● ● ●</p>
+<p>参考来源与事实边界（公开信息截至2026年10月8日，资料由AI协助整理）：</p>
+<p>[1] Google，2026年10月1日，Our Project Suncatcher prototype satellite is in orbit（<a href="https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype/">https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype/</a> ）。确认原型星入轨、建立联系、卫星运行符合预期；这一表述不等于公开确认TPU持续计算性能。</p>
+<p><img src="/essays/space-compute-008-rejecting-heat-in-orbit/figure-10.jpg" alt="配图 8：确认原型星入轨、建立联系、卫星运行符合预期"></p>
+<p>[2] NPR，John Ruwitch、Geoff Brumfiel，2026年10月1日，Google launches Project Suncatcher, a step towards AI data centers in space（<a href="https://www.nprillinois.org/2026-10-01/google-launches-project-suncatcher-a-step-towards-ai-data-centers-in-space">https://www.nprillinois.org/2026-10-01/google-launches-project-suncatcher-a-step-towards-ai-data-centers-in-space</a> ）。四颗TPU、Gemma与约15分钟运行安排来自该报道，不是公开遥测结果。10月2日勘误指出，当前原型星使用电池，先前关于太阳同步轨道及无需电池的描述有误；近乎持续日照的方案属于未来卫星设计。</p>
+<p>[3] Google，2026年9月24日，Behind Project Suncatcher, our moonshot to put AI in space（<a href="https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/">https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/</a> ）。热管与辐射器、热真空测试及后续在轨验证据此；本文不把一般热控示意图视为Google原型星已披露的完整结构。</p>
+<p>[4] NASA，State-of-the-Art of Small Spacecraft Technology — 7.0 Thermal Control（<a href="https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/">https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/</a> ），第7.1、7.2.1、7.2.7、7.2.8节。真空中的传热、热平衡、辐射器、传统热管原理和图片据此。图6、图7由NASA收录，图片署名Redwire Space；两图是技术示例。</p>
+<p>[5] 本文物理算例采用斯特凡—玻尔兹曼定律：发射率0.9、温度300 K、单面有效辐射、忽略外界吸热，排热功率约413.37 W/m²；1000÷413.37≈2.42 m²。2米×1.2米是取整后的尺寸参照，不是Google设备尺寸，也不代表实际设计所需面积。</p></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s/VXEbP8j6C-tsGy_T-33Nbw" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/space-compute-007-why-starship-reaching-orbit-matters/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">太空算力007：SpaceX的星舰入轨，为什么重要</span> </a><a class="post-nav-item" href="/zh/essays/space-compute-009-spacex-communications/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">太空算力009：SpaceX想把通信这门生意做到哪一步？</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/space-compute-008-rejecting-heat-in-orbit/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

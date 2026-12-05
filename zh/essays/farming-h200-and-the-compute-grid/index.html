@@ -1,0 +1,155 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>种地与算力：一个老农人眼里的H200和算力网 · 赵祖亮</title><meta name="description" content="半夜三更刷手机，京东突然上架了一批英伟达的卡——就是那些原本被禁售的型号。"><link rel="canonical" href="https://doubixie.com/zh/essays/farming-h200-and-the-compute-grid/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/farming-h200-and-the-compute-grid/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/farming-h200-and-the-compute-grid/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/farming-h200-and-the-compute-grid/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="种地与算力：一个老农人眼里的H200和算力网 · 赵祖亮"><meta property="og:description" content="半夜三更刷手机，京东突然上架了一批英伟达的卡——就是那些原本被禁售的型号。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/farming-h200-and-the-compute-grid/"><meta property="og:image" content="https://doubixie.com/covers/farming-h200-and-the-compute-grid.jpg"><meta property="article:published_time" content="2026-05-19T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="种地与算力：一个老农人眼里的H200和算力网 · 赵祖亮"><meta name="twitter:description" content="半夜三更刷手机，京东突然上架了一批英伟达的卡——就是那些原本被禁售的型号。"><meta name="twitter:image" content="https://doubixie.com/covers/farming-h200-and-the-compute-grid.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/farming-h200-and-the-compute-grid/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#一育种和种地是两回事">一、育种和种地，是两回事</a></li><li><a href="#二换个地方种地国产芯片的生产优势">二、换个地方种地——国产芯片的”生产优势”</a></li><li><a href="#三h200的尴尬一把过时的育种工具在种地时代没位置了">三、H200的尴尬——一把过时的育种工具，在种地时代没位置了</a></li><li><a href="#四那b300为什么还在涨育种永远不会停">四、那B300为什么还在涨？——育种永远不会停</a></li><li><a href="#五种地和算力的终局">五、种地和算力的终局</a></li><li><a href="#footnote-label">Footnotes</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-05-19T00:00:00.000Z">2026-05-19</time> <span>10 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>   </div> <h1>种地与算力：一个老农人眼里的H200和算力网</h1> <p class="entry-desc">半夜三更刷手机，京东突然上架了一批英伟达的卡——就是那些原本被禁售的型号。</p>  <div class="entry-meta"><span class="badge badge-muted">Compute Infrastructure</span><span class="badge badge-muted">Semiconductors</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/farming-h200-and-the-compute-grid/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/farming-h200-and-the-compute-grid.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><p>半夜三更刷手机，京东突然上架了一批英伟达的卡——就是那些原本被禁售的型号。心里一激动，以为这回终于要来了。</p>
+<p>结果再一刷，没了。也不知道是卖完了还是下架了。</p>
+<p>打开推特，特朗普刚好又发了条新的，大意还是那个意思——“他们想自己研发”。得，看来又没戏了。</p>
+<p>这半年都是这个节奏。一会儿批了，一会儿卡了。一会儿上架，一会儿消失。H200这件事，就像一个永远差最后一口气的悬案。</p>
+<p>我盯着屏幕发呆，手边摊着一本翻了好几年的《作物育种学》——我是学农业的博士出身，后来做了AI。两个看似八竿子打不着的领域，但就在这个半夜，突然间把两件事串起来了。</p>
+<p><img src="/essays/farming-h200-and-the-compute-grid/figure-02.jpg" alt="配图 1：两个看似八竿子打不着的领域，但就在这个半夜，突然间把两件事串起来了"></p>
+<p><strong>用农学的逻辑，H200为什么悬而不决——一瞬间就通了。</strong></p>
+<p>这篇文章就是一次尝试。试着用育种学里几个最基础的概念，来解释一个让整个行业纠结了半年的问题。</p>
+<hr>
+<h2 id="一育种和种地是两回事">一、育种和种地，是两回事</h2>
+<p>农业上有两个完全不同的阶段：<strong>育种</strong>和<strong>大田生产</strong>。</p>
+<p>育种是什么？在顶级的实验条件下，筛选、杂交、基因编辑，耗费数年甚至十几年，培育出一个好种子。GPT-4的训练就是这样——据SemiAnalysis披露，OpenAI用了约2.5万张英伟达A100 GPU，跑了90到100天<sup><a href="#user-content-fn-3" id="user-content-fnref-3" data-footnote-ref="" aria-describedby="footnote-label">1</a></sup>。Meta训练LLaMA 3 405B，动用了16384张H100 GPU，跑了整整54天，期间每3小时就发生一次硬件故障<sup><a href="#user-content-fn-4" id="user-content-fnref-4" data-footnote-ref="" aria-describedby="footnote-label">2</a></sup>。这是”育种级”算力——极致的实验条件，天文数字的投入。</p>
+<p>大田生产是什么？种子育好了，拿到地里大规模种植。你不需要顶级的基因编辑实验室了，你需要的是合适的土壤、气候、水分。在AI行业，<strong>推理就是大田生产</strong>——模型训练好了，拿来做应用，回答用户的问题、生成图片、跑Agent。据Epoch AI的研究，预训练在AI训练总算力中占比高达90-99%<sup><a href="#user-content-fn-5" id="user-content-fnref-5" data-footnote-ref="" aria-describedby="footnote-label">3</a></sup>，但真正到了应用层，90%的场景只需要微调和推理，用百P级的中小型智算中心就够。</p>
+<p>关键来了。农业上有一个核心概念叫<strong>基因型×环境互作效应</strong>（Genotype × Environment Interaction）。什么意思？一个怕热的品种，育种上可以用基因编辑把热敏基因剪掉——但生产上还有一个更简单的办法：<strong>换个凉快地方种</strong>。种子基因没变，换了个环境，效果一样好。</p>
+<p>算力上完全一样。</p>
+<p>一个模型本身不够强，在顶级GPU上跑也不算顶尖。但如果你给它足够大的内存带宽、足够好的吞吐条件——换了个”生产环境”——性能一样可以追上来。推理的本质不是拼”种子基因”，是拼”种子在什么环境里表达”。</p>
+<p>DeepSeek V4就是这个逻辑的范本。今年4月24日发布的DeepSeek V4，底层代码全面迁移到了华为昇腾的CANN生态，在昇腾平台上首发<sup><a href="#user-content-fn-6" id="user-content-fnref-6" data-footnote-ref="" aria-describedby="footnote-label">4</a></sup>。它没有用最强的英伟达GPU做推理，但在昇腾超节点上，V4-Pro在8K输入场景下单卡Decode吞吐达到4700 TPS，V4-Flash更是做到了2000+ TPS<sup><a href="#user-content-fn-7" id="user-content-fnref-7" data-footnote-ref="" aria-describedby="footnote-label">5</a></sup>。不是模型本身最强，但在合适的环境下，跑出了让硅谷侧目的效果。</p>
+<p>这就是基因×环境互作在起作用。<strong>推理时代，不是种子决定一切。</strong></p>
+<hr>
+<h2 id="二换个地方种地国产芯片的生产优势">二、换个地方种地——国产芯片的”生产优势”</h2>
+<p>可能有人会说：你这不就是”打不过就说不需要”吗？</p>
+<p>不是。让我们看数据。</p>
+<p>训练这个赛道上，国产芯片确实还不行。CUDA生态、集群效率、软件栈成熟度，差距明显。但推理不一样。推理拼的不是单卡峰值算力（TFLOPS），推理拼的是<strong>内存带宽、吞吐量和低时延</strong>。推理场景对计算能力的需求其实不高，但对内存和通信带宽有强要求。</p>
+<p>华为昇腾910C，业界估测在FP16精度下单卡算力约800 TFLOPS，大约是英伟达H100的80%<sup><a href="#user-content-fn-8" id="user-content-fnref-8" data-footnote-ref="" aria-describedby="footnote-label">6</a></sup>。单看这个数字确实落后。但华为没有在”单卡育种”的赛道上硬拼，他们选择了另一个维度——<strong>系统级</strong>。</p>
+<p>华为的CloudMatrix 384超节点，用384颗昇腾910C芯片通过全光互联组成一个系统。完整的CloudMatrix系统可以提供<strong>300 PFLOPS的密集BF16算力，几乎是英伟达GB200 NVL72的1.7倍</strong>，总内存容量是后者的3.6倍，内存带宽是2.1倍<sup><a href="#user-content-fn-9" id="user-content-fnref-9" data-footnote-ref="" aria-describedby="footnote-label">7</a></sup>。代价是功耗高——是GB200的4.1倍。但用任正非的话说：“我们单芯片还是落后美国一代，<strong>用数学补物理，非摩尔补摩尔，用群计算补单芯片</strong>。”</p>
+<p>更重要的是，这条路已经被头部模型厂商验证了。智谱GLM-5.1在华为昇腾上实现了Day 0部署，整体吞吐量提升30%<sup><a href="#user-content-fn-10" id="user-content-fnref-10" data-footnote-ref="" aria-describedby="footnote-label">8</a></sup>。阿里、字节、腾讯三家合计采购昇腾950PR超46万颗，占全年出货量的60%以上<sup><a href="#user-content-fn-11" id="user-content-fnref-11" data-footnote-ref="" aria-describedby="footnote-label">9</a></sup>。不是因为昇腾比H100更好，而是因为它<strong>被证明够用了</strong>。</p>
+<p>“够用”两个字，在产业链里价值连城。</p>
+<p>而且注意一个时间节点——2025年5月13日，美国商务部工业与安全局（BIS）发布了针对华为昇腾芯片的GP10指导意见，明确将华为昇腾910B/910C/910D列为”推定违反美国出口管制”的产品，禁止全球任何企业使用<sup><a href="#user-content-fn-12" id="user-content-fnref-12" data-footnote-ref="" aria-describedby="footnote-label">10</a></sup>。<strong>如果一个东西没用，为什么要全球封杀它？</strong></p>
+<hr>
+<h2 id="三h200的尴尬一把过时的育种工具在种地时代没位置了">三、H200的尴尬——一把过时的育种工具，在种地时代没位置了</h2>
+<p>现在回到H200。</p>
+<p>H200是英伟达Hopper架构的旗舰产品，141GB HBM3e显存，4.8TB/s内存带宽，FP8精度下4 petaFLOPS算力<sup><a href="#user-content-fn-13" id="user-content-fnref-13" data-footnote-ref="" aria-describedby="footnote-label">11</a></sup>。客观地说，这是一块好芯片。它的性能是此前获批的”阉割版”H20的约6倍<sup><a href="#user-content-fn-14" id="user-content-fnref-14" data-footnote-ref="" aria-describedby="footnote-label">12</a></sup>。</p>
+<p>但问题在于——<strong>H200是一把为”育种”设计的工具，而时代已经转向”种地”了</strong>。</p>
+<p>H200的核心优势是什么？大显存、高带宽。这些在训练大模型时至关重要。但到了推理场景，H200的优势被稀释了——推理需要的是高吞吐量、低时延，而不是单卡的绝对算力。国产芯片在这些维度上追得很快，而价格只有H200的几分之一。</p>
+<p>更尴尬的是H200的政治包袱：</p>
+<p><strong>第一，买它要交25%的”保护费”</strong>。2025年12月8日，特朗普在社交媒体上宣布批准H200对华出口，但条件是美方抽取25%的销售分成<sup><a href="#user-content-fn-15" id="user-content-fnref-15" data-footnote-ref="" aria-describedby="footnote-label">13</a></sup>。海外H200单卡价约3.5-4万美元，加25%就是4.4-5万美元。这个价格在推理场景下，性价比已经被国产方案追平。</p>
+<p><strong>第二，买了可能明天又被禁</strong>。2025年12月，美国众议院外交事务委员会的Meeks等议员提出了RESTRICT法案（又称SAFE法案），拟在30个月内全面禁止包括H200、B200在内的先进AI芯片对华出口<sup><a href="#user-content-fn-16" id="user-content-fnref-16" data-footnote-ref="" aria-describedby="footnote-label">14</a></sup>。你今天花钱买了，明天一纸禁令下来，售后、维保、软件更新全断——这在农业上叫”种子断供”，属于最高级别的供应链风险。</p>
+<p><strong>第三，H200既不是最好的训练卡，也不是最好的推理卡</strong>。跟B300比训练：B300是Blackwell架构，288GB HBM3e显存，FP4精度14 petaFLOPS<sup><a href="#user-content-fn-2" id="user-content-fnref-2" data-footnote-ref="" aria-describedby="footnote-label">15</a></sup>，性能碾压H200。跟国产芯片比推理：性价比不突出，还有一堆政治风险。它卡在中间——上一个时代的尖子生，在新赛道上没位置了。</p>
+<p>就像一把顶级的育种镊子，在育种实验室里是神器。但时代的列车已经开到了大田里——没人需要这把镊子了。他们需要的是播种机。</p>
+<hr>
+<h2 id="四那b300为什么还在涨育种永远不会停">四、那B300为什么还在涨？——育种永远不会停</h2>
+<p>这里要澄清一个可能的误解。</p>
+<p>我说了这么多”推理时代不需要顶级芯片”，那你可能会问：为什么B300还在从400万涨到700万？大厂不还是在疯抢吗？</p>
+<p>因为<strong>育种永远不会停</strong>。</p>
+<p>训练万亿参数的大模型、做前沿探索，仍然需要最强的实验条件——就像全球只有少数几个顶级种子实验室在做基因编辑，大部分人不需要，但少数人必须要有。字节把CAPEX上调到2000亿以上<sup><a href="#user-content-fn-17" id="user-content-fnref-17" data-footnote-ref="" aria-describedby="footnote-label">16</a></sup>，阿里吴泳铭说”远超3800亿”<sup><a href="#user-content-fn-18" id="user-content-fnref-18" data-footnote-ref="" aria-describedby="footnote-label">17</a></sup>，腾讯表态下半年会更多使用国产芯片但也不会放弃高端GPU<sup><a href="#user-content-fn-19" id="user-content-fnref-19" data-footnote-ref="" aria-describedby="footnote-label">18</a></sup>——这些都是在为”育种”储备资源。</p>
+<p>但这是少数人的游戏。中国90%的企业需要的不是育种，是种地。他们不需要H200来训练万亿参数模型，他们需要一个<strong>推理成本足够低、供应足够稳定</strong>的算力环境，能把已经训练好的模型用起来。</p>
+<p>这就是算力网要做的事。</p>
+<hr>
+<h2 id="五种地和算力的终局">五、种地和算力的终局</h2>
+<p>我是学农业出身，后来做了AI。回头看，这两个行业的底层逻辑从来没变过。</p>
+<p>农业的终局不是”人人都会育种”，是”人人都会种地”。当种子够用了，瓶颈不再是基因好不好，而是怎么大规模、低成本地生产。AI也一样。基模的聪明程度，对现在绝大多数应用来说已经够了。真正的瓶颈是<strong>模型和Agent怎么适配</strong>——就像农业的瓶颈不是种子基因好不好，而是怎么种、种在哪、怎么收。</p>
+<p>H200进不进来，在这个视角下已经不重要了。</p>
+<p>重要的是推理这条新赛道。我们育种确实落后——与世界顶尖模型差五六代。但种地这件事，我们没掉队。昇腾910C、CloudMatrix 384、DeepSeek V4的昇腾适配、智谱GLM-5.1的国产部署——这些不是”追赶”，是在新赛道上换了一种玩法。</p>
+<p>用一个老农人的话说：<strong>别老盯着别人家的种子好，先把自己的地种好。</strong></p>
+<hr>
+<hr>
+<p><strong>参考来源</strong>：</p>
+<p><img src="/essays/farming-h200-and-the-compute-grid/figure-03.png" alt="中国基础设施规划中算力网的相关报道"></p>
+<hr>
+<p><em>初稿完成时间：2026年5月17日</em>
+<em>核实支撑：所有关键数据点均已通过权威来源交叉验证，详见脚注</em></p>
+<section data-footnotes="" class="footnotes"><h2 class="sr-only" id="footnote-label">Footnotes</h2>
+<ol>
+<li id="user-content-fn-3">
+<p>SemiAnalysis GPT-4泄密报告，经由Medium等二次来源交叉确认：<a href="https://medium.com/@daniellefranca96/gpt4-all-details-leaked-48fa20f9a4a">https://medium.com/@daniellefranca96/gpt4-all-details-leaked-48fa20f9a4a</a> <a href="#user-content-fnref-3" data-footnote-backref="" aria-label="Back to reference 1" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-4">
+<p>Meta官方研究报告，Tom’s Hardware报道：<a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/faulty-nvidia-h100-gpus-and-hbm3-memory-caused-half-of-the-failures-during-llama-3-training-one-failure-every-three-hours-for-metas-16384-gpu-training-cluster">https://www.tomshardware.com/tech-industry/artificial-intelligence/faulty-nvidia-h100-gpus-and-hbm3-memory-caused-half-of-the-failures-during-llama-3-training-one-failure-every-three-hours-for-metas-16384-gpu-training-cluster</a> <a href="#user-content-fnref-4" data-footnote-backref="" aria-label="Back to reference 2" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-5">
+<p>Epoch AI Substack分析：<a href="https://epochai.substack.com/p/three-issues-undermining-compute">https://epochai.substack.com/p/three-issues-undermining-compute</a> <a href="#user-content-fnref-5" data-footnote-backref="" aria-label="Back to reference 3" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-6">
+<p>21世纪经济报道，2026年4月24日：<a href="https://www.21jingji.com/article/20260424/herald/6ffc43ea8f254da0a65360a6248c8ed0.html">https://www.21jingji.com/article/20260424/herald/6ffc43ea8f254da0a65360a6248c8ed0.html</a> <a href="#user-content-fnref-6" data-footnote-backref="" aria-label="Back to reference 4" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-7">
+<p>科学网（澎湃新闻），2026年4月25日：<a href="https://news.sciencenet.cn/htmlnews/2026/4/563673.shtm">https://news.sciencenet.cn/htmlnews/2026/4/563673.shtm</a> <a href="#user-content-fnref-7" data-footnote-backref="" aria-label="Back to reference 5" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-8">
+<p>36氪（Lennart Heim分析），2025年12月：<a href="https://m.36kr.com/p/3322025045829894">https://m.36kr.com/p/3322025045829894</a> <a href="#user-content-fnref-8" data-footnote-backref="" aria-label="Back to reference 6" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-9">
+<p>电子工程专辑，2025年6月：<a href="https://www.eet-china.com/mp/a409184.html%EF%BC%9B%E4%B8%9C%E6%96%B9%E8%B4%A2%E5%AF%8C%E8%AF%81%E5%88%B8%E7%A0%94%E7%A9%B6PDF%EF%BC%9Ahttps://pdf.dfcfw.com/pdf/H3_AP202504291664578922_1.pdf">https://www.eet-china.com/mp/a409184.html；东方财富证券研究PDF：https://pdf.dfcfw.com/pdf/H3_AP202504291664578922_1.pdf</a> <a href="#user-content-fnref-9" data-footnote-backref="" aria-label="Back to reference 7" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-10">
+<p>新浪财经，2026年4月8-9日：<a href="https://finance.sina.com.cn/tech/digi/2026-04-09/doc-inhtvfcw1416827.shtml">https://finance.sina.com.cn/tech/digi/2026-04-09/doc-inhtvfcw1416827.shtml</a> <a href="#user-content-fnref-10" data-footnote-backref="" aria-label="Back to reference 8" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-11">
+<p>虎嗅网（最话FunTalk），“DeepSeek不需要永远强”：<a href="https://www.huxiu.com/article/4854229.html">https://www.huxiu.com/article/4854229.html</a> <a href="#user-content-fnref-11" data-footnote-backref="" aria-label="Back to reference 9" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-12">
+<p>上海市锦天城律师事务所法律分析，2025年5月21日：<a href="https://www.allbrightlaw.com/CN/10475/db01f7a092c346.aspx%EF%BC%9B%E8%B4%A2%E6%96%B0%E7%BD%91%E6%8A%A5%E9%81%93%EF%BC%9Ahttps://m.caixin.com/m/2025-05-14/102319556.html">https://www.allbrightlaw.com/CN/10475/db01f7a092c346.aspx；财新网报道：https://m.caixin.com/m/2025-05-14/102319556.html</a> <a href="#user-content-fnref-12" data-footnote-backref="" aria-label="Back to reference 10" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-13">
+<p>英伟达官方H200 Datasheet（PDF）：<a href="https://taigacloud.com/hubfs/H200-DataSheet_v3.pdf">https://taigacloud.com/hubfs/H200-DataSheet_v3.pdf</a> <a href="#user-content-fnref-13" data-footnote-backref="" aria-label="Back to reference 11" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-14">
+<p>美国进步研究所测算，36氪引用：<a href="https://m.36kr.com/p/3587682421752583">https://m.36kr.com/p/3587682421752583</a> <a href="#user-content-fnref-14" data-footnote-backref="" aria-label="Back to reference 12" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-15">
+<p>36氪，2025年12月：<a href="https://m.36kr.com/p/3587682421752583%EF%BC%9B%E5%9B%BD%E9%99%85%E7%94%B5%E5%AD%90%E5%95%86%E6%83%85%EF%BC%9Ahttps://www.esmchina.com/news/13734.html">https://m.36kr.com/p/3587682421752583；国际电子商情：https://www.esmchina.com/news/13734.html</a> <a href="#user-content-fnref-15" data-footnote-backref="" aria-label="Back to reference 13" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-16">
+<p>TrendForce报道，2025年12月5日：<a href="https://www.trendforce.com/news/2025/12/05/news-us-lawmakers-seek-30-month-ban-on-advanced-ai-chips-to-china-hitting-nvidia-h200-and-blackwell/%EF%BC%9B%E7%BE%8E%E5%9B%BD%E4%BC%97%E8%AE%AE%E9%99%A2%E5%A4%96%E4%BA%A4%E4%BA%8B%E5%8A%A1%E5%A7%94%E5%91%98%E4%BC%9A%E5%AE%98%E6%96%B9%E6%96%B0%E9%97%BB%E7%A8%BF%EF%BC%9Ahttps://democrats-foreignaffairs.house.gov/2025/12/meeks-introduces-bill-to-block-sales-of-advanced-ai-chips-to-china">https://www.trendforce.com/news/2025/12/05/news-us-lawmakers-seek-30-month-ban-on-advanced-ai-chips-to-china-hitting-nvidia-h200-and-blackwell/；美国众议院外交事务委员会官方新闻稿：https://democrats-foreignaffairs.house.gov/2025/12/meeks-introduces-bill-to-block-sales-of-advanced-ai-chips-to-china</a> <a href="#user-content-fnref-16" data-footnote-backref="" aria-label="Back to reference 14" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-2">
+<p>路透社独家报道，2026年4月30日：<a href="https://www.reuters.com/world/china/prices-nvidias-b300-server-1-million-china-us-curbs-sources-say-2026-04-30/">https://www.reuters.com/world/china/prices-nvidias-b300-server-1-million-china-us-curbs-sources-say-2026-04-30/</a> <a href="#user-content-fnref-2" data-footnote-backref="" aria-label="Back to reference 15" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-17">
+<p>南华早报，2026年5月9日（项目已归档：<code>02-data/events/20260509_南华早报_字节跳动CAPEX上调25%至2000亿.md</code>） <a href="#user-content-fnref-17" data-footnote-backref="" aria-label="Back to reference 16" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-18">
+<p>阿里CEO吴泳铭公开表态（项目已归档：<code>06-intelligence/2026-05-14-阿里腾讯AI算力投资最新表态.md</code>） <a href="#user-content-fnref-18" data-footnote-backref="" aria-label="Back to reference 17" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-19">
+<p>腾讯2026年业绩会高层表态（同上） <a href="#user-content-fnref-19" data-footnote-backref="" aria-label="Back to reference 18" class="data-footnote-backref">↩</a></p>
+</li>
+</ol>
+</section></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484036&idx=1&sn=921a69e7f243ac4a56d7c1e19a038d63" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/ai-form-factors-04-robots-and-beauty/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">AI的落地形态（四）：机器人，应该美一些</span> </a><a class="post-nav-item" href="/zh/essays/space-compute-001-200-dollars-per-kg/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">太空算力001：看懂“一发200美元/公斤算力火箭”的“性价比”与“适度超前”</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/farming-h200-and-the-compute-grid/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

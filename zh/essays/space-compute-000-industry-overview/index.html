@@ -1,0 +1,231 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>太空算力000：是什么以及产业链 · 赵祖亮</title><meta name="description" content="初始投资550亿美元，总额可达1190亿美元。两种芯片：一种地面推理用的，一种太空专用的——抗辐射、耐高温，为了少带散热器上天。"><link rel="canonical" href="https://doubixie.com/zh/essays/space-compute-000-industry-overview/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/space-compute-000-industry-overview/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/space-compute-000-industry-overview/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/space-compute-000-industry-overview/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="太空算力000：是什么以及产业链 · 赵祖亮"><meta property="og:description" content="初始投资550亿美元，总额可达1190亿美元。两种芯片：一种地面推理用的，一种太空专用的——抗辐射、耐高温，为了少带散热器上天。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/space-compute-000-industry-overview/"><meta property="og:image" content="https://doubixie.com/covers/space-compute-000-industry-overview.jpg"><meta property="article:published_time" content="2026-05-09T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="太空算力000：是什么以及产业链 · 赵祖亮"><meta name="twitter:description" content="初始投资550亿美元，总额可达1190亿美元。两种芯片：一种地面推理用的，一种太空专用的——抗辐射、耐高温，为了少带散热器上天。"><meta name="twitter:image" content="https://doubixie.com/covers/space-compute-000-industry-overview.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/space-compute-000-industry-overview/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#你说的太空算力到底是哪一种">你说的”太空算力”，到底是哪一种？</a></li><li><a href="#谁会为此买单">谁会为此买单？</a></li><li><a href="#产业链谁在做做到哪了">产业链：谁在做，做到哪了？</a></li><li class="toc-depth-3"><a href="#l1-发射层谁能把东西送上去">L1 发射层：谁能把东西送上去</a></li><li class="toc-depth-3"><a href="#l2-载荷层卫星上到底装什么">L2 载荷层：卫星上到底装什么</a></li><li class="toc-depth-3"><a href="#l3-平台层谁在铺天上的网">L3 平台层：谁在铺天上的网</a></li><li class="toc-depth-3"><a href="#l4-传输层数据怎么回地面">L4 传输层：数据怎么回地面</a></li><li class="toc-depth-3"><a href="#l5-应用层太空算力能卖给谁">L5 应用层：太空算力能卖给谁？</a></li><li><a href="#时间线别问哪一年看什么信号">时间线：别问哪一年，看什么信号</a></li><li><a href="#现在还缺什么以及历史怎么说">现在还缺什么——以及历史怎么说</a></li><li><a href="#写在最后">写在最后</a></li><li><a href="#引用来源">引用来源</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-05-09T00:00:00.000Z">2026-05-09</time> <span>18 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">太空算力</span> </div> <h1>太空算力000：是什么以及产业链</h1> <p class="entry-desc">初始投资550亿美元，总额可达1190亿美元。两种芯片：一种地面推理用的，一种太空专用的——抗辐射、耐高温，为了少带散热器上天。</p>  <div class="entry-meta"><span class="badge badge-muted">Space Compute</span><span class="badge badge-muted">AI Infrastructure</span><span class="badge badge-muted">Supply Chains</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/space-compute-000-industry-overview/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/space-compute-000-industry-overview.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><blockquote>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&#x26;mid=2247483934&#x26;idx=1&#x26;sn=1718c1be5ebce9fcdfdab64c73795b48">公众号发布版</a> · 2026-05-07<br>
+本地保留发布前最终稿 v3，含更完整的研究注释与来源，作为成果底稿。</p>
+</blockquote>
+<p>2026年5月6日，SpaceX向德州Grimes County提交了一份申请。</p>
+<p>不是申请发射许可。不是申请频谱。是申请<strong>财产税减免协议</strong>——为了建一座芯片厂。</p>
+<p>名字叫Terafab。初始投资550亿美元，总额可达1190亿美元。年产1太瓦算力芯片。两种芯片：一种地面推理用的，一种太空专用的——抗辐射、耐高温，为了少带散热器上天。这笔投资是什么概念？3月份马斯克首次公布时，媒体引用的一个参照是：1太瓦相当于全球当前最先进AI芯片年产能的50倍以上。</p>
+<p><img src="/essays/space-compute-000-industry-overview/figure-01.jpg" alt="配图 1：初始投资550亿美元，总额可达1190亿美元"></p>
+<p>同一份规划里，SpaceX已向FCC提交申请，计划发射多达100万颗数据中心卫星（申请上限，非已获批数量）。马斯克展示了渲染图：单颗100千瓦，未来可能到兆瓦级。此外他还曾提出在月球建电磁发射器的远景构想——从月球往轨道弹材料，进一步降低发射成本。</p>
+<p>我翻了一下时间线：3月21日马斯克在奥斯汀第一次提到这个项目，当时媒体报的数字是”约250亿美元”。两个月不到，5月6日Grimes County的官方文件已经把初始投资翻了一倍到550亿。</p>
+<p>等一下。6月3日，Grimes County还要开听证会——这个项目，连选址审批都还没过。</p>
+<p>这不是画饼。但饼也还没进烤箱。</p>
+<p>就在我写这篇文章的当天，5月7日，又一条新闻弹出来：<strong>xAI与Anthropic签署算力合作协议。</strong> Anthropic不仅将使用SpaceX的Colossus 1地面算力集群，更明确表示”有兴趣合作开发<strong>数吉瓦级的轨道AI算力</strong>”——数吉瓦。不是兆瓦。这是全球头部AI公司第一次在正式协议里把”轨道算力”写进合作愿景。</p>
+<p>需求端的第一个信号，亮了。</p>
+<hr>
+<h2 id="你说的太空算力到底是哪一种">你说的”太空算力”，到底是哪一种？</h2>
+<p>太空算力不是一件事，是三个不同驱动力的叠加。先说清楚这个，后面才不会乱。</p>
+<p><strong>第一种：能源驱动型。</strong> 核心逻辑是”太空有取之不尽的太阳能”。太空光伏24小时不间断，同样面积的太阳能板，在太空接收的能量是地面的6到10倍。这个方向的终极形态是空间太阳能电站——在天上发电，微波传回地面。中国有”逐日工程”（西安电子科技大学，2022年地面验证完成，2028年计划发射试验卫星），日本JAXA搞了40年，欧洲有ESA SOLARIS计划。但这个方向时间线最长，2050年代才有商业化可能。（注意：这是<strong>太空发电→地面用电</strong>的路线，和你后文讨论的”在轨算力”是两件不同的事——前者卖的是电，后者卖的是算力。“太空算力”这个总称下，能源驱动更像远亲。）</p>
+<p><strong>第二种：延迟驱动型。</strong> 核心逻辑是”数据不用传回地面，在天上直接处理”。遥感卫星拍一张照片，传统做法是传回地面站→地面AI处理→出结果，延迟从天级到小时级。如果在轨道上直接跑AI推理，延迟降到秒级。这个方向目前最活跃，而且是三个方向里<strong>最早能商业化的</strong>。</p>
+<p><strong>第三种：规模驱动型。</strong> 核心逻辑是”地面数据中心太耗电太热”。单座AI数据中心100兆瓦起步，电网追不上需求，水冷空调成本越来越高。物理上，太空真空环境可以通过辐射散热，理论上不需要水冷和空调——但实际工程中，辐射散热的效率远低于地面液冷和风扇，散热器面积和重量成本高昂。Terafab+100万颗数据中心卫星就是这个方向的代表。这是<strong>最宏大、但时间线也最长的方向</strong>。</p>
+<p>三种驱动，三条路径，对应产业链的不同层。能源驱动主要影响L2（光伏电池）和L3（空间电站平台），延迟驱动指向L4（传输）和L5（应用），规模驱动则要求L1（低成本发射）和L2（芯片）先就位。</p>
+<p>但在讲产业链之前，还有一个问题得先回答。</p>
+<hr>
+<h2 id="谁会为此买单">谁会为此买单？</h2>
+<p>物理上可行，不等于商业上成立。太空算力的需求，目前可以分成三类——三类的确定性完全不同。</p>
+<p><strong>第一类：刚需（军方，不计成本）。</strong> 美国参议员已经在公开场合讨论轨道数据中心的军事价值。天基侦察、战场实时情报处理——这些场景不在乎价格。但军方需求是”存在即合理”，不是”规模能做大”的逻辑。它是一个压舱石，不是增长引擎。</p>
+<p><strong>第二类：高价值场景（遥感推理，省时间就是省钱）。</strong> 卫星拍完照片传回地面再处理，延迟是天级。在轨直接跑AI推理，延迟降到秒级。对于灾害预警、军事侦察、金融卫星影像分析，这个时间差值真金白银。2025年11月，美国创业公司Starcloud发射了Starcloud-1——首颗搭载英伟达H100芯片的卫星，12月在轨完成了全球首次LLM训练。它已经开始提供商业卫星影像推理服务。之江实验室的”三体计算星座”也在做同样的事。这是目前<strong>唯一能看到商业收入的太空算力场景</strong>。</p>
+<p><strong>第三类：通用云计算（目前没有经济性）。</strong> “把AWS搬到天上去”——听起来宏大，但你得先回答一个问题：同样的AI推理任务，天上做比地面贵5倍的话，客户为什么选你？低轨卫星在长距离传输上的延迟确实有优势（Starlink实测18-19ms，北京到纽约光纤至少100ms），但大部分AI推理不需要跨洋。本地部署够快够便宜。地面替代方案也在进步——液冷和浸没式冷却已经在把PUE压到1.05以下，核电小型化（SMR）和沙漠光伏在解决电力问题。太空算力想替代地面，不是一个技术问题，是一个<strong>单位经济模型</strong>问题。这个答案，目前谁也没有。</p>
+<p>等一下。就在今天，5月7日，<strong>Anthropic</strong>——Claude的母公司——在与xAI的算力合作协议中明确写入了”有兴趣合作开发数吉瓦级的轨道AI算力”。这是全球头部AI公司第一次把”轨道算力”写进正式合作文件。注意措辞：不是”关注”，不是”探索”，是”有兴趣合作开发”。</p>
+<p>理解了这三类需求的梯度，你就会发现一个事实：<strong>当前太空算力的叙事，供给端讲得太多了，需求端几乎没人认真算账。</strong> 供应链在超前布局（Terafab、可回收火箭、星载芯片），但到底谁会付钱、付多少钱——答案还悬在半空。</p>
+<p>带着这个前提，我们来看产业链。</p>
+<hr>
+<h2 id="产业链谁在做做到哪了">产业链：谁在做，做到哪了？</h2>
+<p>把”太空算力”拆开，是五层。每一层都有人在干活，区别只是进度条拉到哪了。</p>
+<h3 id="l1-发射层谁能把东西送上去">L1 发射层：谁能把东西送上去</h3>
+<p><strong>国际</strong>：SpaceX的Starship。单次运力100-150吨到低轨，发射成本目标是每公斤100美元以下。</p>
+<p><strong>中国</strong>：六家民营火箭公司，除东方空间外均已启动IPO流程——蓝箭航天（已过审）、天兵科技（辅导中）、星河动力（辅导中）、星际荣耀（辅导中）、中科宇航（已受理）。其中<strong>蓝箭航天</strong>是唯一实现液氧甲烷火箭入轨的民营企业，朱雀三号2025年12月首飞。制造基地全在浙江：湖州做发动机、嘉兴做火箭总装，年产200台发动机、10枚火箭。杭州钱塘区还有<strong>箭元科技</strong>的回收复用基地在建。</p>
+<p>还有一个角色值得关注：<strong>大航跃迁</strong>。2026年4月完成5亿元融资，国内第一家落地”筷子夹”塔架回收技术。200公里轨道运力18吨，首飞定2027年。</p>
+<p>2026年被多家券商称为中国商业火箭的”可回收元年”——十余款新型号同台竞速。但现状要诚实：<strong>中国商业火箭运载成本远高于SpaceX，可回收技术是降本的核心路径。</strong> 可回收技术刚起步，降本还需要3到5年。（注：天兵科技天龙三号2026年4月3日首飞失利，或影响其科创板上市节奏。）</p>
+<p><strong>进度条</strong>：🟡 中国→验证期；SpaceX→商业化运行。</p>
+<hr>
+<h3 id="l2-载荷层卫星上到底装什么">L2 载荷层：卫星上到底装什么</h3>
+<p><strong>① 算力芯片</strong></p>
+<p>2025年5月，浙江<strong>之江实验室</strong>主导的”三体计算星座”首批12颗卫星入轨。每颗星搭载星载智能计算机，算力744TOPS，整体星座5POPS。这是全球第一个以”计算”（不是通信）为目的的卫星星座——它在杭州。</p>
+<p>2025年11月，美国<strong>Starcloud</strong>发射Starcloud-1——首颗搭载英伟达H100芯片的卫星，12月在轨完成全球首次LLM训练，已开展商业卫星影像推理服务。Starcloud-2计划2026年10月发射，升级为多块H100+Blackwell平台，功率7千瓦。</p>
+<p><img src="/essays/space-compute-000-industry-overview/figure-02.jpg" alt="配图 2：2025年5月，浙江之江实验室主导的&#x22;三体计算星座&#x22;首批12颗卫星入轨"></p>
+<p>2026年3月，<strong>英伟达</strong>发布Space-1 Vera Rubin模块——航天级AI计算硬件，太空推理算力是H100的25倍。（注：Space-1的具体芯片配置和发射时间，英伟达尚未公布；“72颗Rubin GPU+36颗Vera CPU”是地面版NVL72机架的规格，非太空模块数据。）</p>
+<p><strong>SpaceX的Terafab</strong>（SpaceX+Tesla+xAI联合项目）是这个层级的最大变量。但注意：6月3日Grimes County听证会还没开，项目连选址审批都没过。从审批到量产，芯片厂通常3-5年。而且伯恩斯坦分析指出，建成Terafab可能需要万亿级美元资本，1190亿只是第一阶段。SpaceX从未做过芯片制造——良品率爬坡是最大的不确定性。🔴 <strong>仍在审批阶段。</strong></p>
+<p><strong>② 光伏电池</strong></p>
+<p>航天器上的太阳能板不是屋顶那种硅基板。太空辐射下硅的效率衰减很快，主流是砷化镓（GaAs）电池，航天级效率约30%。国内乾照光电（300102）有航天级GaAs业务，但占比不到10%，主体还是LED芯片。</p>
+<p><strong>③ 散热系统</strong></p>
+<p>太空不需要风扇，但需要高效辐射散热器。目前主要是航天体制内单位在做。</p>
+<p><strong>进度条</strong>：🟡 算力芯片→在轨验证阶段（之江2025、Starcloud-1 2025已验证；Starcloud-2 2026.10计划；英伟达Space-1时间未定），都还不是量产。</p>
+<hr>
+<h3 id="l3-平台层谁在铺天上的网">L3 平台层：谁在铺天上的网</h3>
+<p><strong>美国</strong>：Starlink约7000颗在轨，SpaceX已提交多达100万颗数据中心卫星的FCC申请（上限，非已获批）。但注意——ARPU从99美元掉到81美元，两年缩水18%。卫星互联网能上天，不代表能赚大钱。</p>
+<p><strong>中国</strong>：两大星座跑马圈地。</p>
+<ul>
+<li><strong>GW星座（中国星网）</strong>：央企，规划1.3万颗。截至2026年3月底累计发射163颗（来源：你好太空/腾讯新闻行业统计），2026年计划发射300-500颗。</li>
+<li><strong>千帆星座G60（垣信卫星）</strong>：上海松江区政府+民营资本，A轮融资67亿元创中国卫星行业纪录。远期规划约1.5万颗（一期1296+后续13904）。截至2026年4月已发射126颗组网星。</li>
+</ul>
+<p>此外还有两个在浙江：吉利旗下的<strong>时空道宇</strong>（杭州，一期72颗，获浙江新能源汽车产业基金20亿元投资）；之江实验室的<strong>三体计算星座</strong>（千星规模）。<strong>地卫二</strong>（杭州云栖小镇）做AI原生遥感卫星，单颗效能是传统卫星的100倍——这些都在同一个省份。</p>
+<p><strong>进度条</strong>：🟡 组网初期。从”试验”往”规模化”过渡，离商业运营还有几年。</p>
+<hr>
+<h3 id="l4-传输层数据怎么回地面">L4 传输层：数据怎么回地面</h3>
+<p>这一层，实话实说——是整个产业链最薄弱的环节。</p>
+<p><strong>激光星间链路</strong>：让卫星之间用激光传数据。技术成熟度不足，体制内研究所和创业公司在研发，没有进入工程化。</p>
+<p><strong>相控阵天线+地面站</strong>：更成熟的方案，TR芯片国产化在推进，但民企参与度有限。</p>
+<p>天基数据的软件层，A股有中科星图（688568）做数字地球平台，但主要是政府/军方项目，商业化程度低。</p>
+<p><strong>进度条</strong>：🔴 传输层是中国产业链最明显的短板。无论天上算力多强，数据回不来就是瓶颈。</p>
+<hr>
+<h3 id="l5-应用层太空算力能卖给谁">L5 应用层：太空算力能卖给谁？</h3>
+<p>回顾前面的需求分析，四类买家正在浮现：</p>
+<p><strong>① 军方</strong>（刚需，不计成本）。美国参议员已在公开讨论轨道数据中心的军事价值。</p>
+<p><strong>② 在轨遥感推理</strong>（高价值场景，已有商业收入）。Starcloud-1已开展商业服务，之江实验室的天基AI模型在轨运行。这是目前<strong>唯一产生商业收入的细分场景</strong>。</p>
+<p><strong>③ 地面实时应用</strong>。气象/灾害预警等低延迟需求场景。三体计算星座已覆盖。</p>
+<p><strong>④ 通用太空云计算</strong>（目前无经济性）。英伟达Space-1+Crusoe云平台计划未来让客户部署AI工作负载到轨道——但发射时间未定，单位经济模型尚未验证。</p>
+<p><img src="/essays/space-compute-000-industry-overview/figure-03.jpg" alt="配图 3：④ 通用太空云计算（目前无经济性）"></p>
+<p><strong>进度条</strong>：🟡 军方和遥感推理是已确认的付费场景；通用云计算距离商业可行性还很远。</p>
+<hr>
+<h2 id="时间线别问哪一年看什么信号">时间线：别问哪一年，看什么信号</h2>
+<p>不预测年份。这个领域最大的陷阱就是时间线画得太激进。用”信号”来思考：</p>
+<table>
+<thead>
+<tr>
+<th align="left">阶段</th>
+<th align="left">时间感</th>
+<th align="left">你在等什么信号</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>验证期</strong></td>
+<td align="left">2026→2030</td>
+<td align="left">三体首批12星在轨✅；Starcloud-1在轨训练LLM✅；可回收火箭批量首飞（2026）；Starcloud-2 H100集群（2026.10）；英伟达Space-1在轨验证（时间未定）；Terafab通过审批+首片芯片下线（2028-2029+）；中国可回收火箭成本显著下降（2029-2031）</td>
+</tr>
+<tr>
+<td align="left"><strong>商用探索期</strong></td>
+<td align="left">2030→2035</td>
+<td align="left">Starcloud/之江的AI推理服务出现持续付费客户（非POC）；GW/G60千星级组网→天基数据管道可用；Terafab量产；<strong>出现单位经济模型为正的案例</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>规模期</strong></td>
+<td align="left">2035→</td>
+<td align="left">太空数据中心千星级组网；天基主算在特定场景（实时遥感、低延迟推理）部分替代地面</td>
+</tr>
+</tbody>
+</table>
+<p>核心逻辑：不赌年份。等三个信号——<strong>发射成本降下来、芯片能量产、星座规模拉起来。</strong> 三个条件不凑齐，太空算力就还是远期故事。</p>
+<hr>
+<h2 id="现在还缺什么以及历史怎么说">现在还缺什么——以及历史怎么说</h2>
+<p><strong>1. 发射成本还太高。</strong> 中国商业火箭运载成本远高于SpaceX。可回收技术刚起步，降本还需要3-5年。</p>
+<p><strong>2. 天基芯片没有量产。</strong> 之江744TOPS是验证级，Starcloud-1是单颗H100验证，英伟达Space-1尚未公布在轨验证时间。Terafab还在审批阶段，从审批→量产至少3-5年，良品率爬坡是最大未知数。</p>
+<p><strong>3. 没有纯正A股标的。</strong> 乾照光电是LED周期，中国卫星是军工订单，中科星图是政府项目。太空业务在它们的收入占比普遍不到30%。最近进入视野的顺灏股份（002565，持有轨道辰光23.8%股份，部署晨昏轨道算力卫星）和浩瀚深度（与一苇宇航合作星载计算），同样处于极早期——业务关联度低、收入贡献为零。买这些股票，买到的不是太空算力，买到的是一张远期的彩票。</p>
+<p><img src="/essays/space-compute-000-industry-overview/figure-04.jpg" alt="配图 4：3. 没有纯正A股标的"></p>
+<p><strong>4. 历史反复证明：太空商业化最容易死在单位经济模型上。</strong></p>
+<ul>
+<li><strong>铱星计划（1990年代）</strong>：66颗卫星全球覆盖，技术奇迹。每分钟7美元话费，没几个人愿付。1999年破产，摩托罗拉50亿美元打水漂。</li>
+<li><strong>OneWeb（2020年）</strong>：同样搞低轨卫星互联网，烧光34亿美元申请破产保护。后来被英国政府和印度Bharti救回来，但商业模式至今没跑通。</li>
+<li><strong>Starlink ARPU两年缩水18%</strong>：当代铱星——技术上能做到全球覆盖，但用户愿付的钱有限。太空算力面临完全一样的拷问：客户愿意为”天基延迟优势”付多少溢价？</li>
+</ul>
+<p><strong>5. 非线性风险不只是技术问题。</strong></p>
+<ul>
+<li><strong>太空碎片/Kessler综合征</strong>：100万颗卫星的轨道管理是前所未有的挑战。一次碰撞可能引发连锁反应，让整个轨道层报废。</li>
+<li><strong>数据主权</strong>：太空数据中心的管辖权归谁？数据经过哪个国家的领空？这个问题法律上几乎没有先例。</li>
+<li><strong>FCC审批态度</strong>：100万颗卫星的申请，FCC会不会批、什么条件下批、批多少——全是未知数。</li>
+</ul>
+<p><strong>6. 激光星间通信、大规模在轨组装。</strong> 还没到工程化阶段。</p>
+<hr>
+<p>这些东西摊开来，有一个判断：<strong>太空算力不是科幻，但也不是明天。它处于一个非常特殊的阶段——供应链开始铺了（Terafab、可回收火箭、星载芯片），需求端出现了第一个大客户的签字（Anthropic），但终端需求还没有验证（ARPU在掉、商业化案例只有一个Starcloud、铱星和OneWeb的幽灵还在天上飘着）。</strong></p>
+<p>这个阶段的特点是什么？<strong>供应端在超前布局，需求端还悬在半空。</strong> 谁先回答”客户愿付多少钱”，谁才能把这条产业链从远期故事拉到近期现实。</p>
+<hr>
+<h2 id="写在最后">写在最后</h2>
+<p>这篇文章没有推荐任何股票，没有预测任何年份。</p>
+<p>它只想做一件事：当你下次听到”太空算力”这四个字的时候，脑子里不是一张模糊的科幻海报，而是一条五层的产业链——每一层有人在干活，每一层有它的进度条，每一层有它还没解决的问题。而且你知道它分三种驱动力、三类需求，知道谁在买单、谁还没想清楚怎么买单。</p>
+<p>作为浙江人，我还想多聊一句——这条产业链在中国有没有一个”微缩样本”？有。从湖州的火箭发动机（蓝箭），到杭州的天基AI芯片（之江实验室744TOPS），到嘉兴的微纳卫星（星众空间），到吉利的卫星通信星座（时空道宇），一条省域产业链的雏形已经浮现。那个，我们下篇专门讲。</p>
+<hr>
+<h2 id="引用来源">引用来源</h2>
+<p><strong>✅ 一级来源</strong></p>
+<ol>
+<li>
+<p>SpaceX提交Grimes County Terafab半导体工厂申请，初始投资550亿美元，总额1190亿美元。腾讯新闻，2026年5月6日。<a href="https://news.qq.com/rain/a/20260507A000FK00">https://news.qq.com/rain/a/20260507A000FK00</a></p>
+</li>
+<li>
+<p>Starlink ARPU跌破80美元，两年缩水18%。新浪科技/财联社，2026年4月30日。<a href="https://finance.sina.com.cn/tech/roll/2026-04-30/doc-inhwfyep1336505.shtml">https://finance.sina.com.cn/tech/roll/2026-04-30/doc-inhwfyep1336505.shtml</a></p>
+</li>
+<li>
+<p>大航跃迁完成5亿元融资，国内首家落地”筷子夹”塔架回收技术。36氪/新浪财经，2026年4月30日。<a href="http://finance.sina.com.cn/jjxw/2026-04-30/doc-inhwhenm1354275.shtml">http://finance.sina.com.cn/jjxw/2026-04-30/doc-inhwhenm1354275.shtml</a></p>
+</li>
+<li>
+<p>英伟达GTC 2026发布Space-1 Vera Rubin模组，太空推理算力达H100的25倍。新浪科技，2026年3月17日。<a href="https://k.sina.cn/article_7857201856_1d45362c001903b4r2.html">https://k.sina.cn/article_7857201856_1d45362c001903b4r2.html</a></p>
+</li>
+<li>
+<p>2025年中国商业航天融资186亿元，蓝箭/天兵/星河动力等启动IPO。新浪财经，2026年2月。<a href="https://k.sina.com.cn/article_7857201856_1d45362c00190374zw.html">https://k.sina.com.cn/article_7857201856_1d45362c00190374zw.html</a></p>
+</li>
+<li>
+<p>GW星座截至2026年3月底累计发射163颗。腾讯新闻/你好太空，2026年4月。<a href="https://view.inews.qq.com/k/20260407A071RO00">https://view.inews.qq.com/k/20260407A071RO00</a></p>
+</li>
+<li>
+<p>xAI与Anthropic签署算力合作协议，Anthropic表示”有兴趣合作开发数吉瓦级的轨道AI算力”。财联社/新浪财经，2026年5月7日。<a href="https://finance.sina.com.cn/roll/2026-05-07/doc-inhwzmmt5341150.shtml">https://finance.sina.com.cn/roll/2026-05-07/doc-inhwzmmt5341150.shtml</a></p>
+</li>
+</ol>
+<p><strong>🟡 二级来源</strong></p>
+<ol start="8">
+<li>
+<p>千帆星座（G60）由垣信卫星运营，A轮融资67亿元。远期规划约1.5万颗，截至2026年4月已发射126颗。C114/行业综合报道。<a href="https://m.c114.com.cn/w3543-1270269.html">https://m.c114.com.cn/w3543-1270269.html</a></p>
+</li>
+<li>
+<p>马斯克官宣Terafab，1太瓦≈全球当前最先进AI芯片年产能的50倍以上。新浪财经/36氪，2026年3月。<a href="http://finance.sina.com.cn/roll/2026-03-23/doc-inhrxrmv5438843.shtml">http://finance.sina.com.cn/roll/2026-03-23/doc-inhrxrmv5438843.shtml</a></p>
+</li>
+<li>
+<p>Starcloud-1首颗搭载H100卫星2025年11月发射，12月在轨训练LLM。Starcloud官方/虎嗅，2025年12月。<a href="https://www.starcloud.com/starcloud-1">https://www.starcloud.com/starcloud-1</a></p>
+</li>
+<li>
+<p>Starcloud-2计划2026年10月发射多GPU集群。IntroL，2026年2月。<a href="https://introl.com/blog/orbital-data-centers-space-computing-race-2026">https://introl.com/blog/orbital-data-centers-space-computing-race-2026</a></p>
+</li>
+</ol>
+<p><strong>⚠️ 三级来源（已交叉验证）</strong></p>
+<ol start="12">
+<li>
+<p>三体计算星座，之江实验室主导，首批12颗卫星2025年5月入轨，单星算力744TOPS。百度百科（已交叉验证）。<a href="https://baike.baidu.com/item/%E4%B8%89%E4%BD%93%E8%AE%A1%E7%AE%97%E6%98%9F%E5%BA%A7/65688779">https://baike.baidu.com/item/三体计算星座/65688779</a></p>
+</li>
+<li>
+<p>中国商业火箭运载成本与SpaceX差距——雪球用户整理的专家交流纪要，2024年8月。⚠️ 个人投资者二次整理，文中已改为定性表述。<a href="https://xueqiu.com/3055965015/300146247">https://xueqiu.com/3055965015/300146247</a></p>
+</li>
+</ol>
+<p><strong>历史案例参考</strong></p>
+<ol start="14">
+<li>
+<p>Iridium bankruptcy (1999). 铱星公司因用户不足于1999年申请破产保护，摩托罗拉累计投入约50亿美元。</p>
+</li>
+<li>
+<p>OneWeb Chapter 11 filing (2020). OneWeb在发射74颗卫星后因融资失败申请破产保护，累计融资约34亿美元。</p>
+</li>
+</ol></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247483934&idx=1&sn=1718c1be5ebce9fcdfdab64c73795b48" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/ai-era-management-dependence-or-growth/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">依赖还是进化？——AI时代管理者的能力体检</span> </a><a class="post-nav-item" href="/zh/essays/space-compute-001-200-dollars-per-kg/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">太空算力001：看懂“一发200美元/公斤算力火箭”的“性价比”与“适度超前”</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/space-compute-000-industry-overview/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

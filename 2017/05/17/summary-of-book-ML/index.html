@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Reading Notes on Statistical Machine Learning (Part 1) · Zuliang Zhao</title><meta name="description" content="Early reading notes on statistical machine learning: MLE, regularization, model complexity, and perceptron convergence."><link rel="canonical" href="https://doubixie.com/2017/05/17/summary-of-book-ML/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="Reading Notes on Statistical Machine Learning (Part 1) · Zuliang Zhao"><meta property="og:description" content="Early reading notes on statistical machine learning: MLE, regularization, model complexity, and perceptron convergence."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2017/05/17/summary-of-book-ML/"><meta property="article:published_time" content="2017-05-17T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Reading Notes on Statistical Machine Learning (Part 1) · Zuliang Zhao"><meta name="twitter:description" content="Early reading notes on statistical machine learning: MLE, regularization, model complexity, and perceptron convergence."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2017/05/17/summary-of-book-ML/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2017)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2017）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2017-05-17T00:00:00.000Z">May 17, 2017</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/Machine%20Learning/">Machine Learning</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="Reading Notes on Statistical Machine Learning (Part 1)" data-title-zh="统计机器学习读书笔记（一）"> Reading Notes on Statistical Machine Learning (Part 1) </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: 统计机器学习读书笔记（一） </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/ML/">#ML</a> </div> </header>  <div id="archive-en-view" class="prose"> <h1 id="chapter-1">Chapter 1</h1>
+<ol>
+<li><a href="https://zh.wikipedia.org/wiki/%E6%9C%80%E5%A4%A7%E4%BC%BC%E7%84%B6%E4%BC%B0%E8%AE%A1">Maximum Likelihood Estimation - Wikipedia</a> — studied probability theory for a long time and still don’t quite get this concept, so noting it down again.</li>
+<li>Concept of regularization: <a href="http://www.cnblogs.com/jianxinzhou/p/4083921.html">Regularization in Machine Learning - Acjx - Cnblogs</a></li>
+<li>Model complexity: <a href="http://hohoweiya.xyz/ESL-CN/07%20Model%20Assessment%20and%20Selection/7.2%20Bias,%20Variance%20and%20Model%20Complexity/">7.2 Bias, Variance, and Model Complexity - ESL CN</a></li>
+</ol>
+<h1 id="chapter-2-the-perceptron">Chapter 2: The Perceptron</h1>
+<ol>
+<li><a href="https://zh.wikipedia.org/wiki/%E6%B3%95%E7%BA%BF">Surface Normal - Wikipedia</a> — understanding and believing in hyperplanes is still a sticking point.</li>
+<li>A fairly accessible explanation of the perceptron: <a href="http://www.jianshu.com/p/3d316f380041">[Machine Learning Basics] Starting from the Perceptron Model - Jianshu</a></li>
+<li>Algorithm implementation: <a href="https://ljalphabeta.gitbooks.io/python-/content/ch2section3.html">Training a Perceptron Model on the Iris Dataset · Python Machine Learning</a></li>
+<li>Library used for reading data: <a href="http://pandas.pydata.org/">Python Data Analysis Library — pandas: Python Data Analysis Library</a></li>
+<li>Although I didn’t follow how the proof works, the perceptron converges—in plain terms, convergence means a solution exists, though not necessarily a unique one. Different starting points for the perceptron end up affecting which optimal solution you get.</li>
+<li>Likewise, the perceptron isn’t suited for nonlinearly separable data; here “linearly separable” is a hyperplane concept.</li>
+</ol> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <h1 id="第一章">第一章</h1>
+<ol>
+<li><a href="https://zh.wikipedia.org/wiki/%E6%9C%80%E5%A4%A7%E4%BC%BC%E7%84%B6%E4%BC%B0%E8%AE%A1">最大似然估计 - 维基百科，自由的百科全书</a> 概率论学了好久这个概念还是不太明白，在记一下。</li>
+<li>正则化的概念：<a href="http://www.cnblogs.com/jianxinzhou/p/4083921.html">机器学习之正则化（Regularization） - Acjx - 博客园</a></li>
+<li>模型复杂度：<a href="http://hohoweiya.xyz/ESL-CN/07%20Model%20Assessment%20and%20Selection/7.2%20Bias,%20Variance%20and%20Model%20Complexity/">7.2 偏差，方差和模型复杂度 - ESL CN</a></li>
+</ol>
+<h1 id="第二章-感知机">第二章 感知机</h1>
+<ol>
+<li><a href="https://zh.wikipedia.org/wiki/%E6%B3%95%E7%BA%BF">法线 - 维基百科，自由的百科全书</a> ，如何理解和相信超平面还是一个难点。</li>
+<li>比较通俗易懂的讲解感知机 <a href="http://www.jianshu.com/p/3d316f380041">【机器学习基础】从感知机模型说起 - 简书</a></li>
+<li>算法实现 <a href="https://ljalphabeta.gitbooks.io/python-/content/ch2section3.html">基于Iris数据集训练感知机模型 · Python机器学习</a></li>
+<li>读数据用到的库。<a href="http://pandas.pydata.org/">Python Data Analysis Library — pandas: Python Data Analysis Library</a></li>
+<li>虽然没看明白怎么证明的，但是感知机收敛，收敛通俗来说就是有解，但是不一定是唯一解。感知机的初始点选择不同会最终影响最优解的产生。</li>
+<li>同样，感知机不适合非线性可分，这里的线性可分是一个超平面的概念。</li>
+</ol> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2017/05/31/powerful-tools-00/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">Little Gear 00: Headphones</span> </a> <a class="post-nav-item" href="/2017/03/17/ubuntun-hyper-v/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">Ubuntu on Hyper-V</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

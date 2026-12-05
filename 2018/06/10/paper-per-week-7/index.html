@@ -1,0 +1,146 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Weekly Paper Summary: Week 7 (June 3–10) · Zuliang Zhao</title><meta name="description" content="Notes on five papers covering maize lodging and phenology modeling, VGI food crowdsourcing, wheat climate risks, and geospatial data science."><link rel="canonical" href="https://doubixie.com/2018/06/10/paper-per-week-7/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="Weekly Paper Summary: Week 7 (June 3–10) · Zuliang Zhao"><meta property="og:description" content="Notes on five papers covering maize lodging and phenology modeling, VGI food crowdsourcing, wheat climate risks, and geospatial data science."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2018/06/10/paper-per-week-7/"><meta property="article:published_time" content="2018-06-10T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Weekly Paper Summary: Week 7 (June 3–10) · Zuliang Zhao"><meta name="twitter:description" content="Notes on five papers covering maize lodging and phenology modeling, VGI food crowdsourcing, wheat climate risks, and geospatial data science."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2018/06/10/paper-per-week-7/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="Table of contents" data-english-only="archive" data-pagefind-ignore> <p class="toc-title">Contents</p> <ul class="toc-list"> <li class="toc-depth-3"> <a href="#mepiquat-chloride-application-increases-lodging-resistance-of-maize-by-enhancing-stem-physical-strength-and-lignin-biosynthesis">Mepiquat chloride application increases lodging resistance of maize by enhancing stem physical strength and lignin biosynthesis</a> </li><li class="toc-depth-3"> <a href="#toward-a-participatory-vgi-methodology-crowdsourcing-information-on-regional-food-assets-international-journal-of-geographical-information-science-vol-0-no-0">Toward a participatory VGI methodology: crowdsourcing information on regional food assets: International Journal of Geographical Information Science: Vol 0, No 0</a> </li><li class="toc-depth-3"> <a href="#modelling-maize-phenology-biomass-growth-and-yield-under-contrasting-temperature-conditions---sciencedirect">Modelling maize phenology, biomass growth and yield under contrasting temperature conditions - ScienceDirect</a> </li><li class="toc-depth-3"> <a href="#managing-the-risk-of-extreme-climate-events-in-australian-major-wheat-production-systems--springerlink">Managing the risk of extreme climate events in Australian major wheat production systems | SpringerLink</a> </li> </ul> </aside> <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2018)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2018）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2018-06-10T00:00:00.000Z">Jun 10, 2018</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/Papers/">Papers</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="Weekly Paper Summary: Week 7 (June 3–10)" data-title-zh="本周论文总结-week7-0603-0610"> Weekly Paper Summary: Week 7 (June 3–10) </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: 本周论文总结-week7-0603-0610 </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/ML/">#ML</a><a class="badge badge-muted" href="/tags/GIS/">#GIS</a><a class="badge badge-muted" href="/tags/Ago/">#Ago</a> </div> </header>  <div id="archive-en-view" class="prose"> <h3 id="mepiquat-chloride-application-increases-lodging-resistance-of-maize-by-enhancing-stem-physical-strength-and-lignin-biosynthesis"><a href="https://www.sciencedirect.com/science/article/pii/S0378429018301114">Mepiquat chloride application increases lodging resistance of maize by enhancing stem physical strength and lignin biosynthesis</a></h3>
+<blockquote>
+<p>Quick read</p>
+</blockquote>
+<ul>
+<li>Tackles maize lodging by injecting a compound to increase lodging resistance. The paper runs control-group experiments and draws conclusions after finding a clear negative correlation. The introduction’s background on lodging research might be useful for me.</li>
+</ul>
+<h3 id="toward-a-participatory-vgi-methodology-crowdsourcing-information-on-regional-food-assets-international-journal-of-geographical-information-science-vol-0-no-0"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2018.1480784?scroll=top&#x26;needAccess=true">Toward a participatory VGI methodology: crowdsourcing information on regional food assets: International Journal of Geographical Information Science: Vol 0, No 0</a></h3>
+<blockquote>
+<p>Quick read</p>
+<ul>
+<li>Uses VGI to collect and review food-related data.</li>
+</ul>
+</blockquote>
+<h3 id="modelling-maize-phenology-biomass-growth-and-yield-under-contrasting-temperature-conditions---sciencedirect"><a href="https://www.sciencedirect.com/science/article/pii/S0168192318300054">Modelling maize phenology, biomass growth and yield under contrasting temperature conditions - ScienceDirect</a></h3>
+<blockquote>
+<p>Printed for close reading</p>
+</blockquote>
+<h4 id="abstract">Abstract:</h4>
+<ul>
+<li>Crop modeling has become an effective way to assess the impact of climate change on crop yields and help formulate adaptation strategies. Previous studies found large uncertainties in simulated crop yields, especially outside the optimal temperature range. In this paper, we combine data reported in the literature with our temperature-controlled experiments based on the Wang-Engel function (<em>Agricultural Systems</em>, 58(1): 1–24), and compare them with the models used in two of the most widely used maize growth models, APSIM-Maize and CERES-Maize.</li>
+<li>Our findings support previous results showing that leaf elongation rate, leaf appearance, and flowering development rate share the same temperature response.</li>
+<li>Our results indicate that a curvilinear response with cardinal temperatures of 5°C (base), 30°C (optimum), and 41°C (maximum) best describes the developmental response of maize to temperature.</li>
+<li>For maize radiation use efficiency (RUE—biomass growth per unit of intercepted radiation), the corresponding cardinal temperatures may be 2°C, 24°C, and 38°C, respectively.</li>
+<li>All cardinal temperatures are lower than those currently used in the APSIM model. Replacing the default temperature responses with the newly derived ones leads to differences in simulated flowering and maturity times across China’s Maize Belt, while differences in simulated maize yield are relatively small.</li>
+<li>This means it is crucial to use accurate temperature responses in maize growth models so that genotype-by-environment interactions under rising temperatures can be properly captured.</li>
+</ul>
+<h4 id="notes">Notes</h4>
+<ul>
+<li>Parent and Tardieu (2012) found that an Arrhenius-type curve can describe crop developmental responses across a wide temperature range, based on experimental data from historical climate conditions, controlled-temperature trials, and field experiments. However, the base and maximum temperatures for maize development cannot be derived from that curve. Parent and Tardieu (2014) further pointed out that the temperature response function of radiation use efficiency (RUE) used in crop models may carry substantial uncertainty. This uncertainty calls for further research into the temperature responses of development, biomass growth, and maize yield.</li>
+<li>“China’s Maize Belt” was probably coined in contrast to the US Corn Belt, though the paper doesn’t cite a specific source for the term.</li>
+<li>Author’s reply: The northeast–southwest belt is China’s primary maize-growing region. We mainly selected several representative stations along this belt to capture different climates—especially different growing-season temperature characteristics—in order to study the effects of warming on maize growth and development. For the exact maize-growing zones, please refer to China’s maize planting regionalization.<br>
+<img src="https://ws2.sinaimg.cn/large/006tKfTcly1fs6ivgz4z5j30gn0bhq48.jpg" alt=""></li>
+<li>Impact of rising temperatures on phenological stages<br>
+<img src="https://ws3.sinaimg.cn/large/006tKfTcly1fs6rt5ak13j30ks0koadw.jpg" alt=""></li>
+</ul>
+<h3 id="managing-the-risk-of-extreme-climate-events-in-australian-major-wheat-production-systems--springerlink"><a href="https://link.springer.com/article/10.1007/s00484-018-1568-5">Managing the risk of extreme climate events in Australian major wheat production systems | SpringerLink</a></h3>
+<blockquote>
+<p>Quick read</p>
+</blockquote>
+<ul>
+<li>Risks posed by extreme climate events (ECEs) in Australian wheat production systems can be better managed through the identification of safe flowering (SFW) and optimal time of sowing (TOS) windows.</li>
+<li>Combining the APSIM crop model with the latest seasonal and intra-seasonal climate forecast information provides a valuable tool for improving ECE risk management in economically important cropping systems in the foreseeable future.</li>
+</ul>
+<h4 id="ijgi--free-full-text--transdisciplinary-foundations-of-geospatial-data-science--html"><a href="http://www.mdpi.com/2220-9964/6/12/395/htm">IJGI | Free Full-Text | Transdisciplinary Foundations of Geospatial Data Science | HTML</a></h4>
+<blockquote>
+<p>Detailed read</p>
+</blockquote>
+<ul>
+<li>A review on the foundations of geospatial data science from Shashi Shekhar’s lab, a leading group in spatial data management and mining.</li>
+<li>The foundations of geospatial data science rest on mathematics, statistics, and computer science. This paper examines five geospatial research topics (hotspot detection, colocation detection, prediction, outlier detection, and teleconnection detection), reviewing each from all three foundational perspectives. It showcases a large body of work from this lab.<br>
+An interesting point:</li>
+<li>Many high-performing algorithms in computer science (such as random forests and SVMs) assume that samples are independently distributed. From a spatial statistics perspective, however, this assumption often breaks down due to spatial autocorrelation—for example, in land-cover classification.</li>
+</ul> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <h3 id="mepiquat-chloride-application-increases-lodging-resistance-of-maize-by-enhancing-stem-physical-strength-and-lignin-biosynthesis"><a href="https://www.sciencedirect.com/science/article/pii/S0378429018301114">Mepiquat chloride application increases lodging resistance of maize by enhancing stem physical strength and lignin biosynthesis</a></h3>
+<blockquote>
+<p>速读</p>
+</blockquote>
+<ul>
+<li>针对玉米倒伏，采用注射某种物质来增加，论文结果是做对照组实验，发现明显负相关之后来得出结论，可能用到的是introduction关于倒伏的研究的部分。</li>
+</ul>
+<h3 id="toward-a-participatory-vgi-methodology-crowdsourcing-information-on-regional-food-assets-international-journal-of-geographical-information-science-vol-0-no-0"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2018.1480784?scroll=top&#x26;needAccess=true">Toward a participatory VGI methodology: crowdsourcing information on regional food assets: International Journal of Geographical Information Science: Vol 0, No 0</a></h3>
+<blockquote>
+<p>速读</p>
+<ul>
+<li>VGI 用于收集点评食物的数据。</li>
+</ul>
+</blockquote>
+<h3 id="modelling-maize-phenology-biomass-growth-and-yield-under-contrasting-temperature-conditions---sciencedirect"><a href="https://www.sciencedirect.com/science/article/pii/S0168192318300054">Modelling maize phenology, biomass growth and yield under contrasting temperature conditions - ScienceDirect</a></h3>
+<blockquote>
+<p>打印，精读</p>
+</blockquote>
+<h4 id="摘要">摘要：</h4>
+<ul>
+<li>作物模拟已成为评估气候变化对作物产量影响和协助制定适应战略的有效手段。以前的研究发现模拟作物产量存在很大的不确定性，特别是超出最佳温度范围。在本文中，我们结合文献报道的数据和我们的控温实验，基于Wang-Engel函数（农业系统，58（1）：1- 24），并将它们与两个最常用的玉米生长模型APSIM-Maize和CERES-Maize所采用的模型进行了比较。</li>
+<li>我们的研究结果支持以前的发现，即叶片伸长率，叶片外观和开花发育率具有相同的温度响应。</li>
+<li>我们的研究结果表明，基础温度5℃（基础），30℃（最佳）和41℃（最大）的曲线反应最能描述玉米对温度的发育反应。</li>
+<li>对于玉米的辐射利用效率（每单位截获辐射的RUE-生物量增长），相应的基数温度可能分别为2°C，24°C和38°C。</li>
+<li>所有基本温度都低于当前APSIM模型中使用的温度。用新衍生的代替默认温度响应导致中国玉米带模拟开花和成熟时间的差异，而模拟玉米产量的差异相对较小。</li>
+<li>这意味着在玉米生长模型中使用正确的温度响应非常重要，这样可以正确捕获环境相互作用对应温度升高的基因型。</li>
+</ul>
+<h4 id="记录的点">记录的点</h4>
+<ul>
+<li>Parent和Tardieu（2012）发现，Arrhenius型曲线（Arrhenius-type curve）可以描述作物发育对大范围温度的反应，其基础是历史气候条件对照温度和田间试验的实验数据。 然而，玉米发育的基础和最高温度不能从曲线中推导出来。 Parent和Tardieu（2014）进一步指出，辐射利用效率（RUE）对作物模型中使用的温度的响应函数可能存在很大的不确定性。 这种不确定性需要进一步研究发展的温度响应，生物量增长和玉米作物产量。</li>
+<li>China’s Maize Belt 估计是对比美国玉米带提出来。但是文中没有著名出处。</li>
+<li>作者回复：东北-西南向是我国的主要玉米带，我们主要是从这个玉米带选择几个典型站点代表不同气候，特别是不同的生长季温度特点来研究升温对玉米生长发育的影响。具体的玉米种植带请参考中国玉米种植区划。<br>
+<img src="https://ws2.sinaimg.cn/large/006tKfTcly1fs6ivgz4z5j30gn0bhq48.jpg" alt=""></li>
+<li>温度升高对物候期的影响<br>
+<img src="https://ws3.sinaimg.cn/large/006tKfTcly1fs6rt5ak13j30ks0koadw.jpg" alt=""></li>
+</ul>
+<h3 id="managing-the-risk-of-extreme-climate-events-in-australian-major-wheat-production-systems--springerlink"><a href="https://link.springer.com/article/10.1007/s00484-018-1568-5">Managing the risk of extreme climate events in Australian major wheat production systems | SpringerLink</a></h3>
+<blockquote>
+<p>速读</p>
+</blockquote>
+<ul>
+<li>通过确定安全开花（SFW）和最佳播种时间（TOS）窗口（the identification of safe flowering (SFW) and optimal time of sowing (TOS) windows），可以更好地管理欧洲经委会在澳大利亚小麦生产系统中构成的风险。</li>
+<li>将APSIM作物模型与最新的季节和季节内气候预报信息相结合，为在可预见的将来在经济重要作物种植业改善对ECEs风险的管理提供了重要工具。</li>
+</ul>
+<h4 id="ijgi--free-full-text--transdisciplinary-foundations-of-geospatial-data-science--html"><a href="http://www.mdpi.com/2220-9964/6/12/395/htm">IJGI | Free Full-Text | Transdisciplinary Foundations of Geospatial Data Science | HTML</a></h4>
+<blockquote>
+<p>详读</p>
+</blockquote>
+<ul>
+<li>空间数据管理和挖掘领域大牛Shashi Shekhar实验室的一篇关于地理数据科学基础的reivew</li>
+<li>地理空间数据科学的基础是数学(mathematics)，统计学(statistics)和计算机科学(computer science)。这篇文章从五个地理空间领域的研究点展开（hotspot detection, colocation detection, prediction, outlier detection and teleconnection detection）每个研究点的都从三个基础进行了综述。可以看到这个实验室的大量研究。<br>
+比较有趣的点</li>
+<li>计算机科学中很多高性能算法（随机森林，SVM等）都假设样本是互相独立分布。而从空间统计的角度，这个假设经常无法成立，因为存在空间自相关性。例如在地表分类等。</li>
+</ul> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2018/07/05/high-yield-maize-distribution/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">Spatial Distribution of High and Stable Maize Yields in China&#39;s Main Growing Regions</span> </a> <a class="post-nav-item" href="/2018/06/07/LSTM-and-Maize-Yield/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">Predicting Village-Scale Corn Yields with LSTM</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

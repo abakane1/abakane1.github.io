@@ -1,0 +1,123 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2013/06/19/openlayer+getfeature/"><title>使用openlayer getfeature 出现的跨域问题</title><meta http-equiv="refresh" content="0;url=/2013/06/19/openlayer+getfeature/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>使用openlayer getfeature 出现的跨域问题</h1> <span data-pagefind-meta="result_url:/2013/06/19/openlayer+getfeature/?lang=zh"></span> <pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>很久没有更新了，事情很多，但是如果不每天写一写都不知道自己今天做了什么，肯定就是无所事事过去一天了。</span></span>
+<span class="line"><span>废话少说。一直对前端很感兴趣。自己也是学GIS出身，为了今后能顺利一些毕业。就选了一些和gis相关的前端工具来研究。openlayers是一个很有效率的前端地图渲染js，源码已经在github上开放，fork一下就能下来，引用十分简单。</span></span></code></pre>
+<h3 id="关于引用的一些注意的问题">关于引用的一些注意的问题。</h3>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>1.在调用geoserver的wms服务的时候，需要引用deprecated.js，主要需要创造一个容器。</span></span>
+<span class="line"><span>2.geoserver发布服务就不多说了。我用的是处理过的shp，postgis也是很不错。记得找一个好一点的服务器，geoserver的效率还是没有某商业的server强悍。</span></span></code></pre>
+<h3 id="跨域的问题描述">跨域的问题描述</h3>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>tiled = new OpenLayers.Layer.WMS(</span></span>
+<span class="line"><span>    "test:农华101_7月_平均气温平均shp - Tiled", "http://202.205.91.115:8080/geoserver/test/wms",</span></span>
+<span class="line"><span>        {</span></span>
+<span class="line"><span>            LAYERS: 'test:农华101_7月_平均气温平均shp',</span></span>
+<span class="line"><span>                STYLES: '',</span></span>
+<span class="line"><span>                format: format,</span></span>
+<span class="line"><span>                tiled: true,</span></span>
+<span class="line"><span>                tilesOrigin : map.maxExtent.left + ',' + map.maxExtent.bottom</span></span>
+<span class="line"><span>        },</span></span>
+<span class="line"><span>        {</span></span>
+<span class="line"><span>            buffer: 0,</span></span>
+<span class="line"><span>            displayOutsideMaxExtent: true,</span></span>
+<span class="line"><span>            isBaseLayer: true,</span></span>
+<span class="line"><span>            yx : {'EPSG:3752' : false}</span></span>
+<span class="line"><span>        }</span></span>
+<span class="line"><span>    );</span></span></code></pre>
+<p>这是我调用的一个已经发布好的wms，具体的参数就不说了。使用apache做web服务器，发布之后能正常显示地图，。<br>
+//注册一个click事件，点击查询图层属性数据<br>
+map.events.register(‘click’, map, function (e) {</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>document.getElementById('nodelist').innerHTML = "Loading... please wait...";</span></span>
+<span class="line"><span>    var params = {</span></span>
+<span class="line"><span>        REQUEST: "GetFeatureInfo",</span></span>
+<span class="line"><span>        EXCEPTIONS: "application/vnd.ogc.se_xml",</span></span>
+<span class="line"><span>        BBOX: map.getExtent().toBBOX(),</span></span>
+<span class="line"><span>        SERVICE: "WMS",</span></span>
+<span class="line"><span>        INFO_FORMAT: 'text/html',</span></span>
+<span class="line"><span>        QUERY_LAYERS: map.layers[0].params.LAYERS,</span></span>
+<span class="line"><span>        FEATURE_COUNT: 50,</span></span>
+<span class="line"><span>        Layers: 'test:农华101_7月_平均气温平均shp',</span></span>
+<span class="line"><span>        WIDTH: map.size.w,</span></span>
+<span class="line"><span>        HEIGHT: map.size.h,</span></span>
+<span class="line"><span>        format: format,</span></span>
+<span class="line"><span>        styles: map.layers[0].params.STYLES,</span></span>
+<span class="line"><span>        srs: map.layers[0].params.SRS};</span></span>
+<span class="line"><span>//如果不加入deprecated.js，loadURL这个方法会提示没有定义</span></span>
+<span class="line"><span>OpenLayers.loadURL("http://202.205.91.115:8080/geoserver/test/wms", params, this, setHTML, setHTML);</span></span>
+<span class="line"><span>OpenLayers.Event.stop(e);</span></span></code></pre>
+<p>getfeatrueinfo这个方法怎么也无法获取到数据，google之后发现原来使用xml数据，因为web服务和地图服务分别使用80和8080两个端口，发生跨域问题，而浏览器是不支持跨域（chrome ff ie8+ safari）</p>
+<h3 id="解决办法">解决办法</h3>
+<p>原理 openlayers提供了跨域的脚本。不过是python写的，保证服务器安装了python。复制如下代码存下放到网站的根目录</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span> #!/usr/bin/env python // 这是linux的你安装的python路径，如果是win的服务器，应该是路径/python.exe -u这样。</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>import urllib2</span></span>
+<span class="line"><span>import cgi</span></span>
+<span class="line"><span>import sys, os</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    # Designed to prevent Open Proxy type stuff.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    allowedHosts = ['www.openlayers.org', 'openlayers.org',</span></span>
+<span class="line"><span>            'labs.metacarta.com', 'world.freemap.in',</span></span>
+<span class="line"><span>            'prototype.openmnnd.org', 'geo.openplans.org',</span></span>
+<span class="line"><span>            'sigma.openplans.org', 'demo.opengeo.org',</span></span>
+<span class="line"><span>            'www.openstreetmap.org', 'sample.azavea.com',</span></span>
+<span class="line"><span>            'v2.suite.opengeo.org', 'v-swe.uni-muenster.de:8080',</span></span>
+<span class="line"><span>            'vmap0.tiles.osgeo.org', 'www.openrouteservice.org',</span></span>
+<span class="line"><span>            'maps.wien.gv.at'，'你的server地址+端口']</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>method = os.environ["REQUEST_METHOD"]</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>if method == "POST":</span></span>
+<span class="line"><span>    qs = os.environ["QUERY_STRING"]</span></span>
+<span class="line"><span>    d = cgi.parse_qs(qs)</span></span>
+<span class="line"><span>    if d.has_key("url"):</span></span>
+<span class="line"><span>    url = d["url"][0]</span></span>
+<span class="line"><span>    else:</span></span>
+<span class="line"><span>        url = "你的server地址+端口"</span></span>
+<span class="line"><span>else:</span></span>
+<span class="line"><span>    fs = cgi.FieldStorage()</span></span>
+<span class="line"><span>    url = fs.getvalue('url', "你的server地址+端口g")</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>try:</span></span>
+<span class="line"><span>    host = url.split("/")[2]</span></span>
+<span class="line"><span>    if allowedHosts and not host in allowedHosts:</span></span>
+<span class="line"><span>           print "Status: 502 Bad Gateway"</span></span>
+<span class="line"><span>        print "Content-Type: text/plain"</span></span>
+<span class="line"><span>        print</span></span>
+<span class="line"><span>        print "This proxy does not allow you to access that location (%s)." % (host,)</span></span>
+<span class="line"><span>           print</span></span>
+<span class="line"><span>        print os.environ</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    elif url.startswith("http://") or url.startswith("https://"):</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>        if method == "POST":</span></span>
+<span class="line"><span>            length = int(os.environ["CONTENT_LENGTH"])</span></span>
+<span class="line"><span>            headers = {"Content-Type": os.environ["CONTENT_TYPE"]}</span></span>
+<span class="line"><span>            body = sys.stdin.read(length)</span></span>
+<span class="line"><span>            r = urllib2.Request(url, body, headers)</span></span>
+<span class="line"><span>            y = urllib2.urlopen(r)</span></span>
+<span class="line"><span>        else:</span></span>
+<span class="line"><span>            y = urllib2.urlopen(url)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>        # print content type header</span></span>
+<span class="line"><span>        i = y.info()</span></span>
+<span class="line"><span>        if i.has_key("Content-Type"):</span></span>
+<span class="line"><span>            print "Content-Type: %s" % (i["Content-Type"])</span></span>
+<span class="line"><span>        else:</span></span>
+<span class="line"><span>            print "Content-Type: text/plain"</span></span>
+<span class="line"><span>        print</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>        print y.read()</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>        y.close()</span></span>
+<span class="line"><span>    else:</span></span>
+<span class="line"><span>        print "Content-Type: text/plain"</span></span>
+<span class="line"><span>        print</span></span>
+<span class="line"><span>        print "Illegal request."</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>except Exception, E:</span></span>
+<span class="line"><span>    print "Status: 500 Unexpected Error"</span></span>
+<span class="line"><span>    print "Content-Type: text/plain"</span></span>
+<span class="line"><span>    print</span></span>
+<span class="line"><span>    print "Some unexpected error occurred. Error text was:", E</span></span></code></pre>
+<p>或者把openlayers文件夹下exampels的proxy.cgi文件按照上面的改法改下放入网站根目录。<br>
+然后在前台调用init函数加入声明</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>OpenLayers.ProxyHost = 'proxy.cgi?url=';</span></span></code></pre>
+<p>最后再把apache里面配置下能跑得起来python就可以。</p>
+<h3 id="over">over</h3> </article> <p data-pagefind-ignore><a href="/2013/06/19/openlayer+getfeature/?lang=zh">前往博客原网址 →</a></p> </body></html>

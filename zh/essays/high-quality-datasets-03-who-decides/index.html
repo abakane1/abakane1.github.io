@@ -1,0 +1,215 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>深入浅出高质量数据集（3）：高质量，到底谁说了算？ · 赵祖亮</title><meta name="description" content="一套数据集，清洗完了，标注完了，项目也验收了。"><link rel="canonical" href="https://doubixie.com/zh/essays/high-quality-datasets-03-who-decides/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/high-quality-datasets-03-who-decides/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/high-quality-datasets-03-who-decides/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/high-quality-datasets-03-who-decides/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="深入浅出高质量数据集（3）：高质量，到底谁说了算？ · 赵祖亮"><meta property="og:description" content="一套数据集，清洗完了，标注完了，项目也验收了。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/high-quality-datasets-03-who-decides/"><meta property="og:image" content="https://doubixie.com/covers/high-quality-datasets-03-who-decides.svg"><meta property="article:published_time" content="2026-08-20T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="深入浅出高质量数据集（3）：高质量，到底谁说了算？ · 赵祖亮"><meta name="twitter:description" content="一套数据集，清洗完了，标注完了，项目也验收了。"><meta name="twitter:image" content="https://doubixie.com/covers/high-quality-datasets-03-who-decides.svg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/high-quality-datasets-03-who-decides/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-08-20T00:00:00.000Z">2026-08-20</time> <span>13 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">高质量数据集</span> </div> <h1>深入浅出高质量数据集（3）：高质量，到底谁说了算？</h1> <p class="entry-desc">一套数据集，清洗完了，标注完了，项目也验收了。</p>  <div class="entry-meta"><span class="badge badge-muted">Datasets</span><span class="badge badge-muted">AI Policy</span><span class="badge badge-muted">Standards</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/high-quality-datasets-03-who-decides/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/high-quality-datasets-03-who-decides.svg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><p>一套数据集，清洗完了，标注完了，项目也验收了。</p>
+<p>能不能叫高质量数据集？</p>
+<p>我原来以为，这件事和申报一个项目差不多。</p>
+<p>找到一份标准，准备一套材料，专家评一下，最后拿到一张证书。</p>
+<p>做了一些研究，碰到一个更麻烦的地方。</p>
+<p>有的文件叫“指引”，有的叫“指南”；有的写“评测”，有的写“测评”。</p>
+<p>只差一两个字，背后却不是同一套规则。</p>
+<p>所以，问题不能只停在有没有标准、有没有证书。</p>
+<p>我更想弄清楚：手里这张证书，到底是按谁的尺子发的？</p>
+<p>● ● ●</p>
+<p>01 第一批证书，比技术文件的发布还早一天</p>
+<p>2025年8月28日，中国质量认证中心发布消息，已经向两家单位颁发了首批人工智能高质量数据集评价证书。[1]</p>
+<p>也是在8月28日的数博会活动上，国家数据局指导编制的《高质量数据集建设指引》正式发布。[11]</p>
+<p>第二天，也就是8月29日，全国数据标准化技术委员会正式发布《高质量数据集 建设指南》《格式要求》《分类指南》和《质量评测规范》4份技术文件。[2]</p>
+<p>同一年，还有一份通信行业标准《面向人工智能的数据集质量通用评估方法 总体要求》，2025年7月发布，11月1日起实施。[3]</p>
+<p>到了11月，国家数据发展研究院又发布了高质量数据集质量评测平台。公开介绍里提到，平台已经具备对外服务能力，并且在南方电网、国家管网、徐工等项目里做了评测实践。[4]</p>
+<p>从公开时间看，CQC发布首批证书的消息，甚至比全国数标委4份技术文件的正式发布还早一天。</p>
+<p>2025年下半年，已经有机构在发证，有行业标准开始实施，也有评测平台在跑项目。</p>
+<p>真正要分清的是：这些机构是不是用同一把尺子，发的东西能不能互相替代。</p>
+<p>目前看，还不能直接画等号。</p>
+<p>中国质量认证中心用的是自己的CQC-6D评价模型，评价规则是CQC92-843005-2025，依据标准是CQCPJ13006-2025。[5]</p>
+<p>国家数据发展研究院的评测平台，则以全国数标委的《高质量数据集 质量评测规范》为基准，又往下做了自己的指标和工具。[4]</p>
+<p>国家数据集管理服务平台还有数据集发布、凭证申领和质量测评等功能。[6]</p>
+<p><img src="/essays/high-quality-datasets-03-who-decides/figure-01.png" alt="国家数据集管理服务平台实际页面"></p>
+<p>国家数据集管理服务平台实际页面。“凭证申领”和“质量测评”是两个独立入口。截图时间：2026年8月13日。</p>
+<p>再加上各地的评测机构、学会协会立项的团体标准和典型案例征集，实际情况更像是几条路同时往前跑。</p>
+<p>问题不是没有人认。</p>
+<p>是大家认的东西，还不能随便互换。</p>
+<p>● ● ●</p>
+<p>02 最容易踩坑的，反而是文件名</p>
+<p>全国数标委发布的三份PDF，封面上写得很清楚：全国数据标准化技术委员会技术文件。</p>
+<p>编号分别是TC609-5-2025-01、03和04，都是2025年8月29日发布、当天实施。</p>
+<p>文件已经实施，不等于它已经是GB/T国家标准。</p>
+<p>PDF内部属性里虽然出现了“国家标准”，后来对应的国家标准也确实立了项，但真正决定文件身份的，不是PDF属性里的几个字。</p>
+<p>对应的国家标准计划到2025年12月31日才下达，项目编号是20256913-T-907。[7]</p>
+<p>再仔细看，名字居然也不完全一样。</p>
+<p>技术文件叫《高质量数据集 质量评测规范》。</p>
+<p>国家标准计划登记的是《高质量数据集 质量测评规范》。</p>
+<p>“评测”和“测评”，顺序换了一下。</p>
+<p>截至2026年8月17日，国家标准已经从征求意见走到“正在审查”，但还没有正式发布。[7][8]</p>
+<p>所以准确的说法是：2025年先有技术文件落地使用，国家标准随后立项、征求意见，现在还在往前走。</p>
+<p>这还只是一个名字。</p>
+<p>继续查“建设指南”，更容易乱。</p>
+<p>2025年8月28日发布的，是国家数据局指导编制的《高质量数据集建设指引》。[11]</p>
+<p>第二天全国数标委发布的技术文件，叫《高质量数据集 建设指南》。[2]</p>
+<p>中国信通院同月还出过一份《人工智能高质量数据集建设指南》，它是一份研究报告。[13]</p>
+<p>三份材料看起来像在说同一件事，身份却完全不同。</p>
+<p>把这些材料排在一起，很容易产生一种错觉：标准体系已经理顺了，只是名称比较多。</p>
+<p>实际上还没有。</p>
+<p>YD/T 6486-2025是工信部发布的行业标准。[3]</p>
+<p>CQC按自己的规则做评价和发证。[5]</p>
+<p>学会协会也在立高质量数据集方向的团体标准。[12]</p>
+<p>它们都是真的，也都在用。</p>
+<p>但看到一份“指南”、一项“标准”或者一张“证书”时，还是得把文件全名、发布主体和受理规则一起看。</p>
+<p>只看标题，很容易认错门。</p>
+<p>● ● ●</p>
+<p>03 三个90分，只管其中一条路</p>
+<p>全国数标委的《高质量数据集 质量评测规范》，把高质量拆成了三项：说明文档、数据质量、模型应用。</p>
+<p>这三项不是算一个平均分。</p>
+<p>每一项都按百分制计算，而且都要达到90分。任何一项没到90分，按照这份技术文件，都不能认定为高质量数据集。</p>
+<p><img src="/essays/high-quality-datasets-03-who-decides/figure-02.png" alt="高质量数据集质量评测规范三项90分原文"></p>
+<p>《高质量数据集 质量评测规范》原文：说明文档、数据质量、模型应用三项都要达到90分。来源：全国数据标准化技术委员会。</p>
+<p>假设说明文档96分，数据质量96分，模型应用78分。</p>
+<p>平均分已经超过90分。</p>
+<p>还是不通过。</p>
+<p>这个门槛确实很硬。</p>
+<p>但这里必须加一个限定：三个90分，是按TC609-5-2025-04这份技术文件评的时候要过的线。</p>
+<p>它不是目前所有机构共同使用的唯一规则。</p>
+<p>比如CQC用的是六个维度、六十多个细分指标。[5]</p>
+<p>如果申报的是CQC评价，就要按CQC的申请、检测和综合评审流程准备，不能只拿三个90分去推定自己一定会拿证。</p>
+<p>反过来也一样。</p>
+<p>拿到了某家机构的证书，不代表它会被所有平台、项目和采购方自动采信。</p>
+<p>这也能解释，为什么2026年的国家方案还在提出推动“一次测评、全国互认”。[9]</p>
+<p>● ● ●</p>
+<p>04 真正的玩法，是先选出口</p>
+<p>不少项目的顺序是，先把数据集做出来，快结束了再问找谁评。</p>
+<p>真要落地，顺序应该反过来。</p>
+<p>第一步先问：最后想拿到什么？</p>
+<p>如果只是企业内部验收，合同、任务书和使用部门的实际效果，就是主要出口。</p>
+<p>如果要按全国数标委的技术文件证明质量，就要围绕说明文档、数据质量、模型应用三项准备，并把三项分别做到90分以上。</p>
+<p>如果要拿CQC评价证书，就从一开始按它的评价规则和申请材料准备。[5]</p>
+<p>如果要进入国家数据集管理服务平台，就先走主体认证、数据集发布和凭证申领；质量测评再按平台实际开放的规则参加。[6]</p>
+<p>如果要报典型案例，重点又会变成项目是否落地、有没有用户使用、有没有实际成效和示范价值。[10]</p>
+<p>这几条路可以同时走。</p>
+<p>但出口不同，前面该留的材料也不同。</p>
+<p>最怕的是项目快结束了，才发现甲方要的不是一份自评报告，而是一张指定机构的证书；或者证书拿到了，项目受理规则又不认。</p>
+<p>机构有没有资质是一件事。</p>
+<p>它出的报告能不能被你的项目、平台或采购方采信，是另一件事。</p>
+<p>这一步最好在立项时就问清楚。</p>
+<p>● ● ●</p>
+<p>05 选完出口，还要先给数据集分个类</p>
+<p>分类很容易被当成一段背景知识。</p>
+<p>到了评测时，它其实是一项必须先做的动作。</p>
+<p>《分类指南》把数据集分成通识、行业通识、行业专识。《质量评测规范》里又专门有一项“类型一致性”。</p>
+<p>也就是说，你先要说清楚自己是哪一类，评测时还会再看数据到底配不配得上这个名字。</p>
+<p>一批公开网页和通用语料，不能换个行业名字，就算行业专识。</p>
+<p>分类结果还会继续往下传：去哪里找数据、要不要行业专家标注、多久更新、用什么模型验证，都会跟着变。</p>
+<p>所以它不该留到申报表里再勾。</p>
+<p>● ● ●</p>
+<p>06 再把评测倒着塞回建设流程</p>
+<p>出口选了，类型定了，才轮到怎么做。</p>
+<p>《高质量数据集 建设指南》给出的流程是：</p>
+<p>数据需求 → 数据规划 → 数据采集 → 数据预处理 → 数据标注（可选）→ 模型验证。</p>
+<p><img src="/essays/high-quality-datasets-03-who-decides/figure-03.png" alt="高质量数据集建设指南六步流程原图"></p>
+<p>《高质量数据集 建设指南》中的建设模式原图。数据标注是可选环节，右侧“迭代优化”表示各阶段还会反复回退。来源：全国数据标准化技术委员会。</p>
+<p>这里有一个容易忽略的细节。</p>
+<p>数据标注不是每套数据集都必须做。技术文件写的是“可选”，主要面向有监督机器学习。</p>
+<p>没有标注任务，就不要为了材料完整硬造一个标注环节。</p>
+<p>但无论走哪种路线，前面几步都不能省。</p>
+<p>先把模型任务写清楚。</p>
+<p>模型看什么，输出什么，服务哪个场景，原来的效果是多少，希望改善到多少。</p>
+<p>再做数据规划。</p>
+<p>数据从哪里来，能不能合法使用，准备做多大，多久更新一次，哪些能对外交付，哪些只能在内部使用。</p>
+<p>采集和预处理以后，如果需要标注，就把标注规则、抽检、复核和返修一起做进去。</p>
+<p>最后用目标模型验证。</p>
+<p>效果没达到预期，不一定只是模型的问题。也可能是数据覆盖偏了、困难样本没进来、标注口径不一致。</p>
+<p>找到问题，再回去补采、重洗、重标，然后重新验证。</p>
+<p>这就是图右边那条“迭代优化”。</p>
+<p>不是数据交付以后，建设流程就结束了。</p>
+<p>● ● ●</p>
+<p>07 最后留下来的，不能只有一份验收报告</p>
+<p>评测要看证据。</p>
+<p>但这里也要说准确：三份技术文件给出了分类、建设和评分规则，并没有规定一套全国统一的第三方受理流程，更没有指定唯一发证机构。</p>
+<p>所以，“先准备、再检测、专家评审、出报告、整改复测”可以作为项目自己的工作流程，不能写成《建设指南》已经规定的统一程序。</p>
+<p>真正能提前做的，是让证据跟着数据一起长出来。</p>
+<p>我给自己想了一个很笨的检查办法。</p>
+<p>项目进行到任何一天，随便找一个不在项目组里的人来问：</p>
+<p>这批数据从哪里来的？</p>
+<p>打开来源和授权记录，能回答。</p>
+<p>中间怎么清洗、怎么标、返修过几次？</p>
+<p>采集记录、清洗规则、标注规范和抽检结果，也能接着回答。</p>
+<p>换了一个数据版本，模型为什么变好或者变差？</p>
+<p>还能拿出基准模型、验证结果、失败样本和版本变化。</p>
+<p>这些东西能一路对上，最后再整理数据集卡片、数据字典和申请材料，并不难。</p>
+<p>反过来，如果平时什么都没留，到了申报前才补，不管走CQC、平台测评还是典型案例，都会很被动。</p>
+<p>很多材料平时不留，申报前再补，最后都会变成一句空话：</p>
+<p>“数据质量较高，应用效果良好。”</p>
+<p>评测真正要看的，恰好是这句话后面的东西。</p>
+<p>● ● ●</p>
+<p>写在最后</p>
+<p>现在回到开头的问题。</p>
+<p>一套数据集清洗完了、标注完了、项目也验收了，能不能叫高质量数据集？</p>
+<p>还不能只凭这些下结论。</p>
+<p>现在不是没人来认，而是说的人已经不少，手里的尺子却还没有完全统一。</p>
+<p>有人已经发证，有人按行业标准评，有人在做平台测评；另一边，国家标准还在审查，全国互认也还在往前推。</p>
+<p>如果现在让我启动一个数据集项目，我不会先问哪张证书听起来最权威。</p>
+<p>我会先拿着合同、申报通知或者平台规则去确认：最后到底认谁的报告，接受哪套标准。</p>
+<p>这个问题问清楚，再回头定数据集类型，安排采集、加工、模型验证和过程留痕。</p>
+<p>否则，很可能辛辛苦苦考了90分，最后才发现自己参加错了考试。</p>
+<p>三个90分很重要。</p>
+<p>先弄清楚是哪一场考试，更重要。</p>
+<p>● ● ●</p>
+<p>参考资料</p>
+<p>01
+中国质量认证中心：《中国质量认证中心颁发全国首批人工智能高质量数据集评价证书》，2025年8月28日。
+02
+国家数据局：《第一批高质量数据集方向标准/技术文件验证试点典型单位发布》，2025年8月31日。
+03
+全国标准信息公共服务平台：《YD/T 6486-2025 面向人工智能的数据集质量通用评估方法 总体要求》。
+04
+国家数据发展研究院：《国家数据发展研究院发布高质量数据集质量评测平台》，2025年11月20日。
+05
+中国质量认证中心：《人工智能高质量数据集评价业务》。
+06
+国家数据局：《国家数据集管理服务平台正式发布》，2026年4月29日。
+07
+全国标准信息公共服务平台：《国家标准计划〈高质量数据集 质量测评规范〉》，计划号20256913-T-907，状态：正在审查。
+08
+国家数据局：《关于征求〈数据 基础术语（征求意见稿）〉等22项国家标准意见的通知》，2026年4月7日。
+09
+国家数据局：《关于推进行业高质量数据集建设行动的实施方案》，2026年6月。
+10
+国家数据局：《国家数据局综合司关于征集高质量数据集典型案例的通知》，2025年6月13日。
+11
+国家数据局：《〈高质量数据集建设指引〉发布》，2025年8月28日于数博会发布。
+12
+全国团体标准信息平台：《中国机电一体化技术应用协会关于准予〈面向AI模型的高质量数据集评估与评定规范〉等4项团体标准立项的通知》，2026年3月。
+13
+中国信息通信研究院：《人工智能高质量数据集建设指南》（研究报告），2025年8月。</p></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485310&idx=1&sn=a6c874a3c5b5b5ea336ea26ffa3c0ed1" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/high-quality-datasets-02-transformation/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">深入浅出高质量数据集（2）：理数据不难，转化才难</span> </a><a class="post-nav-item" href="/zh/essays/agentic-os-puts-pressure-on-storage/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">Agentic OS 开始落地：当 AI 真正在电脑里干活，存储又多了一重紧缺</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/high-quality-datasets-03-who-decides/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

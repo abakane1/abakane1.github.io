@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Weekly Paper Roundup - Week 6 · Zuliang Zhao</title><meta name="description" content="Reading notes on five papers covering urban satellite deep learning, soil carbon, Inception v3, crop mapping, and climate risk to maize."><link rel="canonical" href="https://doubixie.com/2018/06/04/paper-per-week-6/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="Weekly Paper Roundup - Week 6 · Zuliang Zhao"><meta property="og:description" content="Reading notes on five papers covering urban satellite deep learning, soil carbon, Inception v3, crop mapping, and climate risk to maize."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2018/06/04/paper-per-week-6/"><meta property="article:published_time" content="2018-06-04T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Weekly Paper Roundup - Week 6 · Zuliang Zhao"><meta name="twitter:description" content="Reading notes on five papers covering urban satellite deep learning, soil carbon, Inception v3, crop mapping, and climate risk to maize."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2018/06/04/paper-per-week-6/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2018)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2018）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2018-06-04T00:00:00.000Z">Jun 4, 2018</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/Papers/">Papers</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="Weekly Paper Roundup - Week 6" data-title-zh="本周论文总结-week6"> Weekly Paper Roundup - Week 6 </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: 本周论文总结-week6 </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/ML/">#ML</a><a class="badge badge-muted" href="/tags/RS/">#RS</a><a class="badge badge-muted" href="/tags/Ago/">#Ago</a> </div> </header>  <div id="archive-en-view" class="prose"> <p>20180525<br>
+<a href="https://arxiv.org/pdf/1704.02965.pdf">Using convolutional networks and satellite imagery to identify patterns in urban environments at a large scale</a></p>
+<blockquote>
+<p>Skim: deep learning for urban applications<br>
+Urban planning applications (energy audits, investment, etc.) require an understanding of built infrastructure and its environment,<br>
+i.e., both low-level, physical features (amount of vegetation, building area and geometry etc.), as well as higher-level concepts such as land use classes (which encode expert understanding of socioeconomic end uses).</p>
+<ul>
+<li>Micro-level and macro-level perspectives differ</li>
+<li>Transfer learning from ImageNet onto their own dataset, which already has labels</li>
+</ul>
+</blockquote>
+<p>Benchmark datasets are really useful when tuning models, and the paper highlights two helpful ones (existing land use benchmark datasets):</p>
+<ul>
+<li>UC Merced. is dataset was published in 2010 and contains 2100 256 × 256, 1m/px aerial RGB images over 21 land use classes. It is considered a “solved problem”, as modern neural network based classifiers have achieved > 95% accuracy on it.</li>
+<li>DeepSat.DeepSat dataset1 was released in 2015. It contains two benchmarks: the Sat-4 data of 500, 000 images over 4 land use classes (barren land, trees, grassland, other), and the Sat-6 data of 405, 000 images over 6 land use classes (barren land, trees, grassland, roads, buildings, water bodies). All the samples are 28×28 in size at a 1m/px spatial resolution and contain 4 channels (red, green, blue, and NIR - near infrared). Currently less than two years old, this dataset is already a “solved problem”, with previous studies (and our own experiments) achieving classification accuracies</li>
+</ul>
+<p><a href="https://www.sciencedirect.com/science/article/pii/S0167880917301962?_rdoc=1&#x26;_fmt=high&#x26;_origin=gateway&#x26;_docanchor=&#x26;md5=b8429449ccfc9c30159a5f9aeaa92ffb&#x26;ccp=y">Spatio-temporal patterns of soil organic carbon and pH in relation to environmental factors—A case study of the Black Soil Region of Northeastern China - ScienceDirect</a></p>
+<blockquote>
+<p>Skim: Conclusions<br>
+The principal factors impacting SOC and pH included: precipitation, gully density, forested land and grain yield. There was significant covariation between natural and human factors in forming these spatial patterns. Anthropogenic disturbance had a larger influence on the distribution of SOC than on the distribution of pH.</p>
+</blockquote>
+<p>Through mapping and analysis, the paper shows that human activity plays a major role in shaping environmental spatial distributions.</p>
+<p>20170526<br>
+<a href="https://arxiv.org/abs/1512.00567">Rethinking the Inception Architecture for Computer Vision</a></p>
+<blockquote>
+<p>Deep read</p>
+</blockquote>
+<p>A 5x5 convolution is 2.78x faster than a 3x3, whereas replacing a 3x3 with two 2x2 convolutions only cuts the workload by 11%.</p>
+<p>A feature map is computed through a convolution—what’s known as shared weights and a bias term.</p>
+<p>Replacing a 5x5 with two 3x3s can be understood as applying a 3x3 over a 5x5 region followed by a fully connected layer.</p>
+<p><a href="https://www.sciencedirect.com/science/article/pii/S0168169916302460?_rdoc=1&#x26;_fmt=high&#x26;_origin=gateway&#x26;_docanchor=&#x26;md5=b8429449ccfc9c30159a5f9aeaa92ffb">Fine crop mapping by combining high spectral and high spatial resolution remote sensing data in complex heterogeneous areas - ScienceDirect</a></p>
+<blockquote>
+<p>Skim</p>
+</blockquote>
+<p>Combining multiple datasets to solve land classification:</p>
+<ol>
+<li>Mapping crops accurately using only high-spatial-resolution or only high-spectral-resolution remote sensing data is difficult.</li>
+<li>Because high-spatial-resolution data has too low a spectral resolution, spectral differences across vegetation types are very small in high-spatial-resolution imagery, making it hard to tell different vegetation types apart.</li>
+<li>For high-spectral-resolution remote sensing data, the low spatial resolution makes it hard to exclude linear features within cropland such as roads, bridges, and drainage ditches.</li>
+<li>To tackle this, the authors propose an object-based fine crop mapping method that combines high-spatial and high-spectral resolution remote sensing data for heterogeneous areas, tested in Suzhou, Jiangsu Province. First, pure cropland polygons are extracted from 0.5m land cover data—thanks to the high spatial resolution, non-cropland can be easily separated from cropland. Then, Hyperion data is used to classify the crop within each pure cropland polygon.</li>
+<li>The results show this approach can map crops in complex heterogeneous areas with an overall accuracy above 95%, far higher than mapping with only high-spatial-resolution data (58.78%) or only high-spectral-resolution data (77.54%).</li>
+</ol>
+<p><a href="http://iopscience.iop.org/article/10.1088/1748-9326/aa6cb9/meta;jsessionid=BAD1384B621DE19286885CDF704A9CF0.c3.iopscience.cld.iop.org">Using climate model simulations to assess the current climate risk to maize production - IOPscience</a></p>
+<blockquote>
+<p>Skim</p>
+</blockquote>
+<ol>
+<li>There has been relatively little research on yield shocks associated with climate variability.</li>
+<li>Short observational yield records are insufficient to sample natural interannual variability, limiting the accuracy of probability estimates.</li>
+<li>Maize-growing regions in the US and China account for 60% of global maize production.</li>
+<li>The probability of a major simultaneous shock occurring in both regions is estimated at up to 6% per decade, occurring under physically plausible climate states.</li>
+<li>A macro-scale joint analysis of global maize yields.</li>
+</ol> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <p>20180525<br>
+<a href="https://arxiv.org/pdf/1704.02965.pdf">Using convolutional networks and satellite imagery to identify patterns in urban environments at a large scale</a></p>
+<blockquote>
+<p>速读 deep learning 在城市应用<br>
+Urban planning applications (energy audits, investment, etc.) require an understanding of built infrastructure and its environment,<br>
+i.e., both low-level, physical features (amount of vegetation, building area and geometry etc.), as well as higher-level concepts such as land use classes (which encode expert understanding of socioeconomic end uses).</p>
+<ul>
+<li>微观层面 和宏观层面 看法不同</li>
+<li>imageNet transfer learning 过来到自己的数据上。已经有了label</li>
+</ul>
+</blockquote>
+<p>Benchmark 数据集再调试模型的时候很有用。文章提供两个数据集还是很有用。(Existing land use benchmark datasets)</p>
+<ul>
+<li>UC Merced. is dataset was published in 2010 and contains 2100 256 × 256, 1m/px aerial RGB images over 21 land use classes. It is considered a “solved problem”, as modern neural network based classifiers have achieved > 95% accuracy on it.</li>
+<li>DeepSat.DeepSat dataset1 was released in 2015. It contains two benchmarks: the Sat-4 data of 500, 000 images over 4 land use classes (barren land, trees, grassland, other), and the Sat-6 data of 405, 000 images over 6 land use classes (barren land, trees, grassland, roads, buildings, water bodies). All the samples are 28×28 in size at a 1m/px spatial resolution and contain 4 channels (red, green, blue, and NIR - near infrared). Currently less than two years old, this dataset is already a “solved problem”, with previous studies (and our own experiments) achieving classification accuracies</li>
+</ul>
+<p><a href="https://www.sciencedirect.com/science/article/pii/S0167880917301962?_rdoc=1&#x26;_fmt=high&#x26;_origin=gateway&#x26;_docanchor=&#x26;md5=b8429449ccfc9c30159a5f9aeaa92ffb&#x26;ccp=y">Spatio-temporal patterns of soil organic carbon and pH in relation to environmental factors—A case study of the Black Soil Region of Northeastern China - ScienceDirect</a></p>
+<blockquote>
+<p>速读 结论<br>
+The principal factors impacting SOC and pH included: precipitation, gully density, forested land and grain yield. There was significant covariation between natural and human factors in forming these spatial patterns. Anthropogenic disturbance had a larger influence on the distribution of SOC than on the distribution of pH.</p>
+</blockquote>
+<p>根据制图分析了人在环境分布中起到了很大的作用。</p>
+<p>20170526<br>
+<a href="https://arxiv.org/abs/1512.00567">Rethinking the Inception Architecture for Computer Vision</a></p>
+<blockquote>
+<p>深读</p>
+</blockquote>
+<p>5x5 比3x3 快了2.78倍，但是用两个2x2 代替3x3只减少了11%的工作量</p>
+<p>一个 feature map 通过一个卷积计算 所谓的共享权重和偏置项</p>
+<p>两个3x3 代替一个5x5 可以理解为在一个5x5的区域先用一个3x3 再接着一个fc.</p>
+<p><a href="https://www.sciencedirect.com/science/article/pii/S0168169916302460?_rdoc=1&#x26;_fmt=high&#x26;_origin=gateway&#x26;_docanchor=&#x26;md5=b8429449ccfc9c30159a5f9aeaa92ffb">Fine crop mapping by combining high spectral and high spatial resolution remote sensing data in complex heterogeneous areas - ScienceDirect</a></p>
+<p>> 速读</p>
+<p>多数据集合解决土地分类的问题</p>
+<ol>
+<li>仅使用高空间分辨率或仅高光谱分辨率的遥感数据很难高精度地绘制作物。</li>
+<li>由于高空间分辨率数据的光谱分辨率太低，在高空间分辨率数据中，不同植被类型的光谱分辨率非常小。使用高空间分辨率数据很难区分不同的植被类型。</li>
+<li>对于高光谱分辨率的遥感数据，由于这些数据的空间分辨率低，很难排除作物中的道路，桥梁和排水沟等线状物体。</li>
+<li>针对这一问题，提出并结合江苏省苏州市将高空域和高光谱分辨率遥感数据结合用于异构地区的基于对象的精细作物制图方法。首先，纯农作物多边形是从0.5米的土地数据中获得的。由于空间分辨率高，非耕地可以很容易地从耕地中分离出来。然后，使用Hyperion数据为每个纯农作物多边形的作物分类。</li>
+<li>结果表明，该方法可以对复杂异构地区的作物进行地图定位，总体精度高于95％，远高于仅使用高空间分辨率数据或只有高光谱分辨率数据进行分类的地图的准确度，分别为58.78％和77.54％。</li>
+</ol>
+<p><a href="http://iopscience.iop.org/article/10.1088/1748-9326/aa6cb9/meta;jsessionid=BAD1384B621DE19286885CDF704A9CF0.c3.iopscience.cld.iop.org">Using climate model simulations to assess the current climate risk to maize production - IOPscience</a></p>
+<blockquote>
+<p>速读</p>
+</blockquote>
+<ol>
+<li>对气候变率相关的收益冲击的研究相对较少。</li>
+<li>短观测产量记录不足以对自然年际变率进行抽样，从而限制了概率评估的准确性。</li>
+<li>美国和中国玉米种植地区提供了全球60％的玉米。</li>
+<li>两个地区同时发生重大影响事件的可能性估计高达每10年6％，并且出现在物理可信的气候状态。</li>
+<li>宏观尺度联合分析全球玉米产量</li>
+</ol> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2018/06/07/LSTM-and-Maize-Yield/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">Predicting Village-Scale Corn Yields with LSTM</span> </a> <a class="post-nav-item" href="/2018/05/01/deep-learning-in-deep-learning/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">&quot;Deep Learning&quot; Your Deep Learning Models</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

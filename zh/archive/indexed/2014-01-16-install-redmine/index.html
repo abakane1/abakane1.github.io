@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2014/01/16/install-redmine/"><title>redmine 安装手记</title><meta http-equiv="refresh" content="0;url=/2014/01/16/install-redmine/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>redmine 安装手记</h1> <span data-pagefind-meta="result_url:/2014/01/16/install-redmine/?lang=zh"></span> <ul>
+<li>
+<p>在的项目组用redmine看着很不错。凑巧自己带的团队也需要一个项目管理的软件，就查了资料准备自己搭建一个。</p>
+</li>
+<li>
+<p>环境，win2003 RC2</p>
+</li>
+<li>
+<p>使用一键安装很顺利，自带apache mysql ruby rails 跑起来也没多大问题。</p>
+</li>
+<li>
+<p>但是服务器上已经有装好的mysql 和apahce 就想着折腾下倒腾到一块吧。</p>
+</li>
+<li>
+<p>redmine 用的2.4.2 mysql 5.5 ruby 1.9.3 rails 4.0.2 装ruby rails 实在是麻烦，还是依赖了railsinstaller。一键安装，测试安装的方法</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>cmd</span></span>
+<span class="line"><span>rails -v</span></span>
+<span class="line"><span>ruby -v</span></span></code></pre>
+</li>
+<li>
+<p>能看到版本号就ok了。</p>
+</li>
+<li>
+<p>安装ruby能用的mysql 驱动。因为我用的mysql 5.5 和ruby 1.9.3 用到了mysql2的包</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>gem install mysql2 -- --with-mysql-dir="your mysql directory"</span></span>
+<span class="line"><span>例如我的mysql 是用的xampp包</span></span>
+<span class="line"><span>就会是 gem install mysql2 -- --'with-mysql-dir="D:\xampp\mysql"'</span></span></code></pre>
+</li>
+<li>
+<p>然后切到redmine 的目录做bundle 安装。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>gem install bundler</span></span>
+<span class="line"><span>bundle install without development test sqlite postgresql </span></span></code></pre>
+</li>
+<li>
+<p>一般来说问题来了</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>做session</span></span>
+<span class="line"><span>rake generate_secret_token</span></span></code></pre>
+<h1 id="因为是问题所以突出提示找不到mysql2so包">因为是问题所以突出，提示找不到mysql2.so包</h1>
+</li>
+<li>
+<p>已经试验过没有的办法</p>
+<ol>
+<li>而这个文件确确实实是能找得到的。</li>
+<li>找mysql 官网上的libmysq.dll加入到ruby 的bin 中，无效</li>
+<li>使用mysql 而不是mysql2 同样提示找不到这个包。</li>
+<li>给svn配了环境变量也不行。</li>
+</ol>
+</li>
+</ul>
+<h1 id="实在不行还是用了一键安装但是svn因为是https的问题又无法check-out">实在不行还是用了一键安装，但是svn因为是https的问题又无法check out</h1>
+<p>网上找的方法</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>1. 打开cmd ， 输入：</span></span>
+<span class="line"><span>cd &#x3C;%redmine所在文件夹%></span></span>
+<span class="line"><span>svn --config-dir webserverRedmine co https://&#x3C;目标SVN地址> &#x3C;文件夹名>（文件夹名随意，该文件夹会生成在cmd的当前工作目录，是从svn服务器上同步下来的内容，可以删除）。</span></span>
+<span class="line"><span>命令输入完成后，会出现提示，输入svn用户名和密码，然后又提示：“是否永久保存ssl凭证?”输入p确定。</span></span>
+<span class="line"><span>此时会在redmine所在文件夹下生成webserverRedmine目录，目录内容为该SVN的ssl凭证。</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>2. 修改&#x3C;%redmine所在文件夹%>\lib\redmine\scm\adapters\文件夹下subversion_adapter.rb的内容。</span></span>
+<span class="line"><span>    修改为：</span></span>
+<span class="line"><span>    def credentials_string </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    str = '' </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    str &#x3C;&#x3C; " --username #{shell_quote(@login)}" unless @login.blank? </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    str &#x3C;&#x3C; " --password #{shell_quote(@password)}" unless @login.blank? || @password.blank? </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    str &#x3C;&#x3C; " --trust-server-cert --no-auth-cache --non-interactive --config-dir \"redmine所在文件夹\""  </span></span>
+<span class="line"><span>    //（注意：路径最后的文件夹不要加斜杠） </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    str </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    end </span></span></code></pre>
+<ul>
+<li>会让整个链接断开，整个网站都出现server time out</li>
+<li>确实这样一个下午和晚上就过去了。待续。</li>
+</ul> </article> <p data-pagefind-ignore><a href="/2014/01/16/install-redmine/?lang=zh">前往博客原网址 →</a></p> </body></html>

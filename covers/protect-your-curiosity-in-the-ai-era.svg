@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <radialGradient id="paper" cx=".45" cy=".42" r=".76">
+      <stop stop-color="#f8faff"/>
+      <stop offset="1" stop-color="#d9e8fd"/>
+    </radialGradient>
+    <radialGradient id="lens">
+      <stop stop-color="#f8faff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#b4d2f5" stop-opacity=".68"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#5b8cf0" opacity=".28"/>
+    </pattern>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h1200v675H0z"/>
+  <rect x="91" y="82" width="1018" height="511" rx="30" fill="url(#dots)"/>
+  <rect x="152" y="117" width="896" height="441" rx="27" fill="#f8faff" stroke="#b4d2f5" stroke-width="2"/>
+  <path d="M215 465h108v-88h130v-97h-74v-70h185m-241 167H251v-81m202 81h104v82h86m-264-179h-85v-61m270-9h122v-52m-122 52v86h93v45h90m-190 36v-39m86 121v49h142m-311-43v53h87m219-181h137m-118-112v-68m87 261h102v-99" fill="none" stroke="#b4d2f5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M215 465h108v-88h130v-97h-74v-70h185v86h93v45h90" fill="none" stroke="#5b8cf0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#f8faff" stroke="#5b8cf0" stroke-width="3">
+    <circle cx="215" cy="465" r="8"/>
+    <circle cx="379" cy="280" r="7"/>
+    <circle cx="564" cy="210" r="7"/>
+    <circle cx="657" cy="296" r="7"/>
+  </g>
+  <circle cx="776" cy="314" r="111" fill="#8fbbff" opacity=".2"/>
+  <path d="m838 375 93 93" stroke="#1a2a40" stroke-width="24" stroke-linecap="round"/>
+  <path d="m884 420 62 62" stroke="#5b8cf0" stroke-width="36" stroke-linecap="round"/>
+  <circle cx="774" cy="308" r="105" fill="url(#lens)" stroke="#1a2a40" stroke-width="7"/>
+  <path d="M694 283a85 85 0 0 1 61-57" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+  <path d="M747 341c21-5 30-17 35-38 5 21 14 33 35 38-21 5-30 17-35 38-5-21-14-33-35-38Z" fill="#f8faff" stroke="#5b8cf0" stroke-width="3"/>
+</svg>

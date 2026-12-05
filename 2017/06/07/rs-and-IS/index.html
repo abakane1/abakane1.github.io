@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Remote Sensing and IS: Land Use Under Complex Conflict Impacts · Zuliang Zhao</title><meta name="description" content="Notes on a remote sensing study showing how Islamic State control reshaped agricultural land use in Syria and Iraq."><link rel="canonical" href="https://doubixie.com/2017/06/07/rs-and-IS/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="Remote Sensing and IS: Land Use Under Complex Conflict Impacts · Zuliang Zhao"><meta property="og:description" content="Notes on a remote sensing study showing how Islamic State control reshaped agricultural land use in Syria and Iraq."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2017/06/07/rs-and-IS/"><meta property="article:published_time" content="2017-06-07T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Remote Sensing and IS: Land Use Under Complex Conflict Impacts · Zuliang Zhao"><meta name="twitter:description" content="Notes on a remote sensing study showing how Islamic State control reshaped agricultural land use in Syria and Iraq."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2017/06/07/rs-and-IS/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="Table of contents" data-english-only="archive" data-pagefind-ignore> <p class="toc-title">Contents</p> <ul class="toc-list"> <li> <a href="#background">Background</a> </li><li> <a href="#data-and-methods">Data and Methods</a> </li><li> <a href="#figures-are-available-in-the-original-paper">Figures are available in the original paper</a> </li><li> <a href="#analysis">Analysis</a> </li><li> <a href="#conclusions">Conclusions</a> </li><li> <a href="#original-paper">Original Paper</a> </li> </ul> </aside> <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2017)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2017）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2017-06-07T00:00:00.000Z">Jun 7, 2017</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/Papers/">Papers</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="Remote Sensing and IS: Land Use Under Complex Conflict Impacts" data-title-zh="RS和IS，复杂影响下的土地利用"> Remote Sensing and IS: Land Use Under Complex Conflict Impacts </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: RS和IS，复杂影响下的土地利用 </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/ML/">#ML</a><a class="badge badge-muted" href="/tags/RS/">#RS</a> </div> </header>  <div id="archive-en-view" class="prose"> <blockquote>
+<p>A very interesting paper to read: it examines agricultural land use in territories seized by IS (in Syria and Iraq) to study the impacts of socioeconomic and armed conflict. Using remote sensing (RS) as the primary data source, it uncovers conclusions completely different from those of conventional research methods.</p>
+</blockquote>
+<h2 id="background">Background</h2>
+<ol>
+<li>Land surface systems can change either gradually or abruptly, and cropland is no exception.</li>
+<li>Time-series changes in the NDVI index reveal the expansion and abandonment of cropland.</li>
+<li>Regional military conflict, on one hand, causes casualties and displacement, leading to a drop in agricultural output; on the other hand, armed groups seek ways to boost agricultural production for revenue, and civilians also ramp up farming due to higher food demand—driving agricultural output up.</li>
+<li>For conflict zones, data is inherently scarce. Without accurate analysis of agricultural production, it’s impossible to tell whether aid is sufficient. RS fundamentally solves this problem, because RS was created specifically to obtain data that cannot be gathered through other observation methods—especially in areas that are inaccessible or dangerous for humans.</li>
+<li>The selected study area covers IS-occupied territories (parts of Syria and Iraq), where 30% of IS tax revenue came from agriculture. Between 2000 and 2013, irrigated agricultural production in Syria’s Orontes basin reportedly fell by 15% to 30%. Another study observed stability in agricultural production within IS-controlled areas, even though cultivated area was expected to decline due to population outflow from conflict zones (Jaafar and Woertz, 2016). Thus, the impact of land seizures in parts of Syria and Iraq on agricultural production remained unclear.</li>
+</ol>
+<h2 id="data-and-methods">Data and Methods</h2>
+<ol>
+<li>
+<p>The boundary basemap comes from the Institute for the Study of War (ISW), dividing the region mainly into three categories: IS-controlled areas, attack zones, and support/logistics zones.<br>
+<img src="https://ws4.sinaimg.cn/large/006tNbRwly1fw3eanbshtj30hj07y0v0.jpg" alt="map"></p>
+</li>
+<li>
+<p>MOD09 250m 8-day composite data, used to compute NDVI.</p>
+</li>
+<li>
+<p>Land cover classification to separate cropland from other land types. Training samples were selected from 2003, 2007, 2013, and 2015 using MODIS, Landsat ETM, and OLI.</p>
+</li>
+<li>
+<p>Random forest classification in GRASS GIS to map cropland distribution.</p>
+</li>
+<li>
+<p>66% of the data was used for modeling, and the remaining data for cross-validation.</p>
+</li>
+<li>
+<p>TRMM precipitation data was also used to track land-use changes.</p>
+<h2 id="figures-are-available-in-the-original-paper">Figures are available in the original paper</h2>
+</li>
+</ol>
+<h2 id="analysis">Analysis</h2>
+<ol>
+<li>By June 2015, IS controlled 15% of Iraq’s and one-third of Syria’s agricultural land.</li>
+<li>Nearly 5% of IS-held territory had transitioned from fallow/bare land to cropland by 2015. This shift was especially common in northern Nineveh in Iraq, both inside and outside IS zones.</li>
+<li>However, because the conflict displaced more than 15 million people in Syria and Iraq, land abandonment was expected. From 2000–2013 to 2015, 7% of previously abandoned cropland shifted to fallow/bare land, whereas in IS-controlled areas only 5% of cropland converted to fallow/bare land.</li>
+<li>In non-IS areas, 52% of high-intensity cropland dropped from double-cropping to single-cropping—showing the impact of war—while no significant change occurred inside IS-controlled areas.</li>
+<li>Even after incorporating rainfall data, rainfall alone could not explain the cropland changes inside IS territory. This demonstrates that relationships become extremely complex in conflict settings.</li>
+</ol>
+<h2 id="conclusions">Conclusions</h2>
+<ol>
+<li>According to the paper’s findings, cropland in Syria and Iraq had already been going fallow over time, which differs from the FAO’s claim that insufficient infrastructure in the two countries caused the drop in output. Moreover, because of IS’s presence, the need for sustained food supplies and financial backing actually drove more intensive, higher-efficiency agriculture inside IS-occupied areas, whereas lower-efficiency farmland tended to expand in non-occupied areas.</li>
+<li>The impacts of armed conflict on land use can be multifaceted. This shows that RS plays a huge role in capturing and establishing the relationship between armed conflict and land use, while also overturning several conventional assumptions.</li>
+</ol>
+<h2 id="original-paper">Original Paper</h2>
+<p><a href="http://iopscience.iop.org/article/10.1088/1748-9326/aa673a/meta#erlaa673as3">How conflict affects land use: agricultural activity in areas seized by the Islamic State - IOPscience</a></p> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <blockquote>
+<p>一篇很有意思的文章阅读，选取IS夺取的土地利用（叙利亚和伊拉克）情况来研究社会经济冲突和武装冲突对农业土地利用的影响。以RS为主要获取数据来源发现一些和原来研究方法完全不一样的结论。</p>
+</blockquote>
+<h2 id="背景知识">背景知识</h2>
+<ol>
+<li>陆面系统可以缓慢变化也可以能突然变化，耕地也是如此。</li>
+<li>通过时间序列上的NVDI指数变化发现耕地的开发和弃用。</li>
+<li>地区军事冲突，在一方面导致人民死亡和逃亡，导致农业生成的下降；而另外一方面，军队为了获取收入，也会想办法增加农业产量，人民也会因为食物的需求增加而加大农业生产，从而带来农业生产的上升。</li>
+<li>对于冲突区域，数据天然缺失。而如果无法正确分析农业生产，则无法确定给予的援助是否足够。而RS从根本上解决这个问题，因为RS的出现就是为了解决获取无法通过其他观测手段获取数据的一个技术。尤其针对人类无法到达和存在危险的区域。</li>
+<li>选取的研究区域属于IS占领区（叙利亚和伊拉克部分地区），IS 税收 30% 来自农业。据报道，叙利亚2000年至2013年期间，Orontes流域的灌溉农业生产已下降了15％至30％。另外一项研究虽然观察到IS控制地区农业生产的稳定性，尽管由于冲突地区的人口流出而预计耕地面积有所下降（Jaafar和Woertz，2016年）。因此，叙利亚和伊拉克部分地区的土地扣押对农业生产的影响仍不清楚。</li>
+</ol>
+<h2 id="数据方法">数据方法</h2>
+<ol>
+<li>
+<p>用的边界底图来自战争研究中心（ISW），主要把区域分成三类，IS控制区，攻击区，后勤区<br>
+<img src="https://ws4.sinaimg.cn/large/006tNbRwly1fw3eanbshtj30hj07y0v0.jpg" alt="map"></p>
+</li>
+<li>
+<p>MOD09 250M 8天合成。计算NDVI</p>
+</li>
+<li>
+<p>地表识别，用于区分农用地和其他的土地类型。训练数据选取2003，2007，2013和2015.训练数据用MODIS LANDSAT ETM和OLI</p>
+</li>
+<li>
+<p>用GRASS GIS 跑随机森林树的方法获取农用地分布。</p>
+</li>
+<li>
+<p>66%数据用来建模，剩下的数据做交叉验证。</p>
+</li>
+<li>
+<p>同时也采用了TRMM的数据来跟踪土地变化。</p>
+<h2 id="图可以看原文">图可以看原文</h2>
+</li>
+</ol>
+<h2 id="分析">分析</h2>
+<ol>
+<li>至到2015年6月，IS控制了伊拉克15%和叙利亚三分之一农业区。</li>
+<li>其中近5％的IS区域在2015年已经从休耕/裸露的土地转变为农田。这种变化在尼尼瓦北部尤为普遍在伊拉克境内，IS区内外均有区域。</li>
+<li>但是，由于冲突造成1500多万人因叙利亚和伊拉克而被迫离开家园，预计会放弃土地。 2000 - 2013年，7％的农田从遗弃在2015年改为休耕/裸露的土地。 而IS控制区域只有5％的农田被转化为休耕/裸土。</li>
+<li>非IS区域高强度的农田 52%又原本的两次收获变成一次收获。表面收到战争影响，但是IS控制区内并没有发生明显的变化。</li>
+<li>因为结合了降雨数据，但是发现仅用降雨数据无法解释IS区域内农田变化的情况。这证明在冲突背景下，关系变得极其复杂。</li>
+</ol>
+<h2 id="结论">结论</h2>
+<ol>
+<li>按照本文的结论，叙利亚和伊拉克的农田随着时间推移，已经开始出现休耕，这个和FAO所述这两国基础建设不足导致产量减少不同。而且，由于IS的出现，在IS占领区内，由于需要长期的食物补给和经济支持，反而推进了高效农业的前进。而在非占领区，低效率的农田生产有扩张的趋势。</li>
+<li>武装冲突对土地利用影响可能是多样化的。从而发现RS对获取和建立武装冲突和土地利用之间关系起到了极大的推进作用，在另外一方面也推翻了一些常规认知。</li>
+</ol>
+<h2 id="原文如下">原文如下</h2>
+<p><a href="http://iopscience.iop.org/article/10.1088/1748-9326/aa673a/meta#erlaa673as3">How conflict affects land use: agricultural activity in areas seized by the Islamic State - IOPscience</a></p> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2017/06/19/papers-per-weeks-1/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">Last Week&#39;s Paper Roundup</span> </a> <a class="post-nav-item" href="/2017/06/05/tensorflow-00/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">TensorFlow Setup Notes - 00</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

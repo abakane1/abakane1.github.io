@@ -1,0 +1,194 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Last Week&#39;s Paper Roundup · Zuliang Zhao</title><meta name="description" content="Notes on six remote sensing and agricultural modeling papers covering phenology, FMIS adoption, nighttime lights, and crop yields."><link rel="canonical" href="https://doubixie.com/2017/06/19/papers-per-weeks-1/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="Last Week's Paper Roundup · Zuliang Zhao"><meta property="og:description" content="Notes on six remote sensing and agricultural modeling papers covering phenology, FMIS adoption, nighttime lights, and crop yields."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2017/06/19/papers-per-weeks-1/"><meta property="article:published_time" content="2017-06-19T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Last Week's Paper Roundup · Zuliang Zhao"><meta name="twitter:description" content="Notes on six remote sensing and agricultural modeling papers covering phenology, FMIS adoption, nighttime lights, and crop yields."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2017/06/19/papers-per-weeks-1/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="Table of contents" data-english-only="archive" data-pagefind-ignore> <p class="toc-title">Contents</p> <ul class="toc-list"> <li class="toc-depth-3"> <a href="#1-an-improved-scheme-for-rice-phenology-estimation-based-on-time-series-multispectral-hj-1ab-and-polarimetric-radarsat-2-data">1. An improved scheme for rice phenology estimation based on time-series multispectral HJ-1A/B and polarimetric RADARSAT-2 data</a> </li><li class="toc-depth-3"> <a href="#2-factors-influencing-the-adoption-of-farm-management-information-systems-fmis-by-brazilian-citrus-farmers">2. Factors influencing the adoption of Farm Management Information Systems (FMIS) by Brazilian citrus farmers</a> </li><li class="toc-depth-3"> <a href="#3-multi-scale-analysis-of-relationship-between-imperviousness-and-urban-tree-height-using-airborne-remote-sensing">3. Multi-scale analysis of relationship between imperviousness and urban tree height using airborne remote sensing</a> </li><li class="toc-depth-3"> <a href="#4-advances-in-using-multitemporal-night-time-lights-satellite-imagery-to-detect-estimate-and-monitor-socioeconomic-dynamics">4. Advances in using multitemporal night-time lights satellite imagery to detect, estimate, and monitor socioeconomic dynamics</a> </li><li class="toc-depth-3"> <a href="#5-spatio-temporal-patterns-of-winter-wheat-yield-potential-and-yield-gap-during-the-past-three-decades-in-north-china">5. Spatio-temporal patterns of winter wheat yield potential and yield gap during the past three decades in North China</a> </li> </ul> </aside> <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2017)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2017）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2017-06-19T00:00:00.000Z">Jun 19, 2017</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/Papers/">Papers</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="Last Week's Paper Roundup" data-title-zh="上周论文总结"> Last Week&#39;s Paper Roundup </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: 上周论文总结 </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/RS/">#RS</a><a class="badge badge-muted" href="/tags/GIS/">#GIS</a><a class="badge badge-muted" href="/tags/Ago/">#Ago</a> </div> </header>  <div id="archive-en-view" class="prose"> <h3 id="1-an-improved-scheme-for-rice-phenology-estimation-based-on-time-series-multispectral-hj-1ab-and-polarimetric-radarsat-2-data">1. <a href="http://www.sciencedirect.com/science/article/pii/S0034425717301669">An improved scheme for rice phenology estimation based on time-series multispectral HJ-1A/B and polarimetric RADARSAT-2 data</a></h3>
+<ol start="0">
+<li>Combines radar data with RS data to estimate rice phenology. Picks a few sample sites—pretty interesting.</li>
+</ol>
+<h3 id="2-factors-influencing-the-adoption-of-farm-management-information-systems-fmis-by-brazilian-citrus-farmers">2. <a href="http://www.sciencedirect.com/science/article/pii/S0168169916302629">Factors influencing the adoption of Farm Management Information Systems (FMIS) by Brazilian citrus farmers</a></h3>
+<ol>
+<li>This paper investigates the determinants of citrus farmers’ decisions to adopt computers and Farm Management Information Systems (FMIS). Primary data were collected from a random representative sample of 98 citrus farmers in São Paulo State, Brazil. The data were analyzed using logit and count data (Poisson regression) models, enabling hypothesis testing on the effects of ten variables on farmers’ decisions.</li>
+<li>Results from the logit model show that education and production scale have a positive and statistically significant effect on computer adoption, whereas experience has a negative effect. FMIS adoption and intensity of use are positively influenced by managerial overconfidence, production scale, and the use of technical assistance. Contract adjustments and farmer experience negatively affect FMIS adoption. The results confirm the main hypotheses and help inform new strategies for broader dissemination of FMIS in Brazil’s citrus industry, which is linked to improving farm efficiency.</li>
+<li>Feels kind of thin—I originally thought it would introduce a new method, but in the end it’s just sending out questionnaires everywhere. Of course you’ll get data that way.</li>
+</ol>
+<h3 id="3-multi-scale-analysis-of-relationship-between-imperviousness-and-urban-tree-height-using-airborne-remote-sensing">3. <a href="http://www.sciencedirect.com/science/article/pii/S0034425717301487">Multi-scale analysis of relationship between imperviousness and urban tree height using airborne remote sensing</a></h3>
+<ol start="0">
+<li>Uses LiDAR data to measure urban tree stem height; seems to be photogrammetry-related, didn’t really follow the specifics.</li>
+</ol>
+<h3 id="4-advances-in-using-multitemporal-night-time-lights-satellite-imagery-to-detect-estimate-and-monitor-socioeconomic-dynamics">4. <a href="http://www.sciencedirect.com/science/article/pii/S0034425717300068">Advances in using multitemporal night-time lights satellite imagery to detect, estimate, and monitor socioeconomic dynamics</a></h3>
+<ol start="0">
+<li>Monitoring socioeconomic conditions with nighttime RS data.</li>
+<li>Review paper—very interesting and worth a read. Really wish I could find someone to collaborate with on this area.</li>
+<li>Compares studies using NTL data from DMSP-OLS and Suomi NPP VIIRS DNB.</li>
+<li>Multitemporal NTL data can serve as a reliable proxy for socioeconomic dynamics.</li>
+<li>NTL predicts GDP better for long-term population growth than for short-term declines.</li>
+<li>Future studies can take advantage of VIIRS’s superior sensitivity and onboard calibration.</li>
+<li>Still, I care more about whether nighttime RS data can be used for agricultural disasters, like extreme heat or something.</li>
+<li>A related paper: <a href="http://ieeexplore.ieee.org/abstract/document/7924583/">City nighttime light variations using ISS images - IEEE Xplore Document</a>
+<ol>
+<li>Captures urban nighttime lighting at high resolution to reflect urban poverty distribution.</li>
+<li>Earlier studies using coarse-resolution DMSP-OLS nighttime lights showed correlations between light intensity and poverty. International Space Station (ISS) nighttime photographs offer higher resolution, enabling analysis at finer levels of disaggregation—especially intra-urban variations. The aim of this study is to examine the capability of ISS imagery to analyze intra-urban nighttime variations compared with DMSP-OLS, and whether these variations correlate with residential land-use changes and socioeconomic characteristics. The two cities analyzed are Dar es Salaam, Tanzania in East Africa, and Mumbai, India. We performed correlation analysis between ISS nighttime light imagery and VHR image classification results, land-use maps, as well as built-up and population density. The results show that, in contrast to relatively dark deprived areas of the cities (such as slums), intra-urban variations exhibit the highest nighttime light values along major transport corridors and industrial zones. Moreover, differences between Dar es Salaam and Mumbai are also apparent. Deprived areas in Dar es Salaam generally show lower nighttime light values than those in Mumbai. However, poor areas in Mumbai exhibit nighttime light values typical of large, generally under-lit slum areas. Our findings confirm that ISS data are a more relevant data source than DMSP-OLS data for generating baseline indicators in quality-of-life, environmental, and deprivation studies, due to their higher resolution and public availability, though reliable interpretation requires city-specific contextual knowledge.</li>
+</ol>
+</li>
+</ol>
+<h3 id="5-spatio-temporal-patterns-of-winter-wheat-yield-potential-and-yield-gap-during-the-past-three-decades-in-north-china">5. <a href="http://www.sciencedirect.com/science/article/pii/S0378429017302873">Spatio-temporal patterns of winter wheat yield potential and yield gap during the past three decades in North China</a></h3>
+<ol>
+<li>
+<p>Good reference for designing experiments: crop model + high-density MeteoData + HPC can really change a lot of baseline assumptions.</p>
+</li>
+<li>
+<p>To formulate strategies for sustainable intensification of agricultural production, it is necessary to obtain accurate, spatially explicit knowledge of crop yield potential and yield gaps.</p>
+</li>
+<li>
+<p>In this study, the researchers estimated winter wheat yield potential in North China for 1981–2008 using a validated large-scale crop model, MCWLA-Wheat,</p>
+</li>
+<li>
+<p>with ensemble simulations on each 0.5°×0.5° grid cell.</p>
+</li>
+<li>
+<p>Ensemble simulations were used to better represent heterogeneous climate, soil, and cultivar conditions over large areas. Based on the simulation results, spatio-temporal patterns of actual winter wheat yield, yield potential, and yield gap were evaluated.</p>
+</li>
+<li>
+<p>Wheat yields rose across more than 90% of counties. However, 30.1% of counties had already experienced yield stagnation. Average yield potential was generally around 5,000–8,000 kg/ha. Yield potential under water-limited conditions showed considerably smaller values, ranging from 2,000 to 5,000 kg/ha. Around 62% of counties had yield gaps generally below 40% of potential yield, indicating relatively limited room for further yield improvement.</p>
+</li>
+<li>
+<p>During the study period, yield potential declined in most counties due to significant temperature increases and reduced solar radiation. In contrast, increases in yield potential in western and southeastern regions were attributable to increased solar radiation during the growing season. Overall, due to shifts in yield potential and rapid growth in actual yield—especially in the North China Plain—yield gaps declined substantially over the past few decades, dropping by 1–3% per year. These patterns imply shrinking room to further increase yields.</p>
+</li>
+<li>
+<p>If combined with cultivar data, it would probably be even more convincing.</p>
+</li>
+<li>
+<p><code>County-level agricultural winter wheat yield statistics for 1981–2008 were obtained from the "Agricultural Yearbooks" of each province in the study area and unpublished data from county-level statistics bureaus (Tao et al., 2012a).</code> Wait—seriously, you can just write “unpublished data” right there in the paper?!</p>
+</li>
+<li>
+<p>A related paper: <a href="http://www.sciencedirect.com/science/article/pii/S0034425717301645">Towards fine resolution global maps of crop yields: Testing multiple methods and satellites in three countries</a></p>
+<ol>
+<li>One of the biggest challenges in monitoring food security is providing reliable crop yield information that is temporally consistent and spatially scalable.</li>
+<li>An ideal yield dataset should not only scale globally and span multiple years, but also have sufficient spatial granularity to characterize field- and sub-field-level productivity.</li>
+<li>satellite-based Crop Yield Mapper (SCYM)</li>
+<li>Combines crop model simulations with imagery and weather data</li>
+<li>30m resolution yield estimates without the need for ground calibration.</li>
+</ol>
+</li>
+</ol>
+<h5 id="6-comparison-of-sentinel-2-and-landsat-8-in-the-estimation-of-boreal-forest-canopy-cover-and-leaf-area-index">6. <a href="http://www.sciencedirect.com/science/article/pii/S0034425717301256">Comparison of Sentinel-2 and Landsat 8 in the estimation of boreal forest canopy cover and leaf area index</a></h5>
+<p>Comparing Sentinel-2 and Landsat 8 on canopy cover and LAI</p>
+<ol>
+<li>Sentinel-2 slightly better than Landsat 8 in the estimation of canopy cover and LAI.</li>
+<li>The 705 nm red edge band was commonly selected into the Sentinel-2 models.</li>
+<li>When using similar bands, the accuracies of Sentinel-2 and Landsat 8 were similar.<br>
+4.</li>
+</ol> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <h3 id="1-an-improved-scheme-for-rice-phenology-estimation-based-on-time-series-multispectral-hj-1ab-and-polarimetric-radarsat-2-data">1. <a href="http://www.sciencedirect.com/science/article/pii/S0034425717301669">An improved scheme for rice phenology estimation based on time-series multispectral HJ-1A/B and polarimetric RADARSAT-2 data</a></h3>
+<ol start="0">
+<li>雷达数据结合RS数据估算水稻生育期。选了几个点，还是很有趣的。</li>
+</ol>
+<h3 id="2-factors-influencing-the-adoption-of-farm-management-information-systems-fmis-by-brazilian-citrus-farmers">2. <a href="http://www.sciencedirect.com/science/article/pii/S0168169916302629">Factors influencing the adoption of Farm Management Information Systems (FMIS) by Brazilian citrus farmers</a></h3>
+<ol>
+<li>本文研究了柑橘农民采用电脑和农场管理信息系统（FMIS）决策的决定因素。从巴西圣保罗州的98名柑橘农民的随机代表样本中收集了主要数据。使用logit和count数据（泊松回归）模型分析数据，从而能够对十个变量对农民决策的影响进行测试假设。</li>
+<li>logit模型的结果表明，教育和生产规模对计算机的采用具有积极和统计显着的影响，而经验则产生负面影响。 FMIS的采用和使用强度受到过度自信的管理，生产规模和技术援助的使用的积极影响。合同调整和农民经验对采用FMIS有不利影响。结果证实了主要假设，并有助于制定FMIS在巴西柑橘产业中更广泛传播的新策略，这与提高农场效率有关。</li>
+<li>总有种水水的感觉，原以为会是新的方法，其实还是去各地发问卷调查。那当然会有数据。</li>
+</ol>
+<h3 id="3-multi-scale-analysis-of-relationship-between-imperviousness-and-urban-tree-height-using-airborne-remote-sensing">3. <a href="http://www.sciencedirect.com/science/article/pii/S0034425717301487">Multi-scale analysis of relationship between imperviousness and urban tree height using airborne remote sensing</a></h3>
+<ol start="0">
+<li>LiDAR数据来测量城市树木的茎高，好像是摄影测量的内容，具体没看懂。</li>
+</ol>
+<h3 id="4-advances-in-using-multitemporal-night-time-lights-satellite-imagery-to-detect-estimate-and-monitor-socioeconomic-dynamics">4. <a href="http://www.sciencedirect.com/science/article/pii/S0034425717300068">Advances in using multitemporal night-time lights satellite imagery to detect, estimate, and monitor socioeconomic dynamics</a></h3>
+<ol start="0">
+<li>夜间RS数据监控社会经济情况</li>
+<li>综述，很有意思，值得一看，真希望找个人合作做这块。</li>
+<li>比较使用来自DMSP-OLS和Suomi NPP VIIRS DNB的NTL数据的研究。</li>
+<li>多时空NTL数据可以作为社会经济动力学的可靠代理。</li>
+<li>NTL比人口长期增长比短期下降更好地预测国内生产总值。</li>
+<li>未来的研究可以利用VIIRS的卓越灵敏度和车载校准。</li>
+<li>不过我还是更加关注夜间的RS 数据是不是可以用来做农业灾害，比如高温啥的。</li>
+<li>相关的一篇<a href="http://ieeexplore.ieee.org/abstract/document/7924583/">City nighttime light variations using ISS images - IEEE Xplore Document</a>
+<ol>
+<li>通过高分辨率获取到城市夜间灯光情况来反应城市的贫困分布</li>
+<li>早期使用粗分辨率DMSP-OLS夜间光照的研究表明夜光量与贫困之间存在相关性。国际空间站（ISS）夜间照片提供更高的分辨率，可以在较低的分解水平进行分析，特别是城市内部的变化。本研究的目的是检查ISS图像分析城市内夜间差异与DMSP-OLS相比的能力，以及这些差异是否与住宅区土地利用变化和社会经济特征相关。分析的两个城市是东非城市达累斯萨拉姆，坦桑尼亚和印度孟加拉国。我们对ISS夜光图像和VHR图像的分类结果，土地利用图以及建立和人口密度进行相关分析。结果表明，与城市相对较黑暗的贫困地区（如贫民窟）相反，城市内部差异与主要运输线路和工业区的存在有着最高的夜间照明值。此外，达累斯萨拉姆和孟买之间的差异也很明显。达累斯萨拉姆的剥夺地区的夜间光线值一般比孟买的要低。然而，孟买的贫困地区则显示出大量贫民窟地区通常照明不足的夜光值。我们的研究结果证实，ISS数据是一个比DMSP-OLS数据更为相关的数据源，以生成生活质量，环境和剥夺研究的基准指标，因为它们的分辨率更高，公众可获得性更高，但需要具体城市的背景知识可靠的解读。</li>
+</ol>
+</li>
+</ol>
+<h3 id="5-spatio-temporal-patterns-of-winter-wheat-yield-potential-and-yield-gap-during-the-past-three-decades-in-north-china">5. <a href="http://www.sciencedirect.com/science/article/pii/S0378429017302873">Spatio-temporal patterns of winter wheat yield potential and yield gap during the past three decades in North China</a></h3>
+<ol>
+<li>
+<p>可以参考做实验，crop model + 高密度MeteoData + HPC 确实能改变很多基础的认知。</p>
+</li>
+<li>
+<p>要制定农业生产可持续集约化战略，有必要大幅度获得农作物潜力和产量差距的精确，空间上的明确认识。</p>
+</li>
+<li>
+<p>在这项研究中，研究者估算了1981 - 2008年度华北地区冬小麦的产量潜力，使用经过验证的大型作物模型MCWLA-Wheat，</p>
+</li>
+<li>
+<p>每个0.5°×0.5°网格的综合模拟。</p>
+</li>
+<li>
+<p>使用整体模拟来更好地代表大面积气候，土壤和品种的异质条件。根据模拟结果评估冬小麦实际产量，产量潜力和产量差距的时空模式。</p>
+</li>
+<li>
+<p>90％以上的县的小麦产量全面上涨。然而，30.1％的县已经经历了产量停滞。平均产量潜力一般在5000-8000公斤/公顷左右。受限条件下的产量潜力显示出相当小的值，范围从2000到5000 kg / ha。约62％的县的产量差距通常低于潜在产量的40％，表明产量提高的潜力相对较小。</p>
+</li>
+<li>
+<p>在研究期间，由于温度的显着升高和太阳辐射的减少，大多数县的产量下降。相比之下，西部和东南部地区的产量潜力的增加可归因于生长季节的太阳辐射增加。总体而言，由于产量潜力变化和实际产量快速增长，特别是华北平原，过去几十年的产量差距大幅度下降，每年下降1-3％。这些模式意味着空间的缩小以进一步提高产量。</p>
+</li>
+<li>
+<p>如果有品种数据结合，那估计说服力会更加强一些。</p>
+</li>
+<li>
+<p><code>1981 - 2008年度全县农业冬小麦产量统计资料，分别从各省研究区“农业年鉴”和县级统计局未公布的数据中获得（Tao等，2012a）。</code>请问作者大神 未公布数据也能放在论文里面直接说啊。。</p>
+</li>
+<li>
+<p>相关的一篇 <a href="http://www.sciencedirect.com/science/article/pii/S0034425717301645">Towards fine resolution global maps of crop yields: Testing multiple methods and satellites in three countries</a></p>
+<ol>
+<li>监测粮食安全的最大挑战之一是提供可靠的作物产量信息，这些信息在时间上是一致的和具有空间可扩展的。Í</li>
+<li>一个理想的收益数据集不仅可以在全球范围内扩展，而且可以跨越多年，而且还具有足够的空间粒度来表征现场和子域级的生产率。</li>
+<li>satellite-based Crop Yield Mapper (SCYM)</li>
+<li>综合了cop models simulations with imagery and weather data</li>
+<li>30m resolution yield estimates without the need for ground calibration.</li>
+</ol>
+</li>
+</ol>
+<h5 id="6-comparison-of-sentinel-2-and-landsat-8-in-the-estimation-of-boreal-forest-canopy-cover-and-leaf-area-index">6. <a href="http://www.sciencedirect.com/science/article/pii/S0034425717301256">Comparison of Sentinel-2 and Landsat 8 in the estimation of boreal forest canopy cover and leaf area index</a></h5>
+<p>哨兵2 和Landsat 8 在地表覆盖和LAI上对比</p>
+<ol>
+<li>Sentinel-2 slightly better than Landsat 8 in the estimation of canopy cover and LAI.</li>
+<li>The 705 nm red edge band was commonly selected into the Sentinel-2 models.</li>
+<li>When using similar bands, the accuracies of Sentinel-2 and Landsat 8 were similar.<br>
+4.</li>
+</ol> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2017/07/18/something-about-rights/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">Copyright and the Limits of One&#39;s Perspective</span> </a> <a class="post-nav-item" href="/2017/06/07/rs-and-IS/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">Remote Sensing and IS: Land Use Under Complex Conflict Impacts</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

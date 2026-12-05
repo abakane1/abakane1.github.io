@@ -1,0 +1,154 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Notes on The Pragmatic Programmer · Zuliang Zhao</title><meta name="description" content="Reading notes on responsibility, refactoring, and a project that taught me how much it matters to understand the user’s work."><link rel="canonical" href="https://doubixie.com/reading/the-pragmatic-programmer-notes/"><link rel="alternate" hreflang="en" href="https://doubixie.com/reading/the-pragmatic-programmer-notes/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/reading/the-pragmatic-programmer-notes/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/reading/the-pragmatic-programmer-notes/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="Notes on The Pragmatic Programmer · Zuliang Zhao"><meta property="og:description" content="Reading notes on responsibility, refactoring, and a project that taught me how much it matters to understand the user’s work."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/reading/the-pragmatic-programmer-notes/"><meta property="og:image" content="https://doubixie.com/covers/the-pragmatic-programmer-notes.svg"><meta property="article:published_time" content="2012-05-21T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Notes on The Pragmatic Programmer · Zuliang Zhao"><meta name="twitter:description" content="Reading notes on responsibility, refactoring, and a project that taught me how much it matters to understand the user’s work."><meta name="twitter:image" content="https://doubixie.com/covers/the-pragmatic-programmer-notes.svg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/zh/reading/the-pragmatic-programmer-notes/" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh">中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/" aria-current="page"> Reading </a><a class="nav-link" href="/map/"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="Table of contents" data-pagefind-ignore> <p class="toc-title">Contents</p> <ul class="toc-list"> <li> <a href="#a-philosophy-of-programming">A Philosophy of Programming</a> </li><li class="toc-depth-3"> <a href="#take-responsibility">Take responsibility</a> </li><li class="toc-depth-3"> <a href="#manage-my-knowledge-portfolio">Manage my knowledge portfolio</a> </li><li class="toc-depth-3"> <a href="#think-critically">Think critically</a> </li><li class="toc-depth-3"> <a href="#communicate">Communicate</a> </li><li class="toc-depth-3"> <a href="#the-dry-principle">The DRY principle</a> </li><li class="toc-depth-3"> <a href="#orthogonality">Orthogonality</a> </li><li class="toc-depth-3"> <a href="#refactoring">Refactoring</a> </li><li class="toc-depth-3"> <a href="#gui">GUI</a> </li><li class="toc-depth-3"> <a href="#fix-the-problem-not-the-blame">Fix the Problem, Not the Blame</a> </li><li class="toc-depth-3"> <a href="#design-by-contract">Design by contract</a> </li><li class="toc-depth-3"> <a href="#work-with-a-user-to-think-like-a-user">Work with a User to Think Like a User</a> </li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:Reading"> <header class="article-header"> <div class="pub-card-meta"> <a href="/reading/">Reading</a> <span class="badge badge-muted">Books</span> <span class="source-label">Douban</span> <time datetime="2012-05-21T00:00:00.000Z">MAY 21, 2012</time> <span>3 MIN READ</span> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> VIEWS
+</span> </div> <h1 data-pagefind-meta="title"> Notes on The Pragmatic Programmer </h1> <p class="entry-desc">Reading notes on responsibility, refactoring, and a project that taught me how much it matters to understand the user’s work.</p> <p class="reading-subject">The Pragmatic Programmer · <span class="badge" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></span></p>  <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="zh-CN" href="/zh/reading/the-pragmatic-programmer-notes/" data-switch-lang="zh">阅读中文原文 →</a></p> </header> <figure class="article-cover"><img src="/covers/the-pragmatic-programmer-notes.svg" alt="" width="960" height="540"></figure> <div class="prose"><h2 id="a-philosophy-of-programming">A Philosophy of Programming</h2>
+<h3 id="take-responsibility">Take responsibility</h3>
+<p>We can commit to getting something done properly without guaranteeing every single aspect of it. We’re entitled to decline responsibility for impossible work or risks that are too great.</p>
+<p>If you do take responsibility for an outcome, be honest. Have options ready before you deliver bad news.</p>
+<p>Explain what you can do to recover, instead of leaving it at “It can’t be done.”</p>
+<p><strong>Broken windows.</strong> Repair a “broken window” when you see it.</p>
+<p>We all tend to let things slide. If we tolerate our own mistakes, the whole system starts to get unstable.</p>
+<h3 id="manage-my-knowledge-portfolio">Manage my knowledge portfolio</h3>
+<ol>
+<li>
+<p>Serious investors invest regularly.</p>
+</li>
+<li>
+<p>Diversification is essential for lasting success.</p>
+</li>
+<li>
+<p>Smart investors balance conservative assets with higher-risk, higher-return investments.</p>
+</li>
+<li>
+<p>Investors try to buy low and sell high to maximize their returns.</p>
+</li>
+<li>
+<p>Review and rebalance your assets periodically.</p>
+</li>
+</ol>
+<p>Goals.</p>
+<ol>
+<li>
+<p>Learn a new language each year.</p>
+</li>
+<li>
+<p>Read technical books.</p>
+</li>
+<li>
+<p>Read books outside technology.</p>
+</li>
+<li>
+<p>Take classes.</p>
+</li>
+<li>
+<p>Get involved in projects and organizations outside your field.</p>
+</li>
+<li>
+<p>Keep up with what’s happening.</p>
+</li>
+<li>
+<p>Go online.</p>
+</li>
+</ol>
+<h3 id="think-critically">Think critically</h3>
+<p>Critical thinking.</p>
+<h3 id="communicate">Communicate</h3>
+<ol>
+<li>
+<p>Know what you plan to talk about.</p>
+<p>Use an outline. Plan.</p>
+</li>
+<li>
+<p>Know your audience.</p>
+</li>
+<li>
+<p>Pick your moment.</p>
+</li>
+<li>
+<p>Choose a style.</p>
+</li>
+<li>
+<p>Make the document look good.</p>
+</li>
+<li>
+<p>Get your audience involved.</p>
+</li>
+<li>
+<p>Listen first.</p>
+</li>
+<li>
+<p>Answer people’s questions.</p>
+</li>
+</ol>
+<h3 id="the-dry-principle">The DRY principle</h3>
+<p>Every piece of knowledge in a system must have a single, unambiguous, authoritative representation.</p>
+<p>Don’t Repeat Yourself.</p>
+<h3 id="orthogonality">Orthogonality</h3>
+<p>In a well-designed system, the interface and the database are orthogonal. You can change the interface without touching the database, and change the database without touching the interface.</p>
+<p>Local fixes.</p>
+<p>Avoid depending on properties you have no control over.</p>
+<p>The idea of delegation?</p>
+<p>Schrödinger’s cat.</p>
+<h3 id="refactoring">Refactoring</h3>
+<ol>
+<li>
+<p>Keep new features out of a refactor.</p>
+</li>
+<li>
+<p>Test as much as you can before you start.</p>
+</li>
+<li>
+<p>Take small, considered steps.</p>
+</li>
+</ol>
+<p>You don’t know why the code failed because you never understood why it worked in the first place.</p>
+<p>After a year on a project, I kept asking why we were so exhausted and still couldn’t write software the customer was happy with. At first we blamed the users’ shifting requirements and changes of mind that seemed to come out of nowhere. As the project drew to a close, I realized I wouldn’t be happy using the thing I’d made myself. Worse, I was building software for corn production without understanding how corn production works from start to finish. With only the requirements from users to go on, there was no amount of code tuning that would let us handle it well. I didn’t even know what work the thing I was making was meant to serve.</p>
+<p>Always be aware of what you’re doing.</p>
+<p>Avoid programming blindly.</p>
+<p>Work from a plan.</p>
+<p>Rely on things you can count on.</p>
+<p>Document your assumptions.</p>
+<p>Test your assumptions as well as your code.</p>
+<p>Set priorities for your work.</p>
+<p>Don’t be a slave to history.</p>
+<h3 id="gui">GUI</h3>
+<p>What you see is what you get, but what you see is all you get.</p>
+<h3 id="fix-the-problem-not-the-blame">Fix the Problem, Not the Blame</h3>
+<p>Taking as a basic premise that the computer hasn’t made a mistake, spend more time solving the problem and less time finding someone to blame.</p>
+<h3 id="design-by-contract">Design by contract</h3>
+<p>Honor the contract when doing what has to be done. For the things we’re interested in, striving for perfection is what moves us forward.</p>
+<h3 id="work-with-a-user-to-think-like-a-user">Work with a User to Think Like a User</h3></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <p class="exhibit-kicker">Publication source</p> <p>Originally published on Douban.</p> <a href="https://book.douban.com/annotation/18415915/">Read the original <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="Reading navigation" data-pagefind-ignore> <a class="post-nav-item" href="/reading/here-to-vent/"> <span class="post-nav-label">← Older on the shelf</span> <span class="post-nav-title">I’m Here to Vent!</span> </a> <a class="post-nav-item" href="/reading/looking-back-why-do-research/"> <span class="post-nav-label">Newer on the shelf →</span> <span class="post-nav-title">Looking Back: Why Do Research?</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

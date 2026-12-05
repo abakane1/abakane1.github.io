@@ -1,0 +1,216 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ProFTPD Won&#39;t Start: From ServerType to a Surprise DNS Fix · Zuliang Zhao</title><meta name="description" content="Debugging a ProFTPD startup failure on Linux—from hostname resolution and inetd vs. standalone mode to an unexpected /etc/resolv.conf DNS fix."><link rel="canonical" href="https://doubixie.com/2015/07/13/proftpd-and-DNS/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="ProFTPD Won't Start: From ServerType to a Surprise DNS Fix · Zuliang Zhao"><meta property="og:description" content="Debugging a ProFTPD startup failure on Linux—from hostname resolution and inetd vs. standalone mode to an unexpected /etc/resolv.conf DNS fix."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2015/07/13/proftpd-and-DNS/"><meta property="article:published_time" content="2015-07-13T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="ProFTPD Won't Start: From ServerType to a Surprise DNS Fix · Zuliang Zhao"><meta name="twitter:description" content="Debugging a ProFTPD startup failure on Linux—from hostname resolution and inetd vs. standalone mode to an unexpected /etc/resolv.conf DNS fix."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2015/07/13/proftpd-and-DNS/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="Table of contents" data-english-only="archive" data-pagefind-ignore> <p class="toc-title">Contents</p> <ul class="toc-list"> <li> <a href="#searching-the-error-code-on-baidu">Searching the Error Code on Baidu</a> </li><li> <a href="#turning-to-google">Turning to Google</a> </li><li> <a href="#then-out-of-nowhere">Then Out of Nowhere</a> </li><li> <a href="#pretty-much-it">Pretty much it.</a> </li> </ul> </aside> <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2015)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2015）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2015-07-13T00:00:00.000Z">Jul 13, 2015</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/Linux/">Linux</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="ProFTPD Won't Start: From ServerType to a Surprise DNS Fix" data-title-zh="Proftpd无法启动"> ProFTPD Won&#39;t Start: From ServerType to a Surprise DNS Fix </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: Proftpd无法启动 </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/VPS/">#VPS</a><a class="badge badge-muted" href="/tags/Ftp/">#Ftp</a> </div> </header>  <div id="archive-en-view" class="prose"> <h1 id="the-problem">The Problem</h1>
+<ol>
+<li>
+<p>This afternoon I suddenly noticed that FTP stopped working on one of our servers. Trying to connect gave this error:</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>Proftpd[12087]:waring: unable to determine IP address of 'Adex'.</span></span>
+<span class="line"><span>Proftpd[12087]:error: no valid servers configured 'Adex'</span></span>
+<span class="line"><span>Porftpd[12087]:Fatal: error processing configuration file '/etc/proftpd.conf' fail!</span></span></code></pre>
+</li>
+<li>
+<p>The error message was pretty clear, so surely someone before me had already hit this snag.</p>
+</li>
+</ol>
+<h2 id="searching-the-error-code-on-baidu">Searching the Error Code on Baidu</h2>
+<ol>
+<li>
+<p>First, I tried the <a href="http://www.deepvps.com/proftpd-failed-to-start.html">hostname-to-IP resolution mismatch fix</a>, updating <code>proftpd.conf</code> and <code>/etc/hosts</code>.</p>
+</li>
+<li>
+<p>That immediately led to a second error:</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>Proftpd socket operation on non-socket</span></span></code></pre>
+</li>
+<li>
+<p>Nothing on the first three pages of Baidu for this one. WTF.</p>
+</li>
+</ol>
+<h2 id="turning-to-google">Turning to Google</h2>
+<ul>
+<li>
+<p>According to <a href="https://sakafi.wordpress.com/2009/10/19/proftpd-error-fatal-socket-operation-on-non-socket/">Proftpd error: fatal: Socket operation on non-socket</a>, the issue was <code>ServerType</code>.</p>
+</li>
+<li>
+<p>Checked my <code>conf</code> and sure enough, it was set to <code>inetd</code> instead of <code>standalone</code>.</p>
+</li>
+<li>
+<p>The <a href="http://www.proftpd.org/docs/faq/linked/faq-ch4.html">official docs</a> confirm this:</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>5. "Fatal: Socket operation on non-socket"</span></span>
+<span class="line"><span>    You have ProFTPD configured to run in inetd mode rather than standalone. In this mode, ProFTPD expects that it will be run from the inetd super-server, which implies that stdin/stdout will be sockets instead of terminals. As a result, socket operations will fail and the above error will be printed. If you wish to run ProFTPD from the shell, in standalone mode, you'll need to modify your proftpd.conf configuration file and add or edit the ServerType directive to read:</span></span>
+<span class="line"><span>    ServerType standalone</span></span></code></pre>
+</li>
+<li>
+<p>After changing it, the errors went away, but nothing happened when I tried to start the service.</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>ps aux|grep proftpd</span></span>
+<span class="line"><span>hostname -f</span></span></code></pre>
+</li>
+<li>
+<p>Confirmed there was no running process, and also verified it was bound to the <code>external IP</code>.</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>lsof -i：21 </span></span></code></pre>
+</li>
+<li>
+<p>Since inetd was still running, I tried restarting the inetd service.</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>/usr/sbin/proftpd </span></span></code></pre>
+</li>
+<li>
+<p>Still no response at all.</p>
+</li>
+<li>
+<p>Checked the log:</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>vi /var/log/proftpd.log</span></span>
+<span class="line"><span>No entries at all.</span></span></code></pre>
+</li>
+<li>
+<p>Pretty much out of ideas at this point.</p>
+</li>
+</ul>
+<h2 id="then-out-of-nowhere">Then Out of Nowhere</h2>
+<ul>
+<li>
+<p>I tried running <code>ping</code> against Baidu from the server, and it couldn’t reach it.</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>vi /etc/resolv.conf</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span># </span></span>
+<span class="line"><span>#</span></span>
+<span class="line"><span>search xxx.com</span></span>
+<span class="line"><span>nameserver 8.8.8.8</span></span></code></pre>
+</li>
+<li>
+<p>Turns out the <code>DNS</code> was set to Google’s, even though the server is in China. So I found a few local ISP <code>DNS</code> servers and swapped them in.</p>
+</li>
+<li>
+<p>Now I could <code>ping</code> Baidu. I tried starting the service again, and it worked right away.</p>
+</li>
+<li>
+<p>I spent a while reading up on <a href="http://www.cnblogs.com/lraa/p/4143196.html">/etc/resolv.conf</a>—I understand what it does now, though I still don’t know why it broke ProFTPD like that.</p>
+</li>
+<li>
+<p>Anyway, a weird solution.</p>
+</li>
+</ul>
+<h2 id="pretty-much-it">Pretty much it.</h2> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <h1 id="问题">问题</h1>
+<ol>
+<li>
+<p>下午的时候突然发现一个服务器上FTP没办法使用了。连接时提示</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>Proftpd[12087]:waring: unable to determine IP address of 'Adex'.</span></span>
+<span class="line"><span>Proftpd[12087]:error: no valid servers configured 'Adex'</span></span>
+<span class="line"><span>Porftpd[12087]:Fatal: error processing configuration file '/etc/proftpd.conf' fail!</span></span></code></pre>
+</li>
+<li>
+<p>错误还是看的很清楚的嘛，肯定有前辈踩过的坑。</p>
+</li>
+</ol>
+<h2 id="大百度输入错误的代码">大百度输入错误的代码</h2>
+<ol>
+<li>
+<p>先实验了<a href="http://www.deepvps.com/proftpd-failed-to-start.html">主机名和IP解析没有对应</a>这个办法。修改了<code>proftpd.conf</code> and <code>/etc/hosts</code>。</p>
+</li>
+<li>
+<p>然后开始了第二个错误。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>Proftpd socket operation on non-socket</span></span></code></pre>
+</li>
+<li>
+<p>大百度前三页都没有这个错误。wtf</p>
+</li>
+</ol>
+<h2 id="google一下">google一下</h2>
+<ul>
+<li>
+<p><a href="https://sakafi.wordpress.com/2009/10/19/proftpd-error-fatal-socket-operation-on-non-socket/">Proftpd error: fatal: Socket operation on non-socket</a>按照这篇blog说问题出在<code>ServerType</code></p>
+</li>
+<li>
+<p>查看了一下自己的<code>conf</code>确实模式也是inetd。而不是standalone</p>
+</li>
+<li>
+<p><a href="http://www.proftpd.org/docs/faq/linked/faq-ch4.html">官方文档</a>确实也说道这一点</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>5. "Fatal: Socket operation on non-socket"</span></span>
+<span class="line"><span>    You have ProFTPD configured to run in inetd mode rather than standalone. In this mode, ProFTPD expects that it will be run from the inetd super-server, which implies that stdin/stdout will be sockets instead of terminals. As a result, socket operations will fail and the above error will be printed. If you wish to run ProFTPD from the shell, in standalone mode, you'll need to modify your proftpd.conf configuration file and add or edit the ServerType directive to read:</span></span>
+<span class="line"><span>    ServerType standalone</span></span></code></pre>
+</li>
+<li>
+<p>然后倒是不报错了，但是启动之后什么反应都没有了。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>ps aux|grep proftpd</span></span>
+<span class="line"><span>hostname -f</span></span></code></pre>
+</li>
+<li>
+<p>确认已经没有进程,并且已经确认已经bind了<code>对外IP</code>.</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>lsof -i：21 </span></span></code></pre>
+</li>
+<li>
+<p>看到inetd 还在，就尝试重启inetd服务。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>/usr/sbin/proftpd </span></span></code></pre>
+</li>
+<li>
+<p>仍旧没有任何反应。</p>
+</li>
+<li>
+<p>查日志</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>vi /var/log/proftpd.log</span></span>
+<span class="line"><span>没有任何记录。</span></span></code></pre>
+</li>
+<li>
+<p>基本束手无策</p>
+</li>
+</ul>
+<h2 id="然后突然间">然后突然间</h2>
+<ul>
+<li>
+<p>尝试在服务器上<code>ping</code>了百度。结果发现不同。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>vi /etc/resolv.conf</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span># </span></span>
+<span class="line"><span>#</span></span>
+<span class="line"><span>search xxx.com</span></span>
+<span class="line"><span>nameserver 8.8.8.8</span></span></code></pre>
+</li>
+<li>
+<p><code>DNS</code>竟然是google的。服务器在国内。然后找了几个运行商的<code>DNS</code>换了一下。</p>
+</li>
+<li>
+<p>能<code>ping</code>百度。然后尝试着启动下服务，结果就好了。</p>
+</li>
+<li>
+<p><a href="http://www.cnblogs.com/lraa/p/4143196.html">/etc/resolv.conf</a>看了半天，也只知道它的用处，但是还是不知道为啥。</p>
+</li>
+<li>
+<p>总之，一个奇怪的solution</p>
+</li>
+</ul>
+<h2 id="大致如此">大致如此。</h2> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2015/10/21/dedecms-ClickPicNext/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">DedeCMS: Click Image to Go to the Next Page</span> </a> <a class="post-nav-item" href="/2015/07/06/sublime-dropbox/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">Click Image to Go to Next Page in DedeCMS</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

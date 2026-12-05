@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2019/08/27/ZJTD-alg/"><link rel="stylesheet" href="/vendor/katex/katex.min.css"><title>字节跳动2020面试题 - 豆油瓶题</title><meta http-equiv="refresh" content="0;url=/2019/08/27/ZJTD-alg/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>字节跳动2020面试题 - 豆油瓶题</h1> <span data-pagefind-meta="result_url:/2019/08/27/ZJTD-alg/?lang=zh"></span> <h2 id="字节跳动豆油瓶题">字节跳动豆油瓶题</h2>
+<ul>
+<li>无心学习逛v2的时候看到有人分享2020算法题。觉得十分有趣，遂记录下</li>
+</ul>
+<h3 id="题目和解法">题目和解法</h3>
+<ul>
+<li>可以参照 <a href="https://www.nowcoder.com/discuss/234069?type=0&#x26;order=0&#x26;pos=31&#x26;page=0">字节跳动，2020第二次算法，第一题 豆油瓶_技术交流_牛客网</a></li>
+</ul>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>题目描述：</span></span>
+<span class="line"><span>抖音上每天都有几亿用户，如果用户 A 和 B 互动不少于 3 次，</span></span>
+<span class="line"><span>我们就认为 A 和 B 属于“豆油”，</span></span>
+<span class="line"><span>如果 A 和 B 是“豆油”，B 和 C 也是“豆油”， 那么 A 和 C 也互为“豆油”，</span></span>
+<span class="line"><span>我们定义“豆油瓶”就是由直系和间接朋友所组成的群体。</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>给定个 N×N 的矩阵 M，代表抖音上所有用户的互动次数，</span></span>
+<span class="line"><span>如果M[i][j]= 5，那么第i个和第j个用户就互动过5次，</span></span>
+<span class="line"><span>为 0 的话代表没有互动，</span></span>
+<span class="line"><span>对于i = j，即同个用户， </span></span>
+<span class="line"><span>互动次数我们计为0。请你计算并输出发现的抖音上所有“豆油瓶”的个数。</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>输入描述:</span></span>
+<span class="line"><span>输入第1行：二维数组的行数(列数一样)N</span></span>
+<span class="line"><span>接下来的N行每行N个数字，空格分割</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>输出描述:</span></span>
+<span class="line"><span>输出发现的“豆油瓶”数量 k</span></span></code></pre>
+<h3 id="个人心得">个人心得</h3>
+<ul>
+<li>
+<p>题目构建没有测试数据的方法，</p>
+</li>
+<li>
+<p>用np写了一个，</p>
+</li>
+<li>
+<p>构建矩阵，取上部，转置减去2倍的对角线，获取到题目所需的测试数据。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>def samples(num):</span></span>
+<span class="line"><span>    net = np.random.randint(0,4,num**2).reshape(num,num)</span></span>
+<span class="line"><span>    net = np.triu(net)</span></span>
+<span class="line"><span>    net+=net.T - np.diag(net.diagonal())*2</span></span>
+<span class="line"><span>    return net</span></span></code></pre>
+</li>
+<li>
+<p>解法思路基本一致</p>
+</li>
+<li>
+<p>开一个list存瓶子数量，从第一个循环往下判断，遍历到了记录，以当前的用户继续遍历，完成一遍。计数器+1</p>
+</li>
+<li>
+<p>修改了一下，把哪些用户存在哪一个瓶里面，最后也输出来看看。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>def solution(num,net):</span></span>
+<span class="line"><span>    vis = [0]*num</span></span>
+<span class="line"><span>    res = 1</span></span>
+<span class="line"><span>    while min(vis) == 0:</span></span>
+<span class="line"><span>        t = [i for i in range(num) if vis[i] == 0]</span></span>
+<span class="line"><span>        vis[t[0]] = res</span></span>
+<span class="line"><span>        q = []</span></span>
+<span class="line"><span>        q.append(t[0])</span></span>
+<span class="line"><span>        while q:</span></span>
+<span class="line"><span>            h = q.pop(0)</span></span>
+<span class="line"><span>            for j in range(num):</span></span>
+<span class="line"><span>                if net[h][j] >=3 and vis[j] == 0:</span></span>
+<span class="line"><span>                    q.append(j)</span></span>
+<span class="line"><span>                    vis[j] = res</span></span>
+<span class="line"><span>        res += 1</span></span>
+<span class="line"><span>    print(vis)</span></span>
+<span class="line"><span>    return res-1</span></span></code></pre>
+</li>
+</ul>
+<h3 id="非常有意思的点">非常有意思的点</h3>
+<ul>
+<li>题干中说<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span>&#x3C;200,发现<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span>=200的话,瓶子数量肯定是1。</li>
+<li>刚开始以为自己的程序有问题，试了下<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><mi mathvariant="normal">_</mi><msup><mn>3</mn><mn>200</mn></msup><mi>n</mi></mrow><annotation encoding="application/x-tex">\sum\_3^{200}{n}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.1241em;vertical-align:-0.31em;"></span><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord" style="margin-right:0.0278em;">_</span><span class="mord"><span class="mord">3</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">200</span></span></span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal">n</span></span></span></span></span>的散点图，才发现程序是对。</li>
+</ul>
+<p><img src="https://github.com/abakane1/LeetCode/raw/master/ZJTD/1.jpg" alt="1"></p>
+<ul>
+<li>可能就是六格理论的另外一种体现。一个人和一定数量人互动超过3次之后，就会找到想通的兴趣点，可以归到一个瓶子里面。理论早就知道，如此的一个量化指标还是很有趣，结果也更加有趣。</li>
+<li>有趣。</li>
+</ul> </article> <p data-pagefind-ignore><a href="/2019/08/27/ZJTD-alg/?lang=zh">前往博客原网址 →</a></p> </body></html>

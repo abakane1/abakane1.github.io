@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2013/01/30/ubuntu-sublime/"><title>Ubuntu下安装sublime</title><meta http-equiv="refresh" content="0;url=/2013/01/30/ubuntu-sublime/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>Ubuntu下安装sublime</h1> <span data-pagefind-meta="result_url:/2013/01/30/ubuntu-sublime/?lang=zh"></span> <p>##Add the PPA and install Sublime Text 2 in Ubuntu</p>
+<p>###Shell代码<br>
+sudo add-apt-repository ppa:webupd8team/sublime-text-2<br>
+sudo apt-get update</p>
+<p>###Shell代码<br>
+sudo apt-get install sublime-text-2-beta<br>
+or<br>
+sudo apt-get install sublime-text-2-dev</p>
+<p>##右键菜单open with增加Sublime Text2</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>第二步安装了后会生成 /usr/share/applications/sublime-text-2.desktop </span></span>
+<span class="line"><span>sudo gedit ~/.local/share/applications/mimeapps.list </span></span>
+<span class="line"><span>参考gedit增加一行 </span></span>
+<span class="line"><span>text/plain=sublime-text-2.desktop; </span></span></code></pre>
+<p>##增加别名<br>
+gedit ~/.bashrc<br>
+增加以下：</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>#Sublime Text 2 </span></span>
+<span class="line"><span>alias sub='sublime-text-2' </span></span></code></pre>
+<p>###单独安装包下载：<a href="http://www.sublimetext.com/">http://www.sublimetext.com/</a></p> </article> <p data-pagefind-ignore><a href="/2013/01/30/ubuntu-sublime/?lang=zh">前往博客原网址 →</a></p> </body></html>

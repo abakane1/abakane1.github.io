@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HBM不是必须的：一篇8页的论文，想拆某些内存厂商最贵的护城河 · 赵祖亮</title><meta name="description" content="当时没几个人注意到——投稿时评审意见分了两派，差点没被接收。但后来它成了AI历史上被引用最多的论文之一，Transformer架构撑起了从BERT到GPT到DeepSeek的全部大模型。"><link rel="canonical" href="https://doubixie.com/zh/essays/challenging-hbm-with-commodity-memory/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/challenging-hbm-with-commodity-memory/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/challenging-hbm-with-commodity-memory/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/challenging-hbm-with-commodity-memory/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="HBM不是必须的：一篇8页的论文，想拆某些内存厂商最贵的护城河 · 赵祖亮"><meta property="og:description" content="当时没几个人注意到——投稿时评审意见分了两派，差点没被接收。但后来它成了AI历史上被引用最多的论文之一，Transformer架构撑起了从BERT到GPT到DeepSeek的全部大模型。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/challenging-hbm-with-commodity-memory/"><meta property="og:image" content="https://doubixie.com/covers/challenging-hbm-with-commodity-memory.svg"><meta property="article:published_time" content="2026-07-07T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="HBM不是必须的：一篇8页的论文，想拆某些内存厂商最贵的护城河 · 赵祖亮"><meta name="twitter:description" content="当时没几个人注意到——投稿时评审意见分了两派，差点没被接收。但后来它成了AI历史上被引用最多的论文之一，Transformer架构撑起了从BERT到GPT到DeepSeek的全部大模型。"><meta name="twitter:image" content="https://doubixie.com/covers/challenging-hbm-with-commodity-memory.svg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/challenging-hbm-with-commodity-memory/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#一一篇致敬经典的论文">一、一篇致敬经典的论文</a></li><li><a href="#二我加了一张显卡ai反而跑不动了">二、我加了一张显卡，AI反而跑不动了</a></li><li><a href="#三论文发现了什么">三、论文发现了什么</a></li><li><a href="#四论文证明了什么">四、论文证明了什么</a></li><li><a href="#五这篇论文开了一条什么路">五、这篇论文开了一条什么路</a></li><li><a href="#六需要冷静的地方">六、需要冷静的地方</a></li><li><a href="#七为什么这篇文章值得你关注">七、为什么这篇文章值得你关注</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-07-07T00:00:00.000Z">2026-07-07</time> <span>11 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>   </div> <h1>HBM不是必须的：一篇8页的论文，想拆某些内存厂商最贵的护城河</h1> <p class="entry-desc">当时没几个人注意到——投稿时评审意见分了两派，差点没被接收。但后来它成了AI历史上被引用最多的论文之一，Transformer架构撑起了从BERT到GPT到DeepSeek的全部大模型。</p>  <div class="entry-meta"><span class="badge badge-muted">Inference</span><span class="badge badge-muted">Semiconductors</span><span class="badge badge-muted">Memory</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/challenging-hbm-with-commodity-memory/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/challenging-hbm-with-commodity-memory.svg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><blockquote>
+<p><strong>论文</strong>：HBM Is Not All You Need，arXiv:2606.29986v1，2026年6月29日</p>
+</blockquote>
+<hr>
+<h2 id="一一篇致敬经典的论文">一、一篇致敬经典的论文</h2>
+<p>2017年，Google发表了那篇著名的《Attention Is All You Need》。当时没几个人注意到——投稿时评审意见分了两派，差点没被接收。但后来它成了AI历史上被引用最多的论文之一，Transformer架构撑起了从BERT到GPT到DeepSeek的全部大模型。</p>
+<p>九年后的2026年6月，上海交通大学的一组研究者发了一篇只有8页的论文，标题叫《HBM Is Not All You Need: Efficient Disaggregated LLM Serving across Memory-heterogeneous Accelerators》。</p>
+<p>HBM就是高带宽内存：英伟达旗舰芯片（H100、H200、B200）上最贵的那个部件。一块B200，HBM成本占了45%。据传B200整机价格已经到770万。</p>
+<p>标题直接致敬经典，但把”You Need”改成了”Not All You Need”。Flag立得很明确：你以为AI推理离不开HBM？错了。</p>
+<p>这种标题要么是天才，要么是哗众取宠。</p>
+<p>用我仅剩的英文和技术背景读完，我的判断是：这帮人是有点意思。</p>
+<hr>
+<h2 id="二我加了一张显卡ai反而跑不动了">二、我加了一张显卡，AI反而跑不动了</h2>
+<p>先说一件我自己遇到的事。</p>
+<p>我有一台服务器，CPU很强，内存256GB，只有一张RTX 5070 Ti 16GB显存。</p>
+<p>DeepSeek V4 Flash的模型文件有161GB。按理说，16GB的显存根本塞不下，连零头都不够。</p>
+<p>但我用了某些国内黑科技，加载量化版，竟然跑起来了。</p>
+<p>原理说白了也简单：模型大部分权重放在CPU内存里（256GB绰绰有余），每次推理的时候，只把当前正在用的那一层数据搬到GPU上算。算完再换下一层。</p>
+<p>速度慢，但稳定，一个人用，妥妥的。</p>
+<p>我当时挺兴奋的。一个理论上跑不了的模型，用软件优化硬是跑起来了。</p>
+<p>于是我很自然地想：<strong>再加一张卡，是不是能跑得更快？</strong></p>
+<p>又插了一张5070 Ti，显存加起来32GB。然后开始崩溃。</p>
+<p>试了KV cache量化到q8_0（网上说长上下文最佳折中），段错误。试了增大batch提速度，还是崩。试了把KV cache从CPU内存挪到GPU上加速，直接显存溢出——CUDA out of memory，差了493MB。</p>
+<p>折腾一大圈，找到了唯一能稳定运行的配置：256K上下文、2并发、KV cache老老实实留在CPU内存里。能跑了。但速度跟一张卡的时候——几乎没区别。</p>
+<p><strong>我加了张卡，等于白加。</strong></p>
+<p>原因很清楚：就算加了一张卡，32GB显存还是远远装不下161GB的模型。llama.cpp拼命把44层参数分到两张卡上，但大部分权重只能留在CPU内存里。每一次推理，都要在CPU内存和GPU之间来回搬数据。这个PCIe通道的带宽，就是硬瓶颈。</p>
+<p>GPU不是不想算——数据送不到它面前。</p>
+<p>这个事情困扰了我很久。我知道问题出在哪：不是算力不够，是数据搬运太慢。但我不知道怎么办。我的硬件就这些，PCIe带宽就这点，显存就这么大。我能做的优化都做了。</p>
+<p><strong>然后我读到了这篇论文。</strong></p>
+<hr>
+<h2 id="三论文发现了什么">三、论文发现了什么</h2>
+<p>要理解这篇论文，先得知道一个大多数人都不知道的事实：<strong>AI推理不是一个活，是两个截然不同的活。</strong></p>
+<p>第一个活叫Prefill（读题）：你给AI一段问题，它一次性把整个问题扫一遍，理解上下文，生成中间结果。这个阶段吃的是<strong>算力</strong>——GPU的矩阵运算单元满负荷运转。</p>
+<p>第二个活叫Decode（答题）：AI一个字一个字往外蹦。每蹦出一个字，都要把之前所有的中间结果从头到尾扫一遍。这个阶段吃的是<strong>带宽</strong>——GPU的算力单元基本闲着，真正在干活的是显存。</p>
+<p><strong>我遇到的问题，卡在第二个活上。</strong></p>
+<p>我的模型161GB，显存只有32GB，大部分权重在CPU内存里。每次”答题”——蹦一个字——GPU都要从CPU内存里把数据搬过来。PCIe带宽不够，GPU在等。算力0%，全在等数据。</p>
+<p>而交大的研究者们发现了另一面：<strong>第一个活（读题）的问题，跟我恰好相反。</strong></p>
+<p>他们在大规模数据中心里实测发现：用英伟达A100跑”读题”的时候，GPU的算力利用率超过70%，但HBM的带宽利用率不到3%。也就是说，<strong>你花了几千美元买的HBM带宽，97%的时间在空转。</strong></p>
+<p>GPU忙着算，HBM闲着。算力不够，带宽过剩。</p>
+<p>这就引出了论文的核心问题：<strong>既然”读题”根本不需要那么多带宽，为什么还要用最贵的内存？</strong></p>
+<hr>
+<h2 id="四论文证明了什么">四、论文证明了什么</h2>
+<blockquote>
+<p>以下内容涉及一些技术细节。如果你不关心技术实现，可以直接跳到第五节。但如果你想知道”凭什么用便宜芯片就能替代贵的”，这些细节正好回答这个问题。</p>
+</blockquote>
+<p>论文做了一件很简单但之前没人做过的事：<strong>把AI推理的”读题”阶段，从昂贵的HBM芯片上挪到便宜的GDDR芯片上，看看能不能跑。</strong></p>
+<p>GDDR就是普通显卡上用的那种内存——便宜，带宽比HBM低，但对于计算密集的”读题”来说够用了。论文用的芯片是Tenstorrent的p150（Jim Keller的公司），一张大约1400美元。英伟达A100要一万多美元。</p>
+<p>具体方案叫HMA-Serve：<strong>四张p150做”读题” + 一张A100做”答题”，100Gbps网络连在一起。</strong></p>
+<p><img src="/essays/challenging-hbm-with-commodity-memory/figure-01.png" alt="配图 1：英伟达A100要一万多美元"></p>
+<p>把两种芯片拼在一起容易，让它们协同工作才是真正的工程挑战。论文跨过了三道坎。</p>
+<p><strong>问题一：两种芯片”说的语言不一样”。</strong></p>
+<p>Tenstorrent用BFP8格式存数据（把数字打包成32×32的小块），英伟达用BF16格式（逐个数字排列）。两种格式完全不兼容——就像一个人发中文微信、另一个人只看英文邮件，中间必须有人翻译。</p>
+<p>论文的解法很巧妙：翻译工作放到英伟达芯片上做，但不用它的核心计算单元（Tensor Core），而是用GPU上平时闲着的整数运算单元（ALU）。这样翻译和正常推理互不干扰，1.5毫秒搞定——对比笨办法的72毫秒，快了48倍。</p>
+<p><strong>问题二：数据传输会拖后腿。</strong></p>
+<p>“读题”算出来的中间结果（KV cache）要传到”答题”芯片上。如果等全部算完再传，会白白增加100到200毫秒的等待。</p>
+<p>解法：流水线——算完一层传一层，不等全算完。就像餐厅出菜，做好一道上一道，不用等八菜一汤全好了才端。实测传输时间几乎被完全隐藏掉了。</p>
+<p><strong>问题三：精度会不会掉。</strong></p>
+<p>用低精度（BFP8）跑”读题”会不会影响输出质量？论文在MATH500、AIME等数学推理基准上做了对比——结果跟全精度几乎一模一样。原因是”读题”阶段计算量大，单个误差被稀释；精度敏感的”答题”阶段仍然用全精度跑。</p>
+<p>三道坎跨过去，实验结果就站住了：</p>
+<ul>
+<li>HBM带宽在”读题”阶段闲置超过<strong>97%</strong>——你花了几千美元买的HBM带宽，97%的时间在空转</li>
+<li>四张便宜的GDDR芯片（约5600美元）跑”读题”，比一张昂贵的A100（约10000美元）<strong>还快</strong></li>
+<li>“答题”阶段继续用HBM——这个阶段确实需要高带宽</li>
+<li>质量无损：数学推理基准上跟全精度几乎一样</li>
+<li>算经济账：<strong>每美元产出是传统方案的4.8倍</strong></li>
+</ul>
+<p>打个生活化的比方：厨房两口锅。一口几千块的不粘锅（HBM），一口几十块的铁锅（GDDR）。烧一锅红烧肉（答题）必须用不粘锅，不然糊底。但给肉焯水、上色（读题）这些杂活，用铁锅就行。</p>
+<p><strong>现在的问题是：有人逼你用几千块的锅干所有事。这篇论文说：不用。</strong></p>
+<hr>
+<h2 id="五这篇论文开了一条什么路">五、这篇论文开了一条什么路</h2>
+<p>这篇论文说的是一件更根本的事：<strong>算力到底该怎么搭。</strong></p>
+<p>在论文出来之前，所有人的默认假设是：AI推理需要HBM，就像汽车需要汽油一样天经地义。</p>
+<p>这个叙事最大的受益者是 HBM 三巨头——SK 海力士、三星、美光。它们靠”算力稀缺”的故事把 HBM 卖到了天价：一块 B200 上光 HBM 成本占了 45%。仅英伟达、AMD、谷歌、亚马逊四家公司，2024-2025 年间花在 HBM 上的采购支出就从约 120 亿美元飙升至 320 亿美元，全部赌在”AI 推理需求持续爆发”上。</p>
+<p>论文用真实芯片数据说了两个字：<strong>不用。</strong></p>
+<p>“读题”阶段97%的HBM带宽在空转。用便宜十倍的GDDR芯片做”读题”，效果一样好。“答题”阶段确实需要HBM——但只需要一部分，不需要全部。这意味着HBM三巨头押注的”需求永远旺盛”，至少在推理这一大块上，存在被替代的可能。</p>
+<p>有意思的是，7月Meta卖”富余”算力那天，跌得最猛的恰好也是存储芯片股。这不代表市场已经理解了这篇论文的技术逻辑，但说明市场在情绪层面已经开始对HBM过剩感到恐慌。</p>
+<p>这不是一个市场判断，是一个工程证明。Jim Keller从2024年就在喊”HBM不是必须的”，那是嘴上说说。现在有了真实芯片、真实模型、真实负载数据。信不信由你，数据摆在那了。</p>
+<p><strong>门开了。走不走、谁先走、什么时候走，是另一个问题。但门开了。</strong></p>
+<hr>
+<h2 id="六需要冷静的地方">六、需要冷静的地方</h2>
+<p>论文不完美。几个需要注意的点：</p>
+<p><strong>只测了一个模型族。</strong> 论文全部用Qwen3（4B到32B），没测Llama、DeepSeek、Mixtral。不同模型差异很大，结论能不能泛化还需要验证。</p>
+<p><strong>4B小模型上输了。</strong> 论文承认，对于很小的模型（4B），单张A100比四张便宜芯片更快。论文用了极其苛刻的延迟标准（0.1秒）来比较——放宽标准，便宜芯片可能不输。论文没测这个。</p>
+<p><strong>运维成本被忽略了。</strong> 论文只比了硬件采购成本（便宜芯片是A100的1/12），但实际部署混用两种芯片的集群，需要维护两套完全不同的软件系统。养一支同时精通两套技术栈的运维团队，这笔钱可能直接吃掉硬件省的。</p>
+<p><strong>利益相关。</strong> 合作方超睿科技是RISC-V芯片公司，硬件方Tenstorrent也是RISC-V路线（Jim Keller的公司）。核心论点直接服务于”不需要HBM也能做AI推理”的商业叙事。不是造假，但要理解立场。</p>
+<p><strong>网络代差。</strong> 论文用100Gbps网络。数据中心正向400Gbps迁移，带宽翻4倍后，论文精心设计的传输优化方案价值会打折扣。</p>
+<hr>
+<h2 id="七为什么这篇文章值得你关注">七、为什么这篇文章值得你关注</h2>
+<p><strong>如果你是AI从业者。</strong> 这篇论文提供了一个已经被真实芯片验证的思路——推理服务的成本结构可以被重新设计。你花大价钱买的GPU，推理时算力在空转，真正干活的是显存。那为什么不用便宜芯片做大部分工作？这个方向，未来大概率会被更多厂商跟进。</p>
+<p><strong>如果你是投资者。</strong> 真正需要关注的不是英伟达，是HBM三巨头——SK海力士、三星、美光。论文没有否定GPU算力（“答题”阶段照样用A100），但撕开了HBM的”刚需”叙事。推理场景中97%的HBM带宽在空转，可以被便宜十倍的GDDR替代。三巨头砸了320亿美元扩HBM产能，赌的是需求永远旺盛。如果这个赌注错了，受冲击的不是英伟达，是它们。</p>
+<p><strong>如果你是国产芯片厂商。</strong> 这是绕开HBM供应链封锁的一条路。不必死磕HBM的良率和产能，GDDR加RISC-V路线也能切入推理市场。论文的合作方就是上海交大和一家RISC-V芯片公司，这不是巧合。</p>
+<hr>
+<p>回到我自己。</p>
+<p>我的体感是”数据搬不过来，GPU在空转”。论文的发现是”HBM带宽在空转，97%浪费”。看起来相反，其实是同一枚硬币的两面——都在说同一件事：<strong>算力和内存被焊在一起卖，不管你实际需要什么，都得整包买单。</strong></p>
+<p>论文拆的是”读题”那一段——你不需要那么多带宽，就别用那么贵的内存。</p>
+<p>我卡的是”答题”那一段——我需要带宽，但带宽送不到我面前。</p>
+<p>我的问题，论文没有解决。但如果GPU不再被自己的16GB显存困住，而是通过光访问一个更大的共享内存池；如果两张卡之间不再走PCIe，而是光通信，带宽翻几十倍——数据搬运的等待时间大幅压缩，GPU算力利用率能上去。</p>
+<p><strong>我更开始相信光了。</strong></p>
+<hr>
+<blockquote>
+<p>论文原文：<a href="https://arxiv.org/abs/2606.29986">https://arxiv.org/abs/2606.29986</a>
+Jim Keller 2024年表态：<a href="https://www.digitimes.com/news/a20240716PD218/jim-keller-nvidia-affordable-hbm-ai-chip.html">https://www.digitimes.com/news/a20240716PD218/jim-keller-nvidia-affordable-hbm-ai-chip.html</a>
+p150降级报道：<a href="https://www.tomshardware.com/tech-industry/semiconductors/jim-kellers-tenstorrent-is-downgrading-blackhole-p150-cards-from-140-to-120-tensor-cores-via-firmware-update">https://www.tomshardware.com/tech-industry/semiconductors/jim-kellers-tenstorrent-is-downgrading-blackhole-p150-cards-from-140-to-120-tensor-cores-via-firmware-update</a></p>
+</blockquote></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484773&idx=1&sn=fc8b9f1f3d706748fc6801d09d4cf682" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/read-the-verbs-in-policy-on-compute-clusters/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">超大规模智算集群：当一个新名词进入政策文件，先看它的动词</span> </a><a class="post-nav-item" href="/zh/essays/personal-knowledge-bases-in-the-ai-era/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">我眼中在 AI 时代，个人知识库怎么玩</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/challenging-hbm-with-commodity-memory/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

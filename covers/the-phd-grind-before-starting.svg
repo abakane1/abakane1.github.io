@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="ground" x2="1" y2="1">
+      <stop stop-color="#f4f8fd"/><stop offset="1" stop-color="#ceebf6"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 32V0h32" fill="none" stroke="#2f6fed" stroke-opacity=".10"/>
+    </pattern>
+  </defs>
+  <path fill="url(#ground)" d="M0 0h960v540H0z"/>
+  <path fill="url(#grid)" d="M27 27h906v486H27z"/>
+  <circle cx="499" cy="271" r="195" fill="#f4f8fd" opacity=".68"/>
+  <path d="M0 362Q245 276 488 372T960 377v178H0Z"
+    fill="#b0caf5" opacity=".27"/>
+  <circle cx="535" cy="60" r="3" fill="#2f6fed" opacity=".29"/><circle cx="717" cy="265" r="3" fill="#2f6fed" opacity=".33"/><circle cx="591" cy="475" r="3" fill="#2f6fed" opacity=".18"/><circle cx="175" cy="426" r="2" fill="#2f6fed" opacity=".32"/><circle cx="229" cy="377" r="6" fill="#2f6fed" opacity=".30"/><circle cx="424" cy="439" r="4" fill="#2f6fed" opacity=".20"/><circle cx="709" cy="408" r="4" fill="#2f6fed" opacity=".34"/><circle cx="88" cy="123" r="6" fill="#2f6fed" opacity=".15"/><circle cx="387" cy="249" r="2" fill="#2f6fed" opacity=".17"/><circle cx="825" cy="462" r="2" fill="#2f6fed" opacity=".18"/><circle cx="666" cy="179" r="2" fill="#2f6fed" opacity=".13"/><circle cx="503" cy="326" r="2" fill="#2f6fed" opacity=".22"/><circle cx="767" cy="111" r="3" fill="#2f6fed" opacity=".23"/><circle cx="291" cy="195" r="3" fill="#2f6fed" opacity=".31"/><circle cx="240" cy="473" r="4" fill="#2f6fed" opacity=".19"/>
+  <g transform="translate(499 265) rotate(7) scale(0.99)">
+    
+    <path d="M-6-91C-80-137-159-149-225-125V106C-151 83-80 101-6 146Z"
+      fill="#d4e4fc" stroke="#2f6fed" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M6-91C80-137 159-149 225-125V106C151 83 80 101 6 146Z"
+      fill="#f4f8fd" stroke="#2f6fed" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M0-85V140M-181-56Q-112-69-41-27M-181-11Q-112-24-41 18M-181 34Q-112 21-41 63
+      M181-56Q112-69 41-27M181-11Q112-24 41 18M181 34Q112 21 41 63"
+      fill="none" stroke="#749ee9" stroke-width="5" stroke-linecap="round"/>
+    <path d="M109-127v130l23-17 22 9v-130Z" fill="#2f6fed" opacity=".78"/>
+  </g>
+  <rect x="27" y="27" width="906" height="486" rx="14" fill="none" stroke="#2f6fed" stroke-opacity=".22"/>
+</svg>

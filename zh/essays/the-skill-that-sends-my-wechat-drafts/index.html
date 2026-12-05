@@ -1,0 +1,94 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>一个&quot;长&quot;出来的Skill：一条命令把稿子推到公众号草稿箱 · 赵祖亮</title><meta name="description" content="前段时间读到一篇文章，《Agent Skill规范、构建与设计模式》。当时认真读了一遍，觉得特别好，还在团队内部做了分享。"><link rel="canonical" href="https://doubixie.com/zh/essays/the-skill-that-sends-my-wechat-drafts/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/the-skill-that-sends-my-wechat-drafts/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/the-skill-that-sends-my-wechat-drafts/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/the-skill-that-sends-my-wechat-drafts/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="一个&#34;长&#34;出来的Skill：一条命令把稿子推到公众号草稿箱 · 赵祖亮"><meta property="og:description" content="前段时间读到一篇文章，《Agent Skill规范、构建与设计模式》。当时认真读了一遍，觉得特别好，还在团队内部做了分享。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/the-skill-that-sends-my-wechat-drafts/"><meta property="og:image" content="https://doubixie.com/covers/the-skill-that-sends-my-wechat-drafts.svg"><meta property="article:published_time" content="2026-05-31T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="一个&#34;长&#34;出来的Skill：一条命令把稿子推到公众号草稿箱 · 赵祖亮"><meta name="twitter:description" content="前段时间读到一篇文章，《Agent Skill规范、构建与设计模式》。当时认真读了一遍，觉得特别好，还在团队内部做了分享。"><meta name="twitter:image" content="https://doubixie.com/covers/the-skill-that-sends-my-wechat-drafts.svg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/the-skill-that-sends-my-wechat-drafts/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#一写完稿子之后最不想干的事">一、写完稿子之后，最不想干的事</a></li><li><a href="#二这个-skill-是怎么长出来的">二、这个 Skill 是怎么”长”出来的</a></li><li><a href="#三它不只是省时间是保护创作的热情">三、它不只是省时间，是保护创作的热情</a></li><li><a href="#四整理-skill-库之后的三条心得">四、整理 Skill 库之后的三条心得</a></li><li><a href="#写在最后">写在最后</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-05-31T00:00:00.000Z">2026-05-31</time> <span>7 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">人机协同</span> </div> <h1>一个&quot;长&quot;出来的Skill：一条命令把稿子推到公众号草稿箱</h1> <p class="entry-desc">前段时间读到一篇文章，《Agent Skill规范、构建与设计模式》。当时认真读了一遍，觉得特别好，还在团队内部做了分享。</p>  <div class="entry-meta"><span class="badge badge-muted">Agents</span><span class="badge badge-muted">Skills</span><span class="badge badge-muted">Writing</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/the-skill-that-sends-my-wechat-drafts/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/the-skill-that-sends-my-wechat-drafts.svg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><p>前段时间读到一篇文章，《Agent Skill规范、构建与设计模式》。当时认真读了一遍，觉得特别好，还在团队内部做了分享。没想到过了几天，老大也在群里发了同一篇。他比我大一轮不止，但对技术方向的嗅觉是真的好——这种”你也觉得这个重要”的感觉，比一个人闷头看收获大多了。</p>
+<p>正好我们团队自己也在做 Agent，日常就在提炼 Skill，所以这篇文章大家讨论得很热烈，启发都挺大。我读完之后，把自己的 Skill 库重新整理了一遍——200 个 Skill，清理、合并、重写 description——边整理边对照文章里的那套方法论，很多之前只是”感觉不对”的东西，忽然有了名字和原因。</p>
+<p>挑一个整理过程中最有代表性的 Skill，聊聊这个过程。</p>
+<hr>
+<h2 id="一写完稿子之后最不想干的事">一、写完稿子之后，最不想干的事</h2>
+<p>先说我之前的痛点。</p>
+<p>写完一篇公众号文章，你已经花了两个小时想选题、搭结构、改措辞。这时候大脑已经不想动了。但你还得做这些事：</p>
+<p>打开微信后台 → 把 Markdown 粘进去（格式全丢了，加粗、引用重新调）→ 找封面图 → 做封面图 → 调尺寸 → 写摘要 → 保存草稿 → 手机预览 → 发现排版又歪了 → 回去再改。</p>
+<p>一篇稿子，写作两小时，发布又搭进去 15 分钟。这 15 分钟不是时间问题，是<strong>创作热情的问题</strong>。你刚写完一篇，正该觉得”今天不错”的时候，被一套机械动作浇灭了。下一次想写的时候，脑子里第一个冒出来的不是”写什么”，而是”发稿好烦”。</p>
+<p>后来我换了种方式：写完稿子，口述给我的 Agent——“这篇文章，推到公众号草稿箱，标题是这个，摘要用前面那段”。Agent 收到之后，自己调了一个微信公众号发布 Skill，生成封面、上传文件、调用微信 API，一分钟不到，草稿箱里就有了。我打开后台，看一眼排版没问题，点发送。</p>
+<p>这个流程里，写稿是我和 AI 一起讨论出来的——什么角度、怎么措辞、哪句话删掉——这个没法标准化，每次都不一样。<strong>但”发稿”这个动作，是可以标准化的。</strong> 它就那么几个固定步骤，一步都不能少，一步也用不着多想。</p>
+<p>把这件事做成一个 Skill，是我做公众号以来最对的决定之一。</p>
+<hr>
+<h2 id="二这个-skill-是怎么长出来的">二、这个 Skill 是怎么”长”出来的</h2>
+<p>第一次做的时候，并没有 Skill 这个概念。我只是在 GitHub 上找到了一个开源工具，能通过微信 API 把文章推送到草稿箱。试了一下，能用。但有几个坑：</p>
+<ul>
+<li>微信 API 需要固定 IP 白名单，本地 Mac 的 IP 是动态的，行不通</li>
+<li>封面图是必填项，工具只能传图，不会生图</li>
+<li>默认的排版主题颜色太深，看着刺眼</li>
+</ul>
+<p>于是开始改。不是一口气设计好的，是每次发稿碰到新问题就修一点：</p>
+<p><strong>第一版</strong>：手动 SSH 到服务器，传文件，远程执行脚本。步骤太多，容易忘。</p>
+<p><strong>第二版</strong>：写了个 <code>publish-to-wechat.sh</code>，本地一行命令，自动 SCP 上传 + SSH 执行。省了手动操作，但封面图还得事先准备好。</p>
+<p><strong>第三版</strong>：加上 <code>gen_cover.py</code>，根据标题自动生成白底封面。调用前先跑封面生成，失败就停下。</p>
+<p><strong>第四版</strong>：把主题颜色从深蓝调成浅蓝，因为发了两次之后觉得”太蓝了，不好看”。</p>
+<p><strong>第五版</strong>：加上摘要参数、两种排版风格、跳过 AI 味检测。现在一行命令长这样：</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#F69D50">publish-to-wechat.sh</span><span style="color:#032F62;--shiki-dark:#96D0FF"> 稿子.md</span><span style="color:#032F62;--shiki-dark:#96D0FF"> "标题"</span><span style="color:#032F62;--shiki-dark:#96D0FF"> "摘要"</span><span style="color:#032F62;--shiki-dark:#96D0FF"> main</span></span></code></pre>
+<p>五版迭代，没有一次是”我觉得应该加这个功能”。每次都是”刚才发稿的时候这里卡住了”。</p>
+<p>这就是文章里说的 Skill 和 Prompt 的区别——Prompt 是你写给 AI 的一段话，Skill 是一个被真实使用磨出来的、知道每一步该做什么、每一步出错了该怎么办的<strong>行为包</strong>。</p>
+<hr>
+<h2 id="三它不只是省时间是保护创作的热情">三、它不只是省时间，是保护创作的热情</h2>
+<p>很多人问我：不就是省了 15 分钟吗，至于吗？</p>
+<p>至于。</p>
+<p>写作是一个高能量的状态。你想表达的东西在脑子里涌，你跟 AI 来回讨论、推翻、重建，这个过程中你是兴奋的。但写完的最后一步——发稿——是纯机械动作，它需要的不是创造力，是耐心。而耐心这个东西，在你刚用完大量创造力之后，恰好是最缺的。</p>
+<p>以前我写完一篇，想到还要发稿，会跟自己说”明天再发吧”。然后拖到第二天，再看一遍稿子，又想改。一篇文章从写完到发出，中间能隔两三天。</p>
+<p>现在就一句话：“帮我把这篇发到草稿箱”。Agent 调 Skill，完成了。我唯一的动作是打开后台，扫一眼排版，点发送。</p>
+<p>这里有一个和传统程序最不一样的地方：<strong>这个 Skill 不是我自己执行的。</strong> 以前写个脚本，你还得自己跑一遍。现在是 AI 听懂了我的意图，自己找到合适的 Skill，自己执行完了，回来告诉我”搞定了，去后台看看吧”。它不只是在帮我思考——它在帮我把事做了。</p>
+<p>这个感觉很重要，因为它让我从一个”写稿 + 发稿的人”，变成了一个”只管写稿的人”。而”只管写稿”这件事本身，就会让你更想写。</p>
+<hr>
+<h2 id="四整理-skill-库之后的三条心得">四、整理 Skill 库之后的三条心得</h2>
+<p>整理 200 个 Skill 的过程中，有三条算是我真正想明白的。</p>
+<p><strong>第一条：不是所有事都适合做成 Skill。</strong></p>
+<p>写作本身——怎么选题、怎么搭框架、怎么改措辞——不适合。因为每次都不一样，你需要和 AI 来回讨论，这个讨论本身才是价值。想把”写作”做成 Skill，只会得到一个僵硬的模板。</p>
+<p>但”发稿”适合。因为步骤是确定的——生成封面、上传文件、调用 API、返回结果。没有任何需要 AI 发挥创造力的地方，它只需要按顺序做完。</p>
+<p><strong>第二条：好 Skill 是”用”出来的。</strong></p>
+<p>这个微信发布 Skill 的五个版本，每一次改动都是因为”刚才发稿的时候这里出错了”，不是”我觉得以后可能会用到这个功能”。IP 白名单是第一次 API 调不通才发现，封面图是微信返回”必填”才补上，颜色太深是发完预览看着不对才调的。</p>
+<p>文章里讲到 Skill-Creator 的测试驱动思路，我没用它的自动化框架，但道理是一样的——<strong>真的去用，真的会出错，真的会改。</strong></p>
+<p><strong>第三条：Description 决定 Skill 能不能被触发，正文决定触发了之后做得好不好。</strong></p>
+<p>这个 Skill 的 description 写的是：“当用户提到’发到公众号草稿箱’、‘推送到微信’、‘发布到草稿’时触发”。它不写”包含封面生成和 API 调用”，因为那是对 Skill 的总结，不是对触发条件的描述。</p>
+<p>Agent 做的是意图匹配。你说”帮我把这篇发到草稿箱”，它去所有 Skill 的 description 里找谁写了”发到草稿箱”这几个字。你的 description 里没有，它就找不到。你的 description 里写了生成封面管什么用——它找的时候根本不看正文。</p>
+<hr>
+<h2 id="写在最后">写在最后</h2>
+<p>整理完 200 个 Skill，最大的感受不是”我有多少好用的工具”，而是”我终于知道哪些事情应该做成 Skill，哪些不应该”。</p>
+<p>发公众号这件事，以前是我写作流程的最后一环，也是最消耗热情的一环。现在它只占一句话。写稿的热情不再被发稿打断，下一篇文章的动力无缝衔接。</p>
+<p>如果你也在用 Agent，试试把那些”每次都一样、每次都不想干”的事情做成 Skill。做完之后你会发现，省下的不是几分钟，是你下一次开始的欲望。</p>
+<hr>
+<p><strong>附：那篇文章</strong></p>
+<p><a href="https://mp.weixin.qq.com/s/LCpiLyLnRn5WyuHpribyHw">Agent Skill规范、构建与设计模式</a> — 阿里云开发者，2026年5月12日</p></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484278&idx=1&sn=5943c22a25d336a7a218df686eae167c" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/are-agents-expanding-your-judgment/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">你是在用agent扩展自己，还是在逃避自己？</span> </a><a class="post-nav-item" href="/zh/essays/what-does-agent-memory-remember/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">Agent的记忆，到底记住了什么？</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/the-skill-that-sends-my-wechat-drafts/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

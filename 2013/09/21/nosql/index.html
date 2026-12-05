@@ -1,0 +1,302 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Deep Dive into NoSQL: Reading Notes · Zuliang Zhao</title><meta name="description" content="Reading notes on NoSQL fundamentals, column-oriented databases, ACID vs. BASE, the CAP theorem, and big data processing."><link rel="canonical" href="https://doubixie.com/2013/09/21/nosql/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="Deep Dive into NoSQL: Reading Notes · Zuliang Zhao"><meta property="og:description" content="Reading notes on NoSQL fundamentals, column-oriented databases, ACID vs. BASE, the CAP theorem, and big data processing."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2013/09/21/nosql/"><meta property="article:published_time" content="2013-09-21T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Deep Dive into NoSQL: Reading Notes · Zuliang Zhao"><meta name="twitter:description" content="Reading notes on NoSQL fundamentals, column-oriented databases, ACID vs. BASE, the CAP theorem, and big data processing."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2013/09/21/nosql/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="Table of contents" data-english-only="archive" data-pagefind-ignore> <p class="toc-title">Contents</p> <ul class="toc-list"> <li> <a href="#section-1-nosql--not-only-sql">Section 1: NoSQL — Not Only SQL</a> </li><li> <a href="#section-4">Section 4</a> </li><li> <a href="#section-9-transaction-and-data-integrity-management">Section 9: Transaction and Data Integrity Management</a> </li><li> <a href="#section-11">Section 11</a> </li><li class="toc-depth-3"> <a href="#over">Over</a> </li> </ul> </aside> <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2013)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2013）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2013-09-21T00:00:00.000Z">Sep 21, 2013</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/bigdata/">bigdata</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="Deep Dive into NoSQL: Reading Notes" data-title-zh="深入nosql读书笔记"> Deep Dive into NoSQL: Reading Notes </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: 深入nosql读书笔记 </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/Nosql/">#Nosql</a><a class="badge badge-muted" href="/tags/bigdata/">#bigdata</a> </div> </header>  <div id="archive-en-view" class="prose"> <h2 id="section-1-nosql--not-only-sql">Section 1: NoSQL — Not Only SQL</h2>
+<blockquote>
+<p>A broad term for databases and data stores that do not follow classic RDBMS principles and are often associated with large, web-scale datasets.</p>
+</blockquote>
+<blockquote>
+<p>An RDBMS assumes that data has a well-defined schema, is dense, and is largely consistent.</p>
+</blockquote>
+<ul>
+<li>
+<p>Big data: how much data counts as “big”?<br>
+Right now, any dataset larger than a few terabytes can be classified as big data.</p>
+</li>
+<li>
+<p>Sources of big data</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>(1) Sensor data: Sensors distributed across different geographic locations continuously sense their environment and generate data. Even after filtering to keep only useful records, the volume accumulated over time is astonishing.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>(2) Website clickstream data: For effective marketing and promotion, every click a user makes online—along with its timestamp—is recorded. Using this data, service providers can carefully analyze user access patterns and deliver more targeted services.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>(3) Mobile device data: Through mobile electronics such as mobile phones, PDAs, and navigation devices, we can obtain information about the location, movement, and behavior of devices and people. Timely analysis of this data enables effective decision-making, such as in traffic monitoring and guidance systems.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>(4) RFID data: RFID tags can be embedded into products to track physical objects. Once RFID is widely adopted, it will become one of the primary sources of massive data.</span></span></code></pre>
+</li>
+</ul>
+<h2 id="section-4">Section 4</h2>
+<ul>
+<li>
+<p>HBase column families</p>
+</li>
+<li>
+<p>Column family: Some keys have highly sparse values while others behave differently; separating them into column families makes indexing easier and speeds up access.</p>
+</li>
+<li>
+<p>Google’s main key themes:</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>1. Data storage uses a distributed network file system so the system can scale across multiple machines. Files themselves can be very large and are stored across different nodes, each running on a separate machine.</span></span>
+<span class="line"><span>2. The storage structure should support multiple properties: efficiently storing massive sparse data and adapting to evolving schemas without modifying the underlying tables.</span></span>
+<span class="line"><span>3. The data processing model should support running computations on isolated subsets of data and then merging the results.</span></span></code></pre>
+</li>
+<li>
+<p>Column-oriented databases</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>LRU algorithm (Least Recently Used)</span></span>
+<span class="line"><span>Consistent hashing</span></span>
+<span class="line"><span>    Naive key assignment strategy: modulo function. E.g., assigning 50 keys to 7 nodes: key 18 goes to node 4 since 18 mod 7 = 4. Drawback: adding or removing a node forces keys to be reshuffled, which is very inefficient.</span></span>
+<span class="line"><span>With consistent hashing, adding or removing nodes does not cause a massive impact.</span></span>
+<span class="line"><span>Object versioning</span></span>
+<span class="line"><span>Vector clocks</span></span></code></pre>
+</li>
+</ul>
+<h2 id="section-9-transaction-and-data-integrity-management">Section 9: Transaction and Data Integrity Management</h2>
+<ul>
+<li>
+<p>9.1 ACID and RDBMS</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>1. A (Atomicity): A transaction either succeeds completely or fails completely.</span></span>
+<span class="line"><span>2. C (Consistency): If predefined constraints or rules are violated, data will not be persisted.</span></span>
+<span class="line"><span>3. I (Isolation): Data concurrency—if two independent processes or threads operate on the same dataset, they can potentially affect each other.</span></span>
+<span class="line"><span>4. D (Durability): Once a transaction is committed, its persistence is guaranteed.</span></span></code></pre>
+</li>
+<li>
+<p>The strictness of the isolation level directly affects concurrency.</p>
+</li>
+<li>
+<p>Using higher isolation levels increases the likelihood of starvation and deadlocks.</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>Starvation occurs when one transaction locks resources needed by other transactions, while a deadlock occurs when two concurrent transactions are each waiting for the other to release resources.</span></span></code></pre>
+</li>
+<li>
+<p>Three factors affecting distributed systems</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>1. Consistency (C): Means consistent reads and writes so that concurrent operations see the same valid, consistent state of the data—or at least never stale data.</span></span>
+<span class="line"><span>2. Availability (A): A system that is busy, unreachable, or unresponsive when accessed is considered unavailable.</span></span>
+<span class="line"><span>3. Partition tolerance (P): Parallel processing and horizontal scaling, as opposed to scaling up and building massive supercomputers.</span></span></code></pre>
+</li>
+<li>
+<p>Vertical scaling vs. horizontal scaling (individual capability vs. team capability)</p>
+</li>
+<li>
+<p>Fallacies of distributed computing (things developers take for granted that often don’t hold)</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>1. The network is reliable.</span></span>
+<span class="line"><span>2. Latency is zero.</span></span>
+<span class="line"><span>3. Bandwidth is infinite.</span></span>
+<span class="line"><span>4. The network is secure.</span></span>
+<span class="line"><span>5. Topology doesn't change.</span></span>
+<span class="line"><span>6. There is one administrator.</span></span>
+<span class="line"><span>7. Transport cost is zero.</span></span>
+<span class="line"><span>8. The network is homogeneous.</span></span></code></pre>
+</li>
+<li>
+<p>The three pillars of Brewer’s theorem, which encapsulates the thinking on transaction integrity for this generation of large, scalable distributed systems.</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>A distributed system cannot simultaneously guarantee all three properties. The system must make trade-offs, sacrificing at least one to achieve the other two.</span></span></code></pre>
+</li>
+<li>
+<p>Gilbert and Lynch’s proof</p>
+</li>
+<li>
+<p>Trade-offs to make</p>
+<ul>
+<li>
+<p>Traditional RDBMSs compromise availability, choosing consistency and partition tolerance</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>For example, bank transfers.</span></span>
+<span class="line"><span>In extreme cases, the entire system may become completely unavailable after a node fails.</span></span>
+<span class="line"><span>In many cases, systems support backups, fast replication, and failure recovery.</span></span></code></pre>
+</li>
+<li>
+<p>Compromising partition tolerance, choosing consistency and availability</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>Difference between partition tolerance and fault tolerance:</span></span>
+<span class="line"><span>If a system cannot serve a partition isolated by the network, but can instantly fail over to other nodes, it is fault-tolerant, though not partition-tolerant.</span></span>
+<span class="line"><span>Classic example: Google Bigtable.</span></span>
+<span class="line"><span>Primary-replica model: when a failure occurs, ZooKeeper determines which is the primary partition and which is the replica. Based on that decision, all reads and writes are routed to the primary, while the replica switches to read-only until the issue is resolved.</span></span>
+<span class="line"><span>Bigtable and HBase store three copies of each dataset, so if one of the three copies fails or falls out of sync, consistency can be maintained through consensus.</span></span></code></pre>
+</li>
+<li>
+<p>Compromising consistency (weak consistency)</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>Classic examples: still allowing orders when inventory is zero; Redis not returning 100% of requests.</span></span></code></pre>
+</li>
+</ul>
+</li>
+<li>
+<p>R = read quorum, W = write quorum, N = number of nodes in the cluster</p>
+</li>
+<li>
+<p>Three cases</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>R + W > N: In the extreme case R + W = 2N, consistency is easy to establish because the read and write node sets overlap. In the extreme case the system is strictly consistent and can provide ACID.</span></span>
+<span class="line"><span>R = 1, W = N: Reads far outnumber writes. High read concurrency needs to be spread across every node in the cluster. For reads, each node is independent of the others; every write updates all nodes.</span></span>
+<span class="line"><span>R = N, W = 1: Writes far outnumber reads; data inconsistency is very high.</span></span>
+<span class="line"><span>R = W = Ceiling((N + 1) / 2): Roughly equal reads and writes; requires efficient election.</span></span></code></pre>
+</li>
+<li>
+<p>BASE (Eventually Consistent)</p>
+<h2 id="section-11">Section 11</h2>
+</li>
+<li>
+<p>Operating on big data: methods and tools should run in parallel with as few interaction points as possible, while minimizing the volume of data transferred (to reduce I/O overhead).</p>
+</li>
+</ul>
+<h3 id="over">Over</h3> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <h2 id="section-1-nosql-not-only-sql">section 1 nosql ：not only sql</h2>
+<blockquote>
+<p>泛指这一类数据库和数据存储：不遵循经典RDBMS原理，且常与web规模的大型数据集有关。</p>
+</blockquote>
+<blockquote>
+<p>RDBMS 假定数据的结构已明确定义，数据是致密的，并且很大程度上时一致的。</p>
+</blockquote>
+<ul>
+<li>
+<p>大数据：多大的数据量才算大。<br>
+目前来说，任何超过几个TB大小的数据集都可以归为大数据。</p>
+</li>
+<li>
+<p>大数据来源</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>(1)传感器数据(sensor data)：分布在不同地理位置上的传感器，对所处环境进行感知，不断生成数据．即便对这些数据进行过滤，仅保留部分有效数据，长时间累积的数据量也是非常惊人的；</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>(2)网站点击流数据(click stream data)：为了进行有效的市场营销和推广，用户在网上的每个点击及其时间都被记录下来；利用这些数据，服务提供商可以对用户存取模式进行仔细的分析，从而提供更加具有针对性的服务；</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>(3)移动设备数据(mobile device data)：通过移动电子设备包括移动电话和PDA、导航设备等，我们可以获得设备和人员的位置、移动、用户行为等信息，对这些信息进行及时的分析，可以帮助我们进行有效的决策，比如交通监控和疏导系统；</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>(4)射频ID数据(RFID data)：RFID可以嵌入到产品中，实现物体的跟踪．一旦RFID得到广泛的应用。将是大量数据的主要来源之一．</span></span></code></pre>
+</li>
+</ul>
+<h2 id="section-4">section 4</h2>
+<ul>
+<li>
+<p>hbase 列族</p>
+</li>
+<li>
+<p>column family 有一些key的value 松散幅度比较大，但是有一些key的value则不同，区分所作的设置，方便索引，加速。</p>
+</li>
+<li>
+<p>google的主要关键主题：</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>1. 数据存储使用网络文件系统，系统能扩展到多台机器上。文件本身可能非常大，存储在不同节点上，每个节点运行在不同的机器上。</span></span>
+<span class="line"><span>2. 数据存储结构应具备多种特性，高效存储海量稀疏数据，能够适应结构不断调整，同时还不用更改底层表。</span></span>
+<span class="line"><span>3. 数据处理方式应支持在互相隔离的数据子集上执行计算，然后再合并计算结果。</span></span></code></pre>
+</li>
+<li>
+<p>面向列的数据库</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>LRU算法（least recently used)</span></span>
+<span class="line"><span>一致性哈希</span></span>
+<span class="line"><span>    简朴的键分配策略：取余函数。e,g 把50个键分配给7个节点。键18去节点4，18mod7 = 4。缺点：一旦添加或者删除节点，键就需要重排，十分低效。</span></span>
+<span class="line"><span>一致性哈希，节点增减不会产生非常大的影响。</span></span>
+<span class="line"><span>对象版本</span></span>
+<span class="line"><span>矢量时钟</span></span></code></pre>
+</li>
+</ul>
+<h2 id="section-9-事务和数据完整性的管理">section 9 事务和数据完整性的管理</h2>
+<ul>
+<li>
+<p>9.1ACID 和RDBMS</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>1. A 原子性 一个事务操作要么完全成功，要么完全失败。</span></span>
+<span class="line"><span>2. C 一致性 如果违反预定义的约束或规则，数据就不会被持久化。</span></span>
+<span class="line"><span>3. I 隔离性 数据的并发 如果两个独立的进程或线程操作统一个数据集，他们有可能会影响到对方</span></span>
+<span class="line"><span>4. D 持久性一旦事务操作被确认了，它就一定会得到保证。</span></span></code></pre>
+</li>
+<li>
+<p>隔离级别的严格程度直接影响到并发性。</p>
+</li>
+<li>
+<p>使用高级别的隔离增大饿死和死锁的可能性。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>一个事物锁住了其他事物要用的资源的时候会发生饿死，而两个并发事务相互等待对方释放资源时会发生死锁。</span></span></code></pre>
+</li>
+<li>
+<p>三个影响分布式系统的因素</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>1. 一致性C：意味着一致的读写，这样并发操作能看到同样的有效并且一致的数据状态，至少没有过时的数据</span></span>
+<span class="line"><span>2. 可用性A： 一个系统很忙、无法沟通，或者访问时没有响应则被认为是不可用的。</span></span>
+<span class="line"><span>3. 分区容忍性P：并行处理和横向扩展对立的时向上扩展和构建大规模超级计算机</span></span></code></pre>
+</li>
+<li>
+<p>垂直扩展和水平扩展（个人能力和团队能力）</p>
+</li>
+<li>
+<p>分布式计算的谬误（开发者认为是理所当然，但又常常不成立的）</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>1. 网络是可靠的</span></span>
+<span class="line"><span>2. 延迟为0</span></span>
+<span class="line"><span>3. 带宽是无限的。</span></span>
+<span class="line"><span>4. 网络是安全的。</span></span>
+<span class="line"><span>5. 拓扑不会发生变化</span></span>
+<span class="line"><span>6. 只有一个管理员</span></span>
+<span class="line"><span>7. 传输成本为0</span></span>
+<span class="line"><span>8. 网络都是同类型的。</span></span></code></pre>
+</li>
+<li>
+<p>Brewer定理 的三大支柱，该定理承载着对这一代大型可扩展分布式系统事务完整性的思索。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>分布式系统不可能同时实现所有这三个特性。系统必须作出权衡，至少牺牲一样以成全其他两样。</span></span></code></pre>
+</li>
+<li>
+<p>Gilbert 和 Lynch的证明</p>
+</li>
+<li>
+<p>需要做的妥协</p>
+<ul>
+<li>
+<p>传统的RDBMS妥协了可用性，选择了一致性和分区容忍性</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>比如银行转账。</span></span>
+<span class="line"><span>极端情况下，节点失败之后整个系统可能完全不可用。</span></span>
+<span class="line"><span>很多情况下，系统支持备份、快速复制和错误恢复。</span></span></code></pre>
+</li>
+<li>
+<p>妥协分区容忍性，选择一致性和可用性</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>分区容忍性和容错的区别</span></span>
+<span class="line"><span>一个系统无法为受网络隔离的分区提供服务，但是能瞬间切换到其他节点，那时容错的，但是不具备分区容忍性</span></span>
+<span class="line"><span>典型例子 google Bigtable</span></span>
+<span class="line"><span>主从模式 出现错误时，Zookeeper确定哪个是主分区，哪个是从分区，基于判断，所有读写定向到主分区，从分区改为只读，直到问题解决。</span></span>
+<span class="line"><span>Bigtable 和 HBase 对每个数据集分别存储三份，这样三份中的一份出错或无法同步的情况下，课通过协商方式保持一致性。</span></span></code></pre>
+</li>
+<li>
+<p>妥协一致性（弱一致性）</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>典型例子 库存位零仍旧可以下单，redis的非100%返回请求。</span></span></code></pre>
+</li>
+</ul>
+</li>
+<li>
+<p>R 读 W 写 N 集群节点数量</p>
+</li>
+<li>
+<p>三种情况</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>R+W>N  极端情况R+W = 2N 很容易建立一致性，因为读和写的节点存在着重叠。而极端情况下系统绝对一致，可以提供ACID。</span></span>
+<span class="line"><span>R=1 W=N 即系统中读远远大于写。读的高并发需要分散到集群的每一个节点上。就读来说，每一个节点都是独立于其他的节点。一旦写操作即更新所有的节点。</span></span>
+<span class="line"><span>R=N W=1 系统中写远远大于读，数据不一致性非常高。</span></span>
+<span class="line"><span>R=W= Ceiling(（N+1)/2) 读写各占一半，需要有效选举。</span></span></code></pre>
+</li>
+<li>
+<p>BASE 最终一致性</p>
+<h2 id="section-11">section 11</h2>
+</li>
+<li>
+<p>操作大数据：方法和工具能并行执行，而且之间的交互点要尽可能小。同时并行处理工具要尽可能降低传输的数据量（减少I/O的干扰）</p>
+</li>
+</ul>
+<h3 id="over">over</h3> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2013/12/29/svn-update-linux-nignx/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">Fixing SVN Update Failures Behind an Nginx Server</span> </a> <a class="post-nav-item" href="/2013/06/19/openlayer+getfeature/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">Cross-Origin Issues with OpenLayers GetFeatureInfo</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

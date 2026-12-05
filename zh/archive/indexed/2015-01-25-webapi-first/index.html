@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2015/01/25/webapi-first/"><title>Webapi开发手记（一）—— 环境</title><meta http-equiv="refresh" content="0;url=/2015/01/25/webapi-first/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>Webapi开发手记（一）—— 环境</h1> <span data-pagefind-meta="result_url:/2015/01/25/webapi-first/?lang=zh"></span> <h1 id="起因">起因</h1>
+<ol>
+<li>工作的缘故，虽然很不喜欢.net的东西，但是不得不去做一些。之前一种使用wcf这样很重的框架，又不跨平台，最近接触了MVC，还是很有趣的，然后就把之前整套框架都拆解出来做成webapi。</li>
+<li>主要还是记录一些会遇到的问题，至于什么概念什么的，百度一下都会有的。</li>
+</ol>
+<h1 id="环境和定义">环境和定义</h1>
+<ol>
+<li>RESTFUL风格。这个就没啥可说的</li>
+<li>ORM层用的EF code First 持久层用SQL。因为有一部分数据存在了hbase之中，先使用nodejs做一个中间层，之后会考虑直接用调用。</li>
+<li>IOC 用的<a href="http://www.ninject.org/">ninject</a>,看到有人用Unity和Castle。之后会考虑更换。</li>
+<li>当然还有一个简单的ef代码生成器。属于内部资源。</li>
+</ol>
+<h1 id="库管理">库管理</h1>
+<ol>
+<li>刚好这周听<a href="http://ipn.li/kernelpanic/8/">内核恐慌</a>讲的就是库管理的事情。我的开发环境是VS2012, .Net的版本是4.5。管理当然是<a href="http://www.nuget.org/">Nuget</a>。确实很有好处，有一些类库从别的项目拖过来的，直接更新下nuget就能把所有依赖的包都下载完全。</li>
+<li><strong>还是要注意MVC4的库版本</strong>，我创建项目的时候用的是MVC4的默认版本，他引入的ef是5.0的版本，而目前是6.1.2 直接使用会报错。很好解决，使用nuget直接更新就好了。</li>
+<li>路由和view都好懂，还内置了boostrap和jq。看懂路由之后之后写起来就很方便，一个简单的例子一个小时就能弄完。</li>
+</ol>
+<h1 id="发布">发布</h1>
+<ol>
+<li>
+<p>因为整个项目其实就是一个人。所以在写完demo之后我立马拖到生产环境上测试了。注意service的.net版本。</p>
+</li>
+<li>
+<p>发布很简单，不管是ftp还是文件系统。</p>
+</li>
+<li>
+<p>但是访问的时候确实<code>403</code>。也不报错，本地调试无问题，显示没有可显示目录，如果把目录列表打开，怎无法获得任何资源。</p>
+</li>
+<li>
+<p>经过大量的百度无果，然后找了google，stackoverflow。有如下几种解决方案。个人觉得都是可存在的可能</p>
+<ol>
+<li></li>
+</ol>
+</li>
+</ol>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>&#x3C;system.webServer></span></span>
+<span class="line"><span>    &#x3C;modules runAllManagedModulesForAllRequests="true"/> </span></span>
+<span class="line"><span>&#x3C;/system.webServer></span></span></code></pre>
+<ol start="2">
+<li>
+<p>window hotfix,如果你是Windows Server 2008 R2 并且很久没给服务器打补丁了，试试这个hotfix<a href="http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&#x26;id=5272">Update for Windows Server 2008 R2 x64 Edition</a></p>
+<p><code>我查了将近3个小时就是用这个解决的，因为服务器在内网。从来没有生过级。。。</code></p>
+</li>
+<li>
+<p>还有一种就是iis 和 asp.net 安装顺序的问题，至于那个在前，我也确实母鸡，只是要注册一下asp.net就行。<a href="http://www.iisboy.com/iis_article/349.html">链接</a></p>
+</li>
+</ol>
+<h1 id="错误输出">错误输出</h1>
+<ul>
+<li>
+<p>custonErrors 这个配置在上了生产环境之后就看不到详细错误了。</p>
+</li>
+<li>
+<p>而且webapi错了，就只会给你一个500.找了一圈找了一个<a href="http://www.cnblogs.com/liukemng/archive/2014/05/08/3716216.html">解决方案</a></p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>返回来的xml只有一句话</span></span>
+<span class="line"><span>-&#x3C;error></span></span>
+<span class="line"><span>    &#x3C;message>发生错误。&#x3C;/message></span></span>
+<span class="line"><span> &#x3C;error></span></span></code></pre>
+</li>
+<li>
+<p>解决代码：</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>try</span></span>
+<span class="line"><span>{</span></span>
+<span class="line"><span>    ...</span></span>
+<span class="line"><span>}</span></span>
+<span class="line"><span>catch (Exception e) {</span></span>
+<span class="line"><span>//在webapi中要想抛出异常必须这样抛出，否则之抛出一个默认500的异常</span></span>
+<span class="line"><span>    var resp = new HttpResponseMessage(HttpStatusCode.InternalServerError)</span></span>
+<span class="line"><span>    {</span></span>
+<span class="line"><span>        Content = new StringContent(e.ToString()),</span></span>
+<span class="line"><span>        ReasonPhrase = "error"</span></span>
+<span class="line"><span>    };</span></span>
+<span class="line"><span>throw new HttpResponseException(resp); </span></span>
+<span class="line"><span>}</span></span></code></pre>
+</li>
+</ul>
+<h1 id="分发和内容">分发和内容</h1>
+<ul>
+<li>我只有一个对公的ip，所以需要一个分发服务器。</li>
+<li>目前考虑使用nginx+iis，通过域名来区分。但是配置了一下午，卡在nginx监听80端口，可能和自己的网络供应商有关。</li>
+</ul>
+<h1 id="大致如此">大致如此。</h1> </article> <p data-pagefind-ignore><a href="/2015/01/25/webapi-first/?lang=zh">前往博客原网址 →</a></p> </body></html>

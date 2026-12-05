@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2014/07/23/css-note/"><title>css笔记</title><meta http-equiv="refresh" content="0;url=/2014/07/23/css-note/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>css笔记</h1> <span data-pagefind-meta="result_url:/2014/07/23/css-note/?lang=zh"></span> <h2 id="遇到的问题">遇到的问题</h2>
+<ul>
+<li>
+<p>遇到一个图片窗的问题，在展示的时候经常会遇到展示图片列表的情况</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>html</span></span>
+<span class="line"><span>&#x3C;div class="readpic"></span></span>
+<span class="line"><span>    &#x3C;ul class="clearfix"></span></span>
+<span class="line"><span>        &#x3C;li>&#x3C;a href="">&#x3C;img src="1.jpg">&#x3C;/a>&#x3C;/li></span></span>
+<span class="line"><span>        &#x3C;li>&#x3C;a href="">&#x3C;img src="1.jpg">&#x3C;/a>&#x3C;/li></span></span>
+<span class="line"><span>        &#x3C;li>&#x3C;a href="">&#x3C;img src="1.jpg">&#x3C;/a>&#x3C;/li></span></span>
+<span class="line"><span>        &#x3C;li>&#x3C;a href="">&#x3C;img src="1.jpg">&#x3C;/a>&#x3C;/li></span></span>
+<span class="line"><span>    &#x3C;/ul></span></span>
+<span class="line"><span>&#x3C;/div></span></span></code></pre>
+</li>
+<li>
+<p>图片之间间隔10px，首先很简单想到</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>css</span></span>
+<span class="line"><span>#readpic{}</span></span>
+<span class="line"><span>#readpic img{float:left;margin-left:10px;}</span></span></code></pre>
+</li>
+<li>
+<p>完美啊，但是有一个问题，如果这个橱窗是在启示位置，则和整个页面右边有10px的距离，会对不齐。</p>
+</li>
+<li>
+<p>如果用</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>margin-right：10px</span></span></code></pre>
+</li>
+<li>
+<p>同意在右边会对不齐的情况。</p>
+</li>
+<li>
+<p>翻了翻新浪图片的做法。解决思路是把最外框缩进10px解决，同样qq娱乐也是同样的解决的思路。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>css</span></span>
+<span class="line"><span>#redpic{margin-left:-10px;}</span></span>
+<span class="line"><span>#readpic</span></span>
+<span class="line"><span>#readpic img{float:left;margin-left:10px;}</span></span></code></pre>
+</li>
+<li>
+<p>看了taobao.com 则是用内距解决，这样似乎能使用于所有的情况了。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>css</span></span>
+<span class="line"><span>#readpic{padding:10px}</span></span>
+<span class="line"><span>#readpic{margin:5px}</span></span></code></pre>
+</li>
+<li>
+<p>还看到一种方法是用绝对定位，来源于qq主页。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>html</span></span>
+<span class="line"><span>&#x3C;div class="readpic"></span></span>
+<span class="line"><span>        &#x3C;a href="" class="picItem pic1">&#x3C;img src="1.jpg">&#x3C;/a></span></span>
+<span class="line"><span>        &#x3C;a href="" class="picItem pic2">&#x3C;img src="1.jpg">&#x3C;/a></span></span>
+<span class="line"><span>        &#x3C;a href="" class="picItem pic3">&#x3C;img src="1.jpg">&#x3C;/a></span></span>
+<span class="line"><span>        &#x3C;a href="" class="picItem pic4">&#x3C;img src="1.jpg">&#x3C;/a></span></span>
+<span class="line"><span>&#x3C;/div></span></span>
+<span class="line"><span>css</span></span>
+<span class="line"><span>#readpic{}</span></span>
+<span class="line"><span>#picItem{position:absolute;overflow:hidden}</span></span>
+<span class="line"><span>#pic1{left:0;top:0;}</span></span>
+<span class="line"><span>...</span></span></code></pre>
+</li>
+<li>
+<p>确实挺有意思。</p>
+</li>
+<li>
+<p>大致如此。</p>
+</li>
+</ul> </article> <p data-pagefind-ignore><a href="/2014/07/23/css-note/?lang=zh">前往博客原网址 →</a></p> </body></html>

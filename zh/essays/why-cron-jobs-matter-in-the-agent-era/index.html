@@ -1,0 +1,120 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>智能体时代，我忽然理解了定时任务的重要性 · 赵祖亮</title><meta name="description" content="回看这段时间的研究和事情推进，我忽然意识到，智能体有一个看起来很普通的功能，比我原来理解的更重要：。"><link rel="canonical" href="https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="智能体时代，我忽然理解了定时任务的重要性 · 赵祖亮"><meta property="og:description" content="回看这段时间的研究和事情推进，我忽然意识到，智能体有一个看起来很普通的功能，比我原来理解的更重要：。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/"><meta property="og:image" content="https://doubixie.com/covers/why-cron-jobs-matter-in-the-agent-era.jpg"><meta property="article:published_time" content="2026-11-15T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="智能体时代，我忽然理解了定时任务的重要性 · 赵祖亮"><meta name="twitter:description" content="回看这段时间的研究和事情推进，我忽然意识到，智能体有一个看起来很普通的功能，比我原来理解的更重要：。"><meta name="twitter:image" content="https://doubixie.com/covers/why-cron-jobs-matter-in-the-agent-era.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/why-cron-jobs-matter-in-the-agent-era/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#事情还在发展人已经去忙别的了">事情还在发展，人已经去忙别的了</a></li><li><a href="#例会让没有结束的事情重新回到桌面上">例会让没有结束的事情重新回到桌面上</a></li><li><a href="#智能体可以带着上次的问题回来">智能体可以带着上次的问题回来</a></li><li><a href="#有些认识需要隔一段时间再看">有些认识，需要隔一段时间再看</a></li><li><a href="#值得设置的是下一次要追的问题">值得设置的，是下一次要追的问题</a></li><li><a href="#让一件事有下文">让一件事有下文</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-11-15T00:00:00.000Z">2026-11-15</time> <span>7 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">人机协同</span> </div> <h1>智能体时代，我忽然理解了定时任务的重要性</h1> <p class="entry-desc">回看这段时间的研究和事情推进，我忽然意识到，智能体有一个看起来很普通的功能，比我原来理解的更重要：。</p>  <div class="entry-meta"><span class="badge badge-muted">AI Agents</span><span class="badge badge-muted">Workflows</span><span class="badge badge-muted">Research Methods</span><span class="badge badge-muted">Cron</span><span class="badge badge-muted">Memory</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/why-cron-jobs-matter-in-the-agent-era/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/why-cron-jobs-matter-in-the-agent-era.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><blockquote>
+<p>原文：<a href="https://mp.weixin.qq.com/s/JYnKlevS27Ox0fE_4ubpjA">https://mp.weixin.qq.com/s/JYnKlevS27Ox0fE_4ubpjA</a>
+摘要：人的注意力有限，事情的推进却需要时间。从例会到智能体定时任务，我逐渐理解：让值得继续关注的问题，真的有下文。</p>
+</blockquote>
+<p>你好 我是赵祖亮。</p>
+<p>回看这段时间的研究和事情推进，我忽然意识到，智能体有一个看起来很普通的功能，比我原来理解的更重要：</p>
+<p>定时任务。</p>
+<p>我最近不少发现，就是这样积累出来的。一个问题，第一次看时还没有答案，先记下来，过一段时间再看。</p>
+<p>后来有了新材料，和前面的判断放在一起，才看出一点变化。有些值得展开的研究，也是这样慢慢长出来的。</p>
+<p>这让我联想到，工作中为什么会有那么多例会。</p>
+<p>周例会、月度调度、阶段性复盘，当然有些开得不好，但它们背后有一个很实际的需要：人的注意力有限，会遗忘；事情的推进又需要时间，尤其当很多事情同时进行时，总得有一种安排，让大家定期回来看看。</p>
+<p>上次说的事，后来怎么样了？</p>
+<p>● ● ●</p>
+<h2 id="事情还在发展人已经去忙别的了">事情还在发展，人已经去忙别的了</h2>
+<p>做研究时，这种情况很常见。</p>
+<p>看到一个新项目，觉得有意思，查一轮资料，也形成了一些判断。但查到这里，暂时只能到这里。企业还没披露下一步，技术还在验证，政策刚刚出台，效果要过一段时间才看得见。</p>
+<p>于是，我们会说一句：这个值得继续关注。</p>
+<p>这句话很容易说，真正做到却不容易。</p>
+<p>接下来有接下来的事情。新的材料、新的任务、新的热点不断进来。那个值得继续关注的问题，可能还躺在收藏夹里，注意力却早已转移了。</p>
+<p>等下次再看到它，往往已经过去很久。还得重新翻资料，想一想当时为什么关注、看到哪一步、什么地方没有想明白。</p>
+<blockquote>
+<p>很多事情的中断，就发生在”值得继续关注”之后。</p>
+</blockquote>
+<p>这与一个人是否认真、是否勤奋，并不完全是一回事。</p>
+<p>我们能够同时记住、持续惦记的事情，本来就有限。</p>
+<p>眼前紧急的任务，总会挤掉那些重要但暂时没有动静的问题。</p>
+<p>可事情不会因为我们不再关注，就停止发展。</p>
+<p>● ● ●</p>
+<h2 id="例会让没有结束的事情重新回到桌面上">例会让没有结束的事情重新回到桌面上</h2>
+<p>从这个角度看，例会有一个很朴素的作用：给持续关注安排一个固定时间。</p>
+<p>上次推进到哪里，这次有没有变化，卡住的条件是否解决，下一步由谁做。大家定期把这些问题重新拿出来，事情才不容易随着一次讨论结束而失去下文。</p>
+<p>尤其是同时推进很多事项时，不能指望每个人每天都把所有事情完整地想一遍。例会提供了一种共同的节奏，也保留了上一次与下一次之间的联系。</p>
+<p>当然，会议还有协调分歧、分配资源、明确责任的作用。这些不能简单交给一个定时程序。但其中搜集进展、核对变化、整理待办的工作，已经很适合让智能体参与。</p>
+<p>个人做研究，也有类似的需要。</p>
+<p>我同时关注太空算力、存储半导体、Token经济学，还要处理具体工作和自己的工具系统。每条线上都有一些没结束的问题。靠自己不断想起来、再逐个检查，时间一长，很难保持。</p>
+<p>定时任务给了这些问题一个再次被处理的机会。</p>
+<p>● ● ●</p>
+<h2 id="智能体可以带着上次的问题回来">智能体可以带着上次的问题回来</h2>
+<p>定时执行本身，当然不是新东西。</p>
+<p>过去的软件也会定时备份、发送报表、提醒日程。</p>
+<p>智能体加入以后，我更看重的是：到时间后，它可以先做一轮工作。</p>
+<p>读一下上次的记录，知道当时查到了哪里；查找后续材料，对照原来的问题；把有变化的地方整理出来，再交给我看。</p>
+<p>比如太空算力，我关心的并不只是今天又有谁宣布要做。一个项目提出以后，什么时候进入工程验证，后续公开了什么结果，原来缺的证据有没有补上，这些才需要持续追。</p>
+<p>如果每次都从”最近有什么新闻”开始，得到的很容易是一批彼此分散的消息。带着上次的问题回来，才知道这条新消息究竟补上了什么。</p>
+<p>这也是定时任务和记忆、研究记录之间的关系。</p>
+<p>只有定时执行，没有前情，每次都像第一次见面；保留了记录，却一直没有机会重新打开，很多问题也会停在那里。</p>
+<p>把两者接起来，一项研究才有可能持续往前走。</p>
+<p>带着旧问题，接着往下追。｜AI辅助绘制</p>
+<p>● ● ●</p>
+<h2 id="有些认识需要隔一段时间再看">有些认识，需要隔一段时间再看</h2>
+<p>用AI以后，我们很容易习惯一种速度：提出问题，马上得到回答，继续追问，迅速整理出一份材料。</p>
+<p>这种能力很有用。但有些答案，当时确实还不存在。</p>
+<p>一项技术能否稳定运行，一次合作能否延续，一项政策会怎样落实，都需要后面的事情发生，才能判断。</p>
+<p><img src="/essays/why-cron-jobs-matter-in-the-agent-era/follow-open-questions.png" alt="智能体捡起笔记中的未解问题，研究核对后回写笔记"></p>
+<p>模型再聪明，也不能把尚未发生的结果提前查出来。</p>
+<p>这时，研究需要留下一点耐心，也需要一种接续的办法。</p>
+<p>第一次看到的是一个信号，后来出现了新的证据，再后来才有条件判断它是否形成趋势。有时候，后续材料还会推翻最初的理解。</p>
+<p>定期回看，给了这种修正发生的机会。</p>
+<blockquote>
+<p>发现往往需要新信息，也需要一个一直没有丢掉的旧问题。</p>
+</blockquote>
+<p>定时任务可以帮助我们保留这种联系。人在忙别的事情时，原来的研究仍然有机会被重新检查，不必完全依赖某天偶然想起来。</p>
+<p>● ● ●</p>
+<h2 id="值得设置的是下一次要追的问题">值得设置的，是下一次要追的问题</h2>
+<p>这样想以后，定时任务怎么设置，也就有了不同的重点。</p>
+<p>下面是一些关键的提示词，供你们参考。</p>
+<p>“每天帮我看看这个领域的新闻”，可以作为入口。但如果已经研究过一轮，就应该再往前走一步，把关心的问题写具体。</p>
+<p>“上次判断的依据是什么，还有什么没有确认，出现什么变化值得重新研究。“这些交代清楚，下一次执行才有方向。</p>
+<p>频率也应当跟着事情走。有的变化快，值得每天看；有的需要几周甚至几个月，没必要天天重复搜索。“到了关键节点，可以追得密一些”；问题已经解决，或者不再值得关注，就可以结束。</p>
+<p>我也不希望定时任务越多越好。</p>
+<p>“一个好的跟踪任务，应当逐渐知道哪些变化值得打扰我，哪些只需要留下记录。”</p>
+<p>其中还要分清一件小事：没有查到新材料，与确认没有新进展，是两回事。“该找的来源没有找到，就把这个缺口留下来，不能每次都用一句”暂无变化”把它盖过去。”</p>
+<p>这些要求听起来细，却决定了长期运行以后，我是否还愿意相信它、使用它。</p>
+<p>● ● ●</p>
+<h2 id="让一件事有下文">让一件事有下文</h2>
+<p>我越来越觉得，使用智能体，需要认真考虑时间这个维度。</p>
+<p>我们已经很习惯问它：这件事你会不会做，今天能不能帮我做完。对于持续发展的事情，还可以再加一句：过一段时间，带着今天留下的问题，再回来看看。</p>
+<p>这对个人尤其有意义。</p>
+<p>一个人能投入的时间有限，但值得长期关注的事情可能不少。</p>
+<p>借助智能体，我们有机会把一部分搜集、比对和整理工作持续安排下去，把自己的注意力留给需要理解和判断的地方。</p>
+<p>这当然不会让所有事情自动完成。</p>
+<p>但它能减少一种很常见的损失：明明已经开始，也值得继续，却因为忙了别的事情，再也没有接上。</p>
+<p>我想，这就是定时任务在智能体时代的重要性。</p>
+<p><strong>让那些值得继续的事情，真的有下文。</strong></p></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s/JYnKlevS27Ox0fE_4ubpjA" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/token-economics-beyond-usage/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">理解 Token 经济学，不能停留在吹嘘用量上</span> </a><a class="post-nav-item" href="/zh/essays/from-tool-to-partner/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">从工具到伙伴：一个人机协作的新开始</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/why-cron-jobs-matter-in-the-agent-era/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

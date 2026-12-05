@@ -1,0 +1,130 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>开源要赢，为什么 Token 一定要有个基准价？ · 赵祖亮</title><meta name="description" content="观察大模型，我越来越在意一个问题：开源和闭源这两条路，最后谁能真正走通。"><link rel="canonical" href="https://doubixie.com/zh/essays/why-open-source-ai-needs-a-benchmark-token-price/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/why-open-source-ai-needs-a-benchmark-token-price/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/why-open-source-ai-needs-a-benchmark-token-price/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/why-open-source-ai-needs-a-benchmark-token-price/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="开源要赢，为什么 Token 一定要有个基准价？ · 赵祖亮"><meta property="og:description" content="观察大模型，我越来越在意一个问题：开源和闭源这两条路，最后谁能真正走通。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/why-open-source-ai-needs-a-benchmark-token-price/"><meta property="og:image" content="https://doubixie.com/covers/why-open-source-ai-needs-a-benchmark-token-price.jpg"><meta property="article:published_time" content="2026-11-25T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="开源要赢，为什么 Token 一定要有个基准价？ · 赵祖亮"><meta name="twitter:description" content="观察大模型，我越来越在意一个问题：开源和闭源这两条路，最后谁能真正走通。"><meta name="twitter:image" content="https://doubixie.com/covers/why-open-source-ai-needs-a-benchmark-token-price.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/why-open-source-ai-needs-a-benchmark-token-price/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-11-25T00:00:00.000Z">2026-11-25</time> <span>11 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">Token 经济学</span> </div> <h1>开源要赢，为什么 Token 一定要有个基准价？</h1> <p class="entry-desc">观察大模型，我越来越在意一个问题：开源和闭源这两条路，最后谁能真正走通。</p>  <div class="entry-meta"><span class="badge badge-muted">AI</span><span class="badge badge-muted">Token Economics</span><span class="badge badge-muted">Open Source</span><span class="badge badge-muted">Inference</span><span class="badge badge-muted">Markets</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/why-open-source-ai-needs-a-benchmark-token-price/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/why-open-source-ai-needs-a-benchmark-token-price.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><p>你好，我是赵祖亮。</p>
+<p>观察大模型，我越来越在意一个问题：开源和闭源这两条路，最后谁能真正走通？</p>
+<p>我希望开源赢。</p>
+<p>理由并不复杂。闭源路线，是由少数大公司把持模型本身，由原厂或少数获得授权的云平台对外提供服务。开源不一样，模型权重按许可条件向市场开放，独立的云厂商、算力中心和应用团队，都可以按规则自行部署、二次开发，或者把它接入自己的业务里。</p>
+<p>但顺着这条路往下想，会遇到一个很现实的问题。</p>
+<p>权重开放了，理论上企业都可以自己下载、自己运行。</p>
+<p>可放到现实的商业环境里，许多想用 AI 的企业和开发团队，并不会真的自己去买显卡、建机房、养一支运维团队。</p>
+<p>算力投入太重，业务又有波峰和波谷，自己养机器，闲的时候浪费，忙的时候又扛不住。对它们来说，更现实的做法，依然是到市场上按 Token 去购买第三方跑好的推理服务。</p>
+<p>问题就卡在这里。<strong>开源要赢，光把模型权重放出来还不够，还得把 Token 的基准价建立起来。</strong></p>
+<p>● ● ●</p>
+<p>可以先对比一下，一家企业买闭源服务和买开源服务，面对的究竟是什么。</p>
+<p>买闭源其实相对省心。模型只由原厂或极少数授权云平台提供，官方与授权方的价目表和服务边界摆在那里。价格高一些，里面的成本和利润也看不清，但稳不稳定、出了问题找谁，买方心里大致有数。</p>
+<p>换成开源，情况就变了。</p>
+<p>一款主流开源模型发布之后，市场上很快会出现多家独立平台同时提供它的 Token 服务。比如中国信通院 2026 年 10 月发布的监测报告里，仅围绕智谱 GLM-5 与 GLM-5.1，就同时跟踪了智谱官方、无问芯穹、PPIO、百度云千帆、硅基流动五个平台。¹</p>
+<p><img src="/essays/why-open-source-ai-needs-a-benchmark-token-price/caict-glm-tps-monitoring.png" alt="GLM五平台监测"></p>
+<p>五个平台提供 GLM 推理服务。表中数字为每秒输出的 Token 数，5 月更换为 GLM-5.1。 来源：中国信息通信研究院、人工智能大模型及软硬件评测工业和信息化部重点实验室和中国人工智能产业发展联盟，《大模型词元服务性能监测报告（2026年）》，图 32，第 26 页。</p>
+<p>选择多了，单价也降了下来，可真到了采购环节，比价反而变难了。</p>
+<p>还是同一款开源模型，不同渠道、不同时段的公开报价就能差出一大截。以 11 月的 DeepSeek V4 Pro 0813 为例，官方平台每百万输出 Token 峰时报 3.96 美元、闲时报 1.98 美元，第三方平台 DeepInfra 的标准档则报 2.60 美元。² ³</p>
+<p>再加上不同平台对运行精度是否压缩、高峰期能否保证响应速度，披露的口径并不一致，买方单看报价单，很难判断便宜的那一家究竟省在哪里。</p>
+<p>这在市场上会形成一种很尴尬的局面。</p>
+<p>认真配置硬件、按完整精度运行、在业务高峰期专门留出冗余算力的服务商，成本实打实摆在那里，很难在报价单上拼过削减配置换来的低价。</p>
+<p>而购买服务的企业，尤其是中小企业，没有精力把多家供应商的精度、并发和稳定性逐一测一遍。</p>
+<p>试过一两次，如果发现开源服务“标价便宜，用起来却不稳定、还得反复折腾”，最理性的选择，反而是退回去买闭源大厂的打包服务。</p>
+<p><strong>技术上，开源已经把门槛降了下来；可在交易上，如果缺少公认的行情和规矩，信任成本太高，最后反而会把客户推回闭源那边。</strong></p>
+<p>说到这里，有人可能会问：如果只是单笔采购，找两三家供应商询个价、测一测不就行了吗？为什么一条开源产业链，一定要有一个公开的基准价？</p>
+<p>区别在于，做一单生意靠询价就行，要做长久生意，上下游都得提前算明年的账。</p>
+<p>下游做行业应用的团队，要给客户签全年合同、报明年的价；上游做推理服务的公司，要为这份合同提前买卡、留机器、配运维。<strong>一家的收入，就是另一家的成本。</strong> 如果临时优惠到期，或者原来的服务商退出，双方都得心里有底：换一家按同样条件来跑，大概是什么成本？没有一个上下游都认的公开行情，单靠私下挨家询价，独立企业很难放心把长期合作签下去。</p>
+<p>● ● ●</p>
+<p>这就是我一直琢磨“Token 基准价”的原因。</p>
+<p>闭源模型是各家独立的系统，模型能力不同，后台架构和调度也不公开，本来就很难形成全行业通用的价格基准。</p>
+<p>开源模型反过来，恰恰具备这个条件。</p>
+<p>同一套开源权重，不管部署在哪家机房里，只要固定好模型版本、运行精度和高峰期的响应标准，就有了横向比较各家推理服务的起点。</p>
+<p>有了这个前提，就不需要一上来去发明什么“把所有模型折算成统一智能”的复杂公式。只要围绕当前用得最广的几款主流开源模型，把版本、精度、峰谷时段、输入输出分别计价以及高峰响应标准写清楚，再把市场上多家独立服务商在一段观察期内按相近条件达成的真实成交价汇总起来，就能形成一个公开透明的行情区间。</p>
+<p>只有网页标价时，老老实实叫报价；有了持续成交，才谈得上行情。这就是开源 Token 的基准价。</p>
+<p>它不是谁凭主观定死的统一售价。芯片迭代、推理工程进步，它会跟着往下走；算力供给吃紧，它也会跟着往上走。</p>
+<p>其实，这并不只是纸面上的想法，行业已经在往这个方向推了。</p>
+<p>在计量起点上，《智能计算 词元服务 第2部分：计数规则》国家标准项目已经在全国标准平台完成公示，由之江实验室、中国计量科学研究院、中国信通院以及多家模型和云厂商参与起草，专门研究词元计数规则。⁴</p>
+<p>在计费与监测上，中国人工智能产业发展联盟（AIIA）今年 8 月发布了词元计量计费管理能力规范（AIIA/T 0310-2026），⁵ 中国信通院人工智能研究所已据此启动首批评估，把计量可信、账单结算和交易审计落到了核验项里；⁶ 前面提到的信通院 10 月性能监测报告，也开始尝试按输入与输出 3:1 的固定权重横向比较公开报价。¹</p>
+<p><img src="/essays/why-open-source-ai-needs-a-benchmark-token-price/caict-price-normalization.png" alt="报价归一化公式"></p>
+<p>输入与输出按 3∶1 加权，用于横向比较公开报价。 来源：中国信息通信研究院、人工智能大模型及软硬件评测工业和信息化部重点实验室和中国人工智能产业发展联盟，《大模型词元服务性能监测报告（2026年）》，公式 A-2，第 32 页。</p>
+<p>地方和市场层面也在动。北京市政务服务和数据管理局 10 月公开征集词元经济领域的数据标准研制需求，定价模型、成本核算和结算清算都在征集之列；⁷ 海外也已经出现像 Silicon Data 这样的机构，区分开源与闭源，按市场实际使用结构加权编制 Token 价格指数。⁸ 它反映的是一篮子活跃模型的整体行情变化，与锁定同款开源模型、同等服务条件的成交区间，各回答市场不同层面的问题。</p>
+<p>这些动作都在做一件很实在的事：先把“秤”校准，再把“账本”理清。但从把账算清，到真正跑出一个围绕主流开源模型、绑定服务条件、由真实成交托出来的市场基准价，中间还差最关键的一步。</p>
+<p>一旦这把尺子真正在市场上立起来，很多关系就会理顺。</p>
+<p>在产业链内部，它能帮市场区分什么是真正的效率提升，什么是压缩配置换来的低价。报价远远低于行业合理区间，买方自然会多问一句：精度有没有降，高峰期能不能保？再结合业务实测和合同条款，就能更有把握地敲定合作方。而把调度做好、把服务跑稳的推理公司，能按公道行情挣到钱，才敢招工程师、敢扩机器，把这门生意当成长久事业来做。</p>
+<p>再看开源和闭源之间，这把尺子同样会改变买方的处境。</p>
+<p>每百万 Token 的单价差，当然不能直接等同于完成同一项工作的总成本差。但如果企业先拿自己的真实业务验证过，开源模型也能按要求把活干完，再对照同等条件下的开源基准行情，面对闭源报价时心里就有了底：多出来的那部分总费用，究竟替我省掉了哪一步人工复核或返工？如果真省下来了，贵有贵的道理，企业照样可以买单。</p>
+<p>● ● ●</p>
+<p>想到这里，我突然明白了一件事：为什么那么多基础行业，在放开市场竞争之后，依然离不开某种形式的价格管理。</p>
+<p>很多人一听“价格管理”，第一反应是计划经济，是替市场定死最高价、最低价。其实在行政限价之外，还有一层更底层的治理——就是把透明的成交行情和披露规矩立起来。</p>
+<p>任何一个靠分工协作、又需要重资产投入的行业，如果既没有公认的成交行情，也没有统一的披露口径，就很容易失衡：低价不用说明是不是降了精度、丢了高峰保障，会把认真投入的企业挤出市场；高价缺少参照，买方也难以看清多付的钱究竟买了什么。</p>
+<p>把真实成交跑出来的基准行情亮在明面上，让低价必须连同精度和高峰承诺一起接受检验，这本身就是在护住一条健康的产业链。至于未来某个环节需不需要进一步的制度边界，值得另写一篇单独讨论，但先把行情基准立住，<strong>Token 也不例外。</strong></p>
+<p>当然，基准价绝不是一张“最低价排行榜”。这里还有一笔账绕不开：推理服务商按行情挣到钱了，应用企业省了心，当初把模型训练出来、还要继续投入下一代的开源研发团队，又该从哪里获得回报？</p>
+<p>支持推理服务和支持源头研发，本来就是两笔不同的账。但只有先把下游推理和交易的账理清楚，看清哪一段已经在市场里形成了真实收入，哪一段还必须依靠生态反哺或公共支持，整条产业链才算看得见、理得顺。</p>
+<p>我平时也在跟踪太空算力。</p>
+<p>像太空算力那样刚起步的领域，连第一批成熟客户在哪里都还说不准，开头往往离不开个人英雄主义——总要有人凭信念拿出真金白银，扛上好几年。开源大模型走到今天，很大程度上也离不开少数先行者的魄力和坚持。</p>
+<p>可一个产业要真正走稳、走远，不能永远把前途寄托在几个大玩家的慷慨上。</p>
+<p>成熟的产业链，靠的不是少数人的英雄主义，而是透明的行情和大家共同遵守的规矩。</p>
+<p>如果有一天，练模型的团队有稳定的回报去做下一代，跑推理的公司靠把服务做稳就能发工资、扩机器，懂行业的小团队不用自己买卡，也能放心拿开源去做产品——</p>
+<p>到那一天，哪怕闭源大厂把价格降到跟开源一样，开源长出来的这条产业链，也已经赢了。</p>
+<p><strong>资料来源</strong></p>
+<ol>
+<li>
+<p>中国信通院人工智能研究所等，《大模型词元服务性能监测报告（2026年）》，2026年10月发布（含正文第25页说明五平台监测范围、第26页图32列示月均 TPS与正文第32页 3:1 加权报价方法）。<br>
+<a href="https://www.caict.ac.cn/kxyj/qwfb/ztbg/202610/P020261023366841562136.pdf">https://www.caict.ac.cn/kxyj/qwfb/ztbg/202610/P020261023366841562136.pdf</a></p>
+</li>
+<li>
+<p>DeepSeek，模型版本、峰谷时段与官方定价（DeepSeek V4 Pro 0813 峰时与闲时输出报价），2026年11月22日查阅。<br>
+<a href="https://api-docs.deepseek.com/quick_start/pricing/">https://api-docs.deepseek.com/quick_start/pricing/</a></p>
+</li>
+<li>
+<p>DeepInfra，DeepSeek V4 Pro 0813 定价说明（标准档输出报价），2026年11月更新。<br>
+<a href="https://deepinfra.com/blog/deepseek-v4-pro-pricing-guide-2026-providers-cost-analysis">https://deepinfra.com/blog/deepseek-v4-pro-pricing-guide-2026-providers-cost-analysis</a></p>
+</li>
+<li>
+<p>全国标准信息公共服务平台，《智能计算 词元服务 第2部分：计数规则》国家标准项目公示信息，2026年9月30日至10月30日公示。<br>
+<a href="https://std.samr.gov.cn/gb/search/gbDetailed?id=5C13700CB74F1D58E06397BE0A0AAB64">https://std.samr.gov.cn/gb/search/gbDetailed?id=5C13700CB74F1D58E06397BE0A0AAB64</a></p>
+</li>
+<li>
+<p>中国信通院人工智能研究所，《中国信通院正式发布人工智能词元（Token）计量计费管理能力规范》（AIIA/T 0310-2026），2026年8月21日。<br>
+<a href="http://mp.weixin.qq.com/s?__biz=Mzg3ODU5NDI0MQ==&#x26;mid=2247503268&#x26;idx=1&#x26;sn=0cd10166e11a3972b8c572d07230cace">http://mp.weixin.qq.com/s?__biz=Mzg3ODU5NDI0MQ==&#x26;mid=2247503268&#x26;idx=1&#x26;sn=0cd10166e11a3972b8c572d07230cace</a></p>
+</li>
+<li>
+<p>中国信通院鲸智社区，《可信AI—高质量Token计量计费管理能力评估》（依据 AIIA/T 0310-2026），2026年9月29日入库。<br>
+<a href="https://aihub.caict.ac.cn/docs/JoNJWvd2z6hH">https://aihub.caict.ac.cn/docs/JoNJWvd2z6hH</a></p>
+</li>
+<li>
+<p>北京市政务服务和数据管理局，《北京市词元经济领域数据标准研制需求征集》，2026年10月20日。<br>
+<a href="https://zwfwj.beijing.gov.cn/zwgk/2024zcwj/202610/t20261020_4911820.html">https://zwfwj.beijing.gov.cn/zwgk/2024zcwj/202610/t20261020_4911820.html</a></p>
+</li>
+<li>
+<p>Silicon Data，LLM Token Expenditure Index 官方产品说明（按使用结构加权的价格指数，区分开源与闭源分项）。<br>
+<a href="https://www.silicondata.com/products/silicon-index/llm-token-expenditure-index">https://www.silicondata.com/products/silicon-index/llm-token-expenditure-index</a></p>
+</li>
+</ol></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s/l6oLSvEyNhedlzvz8SdI7g" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/space-compute-017-storage-product-lines/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">太空算力017：太空算力开始有自己的存储产品线了</span> </a><a class="post-nav-item" href="/zh/essays/token-factories-are-getting-real/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">Token工厂正在走进现实</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/why-open-source-ai-needs-a-benchmark-token-price/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

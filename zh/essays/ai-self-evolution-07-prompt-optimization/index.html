@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>从 0 读懂 AI 自我进化（七）：AI 怎样改进自己的提示词 · 赵祖亮</title><meta name="description" content="前面几篇，我们读的是 AI 怎样改进自己的“脑子”：给自己造教材、评价答案、从反馈中学习，最后通过训练更新模型参数。"><link rel="canonical" href="https://doubixie.com/zh/essays/ai-self-evolution-07-prompt-optimization/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/ai-self-evolution-07-prompt-optimization/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="从 0 读懂 AI 自我进化（七）：AI 怎样改进自己的提示词 · 赵祖亮"><meta property="og:description" content="前面几篇，我们读的是 AI 怎样改进自己的“脑子”：给自己造教材、评价答案、从反馈中学习，最后通过训练更新模型参数。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/ai-self-evolution-07-prompt-optimization/"><meta property="og:image" content="https://doubixie.com/covers/ai-self-evolution-07-prompt-optimization.jpg"><meta property="article:published_time" content="2026-09-21T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="从 0 读懂 AI 自我进化（七）：AI 怎样改进自己的提示词 · 赵祖亮"><meta name="twitter:description" content="前面几篇，我们读的是 AI 怎样改进自己的“脑子”：给自己造教材、评价答案、从反馈中学习，最后通过训练更新模型参数。"><meta name="twitter:image" content="https://doubixie.com/covers/ai-self-evolution-07-prompt-optimization.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/ai-self-evolution-07-prompt-optimization/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#暴力实验看哪一种做得好">暴力实验，看哪一种做得好</a></li><li><a href="#把错题里的教训写回做事的指令">把错题里的教训，写回做事的指令</a></li><li><a href="#几种做法一起试还能互相借鉴">几种做法一起试，还能互相借鉴</a></li><li><a href="#多了之后要整理自然就会开始出现遗忘">多了之后要整理，自然就会开始出现遗忘</a></li><li><a href="#写在最后">写在最后</a></li><li><a href="#参考来源">参考来源</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-09-21T00:00:00.000Z">2026-09-21</time> <span>7 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">AI 自我进化</span> </div> <h1>从 0 读懂 AI 自我进化（七）：AI 怎样改进自己的提示词</h1> <p class="entry-desc">前面几篇，我们读的是 AI 怎样改进自己的“脑子”：给自己造教材、评价答案、从反馈中学习，最后通过训练更新模型参数。</p>  <div class="entry-meta"><span class="badge badge-muted">AI Self-Evolution</span><span class="badge badge-muted">Prompts</span><span class="badge badge-muted">Language</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/ai-self-evolution-07-prompt-optimization/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/ai-self-evolution-07-prompt-optimization.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><blockquote>
+<p><strong>主线</strong>：概念迁移｜层级：锚点
+<a href="https://mp.weixin.qq.com/s/7_6tMtqkT1sv3YT-6vutfg">微信原文</a></p>
+</blockquote>
+<blockquote>
+<p>系列上一篇（已发布）：24-系列第四篇发布稿；（五）（六）已于 2026-09-17 同日发布（六先五后），见 29-系列第六篇发布稿、31-系列第五篇发布稿——本篇自 §5 改参数转入 §6.1 脚手架·提示词</p>
+</blockquote>
+<blockquote>
+<p>骨架素材：Q51–Q57（§6.1 提示词改进：标量反馈优化/文本梯度/种群进化/上下文坍塌）</p>
+</blockquote>
+<p>你好，我是赵祖亮，我们继续。</p>
+<p>前面几篇，我们读的是 AI 怎样改进自己的“脑子”：给自己造教材、评价答案、从反馈中学习，最后通过训练更新模型参数。</p>
+<p>接下来看看，它还能怎样改进外在的工作配置。</p>
+<p>论文把这一层叫作“脚手架”，分成四类：提示词、记忆、工具，以及把它们组织起来的整套运行架构。AI 自己调整它接到什么指令、调用什么经验、使用什么工具，以及整个任务怎么运行。[1]</p>
+<p>先讲提示词。</p>
+<p>我其实已经很久不专门写提示词了，大多数时候，直接给任务。</p>
+<p>所以读到这一节，倒有一种熟悉又陌生的感觉，原来有这么多技巧和办法。</p>
+<p>我觉得，这部分还是要知道，领略一下当年的自己走过的路。</p>
+<p>● ● ●</p>
+<h2 id="暴力实验看哪一种做得好">暴力实验，看哪一种做得好</h2>
+<p>举个例子。</p>
+<p>让 AI 阅读项目公告，判断项目处于什么阶段。</p>
+<p>第一版提示词很简单：“判断项目是否开工。”</p>
+<p>换一版：“判断项目是否开工，严格区分计划与已经发生的事实。”</p>
+<p>再换一版：“先找出原文依据，再判断项目是否开工；‘拟开工’不能算已经开工。”</p>
+<p>哪一版好？硬试。</p>
+<p>假设一百条公告，三版分别判对了 68 条、79 条和 88 条。</p>
+<p>把结果留下来，再请模型参考这些提示词和成绩，提出下一版。新版本也要拿去测试。</p>
+<p>这就是“标量反馈优化”。标量在这里就是一个数，比如准确率。</p>
+<p>OPRO 采用的正是这类思路：让大模型看到此前的候选方案及其得分，继续生成新候选，再评价，把结果加入后续优化的上下文。[2]</p>
+<p>● ● ●</p>
+<h2 id="把错题里的教训写回做事的指令">把错题里的教训，写回做事的指令</h2>
+<p>还是一个题目，原文写“项目拟于年底开工”，AI 却判断成了“已开工”。</p>
+<p>如果反馈只有“错了”，下一轮还得继续试。</p>
+<p>把公告、原提示词和错误回答一起交给一个负责反思的模型。</p>
+<p>它就有机会提出更具体的诊断：这版指令没有要求区分计划与事实，模型把出现“开工”字样，当成了开工依据。</p>
+<p>接下来，修改提示词：“拟、计划、预计开工”不能作为已经开工的证据；判断时引用原文，信息不足就说明暂时无法确认。</p>
+<p>前一篇讲过，语言反馈能带上修改办法。到了这里，修改办法有了一个明确去处：后续做事的指令。</p>
+<p>论文后面把一类这样的优化叫作“文本梯度”。</p>
+<p>数学梯度可以帮助判断数值该往哪个方向调整。</p>
+<p>到了文本里，就借用这个角色，让文字批评指出当前指令有什么问题，模型再据此编辑。这里没有对汉字求导，也没有凭空获得数学优化的保证。[3]</p>
+<p>有的判断涉及到多环节。例如，一份报告要经过“读取公告、形成摘要、撰写分析”。最后错了，回头看，原来摘要时已经把“拟”字删了。</p>
+<p>那修改意见就得传回摘要环节：压缩材料时保留计划、已发生等状态。</p>
+<p>只要求最后写报告的模型“更加严谨”，很可能改不到问题所在。TextGrad 就是把反馈传递扩展到了多个环节。[4]</p>
+<p>● ● ●</p>
+<h2 id="几种做法一起试还能互相借鉴">几种做法一起试，还能互相借鉴</h2>
+<p>再往下，讲到了“种群进化”。这个很好理解。</p>
+<p>同时保留几个不同版本，让它们分别做任务。</p>
+<p>有一版擅长找原文证据，却分不清计划与事实；另一版分得清，却会把“一期投产”判断成整个项目投产；还有一版，恰好注意到了项目分期。</p>
+<p>这些差别值得留下来。总分暂时不是最高的版本，也可能解决了其他版本没有解决的问题。</p>
+<p>GEPA 把这种多候选搜索和语言反思结合起来：读执行记录，分析成败，修改提示词，也尝试组合不同候选中互补的经验。[5]</p>
+<p>对应刚才的例子，在某个版本里补上“判断计划与事实”的规则，是变异；把不同版本对时态、分期的处理办法组合起来，可以帮助理解交叉。</p>
+<p>这时，一次错误就不只是一个低分。它还能贡献一条教训，让后面的尝试有具体依据。研究者希望由此减少无效试验，提高每次任务执行的利用价值。</p>
+<p>读到这里，我想你们都会有感觉了，<strong>智能的参与并贯穿了改进过程。</strong></p>
+<p>● ● ●</p>
+<h2 id="多了之后要整理自然就会开始出现遗忘">多了之后要整理，自然就会开始出现遗忘</h2>
+<p>假设已经积累了三条经验：签约不等于开工，“拟开工”仍然属于计划，一期投产不能代表整个项目投产。</p>
+<p>每做完一批任务，都让模型把新旧经验重新整理一遍。上下文不够，自然就要压缩。</p>
+<p>第一次，整理成“区分计划与实际，注意项目阶段”。</p>
+<p>后来，变成“准确判断项目进展”。</p>
+<p>再后来，只剩一句：“严谨分析，确保准确。”</p>
+<p>每句话都对。但下次遇到“拟开工”，那条具体教训已经找不到了。</p>
+<p>ACE 讨论的“上下文坍塌”，就是全量重写积累的上下文时，有用细节被压掉、知识流失的风险。它甚至可能在某次更新中突然发生。ACE 因而采用结构化条目和增量更新，尽量把新经验补到相关位置，同时整理冗余。[6]</p>
+<p><strong>提示词越来越简洁，并不说明里面积累的经验越来越好。</strong></p>
+<p>● ● ●</p>
+<h2 id="写在最后">写在最后</h2>
+<p>看到这里，我大概理解，为什么唐杰老师会说，Chat 这一代的问题已经解决得差不多了。[7]</p>
+<p>AI 在回答问题这件事上，还会出错，改进也远没有停止，但怎样让回答越来越好，已经有了一整套可以往下做的方法。</p>
+<p><strong>接下来的期待，也自然从“能不能回答我”，走到了“能不能把事做成”。</strong></p>
+<p>● ● ●</p>
+<h2 id="参考来源">参考来源</h2>
+<p>[1] Zhe Ren 等，2026，<em>Self-Improvements in Modern Agentic Systems: A Survey</em>，§6、§6.1。本文接续系列前篇，聚焦提示词改进；英文为短语摘录，中文为本文译文。综述原文：<a href="https://arxiv.org/html/2607.13104v1%E3%80%82">https://arxiv.org/html/2607.13104v1。</a></p>
+<p>[2] Chengrun Yang 等，2023，<em>Large Language Models as Optimizers</em>，§1–2。OPRO 将历史候选及其目标值放入元提示词，引导后续候选生成。本文公告分类及 68、79、88 均为教学示例，不是该论文实验结果。论文原文：<a href="https://arxiv.org/html/2309.03409%E3%80%82">https://arxiv.org/html/2309.03409。</a></p>
+<p>[3] Reid Pryzant 等，2023，<em>Automatic Prompt Optimization with “Gradient Descent” and Beam Search</em>。用自然语言批评描述提示词的不足，再据此编辑；“梯度下降”是方法类比。论文原文：<a href="https://arxiv.org/abs/2305.03495%E3%80%82">https://arxiv.org/abs/2305.03495。</a></p>
+<p>[4] Mert Yuksekgonul 等，2024，<em>TextGrad: Automatic “Differentiation” via Text</em>，§1–2。作者明确将梯度与微分用作语言反馈的比喻；文字反馈可传回复合系统的相关组件。本文公告—摘要—报告流程为解释性构造，不是论文实验。论文原文：<a href="https://arxiv.org/html/2406.07496%E3%80%82">https://arxiv.org/html/2406.07496。</a></p>
+<p>[5] Lakshya A. Agrawal 等，2025，<em>GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning</em>，v2，2026-02-14，摘要、§1、§3。通过执行轨迹反思、候选选择与互补经验组合优化提示词。正文三版提示词用于说明机制，不对应原论文数据；实际组合也可在系统模块层进行，并非每轮必做交叉，原作亦报告部分设置下组合带来退步。论文原文：<a href="https://arxiv.org/pdf/2507.19457%E3%80%82">https://arxiv.org/pdf/2507.19457。</a></p>
+<p>[6] Qizheng Zhang 等，2025，<em>Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models</em>，§2.2、§3。英文为原文短语，中文为本文译文；逐轮缩减的项目经验为教学构造，未复述为论文实验。结构化增量更新旨在缓解信息流失，不保证所有任务持续变好。论文原文：<a href="https://arxiv.org/html/2510.04618%E3%80%82">https://arxiv.org/html/2510.04618。</a></p>
+<p>[7] 唐杰在 2026 年 1 月 10 日 AGI-Next 峰会的发言，量子位整理、由新浪财经于 1 月 12 日转载的实录。其表述为“Chat这一代问题基本已经被解决得差不多”，下文将新方向概括为让每个人用 AI 完成具体事情。正文关于提示词改进与这句话的联系是作者的阅读理解，不是唐杰对这些论文的评价，也不表示问答已无错误。发言实录：<a href="https://finance.sina.com.cn/hy/hyjz/2026-01-12/doc-inhfziuv6987215.shtml%E3%80%82">https://finance.sina.com.cn/hy/hyjz/2026-01-12/doc-inhfziuv6987215.shtml。</a></p>
+<hr></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485623&idx=1&sn=a3f003f4f78220f8afa9017ce496dc8b" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/ai-self-evolution-06-language/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">从 0 读懂 AI 自我进化（六）：语言为什么是自我改进的钥匙</span> </a><a class="post-nav-item" href="/zh/essays/ai-self-evolution-008-memory/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">从 0 读懂 AI 自我进化（八）：记忆里面，还有这么多自我优化</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/ai-self-evolution-07-prompt-optimization/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Spark Notes Part 1: First Impressions · Zuliang Zhao</title><meta name="description" content="First steps setting up a Spark 1.3.0 cluster with Scala and Hadoop, plus basic setup notes and a word-count test."><link rel="canonical" href="https://doubixie.com/2015/11/18/spark-papar1/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="Spark Notes Part 1: First Impressions · Zuliang Zhao"><meta property="og:description" content="First steps setting up a Spark 1.3.0 cluster with Scala and Hadoop, plus basic setup notes and a word-count test."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2015/11/18/spark-papar1/"><meta property="article:published_time" content="2015-11-18T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Spark Notes Part 1: First Impressions · Zuliang Zhao"><meta name="twitter:description" content="First steps setting up a Spark 1.3.0 cluster with Scala and Hadoop, plus basic setup notes and a word-count test."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2015/11/18/spark-papar1/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="Table of contents" data-english-only="archive" data-pagefind-ignore> <p class="toc-title">Contents</p> <ul class="toc-list"> <li> <a href="#getting-started-and-basics">Getting Started and Basics</a> </li><li> <a href="#setting-up-the-cluster">Setting Up the Cluster</a> </li><li> <a href="#you-must-have-scala-to-run-a-cluster">You Must Have Scala to Run a Cluster</a> </li><li> <a href="#copying-cluster-config-with-scp">Copying Cluster Config with scp</a> </li><li> <a href="#testing-a-small-program">Testing a Small Program</a> </li> </ul> </aside> <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2015)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2015）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2015-11-18T00:00:00.000Z">Nov 18, 2015</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/bigdata/">bigdata</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="Spark Notes Part 1: First Impressions" data-title-zh="Spark 手册一：初识"> Spark Notes Part 1: First Impressions </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: Spark 手册一：初识 </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/bigdata/">#bigdata</a><a class="badge badge-muted" href="/tags/Spark/">#Spark</a> </div> </header>  <div id="archive-en-view" class="prose"> <ul>
+<li>I first heard about Spark a year ago at an Alibaba tech salon, where Storm was also on the agenda. A year later—after dealing with all sorts of odds and ends, messing around with Hadoop for a long time, and switching over to Python—I finally decided to try using Spark for some actual data analysis. Jotting down a few notes here for future reference.</li>
+</ul>
+<h2 id="getting-started-and-basics">Getting Started and Basics</h2>
+<ul>
+<li>
+<p>While downloading the JDK (227 MB), I spent about two hours reading introductory materials, including:</p>
+<ol>
+<li><a href="http://blog.jobbole.com/86232/">Getting Started with Spark (Python Edition)</a></li>
+<li><a href="http://www.ituring.com.cn/article/200908/">TURING: Apache Spark Beginner’s Guide</a></li>
+</ol>
+</li>
+<li>
+<p>I went with Spark 1.3.0 because SpatialSpark, an open-source project I’ve been following, runs its tests on 1.3.</p>
+<ol>
+<li><a href="https://github.com/abakane1/SpatialSpark">Project Repository</a></li>
+</ol>
+</li>
+</ul>
+<h2 id="setting-up-the-cluster">Setting Up the Cluster</h2>
+<ol>
+<li><a href="http://www.open-open.com/lib/view/open1419490748562.html">Hadoop/Spark Cluster Setup</a></li>
+<li><a href="http://blog.csdn.net/Kinger0/article/details/46315101">spark1.3.1 clusters</a></li>
+</ol>
+<ul>
+<li>You can’t install the JDK with brew. Running <code>jps</code> in zsh and iTerm, though, opens the download page directly. Awesome.</li>
+<li>I accidentally ran <code>sudo chmod -R 777 /usr</code> and messed up the permissions on the <code>/usr</code> files, which wrecked one of the nodes. Someone else has definitely made this exact mistake before, so of course there is a <a href="http://blog.csdn.net/cqkxboy168/article/details/8672854">solution</a>.</li>
+</ul>
+<h2 id="you-must-have-scala-to-run-a-cluster">You Must Have Scala to Run a Cluster</h2>
+<ul>
+<li>
+<p>Just download a recent version. Recording some configuration snippets:</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>export JAVA_HOME=/usr/java</span></span>
+<span class="line"><span>export JRE_HOME=/usr/java/jre</span></span>
+<span class="line"><span>export PATH=$PATH:$JAVA_HOME/bin:$JRE_HOME/bin</span></span>
+<span class="line"><span>export CLASSPATH=.:$JAVA_HOME/lib/jt.jar:$JAVA_HOME/lib/tools.jar:$JRE_HOME/lib</span></span>
+<span class="line"><span>export HADOOP_HOME=/usr/hadoop</span></span>
+<span class="line"><span>export PATH=$PATH:$HADOOP_HOME/bin</span></span>
+<span class="line"><span>export HBASE_HOME=/usr/hbase</span></span>
+<span class="line"><span>export PATH=$PATH:$HBASE_HOME/bin</span></span>
+<span class="line"><span>export HIVE_HOME=/usr/hive</span></span>
+<span class="line"><span>export PATH=$PATH:$HIVE_HOME/bin</span></span>
+<span class="line"><span>export OOZIE_HOME=/usr/oozie/oozie-4.0.0-cdh5.2.0</span></span>
+<span class="line"><span>export OOZIE_CONFIG=$OOZIE_HOME/conf</span></span>
+<span class="line"><span>export CLASSPATH=$CLASSPATH:$OOZIE_HOME/bin</span></span>
+<span class="line"><span>export SPARK_HOME=/usr/spark</span></span>
+<span class="line"><span>export PATH=$SPARK_HOME/bin:$PATH</span></span>
+<span class="line"><span>export SCALA_HOME=/usr/scala</span></span>
+<span class="line"><span>export PATH=$PATH:$SCALA_HOME/bin</span></span></code></pre>
+</li>
+</ul>
+<h2 id="copying-cluster-config-with-scp">Copying Cluster Config with scp</h2>
+<ul>
+<li>
+<p>Configuration references this <a href="http://blog.csdn.net/Kinger0/article/details/46315101">article</a>:</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>sudo scp /etc/profile slave4:/etc/profile</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>vi spark-env.sh</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>export SPARK_MASTER_IP=master</span></span>
+<span class="line"><span>export SPARK_MASTER_PORT=7077</span></span>
+<span class="line"><span>export SPARK_WORKER_CORES=1</span></span>
+<span class="line"><span>export SPARK_WORKER_INSTANCES=1</span></span>
+<span class="line"><span>export SPARK_WORKER_MEMORY=1g</span></span>
+<span class="line"><span>export JAVA_HOME=/usr/java</span></span></code></pre>
+</li>
+</ul>
+<h2 id="testing-a-small-program">Testing a Small Program</h2>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>// 从hdfs读文件</span></span>
+<span class="line"><span>scala> val file=sc.textFile("hdfs://172.16.48.202:9000/user/root/input/README.txt")  </span></span>
+<span class="line"><span>// 根据空格分词</span></span>
+<span class="line"><span>scala> val count=file.flatMap(line => line.split(" ")).map(word => (word,1)).reduceByKey(_+_)</span></span>
+<span class="line"><span>//统计输出 </span></span>
+<span class="line"><span>scala> count.collect()</span></span></code></pre>
+<h1 id="have-fun">Have fun</h1> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <ul>
+<li>知道Spark这个项目是一年前，在阿里的技术沙龙里面第一次知道了Spark，同时专题还讨论了storm。一年之后，处理了各种杂事，在Hadoop上折腾许久和投奔Python决心让我真正开始尝试使用Spark做一些数据分析的事情。记录点滴，供以后参考。</li>
+</ul>
+<h2 id="入门和基础知识">入门和基础知识</h2>
+<ul>
+<li>
+<p>在下载jdk（227mb）的同时花了大概两个小时阅读相关的基础资料。包括如下</p>
+<ol>
+<li><a href="http://blog.jobbole.com/86232/">Spark入门（Python版)</a></li>
+<li><a href="http://www.ituring.com.cn/article/200908/">TURING:Apache Spark 入门攻略</a></li>
+</ol>
+</li>
+<li>
+<p>选的Spark 1.3.0 因为关注的一个开源项目SparkSpatial 是用1.3做的test</p>
+<ol>
+<li><a href="https://github.com/abakane1/SpatialSpark">项目地址</a></li>
+</ol>
+</li>
+</ul>
+<h2 id="搭建集群">搭建集群</h2>
+<ol>
+<li><a href="http://www.open-open.com/lib/view/open1419490748562.html">hadoop/spark集群搭建</a></li>
+<li><a href="http://blog.csdn.net/Kinger0/article/details/46315101">spark1.3.1 clusters</a></li>
+</ol>
+<ul>
+<li>brew 是装不了idk的。而使用zsh和iterm 敲击jps 命令的话，是可以直接打开下载地址。awesome.</li>
+<li>无意之间，使用sudo chmod -R 777 /usr命令修改了usr文件的所有者 然后就毁了一个节点，这样的错误肯定有人翻过，所以当然有<a href="http://blog.csdn.net/cqkxboy168/article/details/8672854">解决方案</a>。</li>
+</ul>
+<h2 id="跑集群一定要有scala">跑集群一定要有scala，</h2>
+<ul>
+<li>
+<p>下个新版本就可以了。记一些配置</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>export JAVA_HOME=/usr/java</span></span>
+<span class="line"><span>export JRE_HOME=/usr/java/jre</span></span>
+<span class="line"><span>export PATH=$PATH:$JAVA_HOME/bin:$JRE_HOME/bin</span></span>
+<span class="line"><span>export CLASSPATH=.:$JAVA_HOME/lib/jt.jar:$JAVA_HOME/lib/tools.jar:$JRE_HOME/lib</span></span>
+<span class="line"><span>export HADOOP_HOME=/usr/hadoop</span></span>
+<span class="line"><span>export PATH=$PATH:$HADOOP_HOME/bin</span></span>
+<span class="line"><span>export HBASE_HOME=/usr/hbase</span></span>
+<span class="line"><span>export PATH=$PATH:$HBASE_HOME/bin</span></span>
+<span class="line"><span>export HIVE_HOME=/usr/hive</span></span>
+<span class="line"><span>export PATH=$PATH:$HIVE_HOME/bin</span></span>
+<span class="line"><span>export OOZIE_HOME=/usr/oozie/oozie-4.0.0-cdh5.2.0</span></span>
+<span class="line"><span>export OOZIE_CONFIG=$OOZIE_HOME/conf</span></span>
+<span class="line"><span>export CLASSPATH=$CLASSPATH:$OOZIE_HOME/bin</span></span>
+<span class="line"><span>export SPARK_HOME=/usr/spark</span></span>
+<span class="line"><span>export PATH=$SPARK_HOME/bin:$PATH</span></span>
+<span class="line"><span>export SCALA_HOME=/usr/scala</span></span>
+<span class="line"><span>export PATH=$PATH:$SCALA_HOME/bin</span></span></code></pre>
+</li>
+</ul>
+<h2 id="scp-复制集群配置">scp 复制集群配置</h2>
+<ul>
+<li>
+<p>配置参考这篇<a href="http://blog.csdn.net/Kinger0/article/details/46315101">文章</a></p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>sudo scp /etc/profile slave4:/etc/profile</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>vi spark-env.sh</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>export SPARK_MASTER_IP=master</span></span>
+<span class="line"><span>export SPARK_MASTER_PORT=7077</span></span>
+<span class="line"><span>export SPARK_WORKER_CORES=1</span></span>
+<span class="line"><span>export SPARK_WORKER_INSTANCES=1</span></span>
+<span class="line"><span>export SPARK_WORKER_MEMORY=1g</span></span>
+<span class="line"><span>export JAVA_HOME=/usr/java</span></span></code></pre>
+</li>
+</ul>
+<h2 id="test-一个小程序">test 一个小程序</h2>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>// 从hdfs读文件</span></span>
+<span class="line"><span>scala> val file=sc.textFile("hdfs://172.16.48.202:9000/user/root/input/README.txt")  </span></span>
+<span class="line"><span>// 根据空格分词</span></span>
+<span class="line"><span>scala> val count=file.flatMap(line => line.split(" ")).map(word => (word,1)).reduceByKey(_+_)</span></span>
+<span class="line"><span>//统计输出 </span></span>
+<span class="line"><span>scala> count.collect()</span></span></code></pre>
+<h1 id="have-fun">have fun</h1> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2016/11/03/summary-about-Spark-HPC/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">A Survey of Spark-Based High-Performance Parallel and Distributed Geospatial Big Data Processing Technologies and Platforms</span> </a> <a class="post-nav-item" href="/2015/10/21/dedecms-ClickPicNext/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">DedeCMS: Click Image to Go to the Next Page</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

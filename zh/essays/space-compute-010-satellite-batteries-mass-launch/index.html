@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>太空算力010：让卫星电池用得久，还得算重量和运力 · 赵祖亮</title><meta name="description" content="太空算力008：把芯片上的热搬走，只完成了散热的一半讲散热，有位读者留下了三个问题：。"><link rel="canonical" href="https://doubixie.com/zh/essays/space-compute-010-satellite-batteries-mass-launch/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/space-compute-010-satellite-batteries-mass-launch/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="太空算力010：让卫星电池用得久，还得算重量和运力 · 赵祖亮"><meta property="og:description" content="太空算力008：把芯片上的热搬走，只完成了散热的一半讲散热，有位读者留下了三个问题：。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/space-compute-010-satellite-batteries-mass-launch/"><meta property="og:image" content="https://doubixie.com/covers/space-compute-010-satellite-batteries-mass-launch.jpg"><meta property="article:published_time" content="2026-10-17T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="太空算力010：让卫星电池用得久，还得算重量和运力 · 赵祖亮"><meta name="twitter:description" content="太空算力008：把芯片上的热搬走，只完成了散热的一半讲散热，有位读者留下了三个问题：。"><meta name="twitter:image" content="https://doubixie.com/covers/space-compute-010-satellite-batteries-mass-launch.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/space-compute-010-satellite-batteries-mass-launch/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-10-17T00:00:00.000Z">2026-10-17</time> <span>13 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">太空算力</span> </div> <h1>太空算力010：让卫星电池用得久，还得算重量和运力</h1> <p class="entry-desc">太空算力008：把芯片上的热搬走，只完成了散热的一半讲散热，有位读者留下了三个问题：。</p>  <div class="entry-meta"><span class="badge badge-muted">Space Compute</span><span class="badge badge-muted">Battery Systems</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/space-compute-010-satellite-batteries-mass-launch/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/space-compute-010-satellite-batteries-mass-launch.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><p>你好，我是赵祖亮。</p>
+<p>太空算力008：把芯片上的热搬走，只完成了散热的一半讲散热，有位读者留下了三个问题：</p>
+<blockquote>
+<p>我就想知道，卫星处在阴影的话，要不要靠电池供电？一吨重电池发射成本贵吗？近地轨道90分钟一圈，电池充放电次数能坚持几年？</p>
+</blockquote>
+<p>本来想直接在留言里回答。</p>
+<p>随着查到的资料越来越多，发现一两句话还真说不清楚，索性单独开一篇。</p>
+<p>不过，具体任务的电池参数和长期运行记录，公开得还比较有限。</p>
+<p>这次先做一个初步研究，试着回答这三个问题。</p>
+<p>● ● ●</p>
+<p>一、进了地球阴影，卫星仍然需要电池</p>
+<p>这个看图就能明白。</p>
+<p>卫星绕着地球走，太阳照着它，太阳能板就能发电。绕到某些位置，阳光被地球挡住，太阳能板失去了这份发电条件。</p>
+<p>地球挡住阳光形成的阴影区域，就叫“地影”。</p>
+<p>如果卫星还要继续工作，通常就得由电池接班。有阳光时，太阳能板既要给设备供电，也要给电池充电；进了地影，电池把存下来的电提供给设备。[1]</p>
+<p><img src="/essays/space-compute-010-satellite-batteries-mass-launch/figure-01.jpg" alt="配图 1：如果卫星还要继续工作，通常就得由电池接班"></p>
+<p>图1｜同一颗卫星在有阳光和进入地影时的供电路径。AI辅助绘制，未按比例；不是所有轨道每圈都会进入地影。</p>
+<p>计算设备可以少运行一会儿，降低用电。但负责控制卫星朝向、监测状态等基础设备，仍要维持工作，也得留出通信所需的电，不能把整颗卫星一起关掉。</p>
+<p>然后，卫星绕地球走的路径，就是轨道。轨道怎么选，会影响是否进入地影、一次停留多久，季节变化也会带来差别。</p>
+<p>这里先沿着留言的假设往下看：如果每90分钟一圈，而且每圈都要靠电池接一次班，会怎样？</p>
+<p>● ● ●</p>
+<p>二、一圈充放一次，电池也能用很多年</p>
+<p>90分钟一圈，一天就是16圈。按一年365天算，一年5840次，五年29200次。</p>
+<p>但是电池怎么充放，就有优化空间了。</p>
+<p>拿手机来举个例子，这个思路我们其实已经接触过。iPhone的“优化电池充电”，会在预测到长时间连接充电器时，暂缓充到80%以上，再在接近平常拔线的时间充满，减少电池长时间保持满电的情况。</p>
+<p>支持的机型还可以设置充电上限，比如80%。苹果给出的目的，也是帮助减少电池损耗。[2]</p>
+<p>这说明，电池用多久，和它怎样被充电、怎样被使用有关系。</p>
+<p>卫星上的电池，也可以安排每次使用多少容量。比如，每次只用掉五分之一，再把这一部分补回来。</p>
+<p>每次放出的电，占容量的多少，就叫“放电深度”。20%就是约五分之一。</p>
+<p>手机充到80%，说的是充电上限；卫星每次放出20%，说的是这次用了多少。两个百分比不能直接画等号。</p>
+<p><img src="/essays/space-compute-010-satellite-batteries-mass-launch/figure-02.jpg" alt="配图 2：手机充到80%，说的是充电上限"></p>
+<p>图2｜两种假设使用方式，说明每次取出的电量不同。AI辅助绘制；不是星链实际电量区间，也不表示长寿命电池都要充到100%。</p>
+<p>充放电会让电池内部材料反复变化，也会产生一些不可逆的损耗。每次变化的幅度、充电电压和温度，都会影响老化。浅一些的充放电，加上合适的使用条件，可以帮助延长寿命。[3]</p>
+<p>看一个实际试验。</p>
+<p>电芯是组成电池的基本单元。Saft是一家制造航天电池的厂商，它对一款叫VES16的电芯做了地面循环试验。</p>
+<p>在每次放出20%容量、温度20℃、充电电压上限4.05伏的条件下，完成27000次循环后，容量损失低于10%。[3]</p>
+<p><img src="/essays/space-compute-010-satellite-batteries-mass-launch/figure-03.jpg" alt="配图 3：电芯是组成电池的基本单元"></p>
+<p>图3｜27000次循环后的容量保持情况。依据Saft 2016年报告，AI辅助示意；不是原始试验曲线，适用条件见图中。</p>
+<p>国际空间站也有实际飞行记录：美国航天局（NASA）在2019年的报告中，记录了一批锂电池经过约16000次低轨循环，仍表现良好。[4]</p>
+<p><img src="/essays/space-compute-010-satellite-batteries-mass-launch/figure-04.jpg" alt="配图 4：图3｜27000次循环后的容量保持情况"></p>
+<p>图4｜截至2019年10月9日，空间站1A、3A供电通道电池的在轨记录。依据NASA报告，AI辅助示意；“运行良好”不是容量剩余百分比，也不是星链电池的寿命数据。</p>
+<p>数万次循环数年还运行良好，是可行的。</p>
+<p>再看SpaceX的星链。它是已经在运行的卫星通信网络，电池当然也得跟着卫星一起工作。</p>
+<p>SpaceX在2026年1月公开的星链电池报告，第七页就展示了电池实物：许多圆柱形电芯装在一起，组成电池包。报告列出的设计指标是每公斤230瓦时，也就是每公斤能存约0.23度电；还列出当时在轨电池总容量超过10万度电。[5]</p>
+<p><img src="/essays/space-compute-010-satellite-batteries-mass-launch/figure-05.jpg" alt="配图 5：报告列出的设计指标是每公斤230瓦时，也就是每公斤能存约0.23度电"></p>
+<p>图5｜SpaceX报告第七页原图。左侧为电池包实物与230Wh/kg设计指标，中间为批量卫星，右侧注明报告发布时在轨电池总容量超过100MWh，即10万度电。图源：SpaceX，报告日期2026年1月21日，由NASA公开收录。</p>
+<p>这说明，星链已经把电池做进了实际运行的卫星系统，而且是在批量使用。</p>
+<p>第八页又讲到，可以调整电池运行的电量区间，减少老化。电量区间，就是安排电池在怎样的剩余电量范围内工作。前面讲的使用管理，在这里有了实际做法。[5]</p>
+<p>可惜，这份报告没有公布每一代电池完整的循环寿命数据。但已经能看出：星链把电池设计、运行管理和卫星业务接在了一起。</p>
+<p>电池用久了，能不能换？也有实际案例。</p>
+<p>2017年，国际空间站用货运飞船送来新电池，地面人员控制机械手拆下旧电池、装上新电池，再由航天员出舱安装转接板等部件，把这套升级接起来。[9]</p>
+<p>所以，卫星电池不必理解成“充放几千次就一定报废”。合适的电池和使用方式，可以把寿命做长；有维护条件的平台，还能安排更换。</p>
+<p>再看下一笔账：重量。</p>
+<p>● ● ●</p>
+<p>三、为了多用几年，往往要带更大的电池</p>
+<p>要在每次少用一些容量的同时，仍然交出同样多的电，就需要更大的电池。</p>
+<p>算一个简单的例子。</p>
+<p>假设一次地影期间，需要从电池中取出10度电，暂不考虑损耗、老化和备用。</p>
+<p>如果每次允许用掉总容量的40%，电池至少要能存25度电；如果只允许用20%，就至少要能存50度电。</p>
+<p>为了方便计算，这里另设一组参数：电池包每公斤能存0.1度电。25度电对应约250公斤，50度电对应约500公斤。</p>
+<p>交给设备的电一样多，后一种设计却得多带约250公斤电池包。</p>
+<p>这只是解释关系的假设算例，不是某颗卫星的配置。实际还得留出老化后的容量、供电损耗和故障备用，并核算安装、供配电等部件的重量。</p>
+<p>同一型号、其他条件相同时，让每块电池少承担一点，往往就要多带一些电池。</p>
+<p>为了让电池多用几年，每次少用一些容量，可能就得多带一些电池。寿命和重量，要放在一起选。</p>
+<p>● ● ●</p>
+<p>四、SpaceX有运力送上去，但发射仍然很贵</p>
+<p>之前讲过，散热板、热管和支撑结构都有重量。现在又加上电池、太阳能板、计算设备，这些东西都要一起送上去。</p>
+<p>太空算力007：SpaceX的星舰入轨，为什么重要火箭一次能送多少东西进入轨道，就是入轨运力。</p>
+<p>对SpaceX来说，运输一吨载荷，已经在它现有火箭的能力范围内。批量发射星链的猎鹰9号，公开资料列出的最大低轨载荷约22.8吨，这对应不回收火箭的配置；具体任务能带多少，还要看轨道、回收方式和安装条件。[11]</p>
+<p>所以，一吨电池不是它在运力上跨不过去的门槛。真正要算的是：连同其他设备一起运，怎样安排，花多少钱，值不值得。</p>
+<p>这也让它继续研制星舰更容易理解了。星舰面向更大运输能力，公司把下一代星链和AI计算卫星列为用途。运力和可装载的空间扩大，设备设计就有更多余地，也有条件一次部署更多卫星。[6]</p>
+<p>我觉得，很多大型系统，确实要运输条件往前走，才有条件做得起来。电池重量，是理解这种需求的一个切口。</p>
+<p>再看留言里那一吨电池，要花多少钱。</p>
+<p>可以先拿小卫星“拼车”的商业价格作参照。拼车，就是多个载荷分享一趟火箭。</p>
+<p>SpaceX官方订票器在2026付款口径下，50公斤显示35万美元，100公斤显示70万美元。按每公斤7000美元机械折算，一吨对应约700万美元。[7]</p>
+<p>这确实是一笔大费用。不过，一吨已经超出这个估算器的标准接口范围，需要另行询价。轨道、体积、安装接口和附加服务，也会影响价格。</p>
+<p>所以，可以说，现阶段还是百万美金量级。</p>
+<p>太空算力001：看懂“一发200美元/公斤算力火箭”的“性价比”与“适度超前”</p>
+<p>这篇分析过，这个价格会逐年，甚至逐次下降。</p>
+<p>这里也有其他优化，例如轨道选择也能参与解决问题，让卫星少进入阴影，可以减少电池接班的负担。</p>
+<p>● ● ●</p>
+<p>写在最后</p>
+<p>研究到这里，我对系统工程有了更深一点的认识。它不是一个直线结构，它像一个环，里面的事情都连着。</p>
+<p>每个环节都可能起到决定性作用：电池寿命很好，运不上去也不行；算得动，热排不出去，也不能一直算。</p>
+<p>每个环节当然都可以继续做大做强。但放进整个系统里看，它也可以先做到一个与其他环节适配的阶段，让这件事先跑起来。</p>
+<p>比如，先让计算设备分段运行，摸清散热怎么做；电池先在合适的电量区间里用，把寿命、重量和任务需要配在一起。随着运输和维护能力往前走，再逐步扩大设备规模。</p>
+<p>这样看，一项系统工程虽然庞大，好像都是问题，仍然可以从一个能运行的版本开始。跑起来以后，哪里限制了整体、哪里有条件改进，会看得更清楚。能优化的点，就先去优化。</p>
+<p>这也和老马讲的快速迭代切合上了。他在谈星舰研制时，强调通过快速试验和失败推进设计。[10]</p>
+<p>先造出来，哪怕第一版还有一堆“垃圾”，再在运行和试验中慢慢改。</p>
+<p>折腾，永远有希望。</p>
+<p>● ● ●</p>
+<p>参考来源与事实边界（公开信息截至2026年10月13日，资料由AI协助整理）：</p>
+<p>[1] NASA电源综述（<a href="https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/%EF%BC%89%EF%BC%8C%E7%AC%AC3.1%E2%80%943.4%E8%8A%82%E3%80%82%E5%A4%AA%E9%98%B3%E9%98%B5%E5%88%97%E3%80%81%E5%82%A8%E8%83%BD%E4%B8%8E%E4%BE%9B%E9%85%8D%E7%94%B5%E9%A1%BB%E6%8C%89%E4%BB%BB%E5%8A%A1%E5%85%B1%E5%90%8C%E8%AE%BE%E8%AE%A1%EF%BC%9B%E6%96%87%E4%B8%AD90%E5%88%86%E9%92%9F%E3%80%81%E6%AF%8F%E5%9C%88%E4%B8%80%E6%AC%A1%E5%9C%B0%E5%BD%B1%E6%98%AF%E6%9D%A1%E4%BB%B6%E5%8C%96%E5%81%87%E8%AE%BE%E3%80%82">https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/），第3.1—3.4节。太阳阵列、储能与供配电须按任务共同设计；文中90分钟、每圈一次地影是条件化假设。</a></p>
+<p>[2] 苹果：关于iPhone的充电上限和优化电池充电（<a href="https://support.apple.com/zh-cn/108055%EF%BC%89%E3%80%82%E4%BC%98%E5%8C%96%E5%85%85%E7%94%B5%E5%87%8F%E5%B0%91%E6%BB%A1%E7%94%B5%E5%81%9C%E7%95%99%E6%97%B6%E9%97%B4%EF%BC%9BiPhone">https://support.apple.com/zh-cn/108055）。优化充电减少满电停留时间；iPhone</a> 15及后续机型可设置充电上限。与卫星类比的是使用管理思路，不是寿命、型号或运行条件。</p>
+<p>[3] Saft VES16寿命试验报告，2016（<a href="https://www.nasa.gov/wp-content/uploads/2024/01/saft-ves16-cell-life-test-performance-update.pdf%EF%BC%89%EF%BC%8C%E7%AC%AC9%E2%80%9410%E3%80%8116%E2%80%9419%E9%A1%B5%E3%80%8227000%E6%AC%A1%E4%B8%BA20%25%E6%94%BE%E7%94%B5%E6%B7%B1%E5%BA%A6%E7%9A%84%E5%9C%B0%E9%9D%A2%E5%AE%9E%E6%97%B6%E5%BE%AA%E7%8E%AF%E7%BB%93%E6%9E%9C%EF%BC%8C%E6%B8%A9%E5%BA%A620%E2%84%83%E3%80%81%E5%85%85%E7%94%B5%E7%BB%88%E6%AD%A2%E7%94%B5%E5%8E%8B4.05V%EF%BC%9B60000%E6%AC%A1%E9%83%A8%E5%88%86%E7%BB%93%E6%9E%9C%E4%B8%BA%E5%A4%96%E6%8E%A8%EF%BC%8C%E6%9C%AC%E6%96%87%E4%B8%8D%E5%BD%93%E4%BD%9C%E5%AE%8C%E6%88%90%E5%AE%9E%E6%B5%8B%E3%80%82%E6%9C%BA%E7%90%86%E5%8F%82%E8%80%83GS">https://www.nasa.gov/wp-content/uploads/2024/01/saft-ves16-cell-life-test-performance-update.pdf），第9—10、16—19页。27000次为20%放电深度的地面实时循环结果，温度20℃、充电终止电压4.05V；60000次部分结果为外推，本文不当作完成实测。机理参考GS</a> Yuasa技术报告，2019（<a href="https://gsyuasa-lp.com/Technical%20Resources/Performance%20Reivew%20of%20GS%20Yuasa%20Gen%203%20Space%20Cells%20and%20Gen%204%20Introduction%20%28SPW2019%29.pdf%EF%BC%89%E5%8F%8A%E7%94%B5%E6%B1%A0%E6%B5%8B%E8%AF%95%E8%B5%84%E6%96%99%E3%80%82">https://gsyuasa-lp.com/Technical%20Resources/Performance%20Reivew%20of%20GS%20Yuasa%20Gen%203%20Space%20Cells%20and%20Gen%204%20Introduction%20%28SPW2019%29.pdf）及电池测试资料。</a></p>
+<p>[4] NASA国际空间站锂电池报告，2019（<a href="https://ntrs.nasa.gov/api/citations/20200000004/downloads/20200000004.pdf%EF%BC%89%EF%BC%8C%E7%AC%AC8%E3%80%8112%E9%A1%B5%E3%80%82%E7%BA%A616000%E6%AC%A1%E4%B8%BA%E6%88%AA%E8%87%B32019%E5%B9%B410%E6%9C%88%E7%9A%84%E5%9C%A8%E8%BD%A8%E8%AE%B0%E5%BD%95%EF%BC%8C%E4%B8%8D%E5%BB%B6%E4%BC%B8%E6%88%902026%E5%AF%BF%E5%91%BD%E6%95%B0%E6%8D%AE%EF%BC%8C%E4%B8%8D%E7%A7%BB%E6%A4%8D%E4%B8%BA%E6%98%9F%E9%93%BE%E7%94%B5%E6%B1%A0%E6%88%90%E7%BB%A9%E3%80%82">https://ntrs.nasa.gov/api/citations/20200000004/downloads/20200000004.pdf），第8、12页。约16000次为截至2019年10月的在轨记录，不延伸成2026寿命数据，不移植为星链电池成绩。</a></p>
+<p>[5] SpaceX星链电池可靠性会议报告（<a href="https://www.nasa.gov/wp-content/uploads/2024/01/starlink-batteries-reliability-lessons-from-10000-leo-satellites-abw-2025.pdf%EF%BC%89%EF%BC%8C%E5%B0%81%E9%9D%A2%E6%97%A5%E6%9C%9F2026%E5%B9%B41%E6%9C%8821%E6%97%A5%EF%BC%8C%E7%AC%AC7%E2%80%948%E9%A1%B5%E3%80%82230Wh/kg%E4%B8%BA%E6%8A%A5%E5%91%8A%E7%BB%99%E5%87%BA%E7%9A%84%E7%94%B5%E6%B1%A0%E5%8C%85%E8%AE%BE%E8%AE%A1%E6%8C%87%E6%A0%87%EF%BC%8C%E4%B8%8D%E8%A7%86%E4%B8%BA%E6%89%80%E6%9C%89%E5%8E%86%E4%BB%A3%E6%98%9F%E9%93%BE%E7%BB%9F%E4%B8%80%E5%8F%82%E6%95%B0%EF%BC%9B100MWh=100000kWh%EF%BC%8C%E5%8D%B310%E4%B8%87%E5%BA%A6%EF%BC%8C%E6%8A%A5%E5%91%8A%E7%BB%99%E5%87%BA%E7%9A%84%E6%98%AF%E5%9C%A8%E8%BD%A8%E6%80%BB%E5%AE%B9%E9%87%8F%EF%BC%8C%E4%B8%8D%E6%98%AF%E5%8D%95%E9%A2%97%E5%8D%AB%E6%98%9F%E5%AE%B9%E9%87%8F%E3%80%82%E5%AE%9E%E7%89%A9%E4%B8%8E%E5%9C%A8%E8%BD%A8%E6%80%BB%E9%87%8F%E6%94%AF%E6%8C%81%E6%89%B9%E9%87%8F%E5%BA%94%E7%94%A8%E7%9A%84%E7%BB%93%E8%AE%BA%EF%BC%8C%E4%B8%8D%E8%AF%81%E6%98%8E%E6%AF%8F%E9%A2%97%E7%94%B5%E6%B1%A0%E5%B7%B2%E5%AE%8C%E6%88%90%E5%87%A0%E4%B8%87%E6%AC%A1%E5%BE%AA%E7%8E%AF%EF%BC%9B%E5%8F%AF%E8%B0%83%E7%94%B5%E9%87%8F%E7%AA%97%E5%8F%A3%E8%A7%81%E7%AC%AC8%E9%A1%B5%E3%80%82%E5%B7%A5%E7%A8%8B%E4%BC%9A%E8%AE%AE%E6%8A%A5%E5%91%8A%EF%BC%8CNASA%E6%94%B6%E5%BD%95%E4%B8%8D%E6%98%AF%E7%8B%AC%E7%AB%8B%E5%AF%BF%E5%91%BD%E8%AE%A4%E8%AF%81%E3%80%82">https://www.nasa.gov/wp-content/uploads/2024/01/starlink-batteries-reliability-lessons-from-10000-leo-satellites-abw-2025.pdf），封面日期2026年1月21日，第7—8页。230Wh/kg为报告给出的电池包设计指标，不视为所有历代星链统一参数；100MWh=100000kWh，即10万度，报告给出的是在轨总容量，不是单颗卫星容量。实物与在轨总量支持批量应用的结论，不证明每颗电池已完成几万次循环；可调电量窗口见第8页。工程会议报告，NASA收录不是独立寿命认证。</a></p>
+<p>[6] SpaceX 2026路演材料（<a href="https://content.spacex.com/cms-assets/assets/SpaceX%20IPO%20Roadshow.pdf%EF%BC%89%EF%BC%8C%E7%AC%AC18%E3%80%8125%E3%80%8127%E9%A1%B5%E3%80%82%E6%98%9F%E8%88%B0%E7%94%A8%E9%80%94%E4%B8%8E%E6%9B%B4%E5%A4%A7%E8%BF%90%E5%8A%9B%E7%9A%84%E8%AE%BA%E8%BF%B0%E6%8D%AE%E6%AD%A4%EF%BC%9B%E5%85%AC%E5%8F%B8%E8%BF%90%E5%8A%9B%E6%8C%87%E6%A0%87%E4%B8%BA%E7%89%B9%E5%AE%9A%E6%9D%A1%E4%BB%B6%E4%B8%8B%E7%9A%84%E9%A2%84%E6%9C%9F%E6%88%96%E6%A8%A1%E6%8B%9F%E8%83%BD%E5%8A%9B%EF%BC%8C%E4%B8%8D%E4%BD%9C%E4%B8%BA%E5%B7%B2%E7%BB%8F%E5%95%86%E4%B8%9A%E4%BA%A4%E4%BB%98%E7%9A%84%E5%AE%B9%E9%87%8F%E3%80%82">https://content.spacex.com/cms-assets/assets/SpaceX%20IPO%20Roadshow.pdf），第18、25、27页。星舰用途与更大运力的论述据此；公司运力指标为特定条件下的预期或模拟能力，不作为已经商业交付的容量。</a></p>
+<p>[7] SpaceX官方订票器（<a href="https://rideshare.spacex.com/search%EF%BC%89%E3%80%8250%E3%80%81100%E5%85%AC%E6%96%A4%E4%BB%B7%E6%A0%BC%E5%BD%93%E6%97%A5%E5%9B%9E%E8%AF%BB%E6%A0%B8%E5%AF%B9%EF%BC%9B%E4%B8%80%E5%90%A8%E4%B8%BA7000%E7%BE%8E%E5%85%83/%E5%85%AC%E6%96%A4%E7%9A%84%E7%BA%BF%E6%80%A7%E5%8F%82%E7%85%A7%E3%80%82%E4%BC%B0%E7%AE%97%E5%99%A8%E8%B6%85%E9%99%90%E8%BE%93%E5%85%A5%E7%9A%84%E6%88%AA%E7%AE%97%E4%BB%B7%E6%A0%BC%E4%B8%8D%E4%BD%9C%E4%B8%BA%E6%9C%89%E6%95%88%E6%8A%A5%E4%BB%B7%E3%80%82%E7%AC%AC%E4%B8%89%E8%8A%8210%E5%BA%A6%E7%94%B5%E3%80%8120%25/40%25%E3%80%810.1%E5%BA%A6%E7%94%B5/%E5%85%AC%E6%96%A4%E5%9D%87%E4%B8%BA%E6%95%99%E5%AD%A6%E5%81%87%E8%AE%BE%EF%BC%8C%E5%BF%BD%E7%95%A5%E6%8D%9F%E8%80%97%E3%80%81%E8%A1%B0%E5%87%8F%E5%92%8C%E5%A4%87%E7%94%A8%EF%BC%9B1%E5%BA%A6%E7%94%B5=1kWh%EF%BC%8C0.1%E5%BA%A6%E7%94%B5/%E5%85%AC%E6%96%A4=100Wh/kg%E3%80%82">https://rideshare.spacex.com/search）。50、100公斤价格当日回读核对；一吨为7000美元/公斤的线性参照。估算器超限输入的截算价格不作为有效报价。第三节10度电、20%/40%、0.1度电/公斤均为教学假设，忽略损耗、衰减和备用；1度电=1kWh，0.1度电/公斤=100Wh/kg。</a></p>
+<p>[8] NPR记者对Suncatcher团队的采访，2026年10月1日（<a href="https://www.nprillinois.org/2026-10-01/google-launches-project-suncatcher-a-step-towards-ai-data-centers-in-space%EF%BC%89%EF%BC%9A%E6%AF%8F%E6%AC%A1%E7%BA%A615%E5%88%86%E9%92%9F%E4%B8%BA%E8%AE%A1%E5%88%92%E8%AE%A1%E7%AE%97%E7%AA%97%E5%8F%A3%EF%BC%8C%E5%8E%9F%E6%96%87%E5%BD%92%E5%9B%A0%E4%B8%BAheat">https://www.nprillinois.org/2026-10-01/google-launches-project-suncatcher-a-step-towards-ai-data-centers-in-space）：每次约15分钟为计划计算窗口，原文归因为heat</a> management constraints，不是已完成连续运行成绩，不给出暂停时长；Google官方技术说明（<a href="https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/%EF%BC%89%E7%9A%84Cooling">https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/）的Cooling</a> in space节支持热管、散热板和冷却试验背景，没有将15分钟安排归因于电池。</p>
+<p>[9] NASA：空间站机械手开始电源升级，2017年1月3日（<a href="https://www.nasa.gov/blogs/spacestation/2017/01/03/robotics-work-starts-station-power-upgrade-before-spacewalks/%EF%BC%89%E3%80%82Dextre%E5%B7%B2%E6%8B%86%E8%A3%85%E9%83%A8%E5%88%86%E7%94%B5%E6%B1%A0%EF%BC%8C%E8%88%AA%E5%A4%A9%E5%91%98%E9%9A%8F%E5%90%8E%E5%AE%89%E8%A3%85%E8%BD%AC%E6%8E%A5%E6%9D%BF%E7%AD%89%EF%BC%9B%E9%83%A8%E5%88%86%E6%97%A7%E7%94%B5%E6%B1%A0%E7%95%99%E5%9C%A8%E7%A9%BA%E9%97%B4%E7%AB%99%E5%81%9C%E7%94%A8%E3%80%81%E9%83%A8%E5%88%86%E9%9A%8F%E8%B4%A7%E8%88%B9%E9%94%80%E6%AF%81%EF%BC%8C%E4%B8%8D%E8%83%BD%E5%86%99%E6%88%90%E5%85%A8%E9%83%A8%E6%97%A7%E7%94%B5%E6%B1%A0%E8%BF%90%E5%9B%9E%E5%9C%B0%E7%90%83%E3%80%82%E6%9B%B4%E5%A4%9A%E7%BB%B4%E4%BF%AE%E6%A1%88%E4%BE%8B%E5%8F%A6%E5%AD%98%E7%A0%94%E7%A9%B6%E6%9D%90%E6%96%99%E3%80%82">https://www.nasa.gov/blogs/spacestation/2017/01/03/robotics-work-starts-station-power-upgrade-before-spacewalks/）。Dextre已拆装部分电池，航天员随后安装转接板等；部分旧电池留在空间站停用、部分随货船销毁，不能写成全部旧电池运回地球。更多维修案例另存研究材料。</a></p>
+<p>[10] Everyday Astronaut：2021年星基地马斯克访谈及采访者记录（<a href="https://everydayastronaut.com/starbase-tour-and-interview-with-elon-musk/%EF%BC%89%EF%BC%8CStarship">https://everydayastronaut.com/starbase-tour-and-interview-with-elon-musk/），Starship</a> Design Philosophy节。支持星舰研发快速迭代与试验失败的论述；“先造出一堆垃圾再改”是作者自己的理解，不作为马斯克逐字引语，不扩展为载人任务放弃安全要求。</p>
+<p>[11] SpaceX公开披露的火箭能力说明，SEC存档（<a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026041365/eu_interviewtranscript06.htm%EF%BC%89%EF%BC%8COur">https://www.sec.gov/Archives/edgar/data/1181412/000162828026041365/eu_interviewtranscript06.htm），Our</a> Space Business / Fleet of Launch Vehicles、Falcon 9段及载荷表。最大低轨载荷22800kg约22.8吨为完全消耗式配置，不当作回收任务的固定载荷；有吨级运力不代表任意轨道、接口、电池配置都已完成任务验收。</p></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s/YFABA8T9NsAfUR3MzMeiJQ" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/space-compute-009-spacex-communications/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">太空算力009：SpaceX想把通信这门生意做到哪一步？</span> </a><a class="post-nav-item" href="/zh/essays/space-compute-011-tesla-spacex-merger/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">太空算力011：特斯拉和SpaceX，为什么开始考虑合并？</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/space-compute-010-satellite-batteries-mass-launch/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

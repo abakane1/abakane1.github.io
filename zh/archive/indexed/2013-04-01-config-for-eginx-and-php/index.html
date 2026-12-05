@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2013/04/01/config-for-eginx-and-php/"><title>配置 Nginx 和 PHP</title><meta http-equiv="refresh" content="0;url=/2013/04/01/config-for-eginx-and-php/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>配置 Nginx 和 PHP</h1> <span data-pagefind-meta="result_url:/2013/04/01/config-for-eginx-and-php/?lang=zh"></span> <h2 id="we-use-svn-to-control-our-trunk">We use svn to control our trunk</h2>
+<ol>
+<li>commite the trunk.</li>
+<li>clone the trunk from svn in service<br>
+svn co your path /var/www/yourlocalhost</li>
+</ol>
+<h2 id="we-use-mysql">We use mysql</h2>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>mysql> CREATE DATABSE</span></span>
+<span class="line"><span>mysql> grant all privileges on </span></span>
+<span class="line"><span>mysql> flush privileges;</span></span></code></pre>
+<p><code>NOTE</code> mysql is case-sensitive in different os.</p>
+<h2 id="config-in-trunk">config in trunk</h2>
+<p>config the connection config in php<br>
+e.g database user password and so on</p>
+<h2 id="nginxconfig">nginx.config</h2>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>vi /etc/nginx/nginx.conf</span></span>
+<span class="line"><span>server {</span></span>
+<span class="line"><span>    listen 80; // </span></span>
+<span class="line"><span>    server_name domain name ;</span></span>
+<span class="line"><span>    root /var/www/yourpath;</span></span>
+<span class="line"><span>    #access_log /var/log/nginx/kerenshou.com.access_log main;</span></span>
+<span class="line"><span>    #error_log /var/log/nginx/kerenshou.com.error_log info;</span></span>
+<span class="line"><span>    if ($http_user_agent ~* "qihoobot|Googlebot-Mobile|Googlebot-Image|Mediapartners-Google|Adsbot-Google|Feedfetcher-Google|Yahoo! Slurp|Yahoo! Slurp China|YoudaoBot|Sosospider|Sogou spider|Sogou web spider|MSNBot|ia_archiver|Tomato Bot")</span></span>
+<span class="line"><span>    {</span></span>
+<span class="line"><span>      return 403;</span></span>
+<span class="line"><span>    }</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    location ~ \.php$ {</span></span>
+<span class="line"><span>        fastcgi_pass   127.0.0.1:9000;</span></span>
+<span class="line"><span>    }</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    location ~ .*\.(wma|wmv|asf|mp3|mmf|zip|rar|jpg|jpeg|gif|ico|png|js|css|swf|flv)$ {</span></span>
+<span class="line"><span>        expires 24h;</span></span>
+<span class="line"><span>        valid_referers none blocked *.(yourparch) (domain name);</span></span>
+<span class="line"><span>        if ($invalid_referer) {</span></span>
+<span class="line"><span>            return 403;</span></span>
+<span class="line"><span>        }</span></span>
+<span class="line"><span>    }</span></span>
+<span class="line"><span>}</span></span>
+<span class="line"><span>/etc/init.d/nginx reload</span></span></code></pre>
+<h2 id="it-works">It works~</h2> </article> <p data-pagefind-ignore><a href="/2013/04/01/config-for-eginx-and-php/?lang=zh">前往博客原网址 →</a></p> </body></html>

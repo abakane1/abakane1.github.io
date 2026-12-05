@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#f8faff"/>
+      <stop offset="1" stop-color="#dfebfc"/>
+    </linearGradient>
+    <linearGradient id="plate" x2=".5" y2="1">
+      <stop stop-color="#f8faff"/>
+      <stop offset="1" stop-color="#b4d2f5"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0v30" fill="none" stroke="#b4d2f5" stroke-width="1"/>
+    </pattern>
+    <g id="token">
+      <rect width="24" height="24" rx="5" fill="#f8faff" stroke="#5b8cf0" stroke-width="2"/>
+      <path d="m7 12 5-5 5 5-5 5z" fill="#5b8cf0"/>
+    </g>
+    <g id="input">
+      <rect width="94" height="88" rx="18" fill="#dceaff" stroke="#5b8cf0" stroke-width="2"/>
+      <path d="m47 20 27 15v22L47 72 20 57V35z" fill="url(#plate)" stroke="#5b8cf0" stroke-width="2"/>
+      <path d="m20 35 27 15 27-15M47 50v22" fill="none" stroke="#5b8cf0" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="960" height="540" fill="url(#paper)"/>
+  <rect x="66" y="72" width="828" height="396" rx="40" fill="url(#grid)" opacity=".55"/>
+  <ellipse cx="474" cy="390" rx="350" ry="40" fill="#b4d2f5" opacity=".25"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M214 190h72l87 80m-159 80h72l87-80M576 270h112l32-80h104m-136 80 32 80h104m-136-80h136" stroke="#b4d2f5" stroke-width="20"/>
+    <path d="M214 190h72l87 80m-159 80h72l87-80M576 270h112l32-80h104m-136 80 32 80h104m-136-80h136" stroke="#5b8cf0" stroke-width="3"/>
+  </g>
+  <use href="#input" x="132" y="146"/>
+  <use href="#input" x="132" y="306"/>
+  <rect x="356" y="177" width="228" height="206" rx="38" fill="#8fbbff" opacity=".34"/>
+  <rect x="350" y="164" width="228" height="206" rx="38" fill="url(#plate)" stroke="#5b8cf0" stroke-width="3"/>
+  <circle cx="464" cy="267" r="70" fill="#dceaff" stroke="#8fbbff" stroke-width="2"/>
+  <circle cx="464" cy="267" r="54" fill="#f8faff" stroke="#5b8cf0" stroke-width="2"/>
+  <path d="M426 267h76m-38-38v76m-28-66 56 56m0-56-56 56" fill="none" stroke="#8fbbff" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="464" cy="267" r="21" fill="#5b8cf0" stroke="#f8faff" stroke-width="4"/>
+  <circle cx="464" cy="267" r="8" fill="#1a2a40"/>
+  <g>
+    <use href="#token" x="740" y="178"/>
+    <use href="#token" x="776" y="178"/>
+    <use href="#token" x="812" y="178"/>
+    <use href="#token" x="740" y="258"/>
+    <use href="#token" x="776" y="258"/>
+    <use href="#token" x="812" y="258"/>
+    <use href="#token" x="740" y="338"/>
+    <use href="#token" x="776" y="338"/>
+    <use href="#token" x="812" y="338"/>
+  </g>
+</svg>

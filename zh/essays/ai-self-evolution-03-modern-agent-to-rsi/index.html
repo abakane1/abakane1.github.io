@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>从 0 读懂 AI 自我进化（三）：我终于看懂了现代 Agent，RSI 是顺着这张图纸自然出现的下一步 · 赵祖亮</title><meta name="description" content="后面的 Σ，论文叫 scaffold，或者 harness，包括提示词、记忆、工具，以及路由、调度、安全限制这些控制逻辑。"><link rel="canonical" href="https://doubixie.com/zh/essays/ai-self-evolution-03-modern-agent-to-rsi/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/ai-self-evolution-03-modern-agent-to-rsi/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/ai-self-evolution-03-modern-agent-to-rsi/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/ai-self-evolution-03-modern-agent-to-rsi/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="从 0 读懂 AI 自我进化（三）：我终于看懂了现代 Agent，RSI 是顺着这张图纸自然出现的下一步 · 赵祖亮"><meta property="og:description" content="后面的 Σ，论文叫 scaffold，或者 harness，包括提示词、记忆、工具，以及路由、调度、安全限制这些控制逻辑。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/ai-self-evolution-03-modern-agent-to-rsi/"><meta property="og:image" content="https://doubixie.com/covers/ai-self-evolution-03-modern-agent-to-rsi.jpg"><meta property="article:published_time" content="2026-09-03T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="从 0 读懂 AI 自我进化（三）：我终于看懂了现代 Agent，RSI 是顺着这张图纸自然出现的下一步 · 赵祖亮"><meta name="twitter:description" content="后面的 Σ，论文叫 scaffold，或者 harness，包括提示词、记忆、工具，以及路由、调度、安全限制这些控制逻辑。"><meta name="twitter:image" content="https://doubixie.com/covers/ai-self-evolution-03-modern-agent-to-rsi.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/ai-self-evolution-03-modern-agent-to-rsi/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#参考来源">参考来源</a></li><li><a href="#footnote-label">Footnotes</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-09-03T00:00:00.000Z">2026-09-03</time> <span>7 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">AI 自我进化</span> </div> <h1>从 0 读懂 AI 自我进化（三）：我终于看懂了现代 Agent，RSI 是顺着这张图纸自然出现的下一步</h1> <p class="entry-desc">后面的 Σ，论文叫 scaffold，或者 harness，包括提示词、记忆、工具，以及路由、调度、安全限制这些控制逻辑。</p>  <div class="entry-meta"><span class="badge badge-muted">AI Self-Evolution</span><span class="badge badge-muted">Agents</span><span class="badge badge-muted">Architecture</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/ai-self-evolution-03-modern-agent-to-rsi/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/ai-self-evolution-03-modern-agent-to-rsi.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><blockquote>
+<p><strong>主线</strong>：概念迁移｜层级：锚点
+<a href="https://mp.weixin.qq.com/s/jnXdLuy30y8ZAblgkPBW2Q">微信原文</a>
+底稿：18-系列第三篇初稿（fast weights 框架，已废弃）→ 本稿=用户重写的”定义图纸”框架
+系列上一篇：17-系列第二篇发布稿</p>
+</blockquote>
+<p>前两篇，从高斯转到图灵，历史差不多了。</p>
+<p>终于开始给现代 Agent 下定义。</p>
+<p>现代 Agent 到底是什么</p>
+<p>论文给出的公式很简单：</p>
+<p>Aₜ = (θₜ, Σₜ)</p>
+<p>前面的 θ，是基础模型的参数。后面的 Σ，论文叫 scaffold，或者 harness，包括提示词、记忆、工具，以及路由、调度、安全限制这些控制逻辑。<sup><a href="#user-content-fn-1" id="user-content-fnref-1" data-footnote-ref="" aria-describedby="footnote-label">1</a></sup></p>
+<p>前面很多零散的东西突然接到了一起：为什么要把记忆单独拿出来，为什么 Agent 那么烧 Token，为什么大家开始谈 1M 上下文，以及递归自我改进（Recursive Self-Improvement，RSI）为什么偏偏在这个时候被提上议程。</p>
+<p>总结一下：基础模型加上 harness，才是一个正在工作的 Agent。</p>
+<p><img src="/essays/ai-self-evolution-03-modern-agent-to-rsi/figure-01.png" alt="现代 Agent 的结构：基础模型与 harness"></p>
+<p><em>论文原图 Figure 5：现代 Agent 不只是一个基础模型，外面还有提示词、工具、记忆等 harness。来源：Ren 等，2026。</em></p>
+<p>我以前知道 harness 很重要，但更多把它理解成模型外面的一层工程包装。读到这里，发现这样理解并不完善。</p>
+<p>论文说，基础模型本质上是一个无状态的推理引擎。上一轮的指令、记忆和结果，如果不重新送进来，对这一轮的模型来说，就像没有发生过。</p>
+<p>所以，harness 不是为了让模型用起来更方便才加上去的。恰恰是因为模型无状态，想让它连续地做事，就必须在外面给它搭一套能够保存状态、调用工具、安排步骤的结构。</p>
+<p>我换来换去的那些 Agent，真正决定它怎么工作的，不只是哪一个模型，还有它读了哪些记忆、装了哪些 skill、能用什么工具。</p>
+<p>Agent 的”我”，至少有相当一部分住在 harness 里。</p>
+<p>论文还特意提到，自然语言成了感知、推理和工具操作的统一接口。这又接回了第一篇留下的问题：提示词、记忆、工具说明和执行结果都能写成语言，同一个模型既能读任务，也开始能够读自己的工作方式。harness 自我修改的入口，就藏在这里。</p>
+<p>● ● ●</p>
+<p>为什么 Agent 那么烧 Token</p>
+<p>顺着定义往下想，我明白了另一个问题。</p>
+<p>聊天机器人一般读一次问题，回答一次。只要窗口关了，就结束了。</p>
+<p>Agent 却要制订计划、调用工具、读取结果，再决定下一步。</p>
+<p>这样才能一步一步做下去。</p>
+<p>每做一次，就要把结果和背景都读进入上下文。</p>
+<p>它做得越久，临时状态越长；步骤越多，被反复送进模型的内容也越多。</p>
+<p>token 消化当然会长得很快。</p>
+<p>以前我把 Token 理解成使用 Agent 的成本。现在看，它也是 Agent 维持工作状态的材料。</p>
+<p>模型参数里的知识，训练一次可以反复调用。harness 里的记忆每次要”想起来”，却得重新搬进上下文。所以记忆系统不只要记得准，还要决定每次究竟搬多少东西。</p>
+<p>● ● ●</p>
+<p>1M 上下文，不只是更长的聊天框</p>
+<p>这样再看 1M 上下文，我的理解也变了。</p>
+<p>它当然可以一次塞进更多文档。但对 Agent 来说，更重要的是，它能装下完整的任务轨迹：最初的目标、走过的步骤、工具返回的材料、犯过的错误，以及后来修改的计划。</p>
+<p>1M 上下文不只是一个更大的聊天框，而是这一轮 Agent 爆发的基础。</p>
+<p>没有这么大的临时工作区，harness 搭得再复杂，Agent 也跑不远。</p>
+<p>但仔细想想，这样还不完善。</p>
+<p>论文在公式后面又加了一层，叫临时执行状态 Xₜ。KV cache、中间计划、短期工作记忆，都在这里。</p>
+<p>它们当然会让 Agent 在当前任务里表现得越来越懂情况，甚至像是学会了什么。可任务结束，窗口被清掉，这些变化也就消失了。</p>
+<p>论文把这叫适应，还没有叫自我改进。</p>
+<p>这个分界蛮有意思。关键不在于它当场有没有变聪明，而在于这次变化能不能跨过任务边界，留到下一次。</p>
+<p>● ● ●</p>
+<p>从上下文到自学习，差一次写回</p>
+<p>接下来，论文终于开始定义”自我改进”。</p>
+<p>Agent 在执行中会产生成功和失败的轨迹、对结果的批评、验证器给出的结论，以及下一次应该怎样修改的建议。上下文足够长，它就能看见这些材料，也能当场调整。</p>
+<p>但这还不够。</p>
+<p>还要有一个更新机制，把其中有用的部分写回去。要么更新基础模型的参数 θ，让下一版模型发生变化；要么更新 harness 的 Σ，修改提示词、记忆、工具和工作流程，让下一次执行直接换一种做法。</p>
+<p>前一种更慢，更像自己出教材，下一版再拿去上课。后一种更快，不改脑子，先改自己的操作手册。</p>
+<p>我现在用的记忆和 skill，其实已经站在后一条路上。区别只是，今天很多修改还是人帮 Agent 做的。要叫”自我改进”，还得继续追问：这些材料是不是它自己执行产生的，修改是不是由它自己的回路提交的。</p>
+<p>而且，这两条路很自然地会接在一起。Agent 在真实工作里积累的轨迹，不只可以拿去修改 harness。做得好的、做失败的、后来怎样改对的，也可以成为下一轮训练模型的样本。</p>
+<p><img src="/essays/ai-self-evolution-03-modern-agent-to-rsi/figure-02.png" alt="自我改进的两条路：更新模型与更新 harness"></p>
+<p><em>论文原图 Figure 1：左边更新基础模型参数，右边更新提示词、工具、记忆或整套 harness。来源：Ren 等，2026。</em></p>
+<p>强化学习很难的一件事，就是奖励函数怎么定。可 Agent 已经在完成现实任务了：代码有没有通过测试，工具有没有执行成功，文件有没有生成，用户最后采用还是退回，这些不就是现成的反馈吗？</p>
+<p>当然，很多现实工作没有唯一答案，Agent 也可能钻评价规则的空子。但至少，奖励信号不必完全从实验室里凭空设计。真实工作本身就在生产轨迹、结果和反馈。</p>
+<p>到这里，我才真正看懂，这篇综述为什么一直强调”持久”和”内生”。</p>
+<p>一段更长的上下文，可以产生更完整的经验；一个更新回路，才有可能把经验留下来。</p>
+<p>● ● ●</p>
+<p>顺着做下去，RSI 就出现了</p>
+<p>这样回头看，RSI 并不是突然多出来的一步。</p>
+<p>现代 Agent 本来就在做现实工作。成功和失败的经验留下来，可以先改 harness；积累多了，又可以成为训练样本，去改下一版模型。</p>
+<p>下一版 Agent 再去做更多工作，生产新的经验和反馈。如果它还能够用这些反馈，改进自己下一轮”怎样改进”，递归就开始了。</p>
+<p>所以 1M 上下文和 Token 很重要。任务跑得足够长，才会产生完整的现实轨迹；轨迹留下来，才谈得上修改 harness 或者训练模型。</p>
+<p>这当然还不能证明 RSI 已经发生。反馈准不准，改进能不能迁移，错了以后怎么退回来，仍然都是问题。</p>
+<p>但读完定义这一节，我大概明白了，为什么这件事偏偏在现在被重新提上议程。它不是等所有零件忽然凑齐以后才开始，而是现代 Agent 按照现在的方式继续往前走，自然会碰到的问题。</p>
+<p>RSI 是顺着这张图纸自然出现的下一步。</p>
+<h2 id="参考来源">参考来源</h2>
+<hr>
+<section data-footnotes="" class="footnotes"><h2 class="sr-only" id="footnote-label">Footnotes</h2>
+<ol>
+<li id="user-content-fn-1">
+<p>Zhe Ren 等：《Self-Improvements in Modern Agentic Systems: A Survey》，§3.1—§3.2，arXiv，2026-07-14。<a href="https://arxiv.org/abs/2607.13104">arXiv 原文</a> <a href="#user-content-fnref-1" data-footnote-backref="" aria-label="Back to reference 1" class="data-footnote-backref">↩</a></p>
+</li>
+</ol>
+</section></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485431&idx=1&sn=82c176dd15a2c2240a9405ac525f77df" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/ai-self-evolution-02-turing-child-machine/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">从 0 读懂 AI 自我进化（二）：图灵为什么要造一台“儿童机”（Child Machine）</span> </a><a class="post-nav-item" href="/zh/essays/ai-self-evolution-04-data-flywheel/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">从 0 读懂 AI 自我进化（四）：数据是怎么飞轮起来的</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/ai-self-evolution-03-modern-agent-to-rsi/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

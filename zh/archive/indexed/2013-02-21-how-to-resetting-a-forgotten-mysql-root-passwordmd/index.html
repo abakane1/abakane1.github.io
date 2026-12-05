@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2013/02/21/how-to-resetting-a-forgotten-mysql-root-passwordmd/"><title>忘了 MySQL root 密码，怎么重置？</title><meta http-equiv="refresh" content="0;url=/2013/02/21/how-to-resetting-a-forgotten-mysql-root-passwordmd/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>忘了 MySQL root 密码，怎么重置？</h1> <span data-pagefind-meta="result_url:/2013/02/21/how-to-resetting-a-forgotten-mysql-root-passwordmd/?lang=zh"></span> <h2 id="how-to-resetting-a-forgotten-mysql-root-password">How to resetting a forgotten MySQL root password</h2>
+<p>Here are different ways</p>
+<h3 id="if-you-just-need-to-change-your-current-password">if you just need to change your current password</h3>
+<p>Here is <code>mysql</code></p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>yourname@yourname: $ (mysql_dir)mysql --user=root --pass mysql</span></span>
+<span class="line"><span>Enter password:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>mysql> update user set Passwprd=PASSWORD('new-ps-here') where User='root';</span></span>
+<span class="line"><span>mysql> flush privileges;</span></span>
+<span class="line"><span>mysql> exit</span></span>
+<span class="line"><span>bye</span></span></code></pre>
+<h3 id="ok-you-have-nothing-here-is-the-solution">OK, You have nothing. Here is the solution</h3>
+<p>1.Make sure your mysql service is shutdown<br>
+you may use those</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>1. $ /etc/init.d/mysql stop</span></span>
+<span class="line"><span>2. service mysqld stop</span></span>
+<span class="line"><span>3. $ (mysql_dir)/bin/mysqladmin -u root -p shutdown</span></span></code></pre>
+<ol start="2">
+<li>
+<p>Use the <code>Mysql-safe</code> command</p>
+<p>yourname@yourname: $ (mysql_dir)mysql_safe –skip-grant-tables &#x26; [1] 6702<br>
+Starting mysqld deamon with databases from /var/lib/mysql</p>
+<p>you can see the new job has started and server is running with the process ID 6702.</p>
+<p>You can login without a password and do what you want.</p>
+</li>
+</ol>
+<h2 id="have-fun">Have fun ~</h2> </article> <p data-pagefind-ignore><a href="/2013/02/21/how-to-resetting-a-forgotten-mysql-root-passwordmd/?lang=zh">前往博客原网址 →</a></p> </body></html>

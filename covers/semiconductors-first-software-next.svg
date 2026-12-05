@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <defs>
+    <radialGradient id="paper"><stop stop-color="#fff"/><stop offset="1" stop-color="#edf5ff"/></radialGradient>
+    <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#b4d2f5"/><stop offset="1" stop-color="#5b8cf0"/></linearGradient>
+    <filter id="lift" x="-20%" y="-20%" width="140%" height="145%"><feDropShadow dx="0" dy="13" stdDeviation="12" flood-color="#5b8cf0" flood-opacity=".14"/></filter>
+  </defs>
+  <path d="M0 0h960v540H0z" fill="url(#paper)"/>
+  <path d="M90 369c192-127 448 142 779-24" fill="none" stroke="#b4d2f5" stroke-width="2" stroke-dasharray="6 10" opacity=".58"/>
+  <ellipse cx="480" cy="280" rx="320" ry="161" fill="#e1eeff" opacity=".4"/>
+<g filter="url(#lift)"><path d="M195 327l290 128 287-128-287-134z" fill="#d9eaff" stroke="#8fbbff" stroke-width="4"/>
+<path d="M234 310l249 116 248-116-248-116z" fill="#b4d2f5"/><path d="M234 280l249 112 248-112-248-116z" fill="#5b8cf0"/>
+<path d="M288 258l195 91 195-91-195-90z" fill="#e8f2ff" stroke="#8fbbff" stroke-width="5"/><path d="M333 232l151 71 151-71-151-70z" fill="#b4d2f5"/>
+<path d="M362 186l121 57 121-57-121-57z" fill="#f8faff" stroke="#5b8cf0" stroke-width="4"/>
+<path d="M442 183l24 12-24 12m79-24-24 12 24 12m-48 8 17-40" fill="none" stroke="#5b8cf0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

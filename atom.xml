@@ -1,0 +1,1898 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Zuliang Zhao</title>
+  <subtitle>Zuliang Zhao’s home for essays on AI and compute and notes from work. The reading shelf gathers his book, film, and music reviews, reading notes, and diaries from Douban, going back to 2011. The 2013–2019 blog lives on at its original addresses.</subtitle>
+  <link href="https://doubixie.com/atom.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://doubixie.com/" rel="alternate" type="text/html"/>
+  <id>https://doubixie.com/</id>
+  <updated>2026-12-05T00:00:00.000Z</updated>
+  <author><name>Zuliang Zhao</name></author>
+  <entry>
+    <title>A Dose of Chicken Soup Every Now and Then (36): It&apos;s Been a Long Time Since I Fought an Unprepared Battle</title>
+    <link href="https://doubixie.com/reading/chicken-soup-36/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-36/</id>
+    <published>2026-12-05T00:00:00.000Z</published>
+    <updated>2026-12-05T00:00:00.000Z</updated>
+    <summary>An unexpected turn at a visa appointment, the quiet side effect of always having a contingency plan, and surviving the first drop on a roller coaster.</summary>
+  </entry>
+  <entry>
+    <title>Protect Your Curiosity in the AI Era</title>
+    <link href="https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/" rel="alternate"/>
+    <id>https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/</id>
+    <published>2026-12-03T00:00:00.000Z</published>
+    <updated>2026-12-03T00:00:00.000Z</updated>
+    <summary>When AI takes us straight from question to answer, we lose some of the friction that made us curious in the first place.</summary>
+  </entry>
+  <entry>
+    <title>The No-Moat Era for AI Model Makers</title>
+    <link href="https://doubixie.com/notes/the-no-moat-era-for-ai-models/" rel="alternate"/>
+    <id>https://doubixie.com/notes/the-no-moat-era-for-ai-models/</id>
+    <published>2026-12-02T00:00:00.000Z</published>
+    <updated>2026-12-02T00:00:00.000Z</updated>
+    <summary>As the leading models draw closer in capability, the tools, tests, and trust built around them become harder to copy.</summary>
+  </entry>
+  <entry>
+    <title>Standing Up to Work with AI</title>
+    <link href="https://doubixie.com/notes/standing-up-to-work-with-ai/" rel="alternate"/>
+    <id>https://doubixie.com/notes/standing-up-to-work-with-ai/</id>
+    <published>2026-11-30T00:00:00.000Z</published>
+    <updated>2026-11-30T00:00:00.000Z</updated>
+    <summary>Give AI a task out loud, step away while it works, and come back when there&apos;s something to judge.</summary>
+  </entry>
+  <entry>
+    <title>Why Guangdong and Qinghai Both Put Token Factories in Their Computing Plans</title>
+    <link href="https://doubixie.com/essays/guangdong-qinghai-token-factories/" rel="alternate"/>
+    <id>https://doubixie.com/essays/guangdong-qinghai-token-factories/</id>
+    <published>2026-11-29T00:00:00.000Z</published>
+    <updated>2026-11-29T00:00:00.000Z</updated>
+    <summary>One province brings manufacturing and cross-border demand, the other abundant renewable power. Both are looking for a way to sell metered model services.</summary>
+  </entry>
+  <entry>
+    <title>Restarting doubixie.com: A Digital Study for AI Systems and Individual Agency</title>
+    <link href="https://doubixie.com/essays/restarting-doubixie/" rel="alternate"/>
+    <id>https://doubixie.com/essays/restarting-doubixie/</id>
+    <published>2026-11-29T00:00:00.000Z</published>
+    <updated>2026-11-29T00:00:00.000Z</updated>
+    <summary>Why I rebuilt my 2013–2019 personal blog as an English-first home for long-form essays and technical notes—while keeping the old archive intact.</summary>
+  </entry>
+  <entry>
+    <title>Notes on a Zero-Friction Static Site Setup (Astro + Pagefind + GitHub Pages)</title>
+    <link href="https://doubixie.com/notes/bilingual-writing-workflow/" rel="alternate"/>
+    <id>https://doubixie.com/notes/bilingual-writing-workflow/</id>
+    <published>2026-11-29T00:00:00.000Z</published>
+    <updated>2026-11-29T00:00:00.000Z</updated>
+    <summary>Architecture choices behind this rebuild: conditional KaTeX, language-scoped Pagefind search, and private-source to public-artifact publishing.</summary>
+  </entry>
+  <entry>
+    <title>Why Tencent&apos;s Cross-Model Inference Release Matters for Token Factories</title>
+    <link href="https://doubixie.com/notes/tencent-open-source-token-factory-signal/" rel="alternate"/>
+    <id>https://doubixie.com/notes/tencent-open-source-token-factory-signal/</id>
+    <published>2026-11-29T00:00:00.000Z</published>
+    <updated>2026-11-29T00:00:00.000Z</updated>
+    <summary>Tencent open-sourced production-ready DFly2 acceleration weights not just for Hunyuan, but also for rival 100B+ open models—a pragmatic signal that inference optimization is becoming shared infrastructure.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 019: Do Satellites Need Environmental Impact Assessments?</title>
+    <link href="https://doubixie.com/essays/space-compute-019-satellite-environmental-impact/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-019-satellite-environmental-impact/</id>
+    <published>2026-11-28T00:00:00.000Z</published>
+    <updated>2026-11-28T00:00:00.000Z</updated>
+    <summary>When the FCC conditionally approved SpaceX&apos;s one-million-satellite Starmind orbital data center, the real fight turned on environmental review—and the 600 km atmospheric drag line separating natural decay from century-long debris.</summary>
+  </entry>
+  <entry>
+    <title>One Year of OpenClaw</title>
+    <link href="https://doubixie.com/notes/one-year-of-openclaw/" rel="alternate"/>
+    <id>https://doubixie.com/notes/one-year-of-openclaw/</id>
+    <published>2026-11-27T00:00:00.000Z</published>
+    <updated>2026-11-27T00:00:00.000Z</updated>
+    <summary>I bought a Mac mini to run OpenClaw. Much of what I started with it carried over after I moved to Hermes.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 018: Who Will Match Customers With Computing in Orbit?</title>
+    <link href="https://doubixie.com/essays/space-compute-018-orbital-compute-marketplaces/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-018-orbital-compute-marketplaces/</id>
+    <published>2026-11-26T00:00:00.000Z</published>
+    <updated>2026-11-26T00:00:00.000Z</updated>
+    <summary>Kunlunyuan is trying to organize work across satellites. The business depends on access to capacity, reliable delivery, and customers willing to return.</summary>
+  </entry>
+  <entry>
+    <title>Why Open-Source AI Needs a Benchmark Token Price to Win</title>
+    <link href="https://doubixie.com/essays/why-open-source-ai-needs-a-benchmark-token-price/" rel="alternate"/>
+    <id>https://doubixie.com/essays/why-open-source-ai-needs-a-benchmark-token-price/</id>
+    <published>2026-11-25T00:00:00.000Z</published>
+    <updated>2026-11-25T00:00:00.000Z</updated>
+    <summary>Releasing open model weights lowers the technical barrier—but without transparent, transaction-backed benchmark pricing for inference, trust costs will keep pushing enterprise buyers back toward closed APIs.</summary>
+  </entry>
+  <entry>
+    <title>The First Time I Considered Building My Own Agent Workbench</title>
+    <link href="https://doubixie.com/notes/building-my-own-agent-workbench/" rel="alternate"/>
+    <id>https://doubixie.com/notes/building-my-own-agent-workbench/</id>
+    <published>2026-11-24T00:00:00.000Z</published>
+    <updated>2026-11-24T00:00:00.000Z</updated>
+    <summary>Seven steps across several tools made me wonder why I was still working in someone else’s agent harness.</summary>
+  </entry>
+  <entry>
+    <title>Two Hundred Posts in Six Months</title>
+    <link href="https://doubixie.com/notes/two-hundred-posts-in-six-months/" rel="alternate"/>
+    <id>https://doubixie.com/notes/two-hundred-posts-in-six-months/</id>
+    <published>2026-11-24T00:00:00.000Z</published>
+    <updated>2026-11-24T00:00:00.000Z</updated>
+    <summary>A brief anniversary note after the first two hundred posts.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 017: Orbital Computing Gets a Storage Product Line</title>
+    <link href="https://doubixie.com/essays/space-compute-017-storage-product-lines/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-017-storage-product-lines/</id>
+    <published>2026-11-23T00:00:00.000Z</published>
+    <updated>2026-11-23T00:00:00.000Z</updated>
+    <summary>Phison’s space SSDs are divided by workload. That suggests a field in which component suppliers can specialize as demand begins to diversify.</summary>
+  </entry>
+  <entry>
+    <title>Spark a Question, Widen the Horizon, Make the Call</title>
+    <link href="https://doubixie.com/notes/human-ai-collaboration-spark-horizon-decision/" rel="alternate"/>
+    <id>https://doubixie.com/notes/human-ai-collaboration-spark-horizon-decision/</id>
+    <published>2026-11-19T00:00:00.000Z</published>
+    <updated>2026-11-19T00:00:00.000Z</updated>
+    <summary>The three-step rhythm behind my best human-AI research sessions—and why narrowing the thread is always the hardest, most human step.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 016: What the Loss of 40 Amazon Satellites Means for Space Computing</title>
+    <link href="https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/</id>
+    <published>2026-11-18T00:00:00.000Z</published>
+    <updated>2026-11-18T00:00:00.000Z</updated>
+    <summary>A Starship recovery and a failed Vulcan launch show why sustained orbital computing will depend on teams being able to recover and try again.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 015: Zhongke Tiansuan’s Route From Onboard Computers to a Platform</title>
+    <link href="https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/</id>
+    <published>2026-11-17T00:00:00.000Z</published>
+    <updated>2026-11-17T00:00:00.000Z</updated>
+    <summary>The Aurora 5000C prototype grew out of work on onboard computing, software, and testing, then found partners and funding in Shanghai.</summary>
+  </entry>
+  <entry>
+    <title>What Would You Do After the Founder Leaves?</title>
+    <link href="https://doubixie.com/notes/what-would-you-do-after-the-founder-leaves/" rel="alternate"/>
+    <id>https://doubixie.com/notes/what-would-you-do-after-the-founder-leaves/</id>
+    <published>2026-11-17T00:00:00.000Z</published>
+    <updated>2026-11-17T00:00:00.000Z</updated>
+    <summary>Jensen Huang’s departure in November made me think about the choices left to the people who built NVIDIA alongside him.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 014: How Should We Measure Compute in Orbit?</title>
+    <link href="https://doubixie.com/essays/space-compute-014-measuring-compute/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-014-measuring-compute/</id>
+    <published>2026-11-16T00:00:00.000Z</published>
+    <updated>2026-11-16T00:00:00.000Z</updated>
+    <summary>Power, throughput, model size, and actual task performance tell us different things. What would a shared standard measure?</summary>
+  </entry>
+  <entry>
+    <title>Could NVIDIA Face an OpenAI Replay?</title>
+    <link href="https://doubixie.com/notes/could-nvidia-face-an-openai-replay/" rel="alternate"/>
+    <id>https://doubixie.com/notes/could-nvidia-face-an-openai-replay/</id>
+    <published>2026-11-16T00:00:00.000Z</published>
+    <updated>2026-11-16T00:00:00.000Z</updated>
+    <summary>A brief reaction to Elon Musk backing Jensen Huang during NVIDIA’s November leadership upheaval.</summary>
+  </entry>
+  <entry>
+    <title>Why Scheduled Tasks Suddenly Matter Again in the Agent Era</title>
+    <link href="https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/" rel="alternate"/>
+    <id>https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/</id>
+    <published>2026-11-15T00:00:00.000Z</published>
+    <updated>2026-11-15T00:00:00.000Z</updated>
+    <summary>Most promising research dies right after &apos;worth watching.&apos; Pairing scheduled execution with persistent memory gives open questions a reliable next chapter.</summary>
+  </entry>
+  <entry>
+    <title>Token Economics Goes Beyond Bragging About Usage</title>
+    <link href="https://doubixie.com/essays/token-economics-beyond-usage/" rel="alternate"/>
+    <id>https://doubixie.com/essays/token-economics-beyond-usage/</id>
+    <published>2026-11-14T00:00:00.000Z</published>
+    <updated>2026-11-14T00:00:00.000Z</updated>
+    <summary>I’m in favor of using AI more while we learn. Growing token counts matter if the experiments lead to services people want to keep buying.</summary>
+  </entry>
+  <entry>
+    <title>Agent Traffic Is Only Getting Started</title>
+    <link href="https://doubixie.com/notes/agent-traffic-is-only-getting-started/" rel="alternate"/>
+    <id>https://doubixie.com/notes/agent-traffic-is-only-getting-started/</id>
+    <published>2026-11-14T00:00:00.000Z</published>
+    <updated>2026-11-14T00:00:00.000Z</updated>
+    <summary>Traffic attributed to AI agents grew eightfold in two months in one tracking report. I want to see where it goes from here.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 013: Chenguang-1 and the Ability to Choose</title>
+    <link href="https://doubixie.com/essays/space-compute-013-chenguang-1/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-013-chenguang-1/</id>
+    <published>2026-11-13T00:00:00.000Z</published>
+    <updated>2026-11-13T00:00:00.000Z</updated>
+    <summary>Beijing’s test satellite connects component development, launch, and in-orbit jobs. That experience makes future choices more concrete.</summary>
+  </entry>
+  <entry>
+    <title>Why I Write This Newsletter</title>
+    <link href="https://doubixie.com/essays/why-i-write-this-newsletter/" rel="alternate"/>
+    <id>https://doubixie.com/essays/why-i-write-this-newsletter/</id>
+    <published>2026-11-13T00:00:00.000Z</published>
+    <updated>2026-11-13T00:00:00.000Z</updated>
+    <summary>Using AI at work sent me looking at memory, management, chips, and computing in orbit. Writing helps me see how those questions connect.</summary>
+  </entry>
+  <entry>
+    <title>October CPI: Higher Storage Prices Have Reached Consumers</title>
+    <link href="https://doubixie.com/notes/storage-prices-have-reached-consumers/" rel="alternate"/>
+    <id>https://doubixie.com/notes/storage-prices-have-reached-consumers/</id>
+    <published>2026-11-13T00:00:00.000Z</published>
+    <updated>2026-11-13T00:00:00.000Z</updated>
+    <summary>China’s October CPI shows a 45.4% year-on-year increase in data storage equipment prices.</summary>
+  </entry>
+  <entry>
+    <title>Why Anthropic Would Turn Electricity From a Cost Into an Asset</title>
+    <link href="https://doubixie.com/essays/anthropic-turns-power-into-an-asset/" rel="alternate"/>
+    <id>https://doubixie.com/essays/anthropic-turns-power-into-an-asset/</id>
+    <published>2026-11-11T00:00:00.000Z</published>
+    <updated>2026-11-11T00:00:00.000Z</updated>
+    <summary>A reported $3.4 billion generator deal illustrates how the cost of waiting can change who owns the power supply.</summary>
+  </entry>
+  <entry>
+    <title>Why I’m Skipping Annual AI Plans for Now</title>
+    <link href="https://doubixie.com/notes/why-i-am-skipping-annual-ai-plans/" rel="alternate"/>
+    <id>https://doubixie.com/notes/why-i-am-skipping-annual-ai-plans/</id>
+    <published>2026-11-10T00:00:00.000Z</published>
+    <updated>2026-11-10T00:00:00.000Z</updated>
+    <summary>The annual discount can disappear quickly if having prepaid keeps you using a model that no longer suits your work.</summary>
+  </entry>
+  <entry>
+    <title>Why I Support Selling AI Tokens on Livestreams</title>
+    <link href="https://doubixie.com/essays/why-i-support-selling-tokens-on-livestreams/" rel="alternate"/>
+    <id>https://doubixie.com/essays/why-i-support-selling-tokens-on-livestreams/</id>
+    <published>2026-11-09T00:00:00.000Z</published>
+    <updated>2026-11-09T00:00:00.000Z</updated>
+    <summary>A cheap trial can get someone to open an AI tool for the first time. Whether they return depends on the help they get with their own work.</summary>
+  </entry>
+  <entry>
+    <title>Managers Need to Use AI Themselves</title>
+    <link href="https://doubixie.com/notes/managers-need-to-use-ai-themselves/" rel="alternate"/>
+    <id>https://doubixie.com/notes/managers-need-to-use-ai-themselves/</id>
+    <published>2026-11-06T00:00:00.000Z</published>
+    <updated>2026-11-06T00:00:00.000Z</updated>
+    <summary>People who decide how a team should use AI should be able to explain where it helped in their own work and where it fell short.</summary>
+  </entry>
+  <entry>
+    <title>Musk’s Calculation for Cooling in Space</title>
+    <link href="https://doubixie.com/notes/musks-space-cooling-calculation/" rel="alternate"/>
+    <id>https://doubixie.com/notes/musks-space-cooling-calculation/</id>
+    <published>2026-11-05T00:00:00.000Z</published>
+    <updated>2026-11-05T00:00:00.000Z</updated>
+    <summary>A claim of 1,300 watts per square meter gave me two questions about the radiator design.</summary>
+  </entry>
+  <entry>
+    <title>Will All Agents End Up Looking Like This?</title>
+    <link href="https://doubixie.com/notes/will-all-agents-end-up-looking-like-this/" rel="alternate"/>
+    <id>https://doubixie.com/notes/will-all-agents-end-up-looking-like-this/</id>
+    <published>2026-11-01T00:00:00.000Z</published>
+    <updated>2026-11-01T00:00:00.000Z</updated>
+    <summary>A three-pane agent interface can keep past work, conversation, and the task itself in view.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 012: What Changes When Space Compute Enters China’s National Plan?</title>
+    <link href="https://doubixie.com/essays/space-compute-012-what-chinas-national-plan-changes/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-012-what-chinas-national-plan-changes/</id>
+    <published>2026-10-30T00:00:00.000Z</published>
+    <updated>2026-10-30T00:00:00.000Z</updated>
+    <summary>Three national plans and eight provincial jurisdictions point toward research, engineering, and focused work along the supply chain.</summary>
+  </entry>
+  <entry>
+    <title>What to Consider Before Licensing Your Work for AI Training</title>
+    <link href="https://doubixie.com/essays/know-before-licensing-content-for-ai-training/" rel="alternate"/>
+    <id>https://doubixie.com/essays/know-before-licensing-content-for-ai-training/</id>
+    <published>2026-10-29T00:00:00.000Z</published>
+    <updated>2026-10-29T00:00:00.000Z</updated>
+    <summary>Creator agreements, copyright cases, and publisher deals suggest what to ask about scope, compensation, and responsibility.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 011: Why Tesla and SpaceX Are Considering a Merger</title>
+    <link href="https://doubixie.com/essays/space-compute-011-tesla-spacex-merger/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-011-tesla-spacex-merger/</id>
+    <published>2026-10-28T00:00:00.000Z</published>
+    <updated>2026-10-28T00:00:00.000Z</updated>
+    <summary>Chip manufacturing shows why shared projects can outgrow contracts even when the two companies share a leader.</summary>
+  </entry>
+  <entry>
+    <title>SpaceX’s Launch Capacity in One Chart</title>
+    <link href="https://doubixie.com/notes/spacex-launch-capacity-in-one-chart/" rel="alternate"/>
+    <id>https://doubixie.com/notes/spacex-launch-capacity-in-one-chart/</id>
+    <published>2026-10-25T00:00:00.000Z</published>
+    <updated>2026-10-25T00:00:00.000Z</updated>
+    <summary>A consistent orbital-payload comparison puts SpaceX, China, and Europe in the same frame.</summary>
+  </entry>
+  <entry>
+    <title>Token Reference Prices Are Getting Closer</title>
+    <link href="https://doubixie.com/notes/token-reference-prices-are-getting-closer/" rel="alternate"/>
+    <id>https://doubixie.com/notes/token-reference-prices-are-getting-closer/</id>
+    <published>2026-10-23T00:00:00.000Z</published>
+    <updated>2026-10-23T00:00:00.000Z</updated>
+    <summary>Cheaper inference and clearer price tiers could make a million tokens as easy to price as a gigabyte of data.</summary>
+  </entry>
+  <entry>
+    <title>Semiconductors First, Software Next</title>
+    <link href="https://doubixie.com/notes/semiconductors-first-software-next/" rel="alternate"/>
+    <id>https://doubixie.com/notes/semiconductors-first-software-next/</id>
+    <published>2026-10-22T00:00:00.000Z</published>
+    <updated>2026-10-22T00:00:00.000Z</updated>
+    <summary>Hardware demand arrives early. The hard question is how much new demand software creates once capacity gets cheaper.</summary>
+  </entry>
+  <entry>
+    <title>Choosing AI Models to Suit the Task</title>
+    <link href="https://doubixie.com/notes/choosing-ai-models-to-suit-the-task/" rel="alternate"/>
+    <id>https://doubixie.com/notes/choosing-ai-models-to-suit-the-task/</id>
+    <published>2026-10-21T00:00:00.000Z</published>
+    <updated>2026-10-21T00:00:00.000Z</updated>
+    <summary>A research partner and a fast coding model earn their place in different work.</summary>
+  </entry>
+  <entry>
+    <title>Will Your Writing Have to Get Past the Reader’s AI?</title>
+    <link href="https://doubixie.com/notes/writing-for-the-readers-ai/" rel="alternate"/>
+    <id>https://doubixie.com/notes/writing-for-the-readers-ai/</id>
+    <published>2026-10-20T00:00:00.000Z</published>
+    <updated>2026-10-20T00:00:00.000Z</updated>
+    <summary>Personal assistants could choose what people read, and assemble the argument around their own questions.</summary>
+  </entry>
+  <entry>
+    <title>Talking Through Life Questions With AI</title>
+    <link href="https://doubixie.com/notes/talking-through-life-questions-with-ai/" rel="alternate"/>
+    <id>https://doubixie.com/notes/talking-through-life-questions-with-ai/</id>
+    <published>2026-10-18T00:00:00.000Z</published>
+    <updated>2026-10-18T00:00:00.000Z</updated>
+    <summary>A question for an AI that has enough conversation history to notice what you keep circling around.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 010: Making Satellite Batteries Last Means Counting Mass and Launch Capacity</title>
+    <link href="https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/</id>
+    <published>2026-10-17T00:00:00.000Z</published>
+    <updated>2026-10-17T00:00:00.000Z</updated>
+    <summary>Eclipse cycles, battery wear, mass, and launch prices all shape the design of an orbital computer.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 009: How Far Does SpaceX Want to Take Its Communications Business?</title>
+    <link href="https://doubixie.com/essays/space-compute-009-spacex-communications/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-009-spacex-communications/</id>
+    <published>2026-10-16T00:00:00.000Z</published>
+    <updated>2026-10-16T00:00:00.000Z</updated>
+    <summary>From broadband terminals to direct-to-cell partnerships and spectrum deals, Starlink is moving toward a mobile network for everyday use.</summary>
+  </entry>
+  <entry>
+    <title>AI Self-Evolution 8: How Agents Can Improve Their Own Memory</title>
+    <link href="https://doubixie.com/essays/ai-self-evolution-008-memory/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-self-evolution-008-memory/</id>
+    <published>2026-10-15T00:00:00.000Z</published>
+    <updated>2026-10-15T00:00:00.000Z</updated>
+    <summary>What an agent remembers, how it organizes it, and when it retrieves it are all opportunities for improvement.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 008: Moving Heat Off the Chip Is Only Half the Job</title>
+    <link href="https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/</id>
+    <published>2026-10-11T00:00:00.000Z</published>
+    <updated>2026-10-11T00:00:00.000Z</updated>
+    <summary>Google’s Suncatcher prototype illustrates the engineering difference between moving heat and rejecting it to space.</summary>
+  </entry>
+  <entry>
+    <title>America’s Parties Have More Than Two Positions on AI</title>
+    <link href="https://doubixie.com/essays/us-midterms-ai-positions/" rel="alternate"/>
+    <id>https://doubixie.com/essays/us-midterms-ai-positions/</id>
+    <published>2026-10-05T00:00:00.000Z</published>
+    <updated>2026-10-05T00:00:00.000Z</updated>
+    <summary>The October 2026 snapshot shows several approaches to model testing, worker protections, permitting, and who pays for data centers.</summary>
+  </entry>
+  <entry>
+    <title>What the Micron Case Tells Us About Becoming the Fourth Memory Power</title>
+    <link href="https://doubixie.com/essays/micron-lawsuits-and-the-fourth-memory-power/" rel="alternate"/>
+    <id>https://doubixie.com/essays/micron-lawsuits-and-the-fourth-memory-power/</id>
+    <published>2026-10-02T00:00:00.000Z</published>
+    <updated>2026-10-02T00:00:00.000Z</updated>
+    <summary>Chipmakers that want to sell around the world have to think about patents, licensing, and where their customers sell finished products.</summary>
+  </entry>
+  <entry>
+    <title>A Chart of How AI Is Entering the Workplace</title>
+    <link href="https://doubixie.com/notes/how-ai-actually-enters-work/" rel="alternate"/>
+    <id>https://doubixie.com/notes/how-ai-actually-enters-work/</id>
+    <published>2026-10-01T00:00:00.000Z</published>
+    <updated>2026-10-01T00:00:00.000Z</updated>
+    <summary>Engineering, support, recruiting, and research use AI for different work. The differences are visible in the usage data.</summary>
+  </entry>
+  <entry>
+    <title>Would You Want Your Agent Online All the Time?</title>
+    <link href="https://doubixie.com/essays/should-your-agent-always-be-online/" rel="alternate"/>
+    <id>https://doubixie.com/essays/should-your-agent-always-be-online/</id>
+    <published>2026-09-26T00:00:00.000Z</published>
+    <updated>2026-09-26T00:00:00.000Z</updated>
+    <summary>Running in the cloud lets a personal agent work while you are away. Knowing when to trust it with that freedom takes experience together.</summary>
+  </entry>
+  <entry>
+    <title>Where Does Token Distribution End and Arbitrage Begin?</title>
+    <link href="https://doubixie.com/essays/token-distribution-versus-arbitrage/" rel="alternate"/>
+    <id>https://doubixie.com/essays/token-distribution-versus-arbitrage/</id>
+    <published>2026-09-25T00:00:00.000Z</published>
+    <updated>2026-09-25T00:00:00.000Z</updated>
+    <summary>Jiangsu wants to encourage token distributors and crack down on illicit arbitrage. A startup needs to know where the policy draws the line.</summary>
+  </entry>
+  <entry>
+    <title>What Does It Mean to Reskill a Token Engineer?</title>
+    <link href="https://doubixie.com/essays/how-token-engineers-reskill/" rel="alternate"/>
+    <id>https://doubixie.com/essays/how-token-engineers-reskill/</id>
+    <published>2026-09-24T00:00:00.000Z</published>
+    <updated>2026-09-24T00:00:00.000Z</updated>
+    <summary>Beijing’s training policy invites a closer look at how software work changes as models take on more implementation.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 007: Why Starship Reaching Orbit Matters</title>
+    <link href="https://doubixie.com/essays/space-compute-007-why-starship-reaching-orbit-matters/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-007-why-starship-reaching-orbit-matters/</id>
+    <published>2026-09-22T00:00:00.000Z</published>
+    <updated>2026-09-22T00:00:00.000Z</updated>
+    <summary>Starship’s orbital flight changes which payloads can get to space and what future infrastructure can be designed around.</summary>
+  </entry>
+  <entry>
+    <title>AI Self-Evolution 07: How AI Can Improve Its Own Prompts</title>
+    <link href="https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/</id>
+    <published>2026-09-21T00:00:00.000Z</published>
+    <updated>2026-09-21T00:00:00.000Z</updated>
+    <summary>Textual feedback, prompt candidates, and testing offer a route to improve behavior without changing the model’s weights.</summary>
+  </entry>
+  <entry>
+    <title>A Value Map for Leading AI Models</title>
+    <link href="https://doubixie.com/notes/a-value-map-for-leading-ai-models/" rel="alternate"/>
+    <id>https://doubixie.com/notes/a-value-map-for-leading-ai-models/</id>
+    <published>2026-09-21T00:00:00.000Z</published>
+    <updated>2026-09-21T00:00:00.000Z</updated>
+    <summary>A chart Musk reposted puts widely used models on two political axes. Each axis measures something different.</summary>
+  </entry>
+  <entry>
+    <title>Five New Products in China’s Advanced Memory Plan</title>
+    <link href="https://doubixie.com/essays/five-advanced-memory-products/" rel="alternate"/>
+    <id>https://doubixie.com/essays/five-advanced-memory-products/</id>
+    <published>2026-09-20T00:00:00.000Z</published>
+    <updated>2026-09-20T00:00:00.000Z</updated>
+    <summary>HBM, HBF, and three nonvolatile memory approaches point to different problems where computing meets storage.</summary>
+  </entry>
+  <entry>
+    <title>Five Advanced Memory Products to Watch</title>
+    <link href="https://doubixie.com/notes/five-advanced-memory-products-note/" rel="alternate"/>
+    <id>https://doubixie.com/notes/five-advanced-memory-products-note/</id>
+    <published>2026-09-20T00:00:00.000Z</published>
+    <updated>2026-09-20T00:00:00.000Z</updated>
+    <summary>A short note on what high-bandwidth flash and new nonvolatile memories are trying to change.</summary>
+  </entry>
+  <entry>
+    <title>AI Self-Evolution 05: How a Model Can Learn From Its Own Feedback</title>
+    <link href="https://doubixie.com/essays/ai-self-evolution-05-learning-from-self-generated-feedback/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-self-evolution-05-learning-from-self-generated-feedback/</id>
+    <published>2026-09-19T00:00:00.000Z</published>
+    <updated>2026-09-19T00:00:00.000Z</updated>
+    <summary>Training on self-generated answers can learn from a reliable majority, but rewards can rise even as actual accuracy falls.</summary>
+  </entry>
+  <entry>
+    <title>AI Self-Evolution 06: Why Language Is a Key to Improvement</title>
+    <link href="https://doubixie.com/essays/ai-self-evolution-06-language/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-self-evolution-06-language/</id>
+    <published>2026-09-19T00:00:00.000Z</published>
+    <updated>2026-09-19T00:00:00.000Z</updated>
+    <summary>Expressing an error and its cause in words gives the next attempt a more useful direction than a score alone.</summary>
+  </entry>
+  <entry>
+    <title>AI Keyboards Accidentally Closed an Old Snooping Loophole</title>
+    <link href="https://doubixie.com/notes/keyboard-ai-changes-a-privacy-loophole/" rel="alternate"/>
+    <id>https://doubixie.com/notes/keyboard-ai-changes-a-privacy-loophole/</id>
+    <published>2026-09-18T00:00:00.000Z</published>
+    <updated>2026-09-18T00:00:00.000Z</updated>
+    <summary>Predictive text once offered clues about what you had typed. A language model mixes those clues with what anybody might say.</summary>
+  </entry>
+  <entry>
+    <title>Desktop Control Is the New AI Battleground</title>
+    <link href="https://doubixie.com/notes/desktop-control-is-the-new-battleground/" rel="alternate"/>
+    <id>https://doubixie.com/notes/desktop-control-is-the-new-battleground/</id>
+    <published>2026-09-17T00:00:00.000Z</published>
+    <updated>2026-09-17T00:00:00.000Z</updated>
+    <summary>Watching GPT Work use a computer made me think about the difference between knowing what to do and reliably getting it done.</summary>
+  </entry>
+  <entry>
+    <title>One Note on Making a Five-Year Plan With AI</title>
+    <link href="https://doubixie.com/notes/ai-five-year-plan-note/" rel="alternate"/>
+    <id>https://doubixie.com/notes/ai-five-year-plan-note/</id>
+    <published>2026-09-14T00:00:00.000Z</published>
+    <updated>2026-09-14T00:00:00.000Z</updated>
+    <summary>An early draft gave me something to argue with. A question about an ordinary Tuesday helped me decide what belonged in the plan.</summary>
+  </entry>
+  <entry>
+    <title>I Spent Three Months Making a Personal Five-Year Plan With AI</title>
+    <link href="https://doubixie.com/essays/personal-five-year-plan-with-ai/" rel="alternate"/>
+    <id>https://doubixie.com/essays/personal-five-year-plan-with-ai/</id>
+    <published>2026-09-13T00:00:00.000Z</published>
+    <updated>2026-09-13T00:00:00.000Z</updated>
+    <summary>The plan took shape when I used AI to challenge my assumptions and made my own choices about what I would commit to.</summary>
+  </entry>
+  <entry>
+    <title>Why China Gave Advanced Storage Its Own Line in the Five-Year Plan</title>
+    <link href="https://doubixie.com/essays/why-memory-made-the-five-year-plan/" rel="alternate"/>
+    <id>https://doubixie.com/essays/why-memory-made-the-five-year-plan/</id>
+    <published>2026-09-12T00:00:00.000Z</published>
+    <updated>2026-09-12T00:00:00.000Z</updated>
+    <summary>A storage capacity target is more than an SSD sales forecast. Taken with compute and investment measures, it shows where infrastructure priorities are shifting.</summary>
+  </entry>
+  <entry>
+    <title>Why Storage Got Its Own Line in the Five-Year Plan</title>
+    <link href="https://doubixie.com/notes/why-memory-made-the-five-year-plan-note/" rel="alternate"/>
+    <id>https://doubixie.com/notes/why-memory-made-the-five-year-plan-note/</id>
+    <published>2026-09-12T00:00:00.000Z</published>
+    <updated>2026-09-12T00:00:00.000Z</updated>
+    <summary>China wants more than three times the advanced storage capacity of its previous baseline. The target addresses an overlooked constraint on AI compute.</summary>
+  </entry>
+  <entry>
+    <title>AI Self-Evolution 04: How the Training Data Flywheel Works</title>
+    <link href="https://doubixie.com/essays/ai-self-evolution-04-data-flywheel/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-self-evolution-04-data-flywheel/</id>
+    <published>2026-09-11T00:00:00.000Z</published>
+    <updated>2026-09-11T00:00:00.000Z</updated>
+    <summary>Writing examples is only one job. AI systems also have to verify, retain, and reuse the right examples to learn from them.</summary>
+  </entry>
+  <entry>
+    <title>Can AI Generate Its Own Training Data?</title>
+    <link href="https://doubixie.com/notes/ai-self-evolution-04-training-data-note/" rel="alternate"/>
+    <id>https://doubixie.com/notes/ai-self-evolution-04-training-data-note/</id>
+    <published>2026-09-11T00:00:00.000Z</published>
+    <updated>2026-09-11T00:00:00.000Z</updated>
+    <summary>Models can write exercises and check answers. The hard parts are deciding what to keep and making sure the examples stay diverse.</summary>
+  </entry>
+  <entry>
+    <title>From the Odyssey to One-Person Companies: Who Connects Independent Workers?</title>
+    <link href="https://doubixie.com/essays/from-the-odyssey-to-organizing-one-person-companies/" rel="alternate"/>
+    <id>https://doubixie.com/essays/from-the-odyssey-to-organizing-one-person-companies/</id>
+    <published>2026-09-10T00:00:00.000Z</published>
+    <updated>2026-09-10T00:00:00.000Z</updated>
+    <summary>As established employers buy less work on the old terms, AI-capable individuals need organizations that help them reach markets and share risk.</summary>
+  </entry>
+  <entry>
+    <title>A Short Note on Organizing One-Person Companies</title>
+    <link href="https://doubixie.com/notes/from-the-odyssey-to-opc-note/" rel="alternate"/>
+    <id>https://doubixie.com/notes/from-the-odyssey-to-opc-note/</id>
+    <published>2026-09-10T00:00:00.000Z</published>
+    <updated>2026-09-10T00:00:00.000Z</updated>
+    <summary>AI amplifies what individuals can do, while they still need customers, common rules, and a way to share risk.</summary>
+  </entry>
+  <entry>
+    <title>Rethinking Human–AI Collaboration</title>
+    <link href="https://doubixie.com/essays/rethinking-human-ai-collaboration/" rel="alternate"/>
+    <id>https://doubixie.com/essays/rethinking-human-ai-collaboration/</id>
+    <published>2026-09-09T00:00:00.000Z</published>
+    <updated>2026-09-09T00:00:00.000Z</updated>
+    <summary>The work will change as AI takes a larger role. Figuring out where people contribute requires working with real systems.</summary>
+  </entry>
+  <entry>
+    <title>Rethinking Human–AI Collaboration, in Brief</title>
+    <link href="https://doubixie.com/notes/rethinking-human-ai-collaboration-note/" rel="alternate"/>
+    <id>https://doubixie.com/notes/rethinking-human-ai-collaboration-note/</id>
+    <published>2026-09-09T00:00:00.000Z</published>
+    <updated>2026-09-09T00:00:00.000Z</updated>
+    <summary>People can give AI enough room to contribute while teaching it what real-world work requires.</summary>
+  </entry>
+  <entry>
+    <title>Why US Government Support for OpenAI in Court Matters</title>
+    <link href="https://doubixie.com/essays/why-the-us-government-backed-openai-in-court/" rel="alternate"/>
+    <id>https://doubixie.com/essays/why-the-us-government-backed-openai-in-court/</id>
+    <published>2026-09-06T00:00:00.000Z</published>
+    <updated>2026-09-06T00:00:00.000Z</updated>
+    <summary>The government’s intervention in the New York Times copyright suit raises a larger question about who bears the cost of training AI.</summary>
+  </entry>
+  <entry>
+    <title>Samsung Stacks Memory Over the GPU</title>
+    <link href="https://doubixie.com/essays/samsung-stacks-memory-over-the-gpu/" rel="alternate"/>
+    <id>https://doubixie.com/essays/samsung-stacks-memory-over-the-gpu/</id>
+    <published>2026-09-05T00:00:00.000Z</published>
+    <updated>2026-09-05T00:00:00.000Z</updated>
+    <summary>Samsung’s zHBM concept illustrates how stacking reshapes the boundary between memory and computing hardware.</summary>
+  </entry>
+  <entry>
+    <title>Don’t Get Too Attached to Local AI Deployment</title>
+    <link href="https://doubixie.com/essays/dont-get-too-attached-to-local-deployment/" rel="alternate"/>
+    <id>https://doubixie.com/essays/dont-get-too-attached-to-local-deployment/</id>
+    <published>2026-09-04T00:00:00.000Z</published>
+    <updated>2026-09-04T00:00:00.000Z</updated>
+    <summary>Local control matters for some jobs. Which part of the system needs to stay local depends on what you want to protect and how you work.</summary>
+  </entry>
+  <entry>
+    <title>AI Self-Evolution 03: From Modern Agents to Self-Improvement</title>
+    <link href="https://doubixie.com/essays/ai-self-evolution-03-modern-agent-to-rsi/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-self-evolution-03-modern-agent-to-rsi/</id>
+    <published>2026-09-03T00:00:00.000Z</published>
+    <updated>2026-09-03T00:00:00.000Z</updated>
+    <summary>Once an agent has a model, tools, memory, and feedback from the world, it becomes possible to ask how that system can improve itself.</summary>
+  </entry>
+  <entry>
+    <title>CXMT’s LPDDR6 Debut and Its Bid to Become the Fourth Pillar of Memory</title>
+    <link href="https://doubixie.com/essays/cxmt-lpddr6-and-the-fourth-pole/" rel="alternate"/>
+    <id>https://doubixie.com/essays/cxmt-lpddr6-and-the-fourth-pole/</id>
+    <published>2026-09-01T00:00:00.000Z</published>
+    <updated>2026-09-01T00:00:00.000Z</updated>
+    <summary>The Xiaomi launch, Apple’s supplier tests, and a lawsuit point to a bid for a lasting role beyond commodity DRAM.</summary>
+  </entry>
+  <entry>
+    <title>AI Self-Evolution 2: Why Turing Wanted to Build a Child Machine</title>
+    <link href="https://doubixie.com/essays/ai-self-evolution-02-turing-child-machine/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-self-evolution-02-turing-child-machine/</id>
+    <published>2026-08-31T00:00:00.000Z</published>
+    <updated>2026-08-31T00:00:00.000Z</updated>
+    <summary>Turing had a blueprint for machines that learn from experience. Making it work took advances in algorithms, data, and compute.</summary>
+  </entry>
+  <entry>
+    <title>Keep Your Memory Independent While the Agents Compete</title>
+    <link href="https://doubixie.com/essays/keep-your-agents-memory-independent/" rel="alternate"/>
+    <id>https://doubixie.com/essays/keep-your-agents-memory-independent/</id>
+    <published>2026-08-30T00:00:00.000Z</published>
+    <updated>2026-08-30T00:00:00.000Z</updated>
+    <summary>Tools come and go. I want each one to start with the relevant parts of a history I control.</summary>
+  </entry>
+  <entry>
+    <title>AI Self-Evolution 1: What Gauss Did When Ceres Disappeared</title>
+    <link href="https://doubixie.com/essays/ai-self-evolution-01-gauss-ceres/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-self-evolution-01-gauss-ceres/</id>
+    <published>2026-08-29T00:00:00.000Z</published>
+    <updated>2026-08-29T00:00:00.000Z</updated>
+    <summary>An early feedback loop for correcting a model, and why language gives modern agents something different they can change.</summary>
+  </entry>
+  <entry>
+    <title>Why Codex Keeps Giving Users Credits Back</title>
+    <link href="https://doubixie.com/essays/why-codex-resets-its-users-credits/" rel="alternate"/>
+    <id>https://doubixie.com/essays/why-codex-resets-its-users-credits/</id>
+    <published>2026-08-28T00:00:00.000Z</published>
+    <updated>2026-08-28T00:00:00.000Z</updated>
+    <summary>A product bug that burns credits is also a direct line from the people paying for an agent to the people building it.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 006: Why Pursue Orbital Data Centers If They Emit More Carbon?</title>
+    <link href="https://doubixie.com/essays/space-compute-006-orbital-data-centers-carbon/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-006-orbital-data-centers-carbon/</id>
+    <published>2026-08-23T00:00:00.000Z</published>
+    <updated>2026-08-23T00:00:00.000Z</updated>
+    <summary>A study finds higher lifecycle emissions in orbit. The scale of deployment determines how much that matters.</summary>
+  </entry>
+  <entry>
+    <title>Agentic Operating Systems Put New Pressure on Memory and Storage</title>
+    <link href="https://doubixie.com/essays/agentic-os-puts-pressure-on-storage/" rel="alternate"/>
+    <id>https://doubixie.com/essays/agentic-os-puts-pressure-on-storage/</id>
+    <published>2026-08-22T00:00:00.000Z</published>
+    <updated>2026-08-22T00:00:00.000Z</updated>
+    <summary>Agents need runtimes, system memory, and a way to stop and restore work. Each changes the demand for storage.</summary>
+  </entry>
+  <entry>
+    <title>High-Quality Datasets 3: Who Decides What Counts as Quality?</title>
+    <link href="https://doubixie.com/essays/high-quality-datasets-03-who-decides/" rel="alternate"/>
+    <id>https://doubixie.com/essays/high-quality-datasets-03-who-decides/</id>
+    <published>2026-08-20T00:00:00.000Z</published>
+    <updated>2026-08-20T00:00:00.000Z</updated>
+    <summary>China has several ways to assess AI datasets. The thresholds and credentials depend on who will accept the result.</summary>
+  </entry>
+  <entry>
+    <title>Don’t Turn Agent Work Into a Live Stream</title>
+    <link href="https://doubixie.com/essays/dont-turn-agent-work-into-a-live-stream/" rel="alternate"/>
+    <id>https://doubixie.com/essays/dont-turn-agent-work-into-a-live-stream/</id>
+    <published>2026-08-17T00:00:00.000Z</published>
+    <updated>2026-08-17T00:00:00.000Z</updated>
+    <summary>I want a result and the freedom to leave the screen while the agent works, with a record I can come back to.</summary>
+  </entry>
+  <entry>
+    <title>Everyone Talks About World Models. Which World Do They Mean?</title>
+    <link href="https://doubixie.com/essays/which-world-does-your-world-model-model/" rel="alternate"/>
+    <id>https://doubixie.com/essays/which-world-does-your-world-model-model/</id>
+    <published>2026-08-16T00:00:00.000Z</published>
+    <updated>2026-08-16T00:00:00.000Z</updated>
+    <summary>Video generation, robotics, spatial computing, and science use the same term for four different problems.</summary>
+  </entry>
+  <entry>
+    <title>A Zhuque-3 Delay Made Me Think About a Home Port for Zhejiang Rockets</title>
+    <link href="https://doubixie.com/essays/zhuque-3-delay-and-zhejiang-launch-home-port/" rel="alternate"/>
+    <id>https://doubixie.com/essays/zhuque-3-delay-and-zhejiang-launch-home-port/</id>
+    <published>2026-08-15T00:00:00.000Z</published>
+    <updated>2026-08-15T00:00:00.000Z</updated>
+    <summary>The long trip from a rocket factory to its launch site can slow the feedback that makes reusable rockets work.</summary>
+  </entry>
+  <entry>
+    <title>NVIDIA Is Bringing Three Central-Bank Functions to Compute</title>
+    <link href="https://doubixie.com/essays/nvidia-compute-credit/" rel="alternate"/>
+    <id>https://doubixie.com/essays/nvidia-compute-credit/</id>
+    <published>2026-08-14T00:00:00.000Z</published>
+    <updated>2026-08-14T00:00:00.000Z</updated>
+    <summary>The proposed financing gives NVIDIA a role in defining compute collateral, steering credit, and supporting residual value.</summary>
+  </entry>
+  <entry>
+    <title>NVIDIA Is Bringing Three Central-Bank Functions to Compute</title>
+    <link href="https://doubixie.com/notes/nvidia-compute-credit-note/" rel="alternate"/>
+    <id>https://doubixie.com/notes/nvidia-compute-credit-note/</id>
+    <published>2026-08-14T00:00:00.000Z</published>
+    <updated>2026-08-14T00:00:00.000Z</updated>
+    <summary>A short take on collateral, the flow of credit, and what happens when an AI factory’s GPUs are worth less than expected.</summary>
+  </entry>
+  <entry>
+    <title>A Concept for Musk’s AI Chip Factory</title>
+    <link href="https://doubixie.com/notes/concept-for-musks-ai-chip-factory/" rel="alternate"/>
+    <id>https://doubixie.com/notes/concept-for-musks-ai-chip-factory/</id>
+    <published>2026-08-09T00:00:00.000Z</published>
+    <updated>2026-08-09T00:00:00.000Z</updated>
+    <summary>The rendering puts the size of the proposed factory next to familiar landmarks.</summary>
+  </entry>
+  <entry>
+    <title>GPT-5.6 Is Helping Build Its Successor</title>
+    <link href="https://doubixie.com/essays/gpt-5-6-and-recursive-self-improvement/" rel="alternate"/>
+    <id>https://doubixie.com/essays/gpt-5-6-and-recursive-self-improvement/</id>
+    <published>2026-08-02T00:00:00.000Z</published>
+    <updated>2026-08-02T00:00:00.000Z</updated>
+    <summary>The RSI Index, Lilian Weng’s return, and the compute investment loop show how models are entering research work.</summary>
+  </entry>
+  <entry>
+    <title>High-Quality Datasets 2: The Hard Work Is Transformation</title>
+    <link href="https://doubixie.com/essays/high-quality-datasets-02-transformation/" rel="alternate"/>
+    <id>https://doubixie.com/essays/high-quality-datasets-02-transformation/</id>
+    <published>2026-07-31T00:00:00.000Z</published>
+    <updated>2026-07-31T00:00:00.000Z</updated>
+    <summary>Four ways a dataset can earn another year of investment, from preventing losses to enabling a new service.</summary>
+  </entry>
+  <entry>
+    <title>High-Quality Datasets 1: Four Distinctions Worth Making</title>
+    <link href="https://doubixie.com/essays/high-quality-datasets-01-four-distinctions/" rel="alternate"/>
+    <id>https://doubixie.com/essays/high-quality-datasets-01-four-distinctions/</id>
+    <published>2026-07-30T00:00:00.000Z</published>
+    <updated>2026-07-30T00:00:00.000Z</updated>
+    <summary>ImageNet illustrates one valuable kind of dataset. An industry also needs data organized around specific work and improved through feedback.</summary>
+  </entry>
+  <entry>
+    <title>Even the Experts Think Out Loud With AI</title>
+    <link href="https://doubixie.com/notes/thinking-out-loud-with-ai/" rel="alternate"/>
+    <id>https://doubixie.com/notes/thinking-out-loud-with-ai/</id>
+    <published>2026-07-28T00:00:00.000Z</published>
+    <updated>2026-07-28T00:00:00.000Z</updated>
+    <summary>Speaking for a few minutes can give an AI material you would never think to type.</summary>
+  </entry>
+  <entry>
+    <title>Jensen Huang Used His X Debut to Argue for Open Weights</title>
+    <link href="https://doubixie.com/essays/jensen-huang-x-open-weights/" rel="alternate"/>
+    <id>https://doubixie.com/essays/jensen-huang-x-open-weights/</id>
+    <published>2026-07-27T00:00:00.000Z</published>
+    <updated>2026-07-27T00:00:00.000Z</updated>
+    <summary>The letter’s signatories reveal how open weights affect cloud providers, hardware companies, and buyers.</summary>
+  </entry>
+  <entry>
+    <title>Beijing Is Using AI to Explain Its AI Policy</title>
+    <link href="https://doubixie.com/essays/beijing-ai-policy-explains-itself/" rel="alternate"/>
+    <id>https://doubixie.com/essays/beijing-ai-policy-explains-itself/</id>
+    <published>2026-07-26T00:00:00.000Z</published>
+    <updated>2026-07-26T00:00:00.000Z</updated>
+    <summary>A formal agent policy and a creator’s explanation reached two different networks on the day of launch.</summary>
+  </entry>
+  <entry>
+    <title>Agents Will Eventually Face the Fallacy of Composition</title>
+    <link href="https://doubixie.com/essays/agents-fallacy-of-composition/" rel="alternate"/>
+    <id>https://doubixie.com/essays/agents-fallacy-of-composition/</id>
+    <published>2026-07-25T00:00:00.000Z</published>
+    <updated>2026-07-25T00:00:00.000Z</updated>
+    <summary>Passing every single-step safety check does not make a long-horizon chain safe. What OpenAI&apos;s internal agent incidents reveal about trajectory-level monitoring.</summary>
+  </entry>
+  <entry>
+    <title>A Survey Put Local Opposition to Data Centers at 71%</title>
+    <link href="https://doubixie.com/notes/data-centers-and-local-water-concerns/" rel="alternate"/>
+    <id>https://doubixie.com/notes/data-centers-and-local-water-concerns/</id>
+    <published>2026-07-24T00:00:00.000Z</published>
+    <updated>2026-07-24T00:00:00.000Z</updated>
+    <summary>The more useful question behind local opposition may be what happens to scarce resources, especially water.</summary>
+  </entry>
+  <entry>
+    <title>A Bread Machine Explains Why Convenience Wins</title>
+    <link href="https://doubixie.com/notes/a-bread-machine-explains-software-convenience/" rel="alternate"/>
+    <id>https://doubixie.com/notes/a-bread-machine-explains-software-convenience/</id>
+    <published>2026-07-22T00:00:00.000Z</published>
+    <updated>2026-07-22T00:00:00.000Z</updated>
+    <summary>A nearly automatic bread machine still has steps between wanting bread and having it.</summary>
+  </entry>
+  <entry>
+    <title>What the Engineering Graduate Numbers Can Tell Us</title>
+    <link href="https://doubixie.com/notes/china-us-engineering-graduates-2024/" rel="alternate"/>
+    <id>https://doubixie.com/notes/china-us-engineering-graduates-2024/</id>
+    <published>2026-07-21T00:00:00.000Z</published>
+    <updated>2026-07-21T00:00:00.000Z</updated>
+    <summary>China and the United States count fields differently, but the aggregate comparison still puts a number to a broad intuition.</summary>
+  </entry>
+  <entry>
+    <title>Two Sweet Potatoes and More Tokens</title>
+    <link href="https://doubixie.com/notes/two-sweet-potatoes-and-more-tokens/" rel="alternate"/>
+    <id>https://doubixie.com/notes/two-sweet-potatoes-and-more-tokens/</id>
+    <published>2026-07-20T00:00:00.000Z</published>
+    <updated>2026-07-20T00:00:00.000Z</updated>
+    <summary>A small change in what I count as worth paying for.</summary>
+  </entry>
+  <entry>
+    <title>What Agents Can Do for Dashboards</title>
+    <link href="https://doubixie.com/essays/agents-can-make-dashboards-useful/" rel="alternate"/>
+    <id>https://doubixie.com/essays/agents-can-make-dashboards-useful/</id>
+    <published>2026-07-19T00:00:00.000Z</published>
+    <updated>2026-07-19T00:00:00.000Z</updated>
+    <summary>Agent-generated interfaces can refresh data, answer a question in context, and make the results visible while the work runs.</summary>
+  </entry>
+  <entry>
+    <title>The Real Test Is Whether You Can Use AI</title>
+    <link href="https://doubixie.com/essays/the-test-is-whether-you-can-use-ai/" rel="alternate"/>
+    <id>https://doubixie.com/essays/the-test-is-whether-you-can-use-ai/</id>
+    <published>2026-07-17T00:00:00.000Z</published>
+    <updated>2026-07-17T00:00:00.000Z</updated>
+    <summary>A public-sector security example shows why knowing the work can matter more than waiting for a better model.</summary>
+  </entry>
+  <entry>
+    <title>A Dedicated Machine for Your AI Agent</title>
+    <link href="https://doubixie.com/essays/a-dedicated-machine-for-your-ai-agent/" rel="alternate"/>
+    <id>https://doubixie.com/essays/a-dedicated-machine-for-your-ai-agent/</id>
+    <published>2026-07-16T00:00:00.000Z</published>
+    <updated>2026-07-16T00:00:00.000Z</updated>
+    <summary>A separate machine gives me a visible boundary around what files an AI agent can reach.</summary>
+  </entry>
+  <entry>
+    <title>Fewer, Better Agent Skills</title>
+    <link href="https://doubixie.com/essays/fewer-better-agent-skills/" rel="alternate"/>
+    <id>https://doubixie.com/essays/fewer-better-agent-skills/</id>
+    <published>2026-07-15T00:00:00.000Z</published>
+    <updated>2026-07-15T00:00:00.000Z</updated>
+    <summary>SkillCenter’s results show the value of matching an agent’s task to just the knowledge it needs.</summary>
+  </entry>
+  <entry>
+    <title>Zhipu and MiniMax: Two Sides of the Same Coin</title>
+    <link href="https://doubixie.com/essays/zhipu-and-minimax-two-sides-of-the-same-coin/" rel="alternate"/>
+    <id>https://doubixie.com/essays/zhipu-and-minimax-two-sides-of-the-same-coin/</id>
+    <published>2026-07-14T00:00:00.000Z</published>
+    <updated>2026-07-14T00:00:00.000Z</updated>
+    <summary>Staff letters from two Chinese model companies show how their founders talk about pursuing AGI in very different markets.</summary>
+  </entry>
+  <entry>
+    <title>The Search Engines I Use With Agents</title>
+    <link href="https://doubixie.com/essays/search-engines-i-use-with-agents/" rel="alternate"/>
+    <id>https://doubixie.com/essays/search-engines-i-use-with-agents/</id>
+    <published>2026-07-13T00:00:00.000Z</published>
+    <updated>2026-07-13T00:00:00.000Z</updated>
+    <summary>What worked for Chinese and international sources, and why finding a good result is different from reading the page.</summary>
+  </entry>
+  <entry>
+    <title>How Can AI Agents Learn to Trust One Another?</title>
+    <link href="https://doubixie.com/essays/how-agents-can-earn-trust/" rel="alternate"/>
+    <id>https://doubixie.com/essays/how-agents-can-earn-trust/</id>
+    <published>2026-07-12T00:00:00.000Z</published>
+    <updated>2026-07-12T00:00:00.000Z</updated>
+    <summary>A survival game makes the cost of checking a teammate visible. Six model snapshots handled that cost differently.</summary>
+  </entry>
+  <entry>
+    <title>Dictate First if You Want the Writing to Sound Like You</title>
+    <link href="https://doubixie.com/essays/dictate-to-make-ai-writing-sound-like-you/" rel="alternate"/>
+    <id>https://doubixie.com/essays/dictate-to-make-ai-writing-sound-like-you/</id>
+    <published>2026-07-11T00:00:00.000Z</published>
+    <updated>2026-07-11T00:00:00.000Z</updated>
+    <summary>Friends could still hear my AI collaborator after several edits. Speaking my own draft and restating the evidence changed the process.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic’s New Discovery Comes Dressed in Philosophy</title>
+    <link href="https://doubixie.com/essays/anthropic-constitutional-geometry/" rel="alternate"/>
+    <id>https://doubixie.com/essays/anthropic-constitutional-geometry/</id>
+    <published>2026-07-10T00:00:00.000Z</published>
+    <updated>2026-07-10T00:00:00.000Z</updated>
+    <summary>A Claude interpretability study points to a functional workspace. Its release also shows how Anthropic chooses to frame its work.</summary>
+  </entry>
+  <entry>
+    <title>What I Want From a Personal Knowledge Base in the AI Era</title>
+    <link href="https://doubixie.com/essays/personal-knowledge-bases-in-the-ai-era/" rel="alternate"/>
+    <id>https://doubixie.com/essays/personal-knowledge-bases-in-the-ai-era/</id>
+    <published>2026-07-08T00:00:00.000Z</published>
+    <updated>2026-07-08T00:00:00.000Z</updated>
+    <summary>I let an agent do most of the filing, but kept a knowledge graph I could use to see where my thinking was going.</summary>
+  </entry>
+  <entry>
+    <title>Does AI Inference Need HBM at Every Stage?</title>
+    <link href="https://doubixie.com/essays/challenging-hbm-with-commodity-memory/" rel="alternate"/>
+    <id>https://doubixie.com/essays/challenging-hbm-with-commodity-memory/</id>
+    <published>2026-07-07T00:00:00.000Z</published>
+    <updated>2026-07-07T00:00:00.000Z</updated>
+    <summary>An eight-page study asks whether cheaper GDDR accelerators can run prefill while HBM hardware handles decoding.</summary>
+  </entry>
+  <entry>
+    <title>To Understand China’s Push for Huge AI Clusters, Read the Verbs</title>
+    <link href="https://doubixie.com/essays/read-the-verbs-in-policy-on-compute-clusters/" rel="alternate"/>
+    <id>https://doubixie.com/essays/read-the-verbs-in-policy-on-compute-clusters/</id>
+    <published>2026-07-06T00:00:00.000Z</published>
+    <updated>2026-07-06T00:00:00.000Z</updated>
+    <summary>Policy moved from local exploration to engineering and then faster construction. The changing wording tells you what officials wanted to happen next.</summary>
+  </entry>
+  <entry>
+    <title>What Doubao’s 68-Yuan Plan Says About Who Pays for AI</title>
+    <link href="https://doubixie.com/essays/doubao-68-yuan-and-the-price-of-heavy-users/" rel="alternate"/>
+    <id>https://doubixie.com/essays/doubao-68-yuan-and-the-price-of-heavy-users/</id>
+    <published>2026-07-05T00:00:00.000Z</published>
+    <updated>2026-07-05T00:00:00.000Z</updated>
+    <summary>Subscription tiers turn the question from what an AI can do to what it costs to finish a real job.</summary>
+  </entry>
+  <entry>
+    <title>What the Tata Cyberattack Means for China’s Supply Chain</title>
+    <link href="https://doubixie.com/essays/tata-cyberattack-and-chinese-supply-chain-risk/" rel="alternate"/>
+    <id>https://doubixie.com/essays/tata-cyberattack-and-chinese-supply-chain-risk/</id>
+    <published>2026-07-04T00:00:00.000Z</published>
+    <updated>2026-07-04T00:00:00.000Z</updated>
+    <summary>A manufacturing supplier can expose several customers at once. Protecting their data is part of competing for their business.</summary>
+  </entry>
+  <entry>
+    <title>Reading the 2026 AI Economy Report, Part III: Tokens and Revenue</title>
+    <link href="https://doubixie.com/essays/reading-the-2026-ai-economy-report-part-three/" rel="alternate"/>
+    <id>https://doubixie.com/essays/reading-the-2026-ai-economy-report-part-three/</id>
+    <published>2026-07-03T00:00:00.000Z</published>
+    <updated>2026-07-03T00:00:00.000Z</updated>
+    <summary>Metered AI usage connects costs to projects. Exponential View’s report asks how to measure the value that comes out.</summary>
+  </entry>
+  <entry>
+    <title>The AI Economy in 2026, Part 2: Investment and Work</title>
+    <link href="https://doubixie.com/essays/ai-economy-2026-02-investment-and-work/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-economy-2026-02-investment-and-work/</id>
+    <published>2026-07-02T00:00:00.000Z</published>
+    <updated>2026-07-02T00:00:00.000Z</updated>
+    <summary>What companies get from early AI, and what GPU investment needs to earn back.</summary>
+  </entry>
+  <entry>
+    <title>The AI Economy in 2026, Part 1: Adoption Without China in the Data</title>
+    <link href="https://doubixie.com/essays/ai-economy-2026-01-adoption/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-economy-2026-01-adoption/</id>
+    <published>2026-07-01T00:00:00.000Z</published>
+    <updated>2026-07-01T00:00:00.000Z</updated>
+    <summary>Exponential View measures generative AI demand outside China and traces how it is changing electricity and infrastructure investment.</summary>
+  </entry>
+  <entry>
+    <title>Why I Bought The Book of Elon</title>
+    <link href="https://doubixie.com/essays/why-i-bought-the-book-of-elon/" rel="alternate"/>
+    <id>https://doubixie.com/essays/why-i-bought-the-book-of-elon/</id>
+    <published>2026-06-30T00:00:00.000Z</published>
+    <updated>2026-06-30T00:00:00.000Z</updated>
+    <summary>Reading Eric Jorgenson’s selection of Musk’s words across years and industries made some recurring habits visible.</summary>
+  </entry>
+  <entry>
+    <title>Four Ways to Choose an AI Agent</title>
+    <link href="https://doubixie.com/essays/four-ways-to-choose-an-agent/" rel="alternate"/>
+    <id>https://doubixie.com/essays/four-ways-to-choose-an-agent/</id>
+    <published>2026-06-29T00:00:00.000Z</published>
+    <updated>2026-06-29T00:00:00.000Z</updated>
+    <summary>Desktop assistants, configurable personal agents, coding tools, and a way to publish the work all fit different needs.</summary>
+  </entry>
+  <entry>
+    <title>Should Tokens Have a Reference Price?</title>
+    <link href="https://doubixie.com/essays/should-tokens-have-a-reference-price/" rel="alternate"/>
+    <id>https://doubixie.com/essays/should-tokens-have-a-reference-price/</id>
+    <published>2026-06-28T00:00:00.000Z</published>
+    <updated>2026-06-28T00:00:00.000Z</updated>
+    <summary>A common scale could let buyers compare model service prices while providers continue to set them.</summary>
+  </entry>
+  <entry>
+    <title>AI Is Always About More Than Technology</title>
+    <link href="https://doubixie.com/essays/ai-is-always-more-than-technology/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-is-always-more-than-technology/</id>
+    <published>2026-06-26T00:00:00.000Z</published>
+    <updated>2026-06-26T00:00:00.000Z</updated>
+    <summary>Model access and chip policy raise familiar questions about control, implementation, and where individuals choose to work.</summary>
+  </entry>
+  <entry>
+    <title>One Possible Endgame for AI Alignment</title>
+    <link href="https://doubixie.com/essays/possible-endgame-for-ai-alignment/" rel="alternate"/>
+    <id>https://doubixie.com/essays/possible-endgame-for-ai-alignment/</id>
+    <published>2026-06-23T00:00:00.000Z</published>
+    <updated>2026-06-23T00:00:00.000Z</updated>
+    <summary>An OpenAI experiment suggests that beneficial tendencies can transfer between some tasks and gives one direction for future alignment work.</summary>
+  </entry>
+  <entry>
+    <title>The Return of the Consulting Engineer</title>
+    <link href="https://doubixie.com/essays/fde-and-the-return-of-consulting-engineering/" rel="alternate"/>
+    <id>https://doubixie.com/essays/fde-and-the-return-of-consulting-engineering/</id>
+    <published>2026-06-21T00:00:00.000Z</published>
+    <updated>2026-06-21T00:00:00.000Z</updated>
+    <summary>Embedded AI deployment looks a lot like the consulting engineers who worked at the client’s site a century ago.</summary>
+  </entry>
+  <entry>
+    <title>Are the Telecom Carriers’ Token Plans Worth Buying?</title>
+    <link href="https://doubixie.com/essays/are-carrier-tokens-worth-buying/" rel="alternate"/>
+    <id>https://doubixie.com/essays/are-carrier-tokens-worth-buying/</id>
+    <published>2026-06-20T00:00:00.000Z</published>
+    <updated>2026-06-20T00:00:00.000Z</updated>
+    <summary>China’s carriers are starting to sell tokens alongside data. For users, the value depends on available models, transparent pricing, and a dependable connection.</summary>
+  </entry>
+  <entry>
+    <title>You Trusted the Man Who Pulled an iPhone From His Pocket. Now There Are Two More</title>
+    <link href="https://doubixie.com/essays/the-two-founders-i-would-bet-on/" rel="alternate"/>
+    <id>https://doubixie.com/essays/the-two-founders-i-would-bet-on/</id>
+    <published>2026-06-19T00:00:00.000Z</published>
+    <updated>2026-06-19T00:00:00.000Z</updated>
+    <summary>SpaceX and DeepSeek show how conviction can begin a difficult project and a string of smaller successes can give other people reasons to take part.</summary>
+  </entry>
+  <entry>
+    <title>Using AI as a Contrarian Signal in a Sideways Market</title>
+    <link href="https://doubixie.com/essays/use-ai-as-a-contrarian-stock-indicator/" rel="alternate"/>
+    <id>https://doubixie.com/essays/use-ai-as-a-contrarian-stock-indicator/</id>
+    <published>2026-06-16T00:00:00.000Z</published>
+    <updated>2026-06-16T00:00:00.000Z</updated>
+    <summary>A pattern in my own trading logs made me ask whether a confident model answer can surface assumptions worth questioning.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 003: The Supply Chain Behind SpaceX’s Listing</title>
+    <link href="https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/" rel="alternate"/>
+    <id>https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/</id>
+    <published>2026-06-15T00:00:00.000Z</published>
+    <updated>2026-06-15T00:00:00.000Z</updated>
+    <summary>Launch, Starlink, and AI had very different financial results. They also open different parts of the supply chain to scrutiny.</summary>
+  </entry>
+  <entry>
+    <title>Two Signs of Demand for AI Tokens Abroad</title>
+    <link href="https://doubixie.com/essays/token-exports-two-signals-of-demand/" rel="alternate"/>
+    <id>https://doubixie.com/essays/token-exports-two-signals-of-demand/</id>
+    <published>2026-06-13T00:00:00.000Z</published>
+    <updated>2026-06-13T00:00:00.000Z</updated>
+    <summary>DeepSeek was hiring to plan infrastructure, while OpenAI was reportedly weighing a price cut. Both give reasons to look at demand more closely.</summary>
+  </entry>
+  <entry>
+    <title>Hainan Puts Token Exports on the Policy Map</title>
+    <link href="https://doubixie.com/essays/hainan-puts-token-exports-on-the-policy-map/" rel="alternate"/>
+    <id>https://doubixie.com/essays/hainan-puts-token-exports-on-the-policy-map/</id>
+    <published>2026-06-12T00:00:00.000Z</published>
+    <updated>2026-06-12T00:00:00.000Z</updated>
+    <summary>A line in a provincial plan asks how places with cheap power and computing can sell model services across borders.</summary>
+  </entry>
+  <entry>
+    <title>When AI Builds AI, How Much of the Story Should I Believe?</title>
+    <link href="https://doubixie.com/essays/how-far-should-we-trust-ai-building-ai/" rel="alternate"/>
+    <id>https://doubixie.com/essays/how-far-should-we-trust-ai-building-ai/</id>
+    <published>2026-06-09T00:00:00.000Z</published>
+    <updated>2026-06-09T00:00:00.000Z</updated>
+    <summary>Anthropic’s internal results are striking. They also leave questions about what engineering productivity measures and what it feels like to lose a familiar craft.</summary>
+  </entry>
+  <entry>
+    <title>AI Form Factors 07: Does Your Home Need an AI Supercomputer?</title>
+    <link href="https://doubixie.com/essays/ai-form-factors-07-does-your-home-need-an-ai-supercomputer/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-form-factors-07-does-your-home-need-an-ai-supercomputer/</id>
+    <published>2026-06-04T00:00:00.000Z</published>
+    <updated>2026-06-04T00:00:00.000Z</updated>
+    <summary>NVIDIA showed a powerful local AI PC. I would rather have a separate voice-first screen that gives my agent a place to work.</summary>
+  </entry>
+  <entry>
+    <title>Can AI Plan a Trip You Can Trust?</title>
+    <link href="https://doubixie.com/essays/can-ai-plan-a-trip-you-can-trust/" rel="alternate"/>
+    <id>https://doubixie.com/essays/can-ai-plan-a-trip-you-can-trust/</id>
+    <published>2026-06-03T00:00:00.000Z</published>
+    <updated>2026-06-03T00:00:00.000Z</updated>
+    <summary>A travel benchmark tests whether agents can use noisy web pages to plan a real trip. I want AI to do the first pass and leave room to improvise.</summary>
+  </entry>
+  <entry>
+    <title>The Compute Supply Chain Is Making Money at the Top</title>
+    <link href="https://doubixie.com/notes/compute-supply-chain-where-the-money-is/" rel="alternate"/>
+    <id>https://doubixie.com/notes/compute-supply-chain-where-the-money-is/</id>
+    <published>2026-06-02T00:00:00.000Z</published>
+    <updated>2026-06-02T00:00:00.000Z</updated>
+    <summary>Coding agents point to downstream value. The hard part is making the economics work as services reach broader users.</summary>
+  </entry>
+  <entry>
+    <title>AI Form Factors 6: How Stories Make Us Try AI</title>
+    <link href="https://doubixie.com/essays/ai-form-factors-06-how-stories-make-us-try-ai/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-form-factors-06-how-stories-make-us-try-ai/</id>
+    <published>2026-06-01T00:00:00.000Z</published>
+    <updated>2026-06-01T00:00:00.000Z</updated>
+    <summary>Podcasts, profiles, celebrity appearances, and word of mouth shape whether people try the AI a company has built.</summary>
+  </entry>
+  <entry>
+    <title>The Skill That Sends My Articles to the WeChat Draft Box</title>
+    <link href="https://doubixie.com/essays/the-skill-that-sends-my-wechat-drafts/" rel="alternate"/>
+    <id>https://doubixie.com/essays/the-skill-that-sends-my-wechat-drafts/</id>
+    <published>2026-05-31T00:00:00.000Z</published>
+    <updated>2026-05-31T00:00:00.000Z</updated>
+    <summary>Five small fixes turned the mechanical part of publishing into a request I can make in one sentence.</summary>
+  </entry>
+  <entry>
+    <title>What Does Agent Memory Actually Remember?</title>
+    <link href="https://doubixie.com/essays/what-does-agent-memory-remember/" rel="alternate"/>
+    <id>https://doubixie.com/essays/what-does-agent-memory-remember/</id>
+    <published>2026-05-30T00:00:00.000Z</published>
+    <updated>2026-05-30T00:00:00.000Z</updated>
+    <summary>An agent brought back an error I had corrected. Four kinds of human memory helped me ask why.</summary>
+  </entry>
+  <entry>
+    <title>Token Factories Are Getting Real</title>
+    <link href="https://doubixie.com/essays/token-factories-are-getting-real/" rel="alternate"/>
+    <id>https://doubixie.com/essays/token-factories-are-getting-real/</id>
+    <published>2026-05-29T00:00:00.000Z</published>
+    <updated>2026-05-29T00:00:00.000Z</updated>
+    <summary>Two-fen cached token prices bring to mind steam engines and mobile data. Lower prices make room for new kinds of work.</summary>
+  </entry>
+  <entry>
+    <title>Six Ways to Start Adopting AI</title>
+    <link href="https://doubixie.com/essays/six-ways-to-start-adopting-ai/" rel="alternate"/>
+    <id>https://doubixie.com/essays/six-ways-to-start-adopting-ai/</id>
+    <published>2026-05-28T00:00:00.000Z</published>
+    <updated>2026-05-28T00:00:00.000Z</updated>
+    <summary>Start where your organization has a real advantage. Let the work show you what the next dependency is.</summary>
+  </entry>
+  <entry>
+    <title>A Lettuce-Growing Analogy for Huawei’s Tau Scaling Law</title>
+    <link href="https://doubixie.com/notes/lettuce-and-huawei-tau-scaling/" rel="alternate"/>
+    <id>https://doubixie.com/notes/lettuce-and-huawei-tau-scaling/</id>
+    <published>2026-05-27T00:00:00.000Z</published>
+    <updated>2026-05-27T00:00:00.000Z</updated>
+    <summary>When the plot cannot get larger, changing how you use the space can improve the harvest.</summary>
+  </entry>
+  <entry>
+    <title>Why Supervision Matters for Self-Driving</title>
+    <link href="https://doubixie.com/essays/why-supervision-matters-for-self-driving/" rel="alternate"/>
+    <id>https://doubixie.com/essays/why-supervision-matters-for-self-driving/</id>
+    <published>2026-05-26T00:00:00.000Z</published>
+    <updated>2026-05-26T00:00:00.000Z</updated>
+    <summary>The delivery robots I stopped seeing in Hangzhou explain why supervised autonomy deserves its qualifier.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 002: What a $2 Trillion SpaceX Tells Us About Planning Projects</title>
+    <link href="https://doubixie.com/essays/space-compute-002-planning-projects/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-002-planning-projects/</id>
+    <published>2026-05-25T00:00:00.000Z</published>
+    <updated>2026-05-25T00:00:00.000Z</updated>
+    <summary>Large projects can grow by testing small, useful parts and recombining what survives.</summary>
+  </entry>
+  <entry>
+    <title>Starship’s Twelfth Launch Attempt Was Interrupted</title>
+    <link href="https://doubixie.com/notes/starship-test-12-delayed/" rel="alternate"/>
+    <id>https://doubixie.com/notes/starship-test-12-delayed/</id>
+    <published>2026-05-24T00:00:00.000Z</published>
+    <updated>2026-05-24T00:00:00.000Z</updated>
+    <summary>A brief reaction to the first launch attempt for Starship V3 and its new Raptor 3 engines.</summary>
+  </entry>
+  <entry>
+    <title>How Four Models Feel to One Heavy User</title>
+    <link href="https://doubixie.com/notes/four-models-a-heavy-user-compares/" rel="alternate"/>
+    <id>https://doubixie.com/notes/four-models-a-heavy-user-compares/</id>
+    <published>2026-05-23T00:00:00.000Z</published>
+    <updated>2026-05-23T00:00:00.000Z</updated>
+    <summary>A short field note on the service, reasoning, speed, and tool use I experienced with Kimi, DeepSeek, MiniMax, and GLM.</summary>
+  </entry>
+  <entry>
+    <title>Three Things I Want in Everyday AI Hardware</title>
+    <link href="https://doubixie.com/notes/three-things-i-want-in-ai-devices/" rel="alternate"/>
+    <id>https://doubixie.com/notes/three-things-i-want-in-ai-devices/</id>
+    <published>2026-05-22T00:00:00.000Z</published>
+    <updated>2026-05-22T00:00:00.000Z</updated>
+    <summary>Good AI hardware should be easy to use, fade into the background, and stay within reach when work happens.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 001: What a $200-per-Kilogram Launch Would Mean</title>
+    <link href="https://doubixie.com/essays/space-compute-001-200-dollars-per-kg/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-001-200-dollars-per-kg/</id>
+    <published>2026-05-20T00:00:00.000Z</published>
+    <updated>2026-05-20T00:00:00.000Z</updated>
+    <summary>Google’s projected launch threshold looks different alongside China’s electricity costs, demand for flights, and orbital maintenance.</summary>
+  </entry>
+  <entry>
+    <title>What Farming Taught Me About H200s and Compute Networks</title>
+    <link href="https://doubixie.com/essays/farming-h200-and-the-compute-grid/" rel="alternate"/>
+    <id>https://doubixie.com/essays/farming-h200-and-the-compute-grid/</id>
+    <published>2026-05-19T00:00:00.000Z</published>
+    <updated>2026-05-19T00:00:00.000Z</updated>
+    <summary>The difference between breeding a seed and growing it in the field is a way to understand training, inference, and GPU demand.</summary>
+  </entry>
+  <entry>
+    <title>AI Form Factors 4: Robots Should Be More Beautiful</title>
+    <link href="https://doubixie.com/essays/ai-form-factors-04-robots-and-beauty/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-form-factors-04-robots-and-beauty/</id>
+    <published>2026-05-18T00:00:00.000Z</published>
+    <updated>2026-05-18T00:00:00.000Z</updated>
+    <summary>Figure’s warehouse stream shows why credible performance and movements people can read both matter to deployment.</summary>
+  </entry>
+  <entry>
+    <title>AI Form Factors 3: The Recording Clip</title>
+    <link href="https://doubixie.com/essays/ai-form-factors-03-voice-recording-clips/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-form-factors-03-voice-recording-clips/</id>
+    <published>2026-05-16T00:00:00.000Z</published>
+    <updated>2026-05-16T00:00:00.000Z</updated>
+    <summary>Humane’s AI Pin pointed in a useful direction. A microphone that clips on may do the job with less hardware.</summary>
+  </entry>
+  <entry>
+    <title>Token Factories Are Changing How We Count Productivity</title>
+    <link href="https://doubixie.com/essays/token-factories-and-human-productivity/" rel="alternate"/>
+    <id>https://doubixie.com/essays/token-factories-and-human-productivity/</id>
+    <published>2026-05-15T00:00:00.000Z</published>
+    <updated>2026-05-15T00:00:00.000Z</updated>
+    <summary>How to give agents a goal, budget their model calls, and judge the usefulness of what they deliver.</summary>
+  </entry>
+  <entry>
+    <title>After Ignition, Draw the Map</title>
+    <link href="https://doubixie.com/essays/after-ignition-draw-the-map/" rel="alternate"/>
+    <id>https://doubixie.com/essays/after-ignition-draw-the-map/</id>
+    <published>2026-05-13T00:00:00.000Z</published>
+    <updated>2026-05-13T00:00:00.000Z</updated>
+    <summary>Reimbursements get people using AI. A plan makes the work visible and gives it somewhere to go.</summary>
+  </entry>
+  <entry>
+    <title>AI Form Factors 02: Are Glasses in the Lead?</title>
+    <link href="https://doubixie.com/essays/ai-form-factors-02-are-glasses-in-the-lead/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-form-factors-02-are-glasses-in-the-lead/</id>
+    <published>2026-05-12T00:00:00.000Z</published>
+    <updated>2026-05-12T00:00:00.000Z</updated>
+    <summary>Phones, pins, headsets, and glasses take different routes into daily life. Glasses have a head start because people already wear them.</summary>
+  </entry>
+  <entry>
+    <title>The Loneliness of AI That Moves Too Fast</title>
+    <link href="https://doubixie.com/essays/loneliness-when-ai-moves-too-fast/" rel="alternate"/>
+    <id>https://doubixie.com/essays/loneliness-when-ai-moves-too-fast/</id>
+    <published>2026-05-11T00:00:00.000Z</published>
+    <updated>2026-05-11T00:00:00.000Z</updated>
+    <summary>A conversation that never pauses can feel like company until you notice how little room it leaves for anything else.</summary>
+  </entry>
+  <entry>
+    <title>AI Form Factors 01: Why Form Matters</title>
+    <link href="https://doubixie.com/essays/ai-form-factors-01-why-form-matters/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-form-factors-01-why-form-matters/</id>
+    <published>2026-05-10T00:00:00.000Z</published>
+    <updated>2026-05-10T00:00:00.000Z</updated>
+    <summary>A technology reaches more people when they can see how it fits their lives. AI is still looking for that everyday object.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 000: What the Industry Is Trying to Build</title>
+    <link href="https://doubixie.com/essays/space-compute-000-industry-overview/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-000-industry-overview/</id>
+    <published>2026-05-09T00:00:00.000Z</published>
+    <updated>2026-05-09T00:00:00.000Z</updated>
+    <summary>Three reasons are driving computing toward space. The work is spread across five parts of the supply chain, each at a different stage.</summary>
+  </entry>
+  <entry>
+    <title>Dependence or Growth? A Skills Check for Managers in the AI Era</title>
+    <link href="https://doubixie.com/essays/ai-era-management-dependence-or-growth/" rel="alternate"/>
+    <id>https://doubixie.com/essays/ai-era-management-dependence-or-growth/</id>
+    <published>2026-05-07T00:00:00.000Z</published>
+    <updated>2026-05-07T00:00:00.000Z</updated>
+    <summary>Does AI give the team new ways to judge problems? Look at what people do with the time, who owns decisions, and how they think unaided.</summary>
+  </entry>
+  <entry>
+    <title>Younger Colleagues Are Taking a Seat at the Table</title>
+    <link href="https://doubixie.com/essays/younger-colleagues-are-taking-a-seat-at-the-table/" rel="alternate"/>
+    <id>https://doubixie.com/essays/younger-colleagues-are-taking-a-seat-at-the-table/</id>
+    <published>2026-05-06T00:00:00.000Z</published>
+    <updated>2026-05-06T00:00:00.000Z</updated>
+    <summary>AI is making the material behind good work accessible earlier in a career. Managers can look for what people are already ready to do.</summary>
+  </entry>
+  <entry>
+    <title>World Models at the Next Crossroads in Assisted Driving</title>
+    <link href="https://doubixie.com/essays/world-models-at-the-next-driving-crossroads/" rel="alternate"/>
+    <id>https://doubixie.com/essays/world-models-at-the-next-driving-crossroads/</id>
+    <published>2026-05-03T00:00:00.000Z</published>
+    <updated>2026-05-03T00:00:00.000Z</updated>
+    <summary>The Hermes++ study asks what happens when language helps a driving system understand a scene and spatial reasoning handles prediction.</summary>
+  </entry>
+  <entry>
+    <title>Are You Using Agents to Extend Yourself or Avoid Yourself?</title>
+    <link href="https://doubixie.com/essays/are-agents-expanding-your-judgment/" rel="alternate"/>
+    <id>https://doubixie.com/essays/are-agents-expanding-your-judgment/</id>
+    <published>2026-05-02T00:00:00.000Z</published>
+    <updated>2026-05-02T00:00:00.000Z</updated>
+    <summary>An agent can widen what you see, or make you feel you&apos;ve already done the work. The test is whether it improves the judgment you bring to the next decision.</summary>
+  </entry>
+  <entry>
+    <title>Tokens First: A Manager’s First Move in the AI Era</title>
+    <link href="https://doubixie.com/essays/reimburse-tokens-first/" rel="alternate"/>
+    <id>https://doubixie.com/essays/reimburse-tokens-first/</id>
+    <published>2026-05-01T00:00:00.000Z</published>
+    <updated>2026-05-01T00:00:00.000Z</updated>
+    <summary>Before mapping AI use cases across a company, pay for employees to use the tools on real work and see where they find value.</summary>
+  </entry>
+  <entry>
+    <title>When Your Boss Is an Algorithm</title>
+    <link href="https://doubixie.com/essays/when-your-boss-is-an-algorithm/" rel="alternate"/>
+    <id>https://doubixie.com/essays/when-your-boss-is-an-algorithm/</id>
+    <published>2026-04-30T00:00:00.000Z</published>
+    <updated>2026-04-30T00:00:00.000Z</updated>
+    <summary>Building an HR chatbot made me ask how far a company should let AI go in judging the people who work there.</summary>
+  </entry>
+  <entry>
+    <title>Give Agents Goals</title>
+    <link href="https://doubixie.com/notes/give-agents-goals/" rel="alternate"/>
+    <id>https://doubixie.com/notes/give-agents-goals/</id>
+    <published>2026-04-29T00:00:00.000Z</published>
+    <updated>2026-04-29T00:00:00.000Z</updated>
+    <summary>A failed attempt at building an agent org chart taught me to dispatch agents by what they can do for the goal at hand.</summary>
+  </entry>
+  <entry>
+    <title>From a Sandpaper Demo to World Models</title>
+    <link href="https://doubixie.com/essays/from-sandpaper-to-world-models/" rel="alternate"/>
+    <id>https://doubixie.com/essays/from-sandpaper-to-world-models/</id>
+    <published>2026-04-28T00:00:00.000Z</published>
+    <updated>2026-04-28T00:00:00.000Z</updated>
+    <summary>What an old Honor screen demonstration tells me about George Zhao’s move into assisted driving and Qianli’s bet on world models.</summary>
+  </entry>
+  <entry>
+    <title>A Long Enough Context Lets an Agent Remember What It’s Doing</title>
+    <link href="https://doubixie.com/notes/long-context-lets-ai-remember/" rel="alternate"/>
+    <id>https://doubixie.com/notes/long-context-lets-ai-remember/</id>
+    <published>2026-04-27T00:00:00.000Z</published>
+    <updated>2026-04-27T00:00:00.000Z</updated>
+    <summary>An experiment with DeepSeek’s one-million-token window and 300,000 Chinese characters of research notes.</summary>
+  </entry>
+  <entry>
+    <title>From Tool to Partner: A New Beginning for Human–AI Collaboration</title>
+    <link href="https://doubixie.com/essays/from-tool-to-partner/" rel="alternate"/>
+    <id>https://doubixie.com/essays/from-tool-to-partner/</id>
+    <published>2026-03-18T00:00:00.000Z</published>
+    <updated>2026-03-18T00:00:00.000Z</updated>
+    <summary>A month with OpenClaw changed how I think about what people and AI bring to working together.</summary>
+  </entry>
+  <entry>
+    <title>Notes on digitalSTS</title>
+    <link href="https://doubixie.com/reading/digital-sts-notes/" rel="alternate"/>
+    <id>https://doubixie.com/reading/digital-sts-notes/</id>
+    <published>2022-02-08T00:00:00.000Z</published>
+    <updated>2022-02-08T00:00:00.000Z</updated>
+    <summary>The book’s official site, where each digitalSTS essay is available to read online.</summary>
+  </entry>
+  <entry>
+    <title>Small Things (15) — I’m Willing</title>
+    <link href="https://doubixie.com/reading/small-things-15/" rel="alternate"/>
+    <id>https://doubixie.com/reading/small-things-15/</id>
+    <published>2019-04-21T00:00:00.000Z</published>
+    <updated>2019-04-21T00:00:00.000Z</updated>
+    <summary>Turning down a teaching demo prompts a reflection on the people and things worth protecting, and the weight of saying “I’m willing.”</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (34) — Evolution and Opposition</title>
+    <link href="https://doubixie.com/reading/chicken-soup-34/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-34/</id>
+    <published>2019-01-31T00:00:00.000Z</published>
+    <updated>2019-01-31T00:00:00.000Z</updated>
+    <summary>A remembered economics lecture and a reading of Marcuse raise a question about individual choice when efficiency becomes the sole standard.</summary>
+  </entry>
+  <entry>
+    <title>The Beauty of Reading</title>
+    <link href="https://doubixie.com/reading/the-beauty-of-reading/" rel="alternate"/>
+    <id>https://doubixie.com/reading/the-beauty-of-reading/</id>
+    <published>2019-01-20T00:00:00.000Z</published>
+    <updated>2019-01-20T00:00:00.000Z</updated>
+    <summary>A cup of tea, a short book, and an hour of quiet.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (33) — Will the World Get Better?</title>
+    <link href="https://doubixie.com/reading/chicken-soup-33/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-33/</id>
+    <published>2019-01-09T00:00:00.000Z</published>
+    <updated>2019-01-09T00:00:00.000Z</updated>
+    <summary>Li Zhi’s reflections on being twenty and forty lead to thoughts on desire, a father’s care, and the way we conduct ourselves in private.</summary>
+  </entry>
+  <entry>
+    <title>Small Things (12) — Living Alone?</title>
+    <link href="https://doubixie.com/reading/small-things-12/" rel="alternate"/>
+    <id>https://doubixie.com/reading/small-things-12/</id>
+    <published>2019-01-07T00:00:00.000Z</published>
+    <updated>2019-01-07T00:00:00.000Z</updated>
+    <summary>A communal bathhouse, steep rent and the memory of nights alone make moving out of the dorm a harder choice than it first seems.</summary>
+  </entry>
+  <entry>
+    <title>Small Things (11) — A Phone Case</title>
+    <link href="https://doubixie.com/reading/small-things-11/" rel="alternate"/>
+    <id>https://doubixie.com/reading/small-things-11/</id>
+    <published>2019-01-03T00:00:00.000Z</published>
+    <updated>2019-01-03T00:00:00.000Z</updated>
+    <summary>After years with a wolf-patterned phone case, an unexpected fondness for a red silicone replacement is its own small discovery.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (32) — Looking Back on 2018</title>
+    <link href="https://doubixie.com/reading/chicken-soup-32/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-32/</id>
+    <published>2018-12-31T00:00:00.000Z</published>
+    <updated>2018-12-31T00:00:00.000Z</updated>
+    <summary>Looking over the year’s notes and early hopes, I realize that each step I reach can also be a new beginning.</summary>
+  </entry>
+  <entry>
+    <title>Small Things (8) — Getting Up on December 17, 2018</title>
+    <link href="https://doubixie.com/reading/small-things-08/" rel="alternate"/>
+    <id>https://doubixie.com/reading/small-things-08/</id>
+    <published>2018-12-18T00:00:00.000Z</published>
+    <updated>2018-12-18T00:00:00.000Z</updated>
+    <summary>A few days alone in the dorm feel liberating, until an empty bed on Monday morning makes the room feel different.</summary>
+  </entry>
+  <entry>
+    <title>Small Things (7) — Showing Off Is the Hormone of Progress</title>
+    <link href="https://doubixie.com/reading/small-things-07/" rel="alternate"/>
+    <id>https://doubixie.com/reading/small-things-07/</id>
+    <published>2018-12-15T00:00:00.000Z</published>
+    <updated>2018-12-15T00:00:00.000Z</updated>
+    <summary>A martial-arts fantasy on Round Table and a one-glance fix to a query make me think about what drives me to learn.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (28)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-28/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-28/</id>
+    <published>2018-12-05T00:00:00.000Z</published>
+    <updated>2018-12-05T00:00:00.000Z</updated>
+    <summary>After a long-held goal falls apart, memories of a friend and an internet café bring back the peace of having given something everything.</summary>
+  </entry>
+  <entry>
+    <title>Small Things (5) — A Domestic Flight</title>
+    <link href="https://doubixie.com/reading/small-things-05/" rel="alternate"/>
+    <id>https://doubixie.com/reading/small-things-05/</id>
+    <published>2018-12-04T00:00:00.000Z</published>
+    <updated>2018-12-04T00:00:00.000Z</updated>
+    <summary>On my first domestic flight in a while, I nearly miss boarding and end up watching the sun set outside departures at Xiaoshan Airport.</summary>
+  </entry>
+  <entry>
+    <title>Small Things (4)</title>
+    <link href="https://doubixie.com/reading/small-things-04/" rel="alternate"/>
+    <id>https://doubixie.com/reading/small-things-04/</id>
+    <published>2018-11-30T00:00:00.000Z</published>
+    <updated>2018-11-30T00:00:00.000Z</updated>
+    <summary>A book sale fills two orders and brings to mind the old favorites that have traveled with me from place to place.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (27)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-27/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-27/</id>
+    <published>2018-11-28T00:00:00.000Z</published>
+    <updated>2018-11-28T00:00:00.000Z</updated>
+    <summary>Facing a difficult job decision, I hear my father say something that makes me feel, for the first time, how our roles are changing.</summary>
+  </entry>
+  <entry>
+    <title>Small Things (3)</title>
+    <link href="https://doubixie.com/reading/small-things-03/" rel="alternate"/>
+    <id>https://doubixie.com/reading/small-things-03/</id>
+    <published>2018-11-26T00:00:00.000Z</published>
+    <updated>2018-11-26T00:00:00.000Z</updated>
+    <summary>An arcade speedrun brings back early mornings at the game hall and the players who always found new ways to play.</summary>
+  </entry>
+  <entry>
+    <title>Small Things (2)</title>
+    <link href="https://doubixie.com/reading/small-things-02/" rel="alternate"/>
+    <id>https://doubixie.com/reading/small-things-02/</id>
+    <published>2018-11-24T00:00:00.000Z</published>
+    <updated>2018-11-24T00:00:00.000Z</updated>
+    <summary>After Saturday basketball and some red wine, I go back to my desk to write and think about the appeal of a mild buzz.</summary>
+  </entry>
+  <entry>
+    <title>Small Things (1)</title>
+    <link href="https://doubixie.com/reading/small-things-01/" rel="alternate"/>
+    <id>https://doubixie.com/reading/small-things-01/</id>
+    <published>2018-11-22T00:00:00.000Z</published>
+    <updated>2018-11-22T00:00:00.000Z</updated>
+    <summary>Dinner with a classmate and a bus ride back to campus lead to a familiar footbridge and a flood of feelings about Beijing.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (26)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-26/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-26/</id>
+    <published>2018-11-20T00:00:00.000Z</published>
+    <updated>2018-11-20T00:00:00.000Z</updated>
+    <summary>Buying print books again brings back the memory of my mother reading the ones I left at home and the pleasure of finding something new in an old favorite.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (25)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-25/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-25/</id>
+    <published>2018-11-14T00:00:00.000Z</published>
+    <updated>2018-11-14T00:00:00.000Z</updated>
+    <summary>Visiting my grandmother after surgery brings back just how much seeing someone can stir up, including things I thought I would never forget.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (24)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-24/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-24/</id>
+    <published>2018-11-07T00:00:00.000Z</published>
+    <updated>2018-11-07T00:00:00.000Z</updated>
+    <summary>A winter morning routine makes room for the cafeteria, the flag raising, a cup of coffee and some quiet before opening the computer.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (23)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-23/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-23/</id>
+    <published>2018-10-31T00:00:00.000Z</published>
+    <updated>2018-10-31T00:00:00.000Z</updated>
+    <summary>Far away when I hear Grandma may need surgery, I run three kilometers and eventually tell my own reflection to keep going.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (22)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-22/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-22/</id>
+    <published>2018-10-24T00:00:00.000Z</published>
+    <updated>2018-10-24T00:00:00.000Z</updated>
+    <summary>I catch up on One Piece in three weeks, and one line about staying alive gives me plenty to think about.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (21)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-21/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-21/</id>
+    <published>2018-10-17T00:00:00.000Z</published>
+    <updated>2018-10-17T00:00:00.000Z</updated>
+    <summary>The Apple boxes I can never quite throw away raise a question about what happens when a lifelong pursuit finally satisfies you.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (20)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-20/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-20/</id>
+    <published>2018-10-10T00:00:00.000Z</published>
+    <updated>2018-10-10T00:00:00.000Z</updated>
+    <summary>A prize-splitting game, a thought experiment about swapped souls and a passage from Camus lead to a reflection on getting to know people.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (19)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-19/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-19/</id>
+    <published>2018-09-20T00:00:00.000Z</published>
+    <updated>2018-09-20T00:00:00.000Z</updated>
+    <summary>After returning from two years as a visiting student, two detours back to the library remind me how easily decisions can slip away.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (18)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-18/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-18/</id>
+    <published>2018-08-03T00:00:00.000Z</published>
+    <updated>2018-08-03T00:00:00.000Z</updated>
+    <summary>From Slam Dunk to the question of playing in middle age, I think back on how basketball stayed with me.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (17)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-17/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-17/</id>
+    <published>2018-06-26T00:00:00.000Z</published>
+    <updated>2018-06-26T00:00:00.000Z</updated>
+    <summary>Having a child turns a day planned by the hour into a search for little openings to do something of my own.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (16)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-16/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-16/</id>
+    <published>2018-05-16T00:00:00.000Z</published>
+    <updated>2018-05-16T00:00:00.000Z</updated>
+    <summary>My first MacBook Pro breaks down, and after putting off its retirement I finally make room for it among the old things I can’t quite throw away.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (15)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-15/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-15/</id>
+    <published>2018-04-11T00:00:00.000Z</published>
+    <updated>2018-04-11T00:00:00.000Z</updated>
+    <summary>Rewatching Léon while rebuilding a film collection brings out the strange familiarity of the New York on screen.</summary>
+  </entry>
+  <entry>
+    <title>Ge You Is Still the Boss</title>
+    <link href="https://doubixie.com/reading/the-wasted-times-ge-you/" rel="alternate"/>
+    <id>https://doubixie.com/reading/the-wasted-times-ge-you/</id>
+    <published>2017-03-05T00:00:00.000Z</published>
+    <updated>2017-03-05T00:00:00.000Z</updated>
+    <summary>The familiar face from New Year’s comedies takes on a chill of its own as Mr. Lu.</summary>
+  </entry>
+  <entry>
+    <title>Murakami Is Good Company When You Live Abroad</title>
+    <link href="https://doubixie.com/reading/reading-murakami-abroad/" rel="alternate"/>
+    <id>https://doubixie.com/reading/reading-murakami-abroad/</id>
+    <published>2017-02-24T00:00:00.000Z</published>
+    <updated>2017-02-24T00:00:00.000Z</updated>
+    <summary>Reading Distant Drums with my daughter asleep on my chest in New York, I think about the life I’ve made away from my second hometown.</summary>
+  </entry>
+  <entry>
+    <title>You Might Need Despair</title>
+    <link href="https://doubixie.com/reading/you-might-need-despair/" rel="alternate"/>
+    <id>https://doubixie.com/reading/you-might-need-despair/</id>
+    <published>2017-02-08T00:00:00.000Z</published>
+    <updated>2017-02-08T00:00:00.000Z</updated>
+    <summary>100 Yen Love made me wonder why giving something your all and still losing can bring a strange kind of peace.</summary>
+  </entry>
+  <entry>
+    <title>Listen with Care</title>
+    <link href="https://doubixie.com/reading/listen-with-care/" rel="alternate"/>
+    <id>https://doubixie.com/reading/listen-with-care/</id>
+    <published>2015-12-06T00:00:00.000Z</published>
+    <updated>2015-12-06T00:00:00.000Z</updated>
+    <summary>On a hazy Sunday, “Care 4 Me” was the break I needed from a paper I couldn’t write.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (14)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-14/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-14/</id>
+    <published>2015-09-13T00:00:00.000Z</published>
+    <updated>2015-09-13T00:00:00.000Z</updated>
+    <summary>A nasty WeChat message brings back a high-school math exam and a lesson in where to put your attention when rattled.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (13)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-13/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-13/</id>
+    <published>2015-09-07T00:00:00.000Z</published>
+    <updated>2015-09-07T00:00:00.000Z</updated>
+    <summary>Impatience with Ex Machina turns into a reflection on the pace of different films and the lives people lead.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (12)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-12/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-12/</id>
+    <published>2015-04-11T00:00:00.000Z</published>
+    <updated>2015-04-11T00:00:00.000Z</updated>
+    <summary>A trip to the communal showers prompts a small reckoning with habits, time, and delayed rewards.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (11)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-11/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-11/</id>
+    <published>2015-03-15T00:00:00.000Z</published>
+    <updated>2015-03-15T00:00:00.000Z</updated>
+    <summary>A video call after a drinking engagement puts the author’s father’s wish to be friends in a new light.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (10)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-10/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-10/</id>
+    <published>2015-03-08T00:00:00.000Z</published>
+    <updated>2015-03-08T00:00:00.000Z</updated>
+    <summary>A torn pair of jeans sends the author to Uniqlo and gets him thinking about what actually makes a purchase worthwhile.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (9)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-09/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-09/</id>
+    <published>2015-01-25T00:00:00.000Z</published>
+    <updated>2015-01-25T00:00:00.000Z</updated>
+    <summary>A TED talk about coming out prompts a reflection on big public decisions and the ordinary life that follows.</summary>
+  </entry>
+  <entry>
+    <title>With the Buddha in Your Heart, You See Him Everywhere</title>
+    <link href="https://doubixie.com/reading/the-lives-of-others-seeing-the-buddha/" rel="alternate"/>
+    <id>https://doubixie.com/reading/the-lives-of-others-seeing-the-buddha/</id>
+    <published>2015-01-10T00:00:00.000Z</published>
+    <updated>2015-01-10T00:00:00.000Z</updated>
+    <summary>The film’s title The Lives of Others made me see its seemingly uneventful first forty minutes in a different light.</summary>
+  </entry>
+  <entry>
+    <title>How Can I Become More Inventive?</title>
+    <link href="https://doubixie.com/reading/how-can-i-become-more-inventive/" rel="alternate"/>
+    <id>https://doubixie.com/reading/how-can-i-become-more-inventive/</id>
+    <published>2014-10-08T00:00:00.000Z</published>
+    <updated>2014-10-08T00:00:00.000Z</updated>
+    <summary>A course assignment sends the author back through his master’s degree to figure out what keeps him asking research questions.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (8)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-08/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-08/</id>
+    <published>2014-09-09T00:00:00.000Z</published>
+    <updated>2014-09-09T00:00:00.000Z</updated>
+    <summary>An academic ethics class at the start of a doctorate brings the overlooked details of research back into view.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (7)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-07/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-07/</id>
+    <published>2014-08-20T00:00:00.000Z</published>
+    <updated>2014-08-20T00:00:00.000Z</updated>
+    <summary>Showing off leads to GitHub and Wang Xiaobo. Staying with both reveals what made them worth the effort.</summary>
+  </entry>
+  <entry>
+    <title>A Life With a Little Running</title>
+    <link href="https://doubixie.com/reading/a-life-with-a-little-running/" rel="alternate"/>
+    <id>https://doubixie.com/reading/a-life-with-a-little-running/</id>
+    <published>2014-08-04T00:00:00.000Z</published>
+    <updated>2014-08-04T00:00:00.000Z</updated>
+    <summary>Twelve runs in twenty days, and the satisfaction of reaching a point that once felt out of reach.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (6)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-06/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-06/</id>
+    <published>2014-05-25T00:00:00.000Z</published>
+    <updated>2014-05-25T00:00:00.000Z</updated>
+    <summary>A waterlogged iPhone interrupts a long-distance relationship for an afternoon and makes a familiar voice suddenly feel indispensable.</summary>
+  </entry>
+  <entry>
+    <title>You Are Not Me</title>
+    <link href="https://doubixie.com/reading/you-are-not-me/" rel="alternate"/>
+    <id>https://doubixie.com/reading/you-are-not-me/</id>
+    <published>2014-03-20T00:00:00.000Z</published>
+    <updated>2014-03-20T00:00:00.000Z</updated>
+    <summary>A different hot pot order and a Broadway-style arrangement of a favorite song lead to a question about what we call our real selves.</summary>
+  </entry>
+  <entry>
+    <title>Thank You</title>
+    <link href="https://doubixie.com/reading/tribute-to-jun-thank-you/" rel="alternate"/>
+    <id>https://doubixie.com/reading/tribute-to-jun-thank-you/</id>
+    <published>2013-12-03T00:00:00.000Z</published>
+    <updated>2013-12-03T00:00:00.000Z</updated>
+    <summary>Hearing “Dreams” late at night takes me back to an old tree, a bamboo chair, and a palm-leaf fan on a summer evening.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (5)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-05/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-05/</id>
+    <published>2013-10-12T00:00:00.000Z</published>
+    <updated>2013-10-12T00:00:00.000Z</updated>
+    <summary>Home for the National Day holiday, the author follows his father to a reservoir and watches him swim for the first time.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (4)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-04/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-04/</id>
+    <published>2013-08-18T00:00:00.000Z</published>
+    <updated>2013-08-18T00:00:00.000Z</updated>
+    <summary>A first attempt at brewing coffee goes from a French press and a noisy grinder to the best part of the morning.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (3)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-03/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-03/</id>
+    <published>2013-05-14T00:00:00.000Z</published>
+    <updated>2013-05-14T00:00:00.000Z</updated>
+    <summary>From bedside books and reading on the road to the way a programming project can make a difficult book come alive.</summary>
+  </entry>
+  <entry>
+    <title>summer of silence</title>
+    <link href="https://doubixie.com/reading/summer-of-silence/" rel="alternate"/>
+    <id>https://doubixie.com/reading/summer-of-silence/</id>
+    <published>2013-05-12T00:00:00.000Z</published>
+    <updated>2013-05-12T00:00:00.000Z</updated>
+    <summary>Summer comes fast in Beijing. A woman’s voice, now near and now far, feels like a sudden cool breeze.</summary>
+  </entry>
+  <entry>
+    <title>Just My Youth</title>
+    <link href="https://doubixie.com/reading/just-my-youth/" rel="alternate"/>
+    <id>https://doubixie.com/reading/just-my-youth/</id>
+    <published>2013-04-27T00:00:00.000Z</published>
+    <updated>2013-04-27T00:00:00.000Z</updated>
+    <summary>The first half of So Young felt like a flashback. I came home around midnight and still wanted to write about my own youth.</summary>
+  </entry>
+  <entry>
+    <title>Last Year</title>
+    <link href="https://doubixie.com/reading/last-year/" rel="alternate"/>
+    <id>https://doubixie.com/reading/last-year/</id>
+    <published>2013-01-29T00:00:00.000Z</published>
+    <updated>2013-01-29T00:00:00.000Z</updated>
+    <summary>A year revisited through small changes in the author’s routines, from gym sessions and windowsill narcissus to friends gathering to talk.</summary>
+  </entry>
+  <entry>
+    <title>Curiosity Is the Best Teacher</title>
+    <link href="https://doubixie.com/reading/curiosity-is-the-best-teacher/" rel="alternate"/>
+    <id>https://doubixie.com/reading/curiosity-is-the-best-teacher/</id>
+    <published>2013-01-28T00:00:00.000Z</published>
+    <updated>2013-01-28T00:00:00.000Z</updated>
+    <summary>Making a Möbius strip sent me back to my exam years, and made me want to learn math while I’m curious about it.</summary>
+  </entry>
+  <entry>
+    <title>A Review That Hardly Counts as One</title>
+    <link href="https://doubixie.com/reading/a-review-that-hardly-counts/" rel="alternate"/>
+    <id>https://doubixie.com/reading/a-review-that-hardly-counts/</id>
+    <published>2013-01-14T00:00:00.000Z</published>
+    <updated>2013-01-14T00:00:00.000Z</updated>
+    <summary>A science and engineering student follows The Death of Utopia into a different view of a familiar world.</summary>
+  </entry>
+  <entry>
+    <title>The Pace I Like</title>
+    <link href="https://doubixie.com/reading/the-pace-i-like/" rel="alternate"/>
+    <id>https://doubixie.com/reading/the-pace-i-like/</id>
+    <published>2013-01-14T00:00:00.000Z</published>
+    <updated>2013-01-14T00:00:00.000Z</updated>
+    <summary>From In the Mood for Love to The Grandmaster, I like the way Wong Kar-wai and Tony Leung slow me down.</summary>
+  </entry>
+  <entry>
+    <title>I Should Be a Little Warmer</title>
+    <link href="https://doubixie.com/reading/i-should-be-a-little-warmer/" rel="alternate"/>
+    <id>https://doubixie.com/reading/i-should-be-a-little-warmer/</id>
+    <published>2012-12-20T00:00:00.000Z</published>
+    <updated>2012-12-20T00:00:00.000Z</updated>
+    <summary>Both of Pi’s stories stayed with me, and made me want to meet whatever comes with a more open heart.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (2)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-02/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-02/</id>
+    <published>2012-12-12T00:00:00.000Z</published>
+    <updated>2012-12-12T00:00:00.000Z</updated>
+    <summary>A conversation about staying on at the university helps the author recognize the difference between an available path and one he wants to take.</summary>
+  </entry>
+  <entry>
+    <title>Chicken Soup Notes (1)</title>
+    <link href="https://doubixie.com/reading/chicken-soup-01/" rel="alternate"/>
+    <id>https://doubixie.com/reading/chicken-soup-01/</id>
+    <published>2012-11-17T00:00:00.000Z</published>
+    <updated>2012-11-17T00:00:00.000Z</updated>
+    <summary>Two and a half years at the gym bring changes the author can see, even while the next chapter of his life remains uncertain.</summary>
+  </entry>
+  <entry>
+    <title>My Long Battle With the GRE</title>
+    <link href="https://doubixie.com/reading/my-long-battle-with-the-gre/" rel="alternate"/>
+    <id>https://doubixie.com/reading/my-long-battle-with-the-gre/</id>
+    <published>2012-10-29T00:00:00.000Z</published>
+    <updated>2012-10-29T00:00:00.000Z</updated>
+    <summary>After three registrations and no score, an English requirement makes the author face the GRE for a fourth time.</summary>
+  </entry>
+  <entry>
+    <title>Ah, Jazz Hip-Hop</title>
+    <link href="https://doubixie.com/reading/ah-jazz-hip-hop/" rel="alternate"/>
+    <id>https://doubixie.com/reading/ah-jazz-hip-hop/</id>
+    <published>2012-10-26T00:00:00.000Z</published>
+    <updated>2012-10-26T00:00:00.000Z</updated>
+    <summary>A favorite Douban Radio channel puts a name to a lifelong pleasure in having a little sound nearby.</summary>
+  </entry>
+  <entry>
+    <title>Invention and Discovery</title>
+    <link href="https://doubixie.com/reading/invention-and-discovery/" rel="alternate"/>
+    <id>https://doubixie.com/reading/invention-and-discovery/</id>
+    <published>2012-10-10T00:00:00.000Z</published>
+    <updated>2012-10-10T00:00:00.000Z</updated>
+    <summary>A family shop, a changing industrial park, and a conversation with the author’s father make a case study in how people learn to see business opportunities.</summary>
+  </entry>
+  <entry>
+    <title>Before Starting My Own PhD</title>
+    <link href="https://doubixie.com/reading/the-phd-grind-before-starting/" rel="alternate"/>
+    <id>https://doubixie.com/reading/the-phd-grind-before-starting/</id>
+    <published>2012-07-23T00:00:00.000Z</published>
+    <updated>2012-07-23T00:00:00.000Z</updated>
+    <summary>Reading The Ph.D. Grind on the eve of my own PhD, I wrote down a few lessons I wanted to keep close.</summary>
+  </entry>
+  <entry>
+    <title>Looking Back: Why Do Research?</title>
+    <link href="https://doubixie.com/reading/looking-back-why-do-research/" rel="alternate"/>
+    <id>https://doubixie.com/reading/looking-back-why-do-research/</id>
+    <published>2012-06-20T00:00:00.000Z</published>
+    <updated>2012-06-20T00:00:00.000Z</updated>
+    <summary>A first year in graduate school and a visit to the maize fields move the author from writing code to asking what his research is for.</summary>
+  </entry>
+  <entry>
+    <title>Notes on The Pragmatic Programmer</title>
+    <link href="https://doubixie.com/reading/the-pragmatic-programmer-notes/" rel="alternate"/>
+    <id>https://doubixie.com/reading/the-pragmatic-programmer-notes/</id>
+    <published>2012-05-21T00:00:00.000Z</published>
+    <updated>2012-05-21T00:00:00.000Z</updated>
+    <summary>Reading notes on responsibility, refactoring, and a project that taught me how much it matters to understand the user’s work.</summary>
+  </entry>
+  <entry>
+    <title>I’m Here to Vent!</title>
+    <link href="https://doubixie.com/reading/here-to-vent/" rel="alternate"/>
+    <id>https://doubixie.com/reading/here-to-vent/</id>
+    <published>2012-05-01T00:00:00.000Z</published>
+    <updated>2012-05-01T00:00:00.000Z</updated>
+    <summary>A few long train rides with The Spy Next Door playing on repeat, and I can practically recite the plot.</summary>
+  </entry>
+  <entry>
+    <title>I Suppose This Doesn’t Count as a Review</title>
+    <link href="https://doubixie.com/reading/rereading-lu-xun-in-the-rain/" rel="alternate"/>
+    <id>https://doubixie.com/reading/rereading-lu-xun-in-the-rain/</id>
+    <published>2012-04-24T00:00:00.000Z</published>
+    <updated>2012-04-24T00:00:00.000Z</updated>
+    <summary>On a rainy day in Beijing, I set aside the classroom readings and let Lu Xun tell me about the people in his stories.</summary>
+  </entry>
+  <entry>
+    <title>Volume II, Book Three</title>
+    <link href="https://doubixie.com/reading/truth-falsehood-and-language/" rel="alternate"/>
+    <id>https://doubixie.com/reading/truth-falsehood-and-language/</id>
+    <published>2012-02-26T00:00:00.000Z</published>
+    <updated>2012-02-26T00:00:00.000Z</updated>
+    <summary>A line from A History of Western Philosophy on how truth and falsehood depend on language.</summary>
+  </entry>
+  <entry>
+    <title>Notes on Concept of the Corporation</title>
+    <link href="https://doubixie.com/reading/concept-of-the-corporation-notes/" rel="alternate"/>
+    <id>https://doubixie.com/reading/concept-of-the-corporation-notes/</id>
+    <published>2012-02-15T00:00:00.000Z</published>
+    <updated>2012-02-15T00:00:00.000Z</updated>
+    <summary>Notes on free enterprise, decentralization at General Motors, and individual dignity in industrial society.</summary>
+  </entry>
+  <entry>
+    <title>The Logic of the Market and China’s Reforms: Notes From Zhang Weiying’s February 14 Lecture</title>
+    <link href="https://doubixie.com/reading/the-logic-of-the-market-and-chinas-reforms/" rel="alternate"/>
+    <id>https://doubixie.com/reading/the-logic-of-the-market-and-chinas-reforms/</id>
+    <published>2012-02-15T00:00:00.000Z</published>
+    <updated>2012-02-15T00:00:00.000Z</updated>
+    <summary>Notes taken on a phone at Zhang Weiying’s Valentine’s Day lecture on market exchange, entrepreneurship, trust, and China’s market reforms.</summary>
+  </entry>
+  <entry>
+    <title>Page 75</title>
+    <link href="https://doubixie.com/reading/my-spiritual-home-page-75/" rel="alternate"/>
+    <id>https://doubixie.com/reading/my-spiritual-home-page-75/</id>
+    <published>2012-02-02T00:00:00.000Z</published>
+    <updated>2012-02-02T00:00:00.000Z</updated>
+    <summary>An excerpt from page 75, where Wang Xiaobo imagines making a science fiction film like Jurassic Park and facing the questions that come with it.</summary>
+  </entry>
+  <entry>
+    <title>Reading Notes on The Lady Tasting Tea</title>
+    <link href="https://doubixie.com/reading/lady-tasting-tea-notes/" rel="alternate"/>
+    <id>https://doubixie.com/reading/lady-tasting-tea-notes/</id>
+    <published>2011-11-20T00:00:00.000Z</published>
+    <updated>2011-11-20T00:00:00.000Z</updated>
+    <summary>An experiment about whether tea or milk goes in first helps me see what the formulas in statistics class are for.</summary>
+  </entry>
+</feed>

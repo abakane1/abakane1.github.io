@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TensorFlow Setup Notes - 00 · Zuliang Zhao</title><meta name="description" content="Quick troubleshooting notes and useful links from setting up PyCUDA, CUDA, cuDNN, and GPU TensorFlow on Ubuntu 16.04 and Windows."><link rel="canonical" href="https://doubixie.com/2017/06/05/tensorflow-00/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="TensorFlow Setup Notes - 00 · Zuliang Zhao"><meta property="og:description" content="Quick troubleshooting notes and useful links from setting up PyCUDA, CUDA, cuDNN, and GPU TensorFlow on Ubuntu 16.04 and Windows."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2017/06/05/tensorflow-00/"><meta property="article:published_time" content="2017-06-05T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="TensorFlow Setup Notes - 00 · Zuliang Zhao"><meta name="twitter:description" content="Quick troubleshooting notes and useful links from setting up PyCUDA, CUDA, cuDNN, and GPU TensorFlow on Ubuntu 16.04 and Windows."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2017/06/05/tensorflow-00/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2017)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2017）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2017-06-05T00:00:00.000Z">Jun 5, 2017</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/Machine%20Learning/">Machine Learning</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="TensorFlow Setup Notes - 00" data-title-zh="tensorflow折腾小计-00"> TensorFlow Setup Notes - 00 </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: tensorflow折腾小计-00 </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/Python/">#Python</a><a class="badge badge-muted" href="/tags/GPU/">#GPU</a> </div> </header>  <div id="archive-en-view" class="prose"> <h2 id="pycuda">PyCUDA</h2>
+<p>Like <a href="http://www.glophy.com/glophy2/index.php?option=com_content&#x26;task=view&#x26;id=156&#x26;Itemid=41">Glophy Zone Backup</a> mentions, I originally thought that if you already know Python, just learning PyCUDA would be enough to get started with GPU programming. Only when I actually got into the basics and saw a module snippet did I realize it mainly handles data exchange—to really put it to use, you still have to learn CUDA.</p>
+<h2 id="installation-issues">Installation Issues</h2>
+<p>Import error with the GPU version:<br>
+<a href="https://stackoverflow.com/questions/42011070/on-windows-running-import-tensorflow-generates-no-module-named-pywrap-tenso">On Windows, running “import tensorflow” generates No module named “_pywrap_tensorflow” error - Stack Overflow</a></p>
+<p><a href="https://www.urlteam.org/2017/03/tensorflow-%e8%b5%84%e6%ba%90%e5%a4%a7%e5%85%a8-%e4%b8%ad%e6%96%87%e7%89%88/">TensorFlow Resources – Chinese Edition | | URl-team</a></p>
+<p><a href="https://en.wikipedia.org/wiki/CUDA#Version_features_and_specifications">CUDA - Wikipedia</a> gives a detailed breakdown of the differences between CUDA versions. The lab’s GTX 480 supports compute capability 2.0. Unfortunately, that’s below the supported threshold, so I swapped it out for a GTX 780. I also have a 1060 6GB at home. Not sure how compute cards compare against gaming GPUs here.</p>
+<p><a href="https://developer.nvidia.com/cudnn">NVIDIA cuDNN | NVIDIA Developer</a><br>
+CUDNN DNN (deep neural networks)<br>
+You need this library to train models.</p>
+<p>What <code>Raising pool\_size\_limit\_ from</code> means—explained pretty clearly for GPU beginners:<br>
+<a href="https://stackoverflow.com/questions/35151207/how-to-interpret-poolallocator-messages-in-tensorflow">machine learning - How to interpret Poolallocator messages in tensorflow? - Stack Overflow</a></p>
+<p><a href="http://www.linuxdiyf.com/linux/29530.html">Downgrading to GCC 4.8 on Ubuntu 16.04 LTS - Linux Tutorial</a><br>
+Ubuntu 16.04 ships with GCC 6, and downgrading to anything below 5 works fine.</p>
+<p><a href="https://segmentfault.com/a/1190000008234390">Installing GPU TensorFlow on Ubuntu 16.04 (Including CUDA and cuDNN) - Suzhou GDG - SegmentFault</a></p>
+<p><code>pip3 install nltk</code> requires root privileges to install. Same goes for <code>setuptools</code>—you have to run <code>sudo su</code>.<br>
+<a href="https://stackoverflow.com/questions/7446187/no-module-named-pkg-resources">python - No module named pkg_resources - Stack Overflow</a></p>
+<p><a href="https://github.com/Conchylicultor/DeepQA">Conchylicultor/DeepQA: My tensorflow implementation of “A neural conversational model”, a Deep learning based chatbot</a></p>
+<p><a href="https://gist.github.com/dangbiao1991/7825db1d17df9231f4101f034ecd5a2b">Installing NVIDIA Drivers on Ubuntu 16.04</a> — if you hit an infinite login loop, uninstalling the driver fixes it.</p>
+<p>Even better: run Ubuntu Server without a GUI. It flies.</p> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <h2 id="pycuda">PyCUDA</h2>
+<p><a href="http://www.glophy.com/glophy2/index.php?option=com_content&#x26;task=view&#x26;id=156&#x26;Itemid=41">Glophy Zone Backup</a> 和这篇文章一样，以为会用python的情况下，只需要学会pycuda就可以入门GPU。看到入门的时候发现一段module的时候才发现其实提供的数据交换，真正运用到了还是需要学习CUDA。</p>
+<h2 id="安装的问题">安装的问题</h2>
+<p>GPU版本import的时候报错<br>
+<a href="https://stackoverflow.com/questions/42011070/on-windows-running-import-tensorflow-generates-no-module-named-pywrap-tenso">On Windows, running “import tensorflow” generates No module named “_pywrap_tensorflow” error - Stack Overflow</a></p>
+<p><a href="https://www.urlteam.org/2017/03/tensorflow-%e8%b5%84%e6%ba%90%e5%a4%a7%e5%85%a8-%e4%b8%ad%e6%96%87%e7%89%88/">TensorFlow 资源大全–中文版 | | URl-team</a></p>
+<p><a href="https://en.wikipedia.org/wiki/CUDA#Version_features_and_specifications">CUDA - Wikipedia</a> 详细介绍了cuda各个版本的区别。实验室的GTX 480版本支持2.0。可惜的并不是在支持的版本之上，换了一块780。家里还有一块1060 6G。不知道计算显卡和游戏显卡的对比</p>
+<p><a href="https://developer.nvidia.com/cudnn">NVIDIA cuDNN | NVIDIA Developer</a><br>
+CUDNN DNN(deep neural networks)<br>
+训练模型需要这个模块。</p>
+<p>Raising pool_size_limit_ from 的意义，对于GPU入门的人解释的比较清楚<br>
+<a href="https://stackoverflow.com/questions/35151207/how-to-interpret-poolallocator-messages-in-tensorflow">machine learning - How to interpret Poolallocator messages in tensorflow? - Stack Overflow</a></p>
+<p><a href="http://www.linuxdiyf.com/linux/29530.html">ubuntu 16.04 LTS降级安装gcc 4.8 - Linux系统教程</a><br>
+16.04 的ubuntu gcc版本是6，其实降到5一下就可以。</p>
+<p><a href="https://segmentfault.com/a/1190000008234390">Ubuntu16.04 下安装GPU版TensorFlow（包括Cuda和Cudnn） - 苏州谷歌开发者社区 - SegmentFault</a></p>
+<p>Pip3 install nltk 需要root才能安装。setuptools也是 必须是sudo su<br>
+<a href="https://stackoverflow.com/questions/7446187/no-module-named-pkg-resources">python - No module named pkg_resources - Stack Overflow</a></p>
+<p><a href="https://github.com/Conchylicultor/DeepQA">Conchylicultor/DeepQA: My tensorflow implementation of “A neural conversational model”, a Deep learning based chatbot</a></p>
+<p><a href="https://gist.github.com/dangbiao1991/7825db1d17df9231f4101f034ecd5a2b">Ubuntu 16.04 安装英伟达（Nvidia）显卡驱动</a>如果遇到无限返回登录的问题，卸载驱动之后就可以。</p>
+<p>比较好的是ubuntu server不要图形界面。跑起来飞快。</p> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2017/06/07/rs-and-IS/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">Remote Sensing and IS: Land Use Under Complex Conflict Impacts</span> </a> <a class="post-nav-item" href="/2017/05/31/powerful-tools-00/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">Little Gear 00: Headphones</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

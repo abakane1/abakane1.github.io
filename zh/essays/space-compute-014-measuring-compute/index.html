@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>太空算力014：算力到底该用什么来量？ · 赵祖亮</title><meta name="description" content="11月10日，广发海外电子通信一份报告上有一个数据：预计SpaceX到2028年将部署约5GW太空算力，对应约1万柜计算设备。"><link rel="canonical" href="https://doubixie.com/zh/essays/space-compute-014-measuring-compute/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/space-compute-014-measuring-compute/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/space-compute-014-measuring-compute/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/space-compute-014-measuring-compute/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="太空算力014：算力到底该用什么来量？ · 赵祖亮"><meta property="og:description" content="11月10日，广发海外电子通信一份报告上有一个数据：预计SpaceX到2028年将部署约5GW太空算力，对应约1万柜计算设备。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/space-compute-014-measuring-compute/"><meta property="og:image" content="https://doubixie.com/covers/space-compute-014-measuring-compute.jpg"><meta property="article:published_time" content="2026-11-16T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="太空算力014：算力到底该用什么来量？ · 赵祖亮"><meta name="twitter:description" content="11月10日，广发海外电子通信一份报告上有一个数据：预计SpaceX到2028年将部署约5GW太空算力，对应约1万柜计算设备。"><meta name="twitter:image" content="https://doubixie.com/covers/space-compute-014-measuring-compute.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/space-compute-014-measuring-compute/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-11-16T00:00:00.000Z">2026-11-16</time> <span>6 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">太空算力</span> </div> <h1>太空算力014：算力到底该用什么来量？</h1> <p class="entry-desc">11月10日，广发海外电子通信一份报告上有一个数据：预计SpaceX到2028年将部署约5GW太空算力，对应约1万柜计算设备。</p>  <div class="entry-meta"><span class="badge badge-muted">Space Compute</span><span class="badge badge-muted">Benchmarks</span><span class="badge badge-muted">Computing Infrastructure</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/space-compute-014-measuring-compute/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/space-compute-014-measuring-compute.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><p>11月10日，广发海外电子通信一份报告上有一个数据：预计SpaceX到2028年将部署约5GW太空算力，对应约1万柜计算设备。来源[1]</p>
+<p><img src="/essays/space-compute-014-measuring-compute/figure-01.jpg" alt="广发证券关于 SpaceX 的预测节选"></p>
+<p>公开转载页的关键句裁切、分行拼排，原文未重绘。5GW为预测部署规模。来源：韭研公社，2026-11-10。</p>
+<p>而科技日报今年2月报道三体计算星座首发任务时，用的是另一套数字：单星最高744TOPS，整体在轨算力5POPS。来源[2]</p>
+<p><img src="/essays/space-compute-014-measuring-compute/figure-02.jpg" alt="配图 2：公开转载页的关键句裁切、分行拼排，原文未重绘"></p>
+<p>同页两处原文局部，省去中间无关段落，保留首发任务与披露日期。来源：科技日报，新华网2026-02-13转载。</p>
+<p>一个是未来预测，一个是当时的在轨披露。</p>
+<p>但先不谈进度，同样在太空算力领域，为什么有人用GW，有人用TOPS？</p>
+<p>或者，5GW又能换成多少POPS？</p>
+<p>这个度量衡问题，把我卡住了。</p>
+<p><img src="/essays/space-compute-014-measuring-compute/figure-03.jpg" alt="Starcloud-1 项目网页所用的发射视频画面"></p>
+<p>Starcloud-1项目页面所用的发射视频封面，画面标注Bandwagon-4。来源：Starcloud官网；非算力性能测试图。</p>
+<p>● ● ●</p>
+<p>那首先，肯定是能找到的，报道中出现过的，太空算力的几类口径摆在一起看看。</p>
+<table>
+<thead>
+<tr>
+<th>口径</th>
+<th>常见写法与例子</th>
+<th>实际在量什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>设备数量</td>
+<td>多少颗卫星、多少柜设备、多少块芯片；如三体首发12星、Starcloud-1搭载H100</td>
+<td>部署或计划部署的硬件数量，能力还取决于配置</td>
+</tr>
+<tr>
+<td>功率规模</td>
+<td>kW、MW、GW；如广发预测的约5GW</td>
+<td>供电或用电容量，需要区分系统边界与峰值、持续值</td>
+</tr>
+<tr>
+<td>运算吞吐</td>
+<td>TOPS、POPS、FLOPS；如744TOPS、5POPS</td>
+<td>每秒运算次数，需要说明运算类型、精度与测试条件</td>
+</tr>
+<tr>
+<td>模型规模</td>
+<td>多少亿参数；如三体部署的80亿参数模型</td>
+<td>模型大小，不直接等于运行速度或计算性能</td>
+</tr>
+<tr>
+<td>任务表现</td>
+<td>处理时长、识别准确率等</td>
+<td>在具体任务中算得多快、结果怎样</td>
+</tr>
+</tbody>
+</table>
+<p>三体的模型与任务信息见前述科技日报报道；H100搭载情况见Starcloud官方介绍[3]。这些指标并非都在直接测量算力，都被用来说明项目的规模和能力。</p>
+<p>把它们放在一起，会发现一个有意思的现象：<strong>太空算力这样一种新的基础设施，正在借用各个组成行业的尺子，解释自己。</strong></p>
+<p>在这些报道里，电力行业量功率，计算机行业量运算，航天行业数卫星。每把尺子都能量到一部分，从这些部分到整体，还需要把关系接起来。</p>
+<p>● ● ●</p>
+<p>这些差异，有技术上的原因，也有工程和产业上的考量。</p>
+<p>计算本身就有不同做法。同一块英伟达B200，联想公布的FP16稠密计算性能为2.25PFLOPS，FP4结构化稀疏计算则为18PFLOPS。数字差八倍，硬件没换，精度和计算条件变了。低精度和稀疏计算有实际价值，但不能把这种差异直接理解成所有任务都快八倍。产品规格[4]</p>
+<p><img src="/essays/space-compute-014-measuring-compute/figure-04.jpg" alt="配图 4：计算本身就有不同做法"></p>
+<p>B200规格原页。表中斜线前后分别是不启用／启用结构化稀疏的数值，底部脚注保留。来源：Lenovo Press。</p>
+<p>到了工程层面，芯片能算多少次，还得看卫星能否供得起电、排得出热。前面几篇讨论过，算力载荷增加，太阳翼、储能、供配电和散热系统都要跟上。功率因此成为设计和建设的重要入口。</p>
+<p><img src="/essays/space-compute-014-measuring-compute/figure-05.jpg" alt="配图 5：到了工程层面，芯片能算多少次，还得看卫星能否供得起电、排得出热"></p>
+<p>SpaceX AI1早期概念图局部，中文说明为本篇添加。用于说明太阳翼、计算载荷和展开式散热器的关系，不作为当前规格或在轨实测。来源：Light Reading，2026-08-25。[7]</p>
+<p>产业参与者又各有自己的账。广发报告从机柜和功耗估算规模，接着讨论PCB、散热、组装和太阳能供应链。对这些环节，GW便于推算配套需求；计算设备供应商更关注性能，服务买方则关心任务完成时间、质量和费用。报告公开转载[1]</p>
+<p><img src="/essays/space-compute-014-measuring-compute/figure-06.jpg" alt="配图 6：产业参与者又各有自己的账"></p>
+<p>报告将算力建设映射至PCB、散热、组装和太阳能供应链。图为原页条目左侧局部，右侧后文略；仅展示报告关注点，不代表供应订单已确认。来源：韭研公社公开转载，2026-11-10。</p>
+<p>所以，这些口径并非随意选择。</p>
+<p>它们既反映技术差异，也带着各个行业原有的关注点。</p>
+<p>大家现在看太空算力，往往还是从自己熟悉的那一部分看过去。</p>
+<p>● ● ●</p>
+<p>但我觉得，随着它成为完整的基础设施，最终还是会走向一套共同的度量衡，而且核心会回到运算本身。</p>
+<p>GW刻画的是功率规模，离计算能力还隔着芯片、软件和工作负载。</p>
+<p>Token更贴近模型与应用的输入输出，用它作为整个算力体系的基础尺度，又会受具体模型和任务影响。</p>
+<p>相比之下，运算更接近这种资源本身的含义。</p>
+<p>当然还比较远，这需要把运算类型、精度和测量方法约定清楚，让不同设备提供的同类能力能够相互比较。</p>
+<p>现有TOPS、FLOPS提供了起点，围绕它们还需要形成共同认可的能力、质量和交付标准。</p>
+<p>这让我想到电之于工业。</p>
+<p>发电技术可以不同，工厂设备也各不相同，功率和电量却有共同的计量依据，电表也有相应的检验标准。工厂买电，不必先研究每座电厂的发电机配置，就能核算用量和成本。电力计量说明[5]、IEC电能表标准[6]</p>
+<p><img src="/essays/space-compute-014-measuring-compute/figure-07.jpg" alt="配图 7：工厂买电，不必先研究每座电厂的发电机配置，就能核算用量和成本"></p>
+<p>机械式电表。来源：美国能源信息署（EIA）电力计量说明，原页注明为图库图片。</p>
+<p>算力如果也要成为广泛供应的基础资源，使用者就应当能够按需要获得它。无论来自地面还是太空，采用哪种芯片，都能依据共同的标准知道买到了什么。</p>
+<p>然后我还有有个习惯，从远景来看行业还缺什么：</p>
+<p>如果有一天，各种数字服务背后的算力都运行在太空，庞大的计算设施分布在轨道上，地球更多留给居住、生活和消费，会是怎样一种图景？</p>
+<p>人在地面学习、创造、相聚，支撑这些活动的计算从太空送达。我们仰望星空时，那里除了探索的目的地，也有正在为日常生活工作的设施。</p>
+<p>我觉得，这样的未来很美好。地球上的人，像今天用电一样，使用来自太空的算力。</p>
+<p><strong>让不同系统提供的运算有一套公认的计量标准，就是朝这个未来要走的一步。</strong></p>
+<p>封面由AI辅助绘制，为概念插画。</p>
+<p>资料来源</p>
+<p>[1] 广发海外电子通信报告公开转载
+<a href="https://www.jiuyangongshe.com/a/3ftplwyt15f">https://www.jiuyangongshe.com/a/3ftplwyt15f</a></p>
+<p>[2] 科技日报三体计算星座报道（新华网转载）
+<a href="https://www3.xinhuanet.com/tech/20260213/269a5565afda44a48c527c05f9868cfb/c.html">https://www3.xinhuanet.com/tech/20260213/269a5565afda44a48c527c05f9868cfb/c.html</a></p>
+<p>[3] Starcloud-1官方介绍
+<a href="https://www.starcloud.com/starcloud-1">https://www.starcloud.com/starcloud-1</a></p>
+<p>[4] Lenovo Press B200产品规格
+<a href="https://lenovopress.lenovo.com/lp2226-thinksystem-nvidia-b200-180gb-1000w-gpu">https://lenovopress.lenovo.com/lp2226-thinksystem-nvidia-b200-180gb-1000w-gpu</a></p>
+<p>[5] EIA电力计量说明
+<a href="https://www.eia.gov/energyexplained/electricity/measuring-electricity.php">https://www.eia.gov/energyexplained/electricity/measuring-electricity.php</a></p>
+<p>[6] IEC 62053-21电能表标准公开说明
+<a href="https://webstore.iec.ch/en/publication/28660">https://webstore.iec.ch/en/publication/28660</a></p>
+<p>[7] Light Reading：SpaceX AI1早期方案配图
+<a href="https://www.lightreading.com/satellite/with-nvidia-on-board-spacex-orbital-data-centers-to-hit-significant-scale-in-2028">https://www.lightreading.com/satellite/with-nvidia-on-board-spacex-orbital-data-centers-to-hit-significant-scale-in-2028</a></p></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485961&idx=1&sn=c877b121b22f91aa838a7901b1cb13a9" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/space-compute-013-chenguang-1/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">太空算力013：北京的辰光一号，有能力，才有选择</span> </a><a class="post-nav-item" href="/zh/essays/space-compute-015-zhongke-tiansuan/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">太空算力015：上海的中科天算，从星载计算机走向太空计算平台</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/space-compute-014-measuring-compute/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Introductory Machine Learning Book Recommendations (Deep Learning Focus) · Zuliang Zhao</title><meta name="description" content="Recommendations and reading-order advice for three foundational ML and deep learning books, plus two classics worth revisiting."><link rel="canonical" href="https://doubixie.com/2018/08/12/ML-books/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="Introductory Machine Learning Book Recommendations (Deep Learning Focus) · Zuliang Zhao"><meta property="og:description" content="Recommendations and reading-order advice for three foundational ML and deep learning books, plus two classics worth revisiting."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2018/08/12/ML-books/"><meta property="article:published_time" content="2018-08-12T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Introductory Machine Learning Book Recommendations (Deep Learning Focus) · Zuliang Zhao"><meta name="twitter:description" content="Recommendations and reading-order advice for three foundational ML and deep learning books, plus two classics worth revisiting."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2018/08/12/ML-books/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2018)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2018）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2018-08-12T00:00:00.000Z">Aug 12, 2018</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/Machine%20Learning/">Machine Learning</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="Introductory Machine Learning Book Recommendations (Deep Learning Focus)" data-title-zh="机器学习入门推荐（偏深度学习）"> Introductory Machine Learning Book Recommendations (Deep Learning Focus) </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: 机器学习入门推荐（偏深度学习） </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/ML/">#ML</a><a class="badge badge-muted" href="/tags/DL/">#DL</a> </div> </header>  <div id="archive-en-view" class="prose"> <h3 id="introductory-machine-learning-book-recommendations-deep-learning-focus">Introductory Machine Learning Book Recommendations (Deep Learning Focus)</h3>
+<h4 id="background">Background</h4>
+<ul>
+<li>
+<p>Thanks to a course my professor offered this semester—<a href="http://www-cs.ccny.cuny.edu/~jzhang/CScG0815_HighPerfML_SP2018.pdf">High-Performance Machine Learning: Systems and Applications</a>—I came across three books.</p>
+<ul>
+<li>
+<p>Anyone who has seriously thought about learning deep learning probably knows this one—the authors’ reputations speak for themselves. I started reading it back in 2017 when I was taking CS231n, and by the end of this semester I had just reached Chapter 16.<img src="https://ws2.sinaimg.cn/large/0069RVTdly1fu7vg9nlfbj30e608541i.jpg" alt="基础"></p>
+</li>
+<li>
+<p>Both the “Fish Book” and the “Lizard Book” are super hands-on and come with source code. Strictly speaking, the Lizard Book walks you through machine learning as a whole, while the Fish Book focuses on deep learning with TensorFlow.</p>
+<ol>
+<li><img src="https://ws3.sinaimg.cn/large/0069RVTdly1fu7vfi3u4qj30e706j0uf.jpg" alt="蜥蜴书"></li>
+<li><img src="https://ws4.sinaimg.cn/large/0069RVTdly1fu7vh622juj30du084gne.jpg" alt="鱼书"></li>
+</ol>
+</li>
+</ul>
+</li>
+</ul>
+<h4 id="personal-thoughts">Personal Thoughts</h4>
+<ul>
+<li>
+<p>The order I read them in was <em>Deep Learning</em>, then the Fish Book, and finally the Lizard Book—mostly because deep learning was all the hype. Looking back after finishing all three, I really should have used the Lizard Book as the main track, paired it with the Fish Book, and dipped into <em>Deep Learning</em> whenever I needed a break from coding. After all, <em>Deep Learning</em> demands a really heavy math background—it’s seriously brain-melting and makes it way too easy to feel like an idiot and give up.</p>
+</li>
+<li>
+<p>Aside from <em>Deep Learning</em>, I read both the Lizard Book and the Fish Book in English. There is an open-source Chinese translation of <em>Deep Learning</em> on GitHub at <a href="https://github.com/exacity/deeplearningbook-chinese">https://github.com/exacity/deeplearningbook-chinese</a>.</p>
+</li>
+<li>
+<p>I checked and saw the Lizard Book also has an open-source translation. Still, for code-heavy books like these, I feel like you basically get it just by reading the code and running it once—much more effective than reading prose explanations. Same goes for the Fish Book.</p>
+</li>
+<li>
+<p>Actually, the very first one I read was <em>Programming Collective Intelligence</em>, which is also well worth a read.</p>
+<ul>
+<li><img src="https://ws4.sinaimg.cn/large/0069RVTdly1fu7vzculdnj306h096gny.jpg" alt="集体智慧编程"></li>
+</ul>
+</li>
+<li>
+<p>One more fun recommendation: if you happened to have read Prof. Hang Li’s <em>Statistical Learning Methods</em>, try skimming through it again after finishing the Lizard Book and the machine learning chapters of <em>Deep Learning</em>—you’ll suddenly realize just how dense and brilliant Prof. Li’s book really is.</p>
+<ul>
+<li><img src="https://ws3.sinaimg.cn/large/0069RVTdly1fu7w2guzglj30ae06cgne.jpg" alt="统计学习方法">.</li>
+</ul>
+</li>
+</ul> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <h3 id="机器学习入门推荐偏深度学习">机器学习入门推荐（偏深度学习）</h3>
+<h4 id="缘起">缘起</h4>
+<ul>
+<li>
+<p>得益于这学期老师开的一门课：<a href="http://www-cs.ccny.cuny.edu/~jzhang/CScG0815_HighPerfML_SP2018.pdf">High-Performance Machine Learning: Systems and Applications</a>。接触了三本书。</p>
+<ul>
+<li>
+<p>只要认真考虑过学习深度学习的人估计都知道这本。作者的名头响亮透彻。我从17年开始听CS231N的时候就开始看这本。到这个学期完刚刚看到第十六章。<img src="https://ws2.sinaimg.cn/large/0069RVTdly1fu7vg9nlfbj30e608541i.jpg" alt="基础"></p>
+</li>
+<li>
+<p>鱼书和蜥蜴书都是带源码操作性极其强的书，其实真的要说蜥蜴书是整体带着走了一遍机器学习，而鱼书是结合TensorFlow集中在深度学习。</p>
+<ol>
+<li><img src="https://ws3.sinaimg.cn/large/0069RVTdly1fu7vfi3u4qj30e706j0uf.jpg" alt="蜥蜴书"></li>
+<li><img src="https://ws4.sinaimg.cn/large/0069RVTdly1fu7vh622juj30du084gne.jpg" alt="鱼书"></li>
+</ol>
+</li>
+</ul>
+</li>
+</ul>
+<h4 id="个人心得">个人心得</h4>
+<ul>
+<li>
+<p>我看的顺序是Deep Learning，然后鱼书最后蜥蜴书。因为深度学习实在是太火了。三本书看完之后才回头看看其实应该先以蜥蜴书未主线，然后配合鱼书。代码累了看看Deep Learning这样。毕竟Deep Learning 这本要求的数学基础极其深。实在烧脑。太容易让自己觉得自己就是一个傻子然后放弃。</p>
+</li>
+<li>
+<p>除了Deep Learning，蜥蜴书和鱼书我都看的英文版。Deep learning 在github 上的开源中文翻译。<a href="https://github.com/exacity/deeplearningbook-chinese%E3%80%82">https://github.com/exacity/deeplearningbook-chinese。</a></p>
+</li>
+<li>
+<p>蜥蜴书我看了下也有开源翻译。但是代码这种书，个人感觉，基本上看着代码运行一遍就懂了。比看文字说明好用很多。鱼书同理。</p>
+</li>
+<li>
+<p>其实我最早看的是集体智慧编程，也很值得一看。</p>
+<ul>
+<li><img src="https://ws4.sinaimg.cn/large/0069RVTdly1fu7vzculdnj306h096gny.jpg" alt="集体智慧编程"></li>
+</ul>
+</li>
+<li>
+<p>这里还有一个很有意思的推荐，如果你恰巧看了李航老师的统计学习方法。看完蜥蜴书和Deep Learning机器学习部分之后。可以再快速的读一下这本书，就会意识到李航老师的干货有多牛逼。</p>
+<ul>
+<li><img src="https://ws3.sinaimg.cn/large/0069RVTdly1fu7w2guzglj30ae06cgne.jpg" alt="统计学习方法">。</li>
+</ul>
+</li>
+</ul> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2018/08/13/ubers/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">A Quick Story from an Uber Pool Ride</span> </a> <a class="post-nav-item" href="/2018/07/26/paper-0723-0726/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">Paper Notes: 0723–0726</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

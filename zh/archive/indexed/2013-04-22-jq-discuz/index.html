@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2013/04/22/jq-discuz/"><title>原来jquery和discuz还是有冲突的</title><meta http-equiv="refresh" content="0;url=/2013/04/22/jq-discuz/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>原来jquery和discuz还是有冲突的</h1> <span data-pagefind-meta="result_url:/2013/04/22/jq-discuz/?lang=zh"></span> <p>在作discuz的一个template 的时候需要做一个banner的效果，想到之前下过一个nivo-slider。嵌套到模块里面一切正常。但是使用diy的时候就无法正常加载js。刚开始怀疑是和一些基础的方法冲突了。后来发现这个控件用到了jq1.9.0。</p>
+<p>google了下发现jq定义的$()和common.js一样，就无法使用。截取了一个方法</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span> 1、打开discuz中共用的header.hrm文件，在&#x3C;script type="text/javascript" src="{$jspath}common.js?{VERHASH}">&#x3C;/script>下面加载jQuery&#x3C;script type="text/javascript" src="{$jspath}jquery.js?{VERHASH}">&#x3C;/script>。</span></span>
+<span class="line"><span>2、这里两种情况，一种是直接在文档中写js代码</span></span>
+<span class="line"><span>&#x3C;script language="javascript" type="text/javascript"> </span></span>
+<span class="line"><span>&#x3C;!--  </span></span>
+<span class="line"><span>var jq = jQuery.noConflict();</span></span>
+<span class="line"><span>jq(document).ready(function(){  </span></span>
+<span class="line"><span>    jq("select").sSelect();  </span></span>
+<span class="line"><span>})  </span></span>
+<span class="line"><span>--> </span></span>
+<span class="line"><span>&#x3C;/script> </span></span>
+<span class="line"><span>这里我自定义的函数名就是jq，还有一种情况是外链一个js文件，情况是一样的，只要在这个js文件开头加上var jq = jQuery.noConflict();，然后下面用到$的地方都替换为自定义函数名jq就可以了。</span></span></code></pre>
+<h3 id="我会告诉你最后我妥协了使用了common中的runslideshow作了一个大幻灯么">我会告诉你最后我妥协了使用了common中的runslideshow();作了一个大幻灯么。</h3>
+<blockquote>
+<p>runslideshow();</p>
+</blockquote>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>&#x3C;div class="slidebox">&#x3C;!--幻灯片开始--></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;div class="slideshow"> &#x3C;/div>&#x3C;!--图片展示--></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;div class="slidebar"> &#x3C;/div>&#x3C;!--幻灯片控制展示--></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;/div>&#x3C;!--幻灯片结束--></span></span></code></pre>
+<p>##很简单的幻灯</p>
+<p>[loop]<br>
+<em>[Archived image unavailable in 2013–2019 mirror: {pic}]</em><br>
+[/loop]</p>
+<p>[loop1]{currentorder}[/loop1]</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>&#x3C;script type="text/javascript"></span></span>
+<span class="line"><span>    runslideshow();</span></span>
+<span class="line"><span>&#x3C;/script></span></span></code></pre>
+<h3 id="幻灯的速度">幻灯的速度</h3>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>在&#x3C;div class="slidebox" >增加参数  如下代码  其中 timestep="3000"  为毫秒 </span></span></code></pre>
+<h3 id="多个图片">多个图片</h3>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>&#x3C;div class="slidebox"  slidenum="3" slidestep="1"></span></span>
+<span class="line"><span>其中  slidenum="3"  表示显示数量  ， slidestep="1" 表示每点击一次左右按扭 移动的次数</span></span></code></pre> </article> <p data-pagefind-ignore><a href="/2013/04/22/jq-discuz/?lang=zh">前往博客原网址 →</a></p> </body></html>

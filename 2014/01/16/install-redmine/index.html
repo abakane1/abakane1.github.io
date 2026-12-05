@@ -1,0 +1,192 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Redmine Installation Notes · Zuliang Zhao</title><meta name="description" content="Troubleshooting notes from installing Redmine 2.4.2 on Windows Server 2003 RC2 with Apache, MySQL, Ruby, and HTTPS SVN."><link rel="canonical" href="https://doubixie.com/2014/01/16/install-redmine/"><meta property="og:site_name" content="Zuliang Zhao"><meta property="og:title" content="Redmine Installation Notes · Zuliang Zhao"><meta property="og:description" content="Troubleshooting notes from installing Redmine 2.4.2 on Windows Server 2003 RC2 with Apache, MySQL, Ruby, and HTTPS SVN."><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/2014/01/16/install-redmine/"><meta property="article:published_time" content="2014-01-16T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Redmine Installation Notes · Zuliang Zhao"><meta name="twitter:description" content="Troubleshooting notes from installing Redmine 2.4.2 on Windows Server 2003 RC2 with Apache, MySQL, Ruby, and HTTPS SVN."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="Zuliang Zhao (RSS)" href="/rss.xml"><link rel="alternate" type="application/atom+xml" title="Zuliang Zhao (Atom)" href="/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/" aria-label="Home"> <img src="/images/avatar-wechat.png" alt="Zuliang Zhao"> </a> </div> <div class="masthead-center"> <a class="brand" href="/">Zuliang Zhao</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/2014/01/16/install-redmine/?lang=zh" aria-label="切换到中文" lang="zh-CN" data-switch-lang="zh" data-legacy-switch>中文</a> <a class="icon-btn" href="/search/" aria-label="Search" title="Search">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light / dark theme" title="Toggle light / dark theme"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/rss.xml" title="Subscribe via RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="Main navigation"> <a class="nav-link" href="/"> Home </a><a class="nav-link" href="/essays/"> Essays </a><a class="nav-link" href="/notes/"> Notes </a><a class="nav-link" href="/reading/"> Reading </a><a class="nav-link" href="/map/" aria-current="page"> Map </a><a class="nav-link" href="/about/"> About </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body="true" data-pagefind-filter="scope:archive" data-pagefind-meta="section:Archive"> <div class="archive-banner" data-pagefind-ignore> <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;"> <div data-english-only="archive"> <strong>Legacy Archive (2014)</strong>:  
+Originally written in Chinese on doubixie.com and translated into English for this edition.  <a href="/archive/">All archive posts</a> · <a href="/">Home</a> </div> <p data-chinese-only="archive" lang="zh-CN" hidden> <strong>早期博客（2014）</strong> · <a href="/zh/archive/">全部旧文</a> · <a href="/zh/">首页</a> </p> <div class="search-tabs language-toggle" role="group" aria-label="Language view" data-language="archive" data-pagefind-ignore> <button class="search-tab" type="button" data-lang-btn="en" aria-pressed="true" aria-controls="archive-en-view">English</button> <button class="search-tab" type="button" data-lang-btn="zh" aria-pressed="false" aria-controls="archive-zh-view" lang="zh-CN">中文原文</button> </div> <script type="module">document.querySelectorAll("[data-language]").forEach(g=>{const l=g.dataset.language,c=document.getElementById(`${l}-en-view`),o=document.getElementById(`${l}-zh-view`),r=document.getElementById(`${l}-post-title`),h=document.querySelectorAll(`[data-english-only="${l}"]`);if(!c||!o||!r)return;const f=document.querySelectorAll(`[data-chinese-only="${l}"]`),i=g.querySelectorAll("[data-lang-btn]"),a=l==="archive"?document.querySelector("[data-legacy-switch]"):null,y=a?document.querySelectorAll("[data-legacy-neighbor]"):[];function s(t){if(!c||!o||!r||(c.hidden=t,o.hidden=!t,h.forEach(e=>{e.hidden=t}),f.forEach(e=>{e.hidden=!t}),r.textContent=(t?r.dataset.titleZh:r.dataset.titleEn)??"",r.lang=t?"zh-CN":"en",i.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.langBtn===(t?"zh":"en")))),!a))return;const n=t?"en":"zh";a.textContent=t?"EN":"中文",a.lang=t?"en":"zh-CN",a.setAttribute("aria-label",t?"Switch to English":"切换到中文"),a.dataset.switchLang=n,a.href=`?lang=${n}`,y.forEach(e=>{const d=new URL(e.href);t?d.searchParams.set("lang","zh"):d.searchParams.delete("lang"),e.href=d.href})}function u(t){if(s(t),!a)return;const n=t?"zh":"en";try{localStorage.setItem("doubixie-lang",n)}catch{}const e=new URL(location.href);e.searchParams.set("lang",n),history.replaceState(null,"",e)}if(i.forEach(t=>t.addEventListener("click",()=>u(t.dataset.langBtn==="zh"))),a){const t=new URL(location.href).searchParams.get("lang");let n;try{n=localStorage.getItem("doubixie-lang")}catch{}s(t==="zh"||!t&&n==="zh"),a.addEventListener("click",e=>{e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||(e.preventDefault(),u(a.dataset.switchLang==="zh"))})}});</script> </div> </div> <header class="article-header"> <div class="entry-meta"> <a href="/archive/" data-english-only="archive">Archive</a> <a href="/zh/archive/" data-chinese-only="archive" hidden>早期博客</a> <span>·</span> <time datetime="2014-01-16T00:00:00.000Z">Jan 16, 2014</time> <span id="vercount_container_page_pv" style="display: none;"> <span>·</span> <span id="vercount_value_page_pv"></span> views
+</span> <span class="source-label" data-english-only="archive">Early Blog</span> <span class="badge badge-muted" data-english-only="archive">EN ← CN</span> <a class="badge" href="/categories/Web/">Web</a> </div> <h1 id="archive-post-title" data-pagefind-meta="title" data-title-en="Redmine Installation Notes" data-title-zh="redmine 安装手记"> Redmine Installation Notes </h1> <p class="entry-desc" id="archive-orig-subtitle" data-english-only="archive" data-pagefind-ignore style="font-size: 0.88rem; color: var(--text-muted);">
+Original Chinese title: redmine 安装手记 </p> <div class="entry-meta" style="margin-top: 0.65rem; margin-bottom: 0;"> <a class="badge badge-muted" href="/tags/svn/">#svn</a><a class="badge badge-muted" href="/tags/pm/">#pm</a><a class="badge badge-muted" href="/tags/redmine/">#redmine</a> </div> </header>  <div id="archive-en-view" class="prose"> <ul>
+<li>
+<p>I saw the other project team using Redmine and it looked pretty great. Coincidentally, the team I lead also needed project management software, so I looked up some docs and decided to set one up myself.</p>
+</li>
+<li>
+<p>Environment: Win2003 RC2</p>
+</li>
+<li>
+<p>Using the one-click installer went very smoothly—it comes bundled with Apache, MySQL, Ruby, and Rails, and ran without much trouble.</p>
+</li>
+<li>
+<p>However, the server already had MySQL and Apache installed, so I thought I’d tinker a bit and integrate everything together.</p>
+</li>
+<li>
+<p>Redmine version was 2.4.2, MySQL 5.5, Ruby 1.9.3, Rails 4.0.2. Installing Ruby and Rails manually is really a hassle, so I still relied on RailsInstaller. One-click install, and here’s how to verify the installation:</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>cmd</span></span>
+<span class="line"><span>rails -v</span></span>
+<span class="line"><span>ruby -v</span></span></code></pre>
+</li>
+<li>
+<p>As long as you can see the version numbers, you’re good.</p>
+</li>
+<li>
+<p>Install the MySQL driver for Ruby. Since I’m using MySQL 5.5 and Ruby 1.9.3, I needed the <code>mysql2</code> gem:</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>gem install mysql2 -- --with-mysql-dir="your mysql directory"</span></span>
+<span class="line"><span>For example, my MySQL came from the XAMPP package,</span></span>
+<span class="line"><span>so it would be: gem install mysql2 -- --'with-mysql-dir="D:\xampp\mysql"'</span></span></code></pre>
+</li>
+<li>
+<p>Then switch to the Redmine directory and run bundle install:</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>gem install bundler</span></span>
+<span class="line"><span>bundle install without development test sqlite postgresql </span></span></code></pre>
+</li>
+<li>
+<p>Usually, here’s where the trouble starts:</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>Generate session</span></span>
+<span class="line"><span>rake generate_secret_token</span></span></code></pre>
+<h1 id="highlighting-this-because-its-the-issue-it-complains-it-cant-find-mysql2so">Highlighting this because it’s the issue: it complains it can’t find mysql2.so</h1>
+</li>
+<li>
+<p>Things I already tried that didn’t work:</p>
+<ol>
+<li>Even though that file is definitely right there on disk.</li>
+<li>Downloaded <code>libmysql.dll</code> from the official MySQL site and put it into Ruby’s <code>bin</code> directory—no luck.</li>
+<li>Tried using <code>mysql</code> instead of <code>mysql2</code>—same error saying it couldn’t find the package.</li>
+<li>Configured environment variables for SVN—still didn’t work.</li>
+</ol>
+</li>
+</ul>
+<h1 id="ended-up-going-back-to-the-one-click-installer-only-to-hit-another-snag-svn-couldnt-check-out-over-https">Ended up going back to the one-click installer, only to hit another snag: SVN couldn’t check out over HTTPS</h1>
+<p>Found this workaround online:</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>1. Open cmd and enter:</span></span>
+<span class="line"><span>cd &#x3C;%redmine_folder%></span></span>
+<span class="line"><span>svn --config-dir webserverRedmine co https://&#x3C;target_SVN_URL> &#x3C;folder_name> (any folder name works; it will be created in cmd's current working directory with synced content from the SVN server, and can be deleted afterward).</span></span>
+<span class="line"><span>After running the command, you'll be prompted for your SVN username and password, and then asked: "Permanently store SSL credentials?" Enter p to confirm.</span></span>
+<span class="line"><span>This creates a webserverRedmine directory inside the Redmine folder containing the SSL credentials for that SVN repo.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>2. Edit subversion_adapter.rb under &#x3C;%redmine_folder%>\lib\redmine\scm\adapters\</span></span>
+<span class="line"><span>    Change it to:</span></span>
+<span class="line"><span>    def credentials_string </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    str = '' </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    str &#x3C;&#x3C; " --username #{shell_quote(@login)}" unless @login.blank? </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    str &#x3C;&#x3C; " --password #{shell_quote(@password)}" unless @login.blank? || @password.blank? </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    str &#x3C;&#x3C; " --trust-server-cert --no-auth-cache --non-interactive --config-dir \"redmine_folder\""  </span></span>
+<span class="line"><span>    //(Note: do not include a trailing slash on the folder path) </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    str </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    end </span></span></code></pre>
+<ul>
+<li>That ended up breaking the whole connection, causing the entire site to throw a server timeout.</li>
+<li>And just like that, an entire afternoon and evening were gone. To be continued.</li>
+</ul> </div> <div id="archive-zh-view" class="prose" lang="zh-CN" hidden data-pagefind-ignore> <ul>
+<li>
+<p>在的项目组用redmine看着很不错。凑巧自己带的团队也需要一个项目管理的软件，就查了资料准备自己搭建一个。</p>
+</li>
+<li>
+<p>环境，win2003 RC2</p>
+</li>
+<li>
+<p>使用一键安装很顺利，自带apache mysql ruby rails 跑起来也没多大问题。</p>
+</li>
+<li>
+<p>但是服务器上已经有装好的mysql 和apahce 就想着折腾下倒腾到一块吧。</p>
+</li>
+<li>
+<p>redmine 用的2.4.2 mysql 5.5 ruby 1.9.3 rails 4.0.2 装ruby rails 实在是麻烦，还是依赖了railsinstaller。一键安装，测试安装的方法</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>cmd</span></span>
+<span class="line"><span>rails -v</span></span>
+<span class="line"><span>ruby -v</span></span></code></pre>
+</li>
+<li>
+<p>能看到版本号就ok了。</p>
+</li>
+<li>
+<p>安装ruby能用的mysql 驱动。因为我用的mysql 5.5 和ruby 1.9.3 用到了mysql2的包</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>gem install mysql2 -- --with-mysql-dir="your mysql directory"</span></span>
+<span class="line"><span>例如我的mysql 是用的xampp包</span></span>
+<span class="line"><span>就会是 gem install mysql2 -- --'with-mysql-dir="D:\xampp\mysql"'</span></span></code></pre>
+</li>
+<li>
+<p>然后切到redmine 的目录做bundle 安装。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>gem install bundler</span></span>
+<span class="line"><span>bundle install without development test sqlite postgresql </span></span></code></pre>
+</li>
+<li>
+<p>一般来说问题来了</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>做session</span></span>
+<span class="line"><span>rake generate_secret_token</span></span></code></pre>
+<h1 id="因为是问题所以突出提示找不到mysql2so包">因为是问题所以突出，提示找不到mysql2.so包</h1>
+</li>
+<li>
+<p>已经试验过没有的办法</p>
+<ol>
+<li>而这个文件确确实实是能找得到的。</li>
+<li>找mysql 官网上的libmysq.dll加入到ruby 的bin 中，无效</li>
+<li>使用mysql 而不是mysql2 同样提示找不到这个包。</li>
+<li>给svn配了环境变量也不行。</li>
+</ol>
+</li>
+</ul>
+<h1 id="实在不行还是用了一键安装但是svn因为是https的问题又无法check-out">实在不行还是用了一键安装，但是svn因为是https的问题又无法check out</h1>
+<p>网上找的方法</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>1. 打开cmd ， 输入：</span></span>
+<span class="line"><span>cd &#x3C;%redmine所在文件夹%></span></span>
+<span class="line"><span>svn --config-dir webserverRedmine co https://&#x3C;目标SVN地址> &#x3C;文件夹名>（文件夹名随意，该文件夹会生成在cmd的当前工作目录，是从svn服务器上同步下来的内容，可以删除）。</span></span>
+<span class="line"><span>命令输入完成后，会出现提示，输入svn用户名和密码，然后又提示：“是否永久保存ssl凭证?”输入p确定。</span></span>
+<span class="line"><span>此时会在redmine所在文件夹下生成webserverRedmine目录，目录内容为该SVN的ssl凭证。</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>2. 修改&#x3C;%redmine所在文件夹%>\lib\redmine\scm\adapters\文件夹下subversion_adapter.rb的内容。</span></span>
+<span class="line"><span>    修改为：</span></span>
+<span class="line"><span>    def credentials_string </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    str = '' </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    str &#x3C;&#x3C; " --username #{shell_quote(@login)}" unless @login.blank? </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    str &#x3C;&#x3C; " --password #{shell_quote(@password)}" unless @login.blank? || @password.blank? </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    str &#x3C;&#x3C; " --trust-server-cert --no-auth-cache --non-interactive --config-dir \"redmine所在文件夹\""  </span></span>
+<span class="line"><span>    //（注意：路径最后的文件夹不要加斜杠） </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    str </span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    end </span></span></code></pre>
+<ul>
+<li>会让整个链接断开，整个网站都出现server time out</li>
+<li>确实这样一个下午和晚上就过去了。待续。</li>
+</ul> </div> <nav class="post-nav" aria-label="Archive navigation" data-pagefind-ignore> <a class="post-nav-item" href="/2014/07/23/css-note/" data-legacy-neighbor> <span class="post-nav-label">← Newer in Archive</span> <span class="post-nav-title">CSS Notes: Image Grid Spacing &amp; Alignment</span> </a> <a class="post-nav-item" href="/2013/12/29/svn-update-linux-nignx/" data-legacy-neighbor> <span class="post-nav-label">Older in Archive →</span> <span class="post-nav-title">Fixing SVN Update Failures Behind an Nginx Server</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">Zuliang Zhao</div> <div style="max-width: 52ch;">AI, compute, books, and life — a personal central kitchen gathering over a decade of essays, notes, and reading.</div> <div class="footer-links"> <a href="/essays/">Essays</a><a href="/notes/">Notes</a><a href="/reading/">Reading</a><a href="/map/">Map &amp; Timeline</a><a href="/archive/">Archive (2013–2019)</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a><a href="/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a>  </div> <div>
+© 2026 Zuliang Zhao · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> views </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

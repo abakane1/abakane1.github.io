@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>当AI开始写AI，我该信几分？ · 赵祖亮</title><meta name="description" content="工程师每天合并的代码量是2024年的8倍——不是加班，是一个人干了八个人的活。4月，Claude交付了800多个修复，把一类API错误率降了1000倍，工程师估算人类要花四年。"><link rel="canonical" href="https://doubixie.com/zh/essays/how-far-should-we-trust-ai-building-ai/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/how-far-should-we-trust-ai-building-ai/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/how-far-should-we-trust-ai-building-ai/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/how-far-should-we-trust-ai-building-ai/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="当AI开始写AI，我该信几分？ · 赵祖亮"><meta property="og:description" content="工程师每天合并的代码量是2024年的8倍——不是加班，是一个人干了八个人的活。4月，Claude交付了800多个修复，把一类API错误率降了1000倍，工程师估算人类要花四年。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/how-far-should-we-trust-ai-building-ai/"><meta property="og:image" content="https://doubixie.com/covers/how-far-should-we-trust-ai-building-ai.svg"><meta property="article:published_time" content="2026-06-09T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="当AI开始写AI，我该信几分？ · 赵祖亮"><meta name="twitter:description" content="工程师每天合并的代码量是2024年的8倍——不是加班，是一个人干了八个人的活。4月，Claude交付了800多个修复，把一类API错误率降了1000倍，工程师估算人类要花四年。"><meta name="twitter:image" content="https://doubixie.com/covers/how-far-should-we-trust-ai-building-ai.svg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/how-far-should-we-trust-ai-building-ai/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#一">一</a></li><li><a href="#二">二</a></li><li><a href="#三">三</a></li><li><a href="#四">四</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-06-09T00:00:00.000Z">2026-06-09</time> <span>8 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">AI 自我进化</span> </div> <h1>当AI开始写AI，我该信几分？</h1> <p class="entry-desc">工程师每天合并的代码量是2024年的8倍——不是加班，是一个人干了八个人的活。4月，Claude交付了800多个修复，把一类API错误率降了1000倍，工程师估算人类要花四年。</p>  <div class="entry-meta"><span class="badge badge-muted">Anthropic</span><span class="badge badge-muted">AI Self-Evolution</span><span class="badge badge-muted">Engineering</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/how-far-should-we-trust-ai-building-ai/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/how-far-should-we-trust-ai-building-ai.svg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><p>6月1日，Anthropic秘密提交了IPO申请。三天后，6月4日，他们发了一篇文章。</p>
+<p>文章里有一些数据还挺有意思的。</p>
+<p>截至今年5月，代码库超过80%由Claude编写。2025年初还是个位数，一年多翻了快十倍。工程师每天合并的代码量是2024年的8倍——不是加班，是一个人干了八个人的活。4月，Claude交付了800多个修复，把一类API错误率降了1000倍，工程师估算人类要花四年。</p>
+<p>这些数据是Anthropic自己发布的。得夸一句：他们很诚实。文章直接写了”代码行数不完美，8倍几乎肯定高估了真实生产力”。自己发布、自己承认高估——这比大部分公司实诚得多。</p>
+<p>不过有一个时间点值得注意：<strong>秘密提交IPO和发这篇文章，只隔了三天。</strong> 上市前讲故事，所有公司都做。这不是阴谋，是资本市场的日常操作。但时机敏感不等于数据作假——这三件事让这篇文章的可信度比表面看起来高：</p>
+<p>第一，他们主动承认高估。IPO前自揭短板，不太像纯PR。第二，部分数据有公开基准可交叉验证，比如SWE-bench上的代码能力提升，外部能复现。第三，那些员工引语不是PR口吻——原文脚注明确写了这些是内部讨论中的真实表达，不代表公司官方立场。PR不会写”我不知道自己到底一直在干什么了”。</p>
+<p>还有一个独立验证：原文引用了METR的外部研究，指出开发者会系统性地高估AI的生产力提升——他们连”自己人怎么看自己人”都找第三方确认过一遍。这种自我纠偏意识，在IPO前发文章的公司里不多见。</p>
+<p>所以我的态度是：<strong>带着问号看，但别急着否定。</strong></p>
+<hr>
+<h2 id="一">一</h2>
+<p>这篇文章里还有几组数据，值得单独拿出来。</p>
+<p>开放任务成功率半年涨了50个百分点——原文只说终点是76%，起点26%是我倒推的，但也八九不离十。什么叫”开放任务”？问题描述模糊、工程师自己也不确定答案长什么样——Claude在迅速逼近。一句话：<strong>AI现在能啃硬骨头了，不是只做重复劳动。</strong></p>
+<p>研究判断力方面，2025年11月，Claude Opus 4.5在51%的情况下给出的研究决策比人类更好。到今年4月，Mythos Preview变成了64%。注意，这不是”代码写完没bug”这种可量化指标——是”我们不知道该不该做这个实验，让AI来判断”。它正在进入原来只有资深研究员才能坐的位置。一句话：<strong>AI不是在执行命令，它开始帮你做判断了。</strong></p>
+<p>还有一个数据原文里提到了但没展开：Mythos Preview在特定任务上达到了约<strong>52倍</strong>的代码加速。作为参照，一个熟练的人类研究员需要四到八小时才能达到4倍加速——AI在特定任务上已经是人类的13倍。一句话：<strong>这不是快一点，这是换了一个物种在干活。</strong></p>
+<p>代码质量方面，去年底Claude还略逊于人类工程师，到今天大致持平，预计年内明确超越。一个自动化审查器已经能拦截约三分之一曾引发事故的bug——AI在审查AI写的代码。一句话：<strong>代码它写，质量它审——人在中间的角色到底是什么？</strong></p>
+<p>这些数据都带着问号——自报的、IPO前的、口径有选择的。不是说是假的，是说它天然需要打折。</p>
+<hr>
+<h2 id="二">二</h2>
+<p>但数字不是最让我在意的。让我停下来想的是文章里引用的一段员工原话：</p>
+<p>“在一切顺利的日子里，我忍不住觉得自己做的事都不重要了，一切都被自动化了，而且比我做得更好更快。但总有些日子，所有东西都在崩溃，我不知道为什么，那时候我才意识到，我已经不太清楚自己到底一直在干什么了。”</p>
+<p>这不是PR口吻。PR不会这么写。</p>
+<p>我的感觉是：这不叫焦虑，这是一种技术上的忧愁。Anthropic的人可能真的看到了前沿的东西——AI自我改进的速度超出了他们自己的预期，但他们不知道该怎么表达。“递归自我改进”没人听得懂，“AI可能失控”大家觉得在炒作，“对齐问题”听起来像哲学讨论。所以他们只能用商业语言——“8倍产出""80%代码”——让外面的人至少有点感觉。</p>
+<p>但我更在意的，是这段话里藏着的一个东西：<strong>当AI能做你做的事情，而且做得更好更快，你是谁？</strong></p>
+<p>哲学家理查德·桑内特在《匠人》里写过一句话：手艺是”一种持久的基本人类冲动——把一件事做好的欲望，仅仅因为你想把它做好。“这种欲望和你是谁绑定在一起。一个修了二十年摩托车的师傅，判断一辆车的毛病靠的不是说明书，是听过的几千台发动机的声音。这叫手艺。一个写了十年代码的工程师，看一段报错就知道大概是什么问题——不是因为他聪明，是因为他犯过所有可能的错。这也叫手艺。</p>
+<p>问题来了：当AI能做的事情慢慢超过你，这种绑定开始松动了。你的手艺不再是独特的。你掌握的那些技巧——不管是写代码、写报告、分析数据——突然可以被一个工具更快地完成。你回头看自己十年积累的东西，发现它好像没有那么不可替代了。</p>
+<p>这不是焦虑。这是一种身份上的摇晃。</p>
+<p>那个Anthropic工程师的感受，我觉得是真实的。不是他在夸大，是因为他真的看到了——自己做的这个AI，正在让自己十年攒下的手艺变得不那么值钱。他不知道该跟谁说，也不知道说了别人能不能懂。</p>
+<hr>
+<h2 id="三">三</h2>
+<p>文章结尾呼吁”全球协调放缓AI研发，类似核武器不扩散条约”。但立刻又补了一句：“如果减速只是让最不谨慎的人追上来，最终可能让所有人的安全受到威胁。”</p>
+<p>翻译一下：<strong>我们看到了什么，但不知道该怎么说。而且我们不敢停——我们停了，别人不会停。</strong></p>
+<p>Anthropic给了三种未来情景，第三个是”完全递归自我改进”——AI自己设计、自己训练下一代AI。一个秘密提交了IPO的公司，公开讨论这种可能性。正常PR只讲增长、只讲壁垒、只讲未来可期。不会告诉你”我们对这个世界缺乏好的直觉”，不会告诉你”对齐问题需要提前解决”。</p>
+<p>这不是恐慌叙事。这是有人在会议室里说：“这些事我们看到了，必须写出来。“然后市场部帮忙措辞了一下。他们用的那些词——“递归自我改进""对齐问题”——大部分人会直接扫过去。太前沿了，普通人没有认知背景去理解。但写这篇文章的人，可能自己也不知道读者能不能看懂。他们只是在把自己看到的、感到不安的东西，用唯一会的方式说出来。</p>
+<p>这不是坏消息。有人在认真思考怎么让AI安全地变得更强——这本身是好消息。</p>
+<hr>
+<h2 id="四">四</h2>
+<p>那看完了，该做什么？</p>
+<p>第一件事：<strong>不要只是转发。</strong> 挑一组你感兴趣的数据，自己去查一下。Anthropic说80%代码是AI写的，你去看看自己每天的工作，有多少可以被工具替代？不是恐慌，是摸底。</p>
+<p>第二件事：<strong>把它当压力测试。</strong> 这组数据到底信几分？信了可能高估，不信可能错过。你能不能基于有限的信息做出判断——这件事本身，就是AI时代最重要的能力。</p>
+<p>第三件事：<strong>拿出一部分你输得起的资源，去参与。</strong> 不是梭哈。是抽一点闲钱，或者一点时间和精力，去学一个AI工具，搞清楚它到底能干什么。这周花30分钟，用Claude Code或者别的什么工具，写一个小东西——不管是一个脚本、一份分析、一个页面。不需要多复杂。你要的不是结果，是感受。感受一下”看着AI替你干活”是什么体验。</p>
+<p>我写这个公众号，从头到尾就一个立场：**看懂它，参与它，不惧怕它。不要用傲慢的眼光去看待它。**年纪越大，经验越厚，越容易觉得”我见过，不过如此”。这是最危险的事。</p>
+<hr>
+<p>Anthropic这组数据，可以质疑，可以打折。但趋势是真的。如果你因为它发在IPO前夕就全盘否定，那你可能正在犯十年前的错。</p>
+<p><strong>数据可以打折看。趋势不能傲慢看。</strong></p>
+<hr></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484371&idx=1&sn=4a3a3721c46fe7210f2b1f123073344a" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/ai-self-evolution-008-memory/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">从 0 读懂 AI 自我进化（八）：记忆里面，还有这么多自我优化</span> </a><a class="post-nav-item" href="/zh/essays/hainan-puts-token-exports-on-the-policy-map/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">Token出海：海南写了四个字，各省都该兴奋</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/how-far-should-we-trust-ai-building-ai/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

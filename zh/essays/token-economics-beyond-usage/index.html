@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>理解 Token 经济学，不能停留在吹嘘用量上 · 赵祖亮</title><meta name="description" content="今天有人问了我一个问题：为什么 Token 成了经济学，而互联网的流量，没有成为经济。"><link rel="canonical" href="https://doubixie.com/zh/essays/token-economics-beyond-usage/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/token-economics-beyond-usage/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/token-economics-beyond-usage/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/token-economics-beyond-usage/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="理解 Token 经济学，不能停留在吹嘘用量上 · 赵祖亮"><meta property="og:description" content="今天有人问了我一个问题：为什么 Token 成了经济学，而互联网的流量，没有成为经济。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/token-economics-beyond-usage/"><meta property="og:image" content="https://doubixie.com/covers/token-economics-beyond-usage.jpg"><meta property="article:published_time" content="2026-11-14T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="理解 Token 经济学，不能停留在吹嘘用量上 · 赵祖亮"><meta name="twitter:description" content="今天有人问了我一个问题：为什么 Token 成了经济学，而互联网的流量，没有成为经济。"><meta name="twitter:image" content="https://doubixie.com/covers/token-economics-beyond-usage.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/token-economics-beyond-usage/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-11-14T00:00:00.000Z">2026-11-14</time> <span>8 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">Token 经济学</span> </div> <h1>理解 Token 经济学，不能停留在吹嘘用量上</h1> <p class="entry-desc">今天有人问了我一个问题：为什么 Token 成了经济学，而互联网的流量，没有成为经济。</p>  <div class="entry-meta"><span class="badge badge-muted">Token Economics</span><span class="badge badge-muted">AI Services</span><span class="badge badge-muted">Trust</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/token-economics-beyond-usage/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/token-economics-beyond-usage.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><p>今天有人问了我一个问题：为什么 Token 成了经济学，而互联网的流量，没有成为经济？</p>
+<p>流量当然有经济。运营商卖流量，平台卖曝光，商家买点击，围绕这些早已形成庞大的商业体系。不过，这个问题还是提醒了我：当我们热热闹闹地讨论 Token 经济时，究竟在讨论什么？</p>
+<p>如果只是把 GB 换成 Token，把通信套餐换成模型套餐，再比较谁卖得多、谁卖得便宜，那确实没有多少新意。</p>
+<p>我个人理解，值得讨论的变化，是我们正在从购买产品，进一步走向购买服务。</p>
+<p>拿写一份研究报告来说。过去，我们买电脑、买软件、买数据库。这些产品把工具和材料交到手里，接下来怎样阅读、比较、分析、组织文字，主要还是自己的事。</p>
+<p>现在，把一组材料交给 AI，可以请它提取观点、核对差异、寻找矛盾，再围绕某个问题起草分析。它当然可能出错，也需要人的判断和检查，但它已经开始承接一部分工作。</p>
+<p>购买的东西发生了变化。我付费获得的，包含了针对具体需求展开的一段工作过程。</p>
+<p>通信、云计算、软件订阅早就在提供服务。AI 更值得注意的变化，是越来越多原来需要人来完成的认知工作，开始能够通过网络随时调用。</p>
+<blockquote>
+<p>从“我买一个工具，自己做”，走向“我提出需求，请你协助完成”。Token 经济的意义，要放在这个变化里理解。</p>
+</blockquote>
+<p>Token 是模型处理和生成信息时使用的一种计量单位。它方便服务商计费，也方便用户估算用量。但用户最终需要的，是材料有没有分析清楚，代码能不能运行，问题有没有得到解决。</p>
+<p>这几件事，与消耗多少 Token 有关系，却不能画等号。</p>
+<p>● ● ●</p>
+<p>也正因为如此，我对现在动辄公布多少亿、多少万亿 Token 的宣传，总有一点无感。</p>
+<p>这些数字确实越来越大。谷歌在今年五月的 I/O 大会上公布，其各产品和服务每月处理的 Token 已超过 3200 万亿。这个数字可以帮助我们理解使用规模，但谷歌在同一段演讲里也先说了，用户怎样使用 AI，才是衡量进步的最好方式。</p>
+<p><img src="/essays/token-economics-beyond-usage/figure-01.jpg" alt="谷歌 I/O 2026 公布的各产品和服务月度 Token 处理量"></p>
+<p><em>来源：Google，2026年5月19日 I/O 演讲配图。3.2Q 即 3200 万亿；图中为谷歌披露的月度处理量，不等于付费调用量或已完成任务数。</em></p>
+<p>规模数据有它的用途。建设基础设施、安排算力、观察业务增长，都需要知道系统处理了多少需求。</p>
+<p>可到了用户这一端，我更想知道的是：这么大的处理量，让我得到的服务变好了吗？</p>
+<p>同样一份报告，模型能抓住关键矛盾，帮我省下几个小时，用了很多 Token，我觉得值得。如果它反复误解要求，改了几轮仍然没有改对，消耗也在增长，我却只会觉得累。</p>
+<p>这两种情况，在调用量的曲线上，都可能表现为增长。</p>
+<p><strong>用户为了纠正错误而多说的每一句话，也可能进入平台下一次宣传的增长数字。</strong> 如果不把这些情况分开，调用量越漂亮，未必说明服务越好。</p>
+<p>Token Maxing 的误区，就在这里。这个词常被写作 tokenmaxxing，指向一种鼓励最大化 Token 使用量的做法，甚至通过用量排行来推动员工使用 AI。</p>
+<p><img src="/essays/token-economics-beyond-usage/figure-02.png" alt="IBM 关于 Tokenmaxxing 的解释文章原文页面"></p>
+<p><em>来源：IBM Think，Dave Bergmann，What is tokenmaxxing?，2026年9月1日。原文页面截图。</em></p>
+<p>鼓励使用、鼓励探索，本身有道理。许多新能力只有用起来才会被发现，复杂任务也确实值得投入更多计算。问题出在，用了多少开始替代做成了什么，消耗本身变成了一种成绩。</p>
+<p>于是，使用者比谁烧得多，平台比谁调用量大，围观者跟着数后面的零。至于这些计算究竟承担了多少有意义的工作，反而没人仔细说了。</p>
+<p>这多少带着一点熟悉的产量叙事：产能扩了多少，产出增加多少，规模排在第几。工业化的组织能力当然重要，AI 服务也需要它来降低成本、扩大供给。但工业生产同样讲质量和效率，不能只借来一个“产量”，就把经济故事讲完。</p>
+<p>拿调用量做故事，比把服务质量讲清楚容易得多。可如果说到最后，只剩下越来越大的数字，就很容易成为平台的自嗨，用户听完仍然不知道与自己有什么关系。</p>
+<p>● ● ●</p>
+<p>从购买产品转向购买服务，还有一个更实际的变化：用户付钱之后，需要持续得到兑现。</p>
+<p>买一台电脑，配置是什么，大体能看得见。购买 AI 服务，后台究竟分配了什么模型、多少计算资源，服务能力有没有调整，用户往往难以直接判断。</p>
+<p>一个套餐名称没有变，并不意味着它所包含的服务始终一样。</p>
+<p>因此，对任何一家服务商，我都觉得应该有一个很基本的要求：服务内容和限制要说清楚，发生实质变化要让用户知道。</p>
+<p>更不能接受这样一种做法：宣传时用庞大的 Token 总量证明自己的实力，交付时却不充分告知，就压缩用户额度、降低服务规格，把原本承诺承担的工作重新推回用户手里。</p>
+<p>需要调整价格，可以说明；某项能力成本太高，可以重新设计套餐。用户有权根据新的条件决定是否继续购买。背地里减量、减服务，却让用户按照原来的承诺理解产品，这样的生意损耗的是信任。</p>
+<p>这里尤其要分清，减少计算消耗和减少服务，并不是一回事。</p>
+<p>技术进步了，用更少的 Token 就能完成同样的工作，这是效率提高，用户应当欢迎。为了省成本，把必要的分析、核验和执行环节省掉，让用户自己补回来，那就是服务缩水。</p>
+<p>假如一份材料原本能被完整分析，现在只得到一个泛泛的摘要，用户不得不继续追问，自己查漏补缺，平台可能节省了某一次回答的成本，用户的总成本却增加了。</p>
+<blockquote>
+<p>省下来的算力，如果变成了用户额外付出的时间，就不能轻易包装成效率提升。</p>
+</blockquote>
+<p>同样，反对 Token Maxing，也不能成为压缩合理服务的借口。不能一边教育用户“别只看额度”，一边又拿不出服务质量的改善。用户既不应该被鼓励为了消耗而消耗，也不应该在付费之后，为获得已经承诺的服务反复争取。</p>
+<p>● ● ●</p>
+<p>我并不希望大家因此少用 AI。</p>
+<p>恰恰相反，当 AI 能承担更多工作时，我们完全可能使用更多 Token，花更多钱，把过去做不起、来不及做的事情做起来。一个人可以反复验证自己的想法，一家小企业可以获得原本负担不起的分析和开发服务。这些新增需求，比单纯的消耗增长更值得期待。</p>
+<p>但这笔账，应该从具体的事情算起。</p>
+<p>一份分析是否达到要求，连同检查和返工，总共花了多少时间；一个程序交付以后，能否稳定运行；一项过去需要外包的工作，现在能不能以可承受的成本完成。</p>
+<p>愿意为这些结果投入更多资源，与为了把用量排行榜刷上去而投入资源，是两种不同的选择。</p>
+<p>服务也未必都能按结果收费。探索可能失败，复杂工作需要过程，按 Token 计费有它的现实合理性。只是，计费方式不能替代评价标准。服务商按什么收钱，与用户为什么愿意付钱，需要分别想清楚。</p>
+<p>回到今天那个问题，互联网流量早已形成了经济。Token 之所以值得进一步讨论，是因为它参与计量的服务，正在进入越来越多具体工作的执行过程。</p>
+<p>当我们开始购买这样的服务，平台就需要回答：它究竟替用户承担了什么，又把哪些成本留给了用户。</p>
+<p><strong>用户付钱，是希望工作得到推进，不能最后只替平台推进了用量排行榜。</strong></p>
+<p>● ● ●</p>
+<p><em>资料来源：Google I/O 2026 开幕演讲（2026年5月19日）；IBM Think《What is tokenmaxxing?》（2026年9月1日）。数据由 AI 协助整理，封面由 AI 辅助绘制。本文为个人判断，仅供参考。</em></p></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485927&idx=1&sn=12561c2137f81f5f40f3bac80718c45d" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/why-i-support-selling-tokens-on-livestreams/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">李佳琦卖Token，借采访再多说几句</span> </a><a class="post-nav-item" href="/zh/essays/guangdong-qinghai-token-factories/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">广东和青海，为什么都把“词元工厂”写进算力规划？</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/token-economics-beyond-usage/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

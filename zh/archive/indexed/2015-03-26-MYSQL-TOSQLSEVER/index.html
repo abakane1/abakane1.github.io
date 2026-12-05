@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="https://doubixie.com/2015/03/26/MYSQL-TOSQLSEVER/"><title>mysql数据迁入sqlserver</title><meta http-equiv="refresh" content="0;url=/2015/03/26/MYSQL-TOSQLSEVER/?lang=zh"></head> <body> <article data-pagefind-body data-pagefind-filter="scope:archive" data-pagefind-meta="section:早期博客"> <h1>mysql数据迁入sqlserver</h1> <span data-pagefind-meta="result_url:/2015/03/26/MYSQL-TOSQLSEVER/?lang=zh"></span> <h2 id="sqlblukcopy">SqlBlukCopy</h2>
+<ul>
+<li>
+<p>做大量数据插入的时候非常快。可以用飞的感觉。</p>
+</li>
+<li>
+<p>支持<code>DataTable</code>作为数据源，十分适合数据迁移。</p>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>/// &#x3C;summary></span></span>
+<span class="line"><span>/// Bulk Insert function</span></span>
+<span class="line"><span>/// &#x3C;/summary></span></span>
+<span class="line"><span>/// &#x3C;param name="dt">&#x3C;/param></span></span>
+<span class="line"><span>public void bulkInertInfo(DataTable dt)</span></span>
+<span class="line"><span>{</span></span>
+<span class="line"><span>    string server = "";</span></span>
+<span class="line"><span>    string db = "";</span></span>
+<span class="line"><span>    string userid = "";</span></span>
+<span class="line"><span>    string psw = "";</span></span>
+<span class="line"><span>    string desConnString = string.Format("Server={0};DataBase={1};user id={2};password={3};pooling=false", server, db, userid, psw);</span></span>
+<span class="line"><span>    SqlConnection desConnection = new SqlConnection();</span></span>
+<span class="line"><span>    SqlCommand sqlcmd = new SqlCommand();</span></span>
+<span class="line"><span>    SqlDataAdapter da = new SqlDataAdapter();</span></span>
+<span class="line"><span>    SqlBulkCopy sbc = new SqlBulkCopy(desConnString, SqlBulkCopyOptions.UseInternalTransaction);</span></span>
+<span class="line"><span>    sbc.BulkCopyTimeout = 5000; // time out</span></span>
+<span class="line"><span>    sbc.BatchSize = dt.Rows.Count; // the size of bulk.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    try</span></span>
+<span class="line"><span>    {</span></span>
+<span class="line"><span>        sbc.DestinationTableName = "iRealWeather";//the target tablename</span></span>
+<span class="line"><span>        sbc.WriteToServer(dt);</span></span>
+<span class="line"><span>    }</span></span>
+<span class="line"><span>    catch (Exception ex)</span></span>
+<span class="line"><span>    {</span></span>
+<span class="line"><span>        ex.Message.ToString();</span></span>
+<span class="line"><span>    }</span></span>
+<span class="line"><span>    finally</span></span>
+<span class="line"><span>    {       </span></span>
+<span class="line"><span>        desConnection.Close();</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>    }</span></span>
+<span class="line"><span>}</span></span></code></pre>
+</li>
+</ul> </article> <p data-pagefind-ignore><a href="/2015/03/26/MYSQL-TOSQLSEVER/?lang=zh">前往博客原网址 →</a></p> </body></html>

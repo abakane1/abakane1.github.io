@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>从 0 读懂 AI 自我进化（五）：AI 怎么教会自己 · 赵祖亮</title><meta name="description" content="上一篇讲模型怎样给自己造教材：出题、写答案、筛选，再拿来训练。"><link rel="canonical" href="https://doubixie.com/zh/essays/ai-self-evolution-05-learning-from-self-generated-feedback/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/ai-self-evolution-05-learning-from-self-generated-feedback/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/ai-self-evolution-05-learning-from-self-generated-feedback/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/ai-self-evolution-05-learning-from-self-generated-feedback/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="从 0 读懂 AI 自我进化（五）：AI 怎么教会自己 · 赵祖亮"><meta property="og:description" content="上一篇讲模型怎样给自己造教材：出题、写答案、筛选，再拿来训练。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/ai-self-evolution-05-learning-from-self-generated-feedback/"><meta property="og:image" content="https://doubixie.com/covers/ai-self-evolution-05-learning-from-self-generated-feedback.jpg"><meta property="article:published_time" content="2026-09-19T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="从 0 读懂 AI 自我进化（五）：AI 怎么教会自己 · 赵祖亮"><meta name="twitter:description" content="上一篇讲模型怎样给自己造教材：出题、写答案、筛选，再拿来训练。"><meta name="twitter:image" content="https://doubixie.com/covers/ai-self-evolution-05-learning-from-self-generated-feedback.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/ai-self-evolution-05-learning-from-self-generated-feedback/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-09-19T00:00:00.000Z">2026-09-19</time> <span>7 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">AI 自我进化</span> </div> <h1>从 0 读懂 AI 自我进化（五）：AI 怎么教会自己</h1> <p class="entry-desc">上一篇讲模型怎样给自己造教材：出题、写答案、筛选，再拿来训练。</p>  <div class="entry-meta"><span class="badge badge-muted">AI Self-Evolution</span><span class="badge badge-muted">Training Data</span><span class="badge badge-muted">Feedback</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/ai-self-evolution-05-learning-from-self-generated-feedback/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/ai-self-evolution-05-learning-from-self-generated-feedback.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><blockquote>
+<p><strong>主线</strong>：概念迁移｜层级：锚点
+<a href="https://mp.weixin.qq.com/s/a0dqI3sd3wqdmlh-DDHh4g">微信原文</a></p>
+</blockquote>
+<blockquote>
+<p>系列上一篇：24-系列第四篇发布稿；同日早间已先发 29-系列第六篇发布稿（本篇内容是其引子，发布顺序为六先五后）
+骨架素材：Q34–Q38（§5.2 内生评价：多数投票/熵/自确定性/自奖励训练及其退化）</p>
+</blockquote>
+<p>你好，我是赵祖亮，我们继续。</p>
+<p>上一篇讲模型怎样给自己造教材：出题、写答案、筛选，再拿来训练。接下来，问题落到了判卷上。</p>
+<p>没有人逐题给标准答案，AI 怎样产生一个值得学习的信号，再用它教自己？</p>
+<p>题是自己做的，分也是自己打的，怎么做才能不是自我表扬？</p>
+<p>● ● ●</p>
+<p>自己出的答案，还能拿来做什么</p>
+<p>一份回答，可以作为教材：这是一份值得学习的解答，照着它训练。</p>
+<p>几份回答放在一起，还能产生另一种东西：哪些更值得保留，哪些应该少出现，再把这种判断交给训练程序。</p>
+<p>老师教学生，也有这两种做法。可以给一篇范文，也可以看着学生的几篇作文，指出哪篇更好、好在哪里。</p>
+<p>AI也一样。</p>
+<p>一种是先给标准。比如让模型检查一段分析：有没有引用材料，结论有没有依据，是否遗漏了题目要求，再按这些标准打分或排序。标准可以由人设定，逐份检查的工作交给模型。</p>
+<p>另外一种：从它多次回答的表现里找线索。</p>
+<p>哪些答案经常出现，哪些答案只是偶尔冒出来？不同推理过程，最后能不能对到一起？</p>
+<p>集体智慧。</p>
+<p>综述描述这类方法时，用了这样一个短语：</p>
+<p>evaluative structure extracted from its own distribution over answers</p>
+<p>译：从自身答案分布中提取的评价结构。[1]</p>
+<p>● ● ●</p>
+<p>同一道题，做十遍</p>
+<p>比如，一道有明确数值答案的数学题，让模型做十遍。</p>
+<p>六遍得到 42，三遍得到 36，一遍得到 48。</p>
+<p>42未必正确，但至少说明，在这十次尝试里，模型更经常走到这个结果。</p>
+<p>如果到这里就停下，得到的是一次答案选择。</p>
+<p>TTRL，测试时强化学习：继续做了下一步：把最高票答案暂时当成判卷依据，得到 42 的回答奖励记为 1，其他记为 0，再用这些奖励更新参数。[2]</p>
+<p>没办法给正确答案，但是可以让得到较高奖励的回答方式以后更容易出现。</p>
+<p>这一步很关键。</p>
+<p>模型自己产生的回答，经由评价规则，变成了教它怎样回答的信号。</p>
+<p>● ● ●</p>
+<p>自己怎么会比自己更高明？多数的胜利</p>
+<p>这里利用的是一次回答和多次尝试之间的差别。</p>
+<p>模型已经有一定能力，但发挥不稳定。有时走对了，有时算错了，有时漏了条件。</p>
+<p>如果不同尝试中的错误比较分散，而正确解答更容易落到同一个答案上，汇集多次结果，就有可能比随手取一次更可靠。</p>
+<p>再把这个相对可靠的判断用来训练，便有机会让模型以后更稳定地做出来。</p>
+<p>所以，这套办法需要已有能力作为起点，也需要一种确实能帮助筛选的评价规则。</p>
+<p>十次都不理解同一个概念，十次都犯同一种错，汇集起来并不会自动长出正确答案。</p>
+<p>综述把边界写得很清楚：</p>
+<p>consistency is only a proxy for correctness</p>
+<p>译：一致性只是正确性的代理。[1]</p>
+<p>“代理”可以理解成先借来用的线索。我们希望它与正确性有关，但不能把两者画等号。</p>
+<p>沿着这个思路，线索也不只票数一种。</p>
+<p>EMPO 看回答在含义上有多集中，用与语义熵有关的奖励引导训练，并筛掉过于分散或过于集中的题目。INTUITOR 则从生成过程的内部概率分布计算”自确定性”，拿它作奖励。[3][4]</p>
+<p>这些方法看的位置不同，都在尝试从模型已有的表现里，提取能够推动下一轮学习的信号。</p>
+<p>但回答集中、内部确定，都不等于题目做对了。</p>
+<p>● ● ●</p>
+<p>自评分越来越高，题却做得越来越差，所以需要各种策略</p>
+<p>另一个研究 SRT，自奖励训练，把这个循环继续转下去。</p>
+<p>模型生成答案，用多数投票给自己评分，再训练。下一轮，新的模型继续生成和评价。</p>
+<p>它的一些实验里，单次答题准确率和多数投票准确率一起提高了。[5]</p>
+<p>这说明一个值得关注的可能：做题的模型变强，提供学习信号的那一方也跟着变强。</p>
+<p>学生和判卷人，可以在同一个循环里一起进步。</p>
+<p>但实验还有另一半。</p>
+<p>持续训练之后，一些模型发生了退化。到后来，不同题目都给出同一个固定答案，比如 1。[5]</p>
+<p>这里要分清两个数：按模型自己的规则算出的训练得分，以及对照标准答案算出的正确率。</p>
+<p>用刚才那道题举例，假设它真正的答案就是 42，只是训练时不把答案告诉模型。</p>
+<p>开始时，十次里六次答 42，其他四次答错。六份回答与最高票一致，每份得 1 分，平均训练得分是 0.6；对照标准答案，实际正确率是 60%。</p>
+<p>如果后来十次都答 1 呢？</p>
+<p>最高票变成了 1。每份回答都与最高票一致，平均训练得分涨到 1。可真正的答案仍然是 42，实际正确率反而降到了 0。</p>
+<p>自评分从 0.6 涨到 1，正确率却从 60% 降到了 0。</p>
+<p>这两个数，在这里分开了。</p>
+<p>为什么训练可能走到这一步？我们希望模型把题做对，实际交给训练程序的规则却是：回答和多数一致，就给奖励。</p>
+<p>总答同一个数，也能满足这条规则。如果这种行为在训练中被不断强化，模型就可能越来越会得分，却越来越不会做题。</p>
+<p>这就是奖励作弊。并不需要模型像人一样有意骗人，优化过程也可能把行为推到这里。</p>
+<p>错误一旦进入自己的评价，又被拿来指导训练，就可能被一轮轮加固。</p>
+<p>自己的评价既是学习的来源，也可能成为错误的放大器。</p>
+<p>● ● ●</p>
+<p>写在最后</p>
+<p>读到这里，我觉得”AI 怎么教会自己”，其实就是一人分饰多角。</p>
+<p>利用已有能力做出不同尝试，从中产生评价，再通过训练，让某些做法更容易保留下来。</p>
+<p>群体产生智慧。</p>
+<p>一个分身造数据，解决一部分练习从哪里来的问题；一个分身产生评价，解决一部分学习往哪里走的问题。</p>
+<p>人仍然要设计和检验评分规则。为什么最高票值得奖励，在哪些任务上值得用，什么时候应该停，不能全交给这个圈子内部说了算。</p>
+<p>这样，学习的循环就有机会转起来。</p>
+<p>〔系列链接卡片：（六）（四）（三）（二）（一）〕</p>
+<h2 id="参考来源发布版尾注">参考来源（发布版尾注）</h2>
+<p>[1] Zhe Ren 等，Self-Improvements in Modern Agentic Systems: A Survey，arXiv:2607.13104v1，2026-07-14，§5.2，Rubric feedback、Consistency feedback 及 Trade-offs and safeguards。英文两处均为短语摘录，中文为本文译文；代理信号不保证正确，评价者也不必与生成者是同一个模型。</p>
+<p>[2] Yuxin Zuo 等，TTRL: Test-Time Reinforcement Learning，2025，v1 §2.1–2.2。最高频答案充当伪标签，匹配者奖励为 1，其余为 0。42、36、48 及六、三、一均为讲解示例；这套奖励不直接验证推理链的每一步。测试时训练不使用测试题真值标签，不代表模型此前没有接受外部训练。</p>
+<p>[3] Qingyang Zhang 等，Right Question is Already Half the Answer: Fully Unsupervised LLM Reasoning Incentivization，2025，v3 §3。EMPO 用语义分组频率构造奖励，并用熵阈值筛选题目；正文只保留与主线有关的机制。</p>
+<p>[4] Xuandong Zhao 等，Learning to Reason without External Rewards，2025，v1 §3.3。INTUITOR 的自确定性来自逐 token 的内部概率分布，并非回答里口头表达的自信，也不是校准过的答案正确概率。</p>
+<p>[5] Sheikh Shafayat 等，Can Large Reasoning Models Self-Train?，2025。准确率提高、训练后期退化及固定答案 1 均为该研究中的实验观察，不是所有自训练方法的必然结局。0.6→1 的训练得分与 60%→0 的正确率为正文假设题目的示意计算，不是论文报告的实验数值。无标签指相应自奖励阶段；合成任务实验包含此前用真值奖励训练的准备阶段。</p>
+<hr></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s/a0dqI3sd3wqdmlh-DDHh4g" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/ai-self-evolution-04-data-flywheel/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">从 0 读懂 AI 自我进化（四）：数据是怎么飞轮起来的</span> </a><a class="post-nav-item" href="/zh/essays/ai-self-evolution-06-language/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">从 0 读懂 AI 自我进化（六）：语言为什么是自我改进的钥匙</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/ai-self-evolution-05-learning-from-self-generated-feedback/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

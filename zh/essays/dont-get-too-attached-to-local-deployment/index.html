@@ -1,0 +1,138 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>不要过分迷恋本地部署 · 赵祖亮</title><meta name="description" content="体制内的处长、企业的老板、创业公司的技术合伙人，开口全是同一句。"><link rel="canonical" href="https://doubixie.com/zh/essays/dont-get-too-attached-to-local-deployment/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/dont-get-too-attached-to-local-deployment/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/dont-get-too-attached-to-local-deployment/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/dont-get-too-attached-to-local-deployment/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="不要过分迷恋本地部署 · 赵祖亮"><meta property="og:description" content="体制内的处长、企业的老板、创业公司的技术合伙人，开口全是同一句。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/dont-get-too-attached-to-local-deployment/"><meta property="og:image" content="https://doubixie.com/covers/dont-get-too-attached-to-local-deployment.jpg"><meta property="article:published_time" content="2026-09-04T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="不要过分迷恋本地部署 · 赵祖亮"><meta name="twitter:description" content="体制内的处长、企业的老板、创业公司的技术合伙人，开口全是同一句。"><meta name="twitter:image" content="https://doubixie.com/covers/dont-get-too-attached-to-local-deployment.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/dont-get-too-attached-to-local-deployment/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#一买设备的逻辑是上一个时代的">一、买设备的逻辑，是上一个时代的</a></li><li><a href="#二别让设备跑在需求前面">二、别让设备跑在需求前面</a></li><li><a href="#三吃惯了精粮就吃不下粗糠">三、吃惯了精粮，就吃不下粗糠</a></li><li><a href="#四数据不出门给的是安全感不是安全">四、“数据不出门”，给的是安全感不是安全</a></li><li><a href="#五那10的敏感数据怎么办">五、那10%的敏感数据怎么办</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-09-04T00:00:00.000Z">2026-09-04</time> <span>9 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>   </div> <h1>不要过分迷恋本地部署</h1> <p class="entry-desc">体制内的处长、企业的老板、创业公司的技术合伙人，开口全是同一句。</p>  <div class="entry-meta"><span class="badge badge-muted">AI Deployment</span><span class="badge badge-muted">Privacy</span><span class="badge badge-muted">Compute</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/dont-get-too-attached-to-local-deployment/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/dont-get-too-attached-to-local-deployment.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><p>这几天跟几个同行聊天，又碰到那个问题。</p>
+<p>“本地部署要多少钱？得占多少资源？”</p>
+<p>问的人很认真，还拿小本子记。我说你先别急着记数，这个问题本身就问歪了。</p>
+<p>一年多来，问我这个问题的不下十拨人。体制内的处长、企业的老板、创业公司的技术合伙人，开口全是同一句。搞AI嘛，先算设备。</p>
+<p>这篇文章的结论，已经写在标题里了：不要过分迷恋本地部署。</p>
+<p>先把立场交代清楚，免得误会：我们机房里，此刻就跑着本地部署的模型。这篇文章不是没吃过葡萄的人说葡萄酸——恰恰是部署过之后，才知道它该在盘子里占多大位置。</p>
+<h2 id="一买设备的逻辑是上一个时代的">一、买设备的逻辑，是上一个时代的</h2>
+<p>为什么一提AI，大家先想到买设备？</p>
+<p>因为过去二十年，上任何系统都是这么干的。买服务器、装机房、装软件、验收交付。ERP这么上的，OA这么上的，数据库也这么上的。轮到AI，肌肉记忆自然接管：买卡。</p>
+<p>这个反应太正常了，正常到没人觉得有问题。</p>
+<p>但信息化和AI，底层逻辑根本不是一回事。</p>
+<p>以前的逻辑是：你要跑什么软件，就得买什么硬件。软件装在自己买的服务器上，一次采购、一次交付、用上五六年。</p>
+<p>现在的逻辑是：模型在云上，月月在换、月月在强。你要做的只是接进来——一个API Key的事。这件事的性质，已经从”资产采购”变成了”能力接入”。</p>
+<p>麻烦在于，信息化的老毛病会跟着肌肉记忆一起复发。干过信息化的人都懂两个梗：一个是”业务结束了，工具才交付”，项目走完流程系统才上线，需求早变了；另一个是成本包装，十万块的东西，包一包敢卖你一百万。</p>
+<p>这两个梗，AI时代一个都不会少。因为你还是在用那套打法干新的事。</p>
+<p>还有个大背景，很多人没抬头看：算力早就公共事业化了。今年三月，全国在用算力中心机架数超过460万标准机架，智能算力规模超过120EFLOPS[1]。词元（Token）日均调用量，从三月份的140万亿，涨到六月份的500万亿[2]。</p>
+<p>整个社会都在”插电”用AI。没有谁为了用电，自己家盖发电厂。</p>
+<p>而你还在纠结，要不要买台发电机。</p>
+<h2 id="二别让设备跑在需求前面">二、别让设备跑在需求前面</h2>
+<p>再算账。</p>
+<p>很多人算账，只算采购价。真正的账，要从利用率算起。</p>
+<p>《科技日报》发过一篇调查，全国建成的千卡智算中心，上架率不足一半，平均利用率不足三成，一年光电费就是三千万，地方财政补贴几乎全填进去。一些中心不得不把算力包装成”算力券”免费送，企业还是用不完[2]。浪潮信息研究院的另一份测算更直接：全国智算中心平均利用率百分之三十出头，最好的，比如南京智能计算中心，能够做到百分之八十、峰值百分之一百，已经是全国尖子生[2]。</p>
+<p>地方上真金白银砸出来的智算中心，尚且如此。一个单位自己买几台服务器，凭什么觉得自己能干得更好？</p>
+<p>更麻烦的是需求根本没想清楚。设备先买了、场景还没影的情况，我在调研里见过不止一回。卡到了，环境部署了，发个通知”平台上线”。然后呢？没人用。界面打开是个空白对话框，跟他自己电脑上用的免费工具没什么区别。</p>
+<p>设备跑在需求前面，就会变成昂贵的摆设。</p>
+<p>还有个方向性的问题，比单价更狠：词元在通缩。百万词元的价钱，两年从几块卷到几毛，还在往下掉。今年四月，工信部等三部门发文，鼓励”算力银行""算力超市”这样的调度模式，让闲置算力流动起来[3]。你现在买卡，等于在一个天天降价、还能随借随还的市场里，一次性锁仓一堆会贬值的资产。为三年后的价格提前买单，怎么算都不划算。</p>
+<p>更别说买卡只是首付款。电费、机房、运维的人、安全改造，模型一年换代还要重新适配一遍——这些是跟订阅一样的持续支出，配上的却是一堆天天贬值的硬件。</p>
+<p>钱，要花在离用户最近的地方。</p>
+<h2 id="三吃惯了精粮就吃不下粗糠">三、吃惯了精粮，就吃不下粗糠</h2>
+<p>上面说的还只是钱。更难解的，是体验。</p>
+<p>你部署的从来不只是模型。模型只是内核，用户真正摸到的是外面那层壳——回答顺不顺、上下文接不接得住、工具会不会调、结果能不能接着改。公开产品的那层壳，是模型公司成建制的工程师月月迭代磨出来的，迭代方向只有一个：让用户用得爽。</p>
+<p>本地部署的默认形态呢？开源模型，比前沿慢一拍；外面的壳，基本是裸的。两头都慢。更麻烦的是，两头的差距还在拉大——模型进步越快、壳磨得越好，本地这套就越难下咽。</p>
+<p>这里我要替员工说句公道话。</p>
+<p>很多领导抱怨”平台建了没人用”，觉得是觉悟问题。不是。你的员工在家里早就吃上了最好的精粮——回答快、记得住、顺手。你本地的平台上了线，让他回头吃粗糠，他凭什么？</p>
+<p>吃惯了精粮，就吃不下粗糠。没人用，是用户在用脚投票。</p>
+<p>这不是我一个人的体感。今年七月arXiv上有一篇研究，把云端Agent和本地Agent的开发效率做了对照，云端在共享GPU池上跑，成本比本地独占低了四成；反过来，本地独占比云端高出四成多，速度还更慢[4]。当然这项研究测的是开发者，样本也不大，结论只能参考，但方向跟我们实践里的感受是一致的。</p>
+<p>那怎么办？把本地那层壳也磨到能打？</p>
+<p>这就问到要害了。把一套本地AI产品的体验维持住，你承诺的不是一次采购，是一场没有终点的产品工程。模型一升级，壳上的活儿推倒重来。你买卡那天以为买的是设备，其实签下的是一张永远交不完的工程单。</p>
+<p>投入实在太大了。大到模型公司自己都在往死里卷，你拿一个单位的预算去追？</p>
+<h2 id="四数据不出门给的是安全感不是安全">四、“数据不出门”，给的是安全感不是安全</h2>
+<p>写到这，一定有人拍桌子：安全呢？数据不出门，不要了？</p>
+<p>这个诉求是真的，我不抬杠。但我之前专门写过一篇《安全感不是安全》：把数据攥在手里，换来的多半是控制感，不是安全。真出事的时候，走的往往不是你防的那条路——来路不明的网页版工具、钓鱼邮件、丢电脑、弱口令，哪一条都不是”数据上了云”[5]。</p>
+<p>涉密另说。涉密不上云是底线，该本地就本地，没得商量。但把涉密的标准无差别套到所有场景，就是拿一成的极端，锁死九成的日常。</p>
+<h2 id="五那10的敏感数据怎么办">五、那10%的敏感数据怎么办</h2>
+<p>不迷恋，不等于不做。</p>
+<p>我们把人分成三拨。超级技术用户，一拨，占一成，他们要最强的模型、最快的响应，自己折腾，不用你操心；日常干活的，一拨，占八成，词元管够，再给一个通用的Agent平台，让他们自己在上面折腾；真正要紧的，是剩下那一成——手上握着涉密和强敏感数据的人。</p>
+<p>这一拨人，一台几万块的小服务器跑个轻量推理模型，够用了。不需要顶级显卡，更不需要集群。我们也在谈一个把算力放到院里的方案，就是给这部分场景的。谈到哪了、多少钱，这篇不展开——它是配菜，不是主菜。</p>
+<p>剩下的九成场景，真到了要自建的那天，三个条件一起满足再谈：一是用量大到API账单持续高于卡价加运维，二是有专门的人能维护，三是数据绝对不能出门。缺一个，都别买。</p>
+<p>对号入座，把表存好：</p>
+<table>
+<thead>
+<tr>
+<th>你现在的情况</th>
+<th>先做什么</th>
+<th>第一笔钱花在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>什么都没搞</td>
+<td>给员工报销词元，先试三个月</td>
+<td>按人按月，几百块</td>
+</tr>
+<tr>
+<td>有人天天用、场景冒头</td>
+<td>词元 + 通用Agent平台</td>
+<td>按月，几千块起</td>
+</tr>
+<tr>
+<td>买过卡在吃灰</td>
+<td>别再加卡，改成Agent平台底座</td>
+<td>几乎不用再花</td>
+</tr>
+<tr>
+<td>手上有涉密数据</td>
+<td>本地推理，轻量模型加小服务器</td>
+<td>几万块</td>
+</tr>
+<tr>
+<td>API账单持续高于卡价加运维</td>
+<td>这时候才回到”自建”这道题</td>
+<td>先过上面三条件</td>
+</tr>
+</tbody>
+</table>
+<p>●　●　●</p>
+<p>回到开头那个问题。</p>
+<p>下次再有人问”本地部署要多少钱”，别急着报数，先反问他一句：上个月的词元账单，发我看看。</p>
+<p>账单比预算表诚实。有人、有场景、有峰谷，再谈硬件不迟。账单是空的，说明这个组织还没开始用AI——这时候买卡，买的不是算力，是心理安慰。</p>
+<hr>
+<p><strong>参考资料</strong></p>
+<p>[1] 中国新闻周刊，《“算力银行”来了》，2026年4月。<a href="https://news.chinanews.com.cn/gn/2026/04-15/10612142.shtml">https://news.chinanews.com.cn/gn/2026/04-15/10612142.shtml</a></p>
+<p>[2] 科技日报，《千卡智算集群，为何”建而不用”》，2026年8月。<a href="https://digitalpaper.stdaily.com/..._202608/page_1/content_1.htm">https://digitalpaper.stdaily.com/…_202608/page_1/content_1.htm</a></p>
+<p>[3] 工信部等三部门《关于推进算力互联互通行动计划的通知》。<a href="https://www.gov.cn/zhengce/zhengceku/202604/content_345.htm">https://www.gov.cn/zhengce/zhengceku/202604/content_345.htm</a></p>
+<p>[4] 云端vs本地：编码Agent纵向案例研究，arXiv，2026年7月。<a href="https://arxiv.org/abs/2607.02845">https://arxiv.org/abs/2607.02845</a></p>
+<p>[5] 《安全感不是安全——AI时代管理者必须分清两种安全》，AI新个体研究，2026年8月。<a href="https://mp.weixin.qq.com/s/XS-4XAcW-o__nYhE2Wsb_A">https://mp.weixin.qq.com/s/XS-4XAcW-o__nYhE2Wsb_A</a></p>
+<p><strong>相关阅读</strong></p>
+<ul>
+<li><a href="https://mp.weixin.qq.com/s/OxLOWXObtVBj_mHv-iCbHg">从0读懂AI自我进化（一）：从高斯找一颗星星讲起</a></li>
+<li><a href="https://mp.weixin.qq.com/s/Nwyx3oEzD1CkxNr_u5JAmg">Agent还没决出胜负，先把记忆独立出来</a></li>
+<li><a href="https://mp.weixin.qq.com/s/SVkIYfhAYmT_e38fRtrfqQ">Agentic OS开始落地：当AI真正在电脑里干活</a></li>
+</ul></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485436&idx=1&sn=83ad388d21cfc1f3e8785a8e7fbf047d" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/ai-self-evolution-03-modern-agent-to-rsi/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">从 0 读懂 AI 自我进化（三）：我终于看懂了现代 Agent，RSI 是顺着这张图纸自然出现的下一步</span> </a><a class="post-nav-item" href="/zh/essays/samsung-stacks-memory-over-the-gpu/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">三星把内存摞到了GPU头顶上，芯片的边界开始消失</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/dont-get-too-attached-to-local-deployment/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>

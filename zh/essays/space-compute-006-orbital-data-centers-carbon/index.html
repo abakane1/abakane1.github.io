@@ -1,0 +1,198 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>太空算力006：碳排更高，为什么还要把数据中心送上天？ · 赵祖亮</title><meta name="description" content="前阵子翻到一篇论文，印第安纳大学一个团队算了一笔太空数据中心的碳账。"><link rel="canonical" href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/space-compute-006-orbital-data-centers-carbon/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/space-compute-006-orbital-data-centers-carbon/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="太空算力006：碳排更高，为什么还要把数据中心送上天？ · 赵祖亮"><meta property="og:description" content="前阵子翻到一篇论文，印第安纳大学一个团队算了一笔太空数据中心的碳账。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/"><meta property="og:image" content="https://doubixie.com/covers/space-compute-006-orbital-data-centers-carbon.svg"><meta property="article:published_time" content="2026-08-23T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="太空算力006：碳排更高，为什么还要把数据中心送上天？ · 赵祖亮"><meta name="twitter:description" content="前阵子翻到一篇论文，印第安纳大学一个团队算了一笔太空数据中心的碳账。"><meta name="twitter:image" content="https://doubixie.com/covers/space-compute-006-orbital-data-centers-carbon.svg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.fHptESFZ.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/space-compute-006-orbital-data-centers-carbon/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main wide">  <div class="article-shell has-toc"> <aside class="toc-rail" aria-label="文章目录" data-pagefind-ignore> <p class="toc-title">目录</p> <ul class="toc-list"> <li><a href="#一论文算的是强度但我想看的是量级">一、论文算的是强度，但我想看的是量级</a></li><li><a href="#二这笔碳账决定不了要不要做">二、这笔碳账，决定不了要不要做</a></li><li><a href="#三中国要争的是这张入场券">三、中国要争的，是这张入场券</a></li><li><a href="#结语">结语</a></li><li><a href="#footnote-label">Footnotes</a></li> </ul> </aside> <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-08-23T00:00:00.000Z">2026-08-23</time> <span>9 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">太空算力</span> </div> <h1>太空算力006：碳排更高，为什么还要把数据中心送上天？</h1> <p class="entry-desc">前阵子翻到一篇论文，印第安纳大学一个团队算了一笔太空数据中心的碳账。</p>  <div class="entry-meta"><span class="badge badge-muted">Space Compute</span><span class="badge badge-muted">Data Centers</span><span class="badge badge-muted">Carbon</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/space-compute-006-orbital-data-centers-carbon/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/space-compute-006-orbital-data-centers-carbon.svg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><blockquote>
+<p><a href="https://mp.weixin.qq.com/s/UiPXYtm6qmn03y5L0ikigg">公众号发布版</a> · 2026-08-21 07:10</p>
+</blockquote>
+<blockquote>
+<p>本篇仅为个人观察，内容引用公开数据和文献，不当之处请批评指正。</p>
+</blockquote>
+<p>前阵子翻到一篇论文，印第安纳大学一个团队算了一笔太空数据中心的碳账。<sup><a href="#user-content-fn-1" id="user-content-fnref-1" data-footnote-ref="" aria-describedby="footnote-label">1</a></sup></p>
+<p>结果不太好看。</p>
+<p>按论文的模型，同样用一度电，地面基线背34克碳，送上太空以后要背162到266克。高了大约5到8倍。</p>
+<p>我第一反应是，这个方向要挨重锤了。</p>
+<p>太空数据中心这两年太热，几乎所有人都在讲一件事：天上太阳能接近全天候在线，不占地，不用跟地面电网抢电，天然更清洁。</p>
+<p>但这篇论文说，太阳能是免费的，上天不是。</p>
+<p>火箭要烧燃料，芯片、太阳能板和电池要从地面运上去，五年以后还要算再入。把全生命周期摊回每一度电，太空算力眼下就是碳排更高。</p>
+<p>这个结论有没有问题？</p>
+<p>有口径问题，但方向没错。</p>
+<p>论文里的34克，不是现实中所有地面数据中心的平均碳排。它比较的是同一套离网太阳能加电池系统：地面版本不用发射，太空版本要发射。论文自己也承认，这个地面基线没有接入电网，不能代表所有真实数据中心。<sup><a href="#user-content-fn-1" id="user-content-fnref-1-2" data-footnote-ref="" aria-describedby="footnote-label">1</a></sup></p>
+<p>所以准确的说法不是”太空数据中心的碳排一定比地面高5到8倍”，而是：<strong>在这篇论文设定的硬件和能源系统里，发射与再入足以把太空方案的全生命周期碳强度抬高数倍。</strong></p>
+<p>冷水是真的。</p>
+<p>但我把论文里的总量拿出来，又算了一遍。发现它还漏讲了另一半。</p>
+<p>● ● ●</p>
+<h2 id="一论文算的是强度但我想看的是量级">一、论文算的是强度，但我想看的是量级</h2>
+<p>论文选了两台机器。</p>
+<p>一台是130.45公斤、满功率10.2千瓦的DGX H100；另一台是0.87公斤、60瓦的Jetson AGX Orin。<sup><a href="#user-content-fn-1" id="user-content-fnref-1-3" data-footnote-ref="" aria-describedby="footnote-label">1</a></sup></p>
+<p>我先用大的。</p>
+<p>按论文里最重的Falcon 9情景，一台DGX H100五年全生命周期排放约13.36万公斤CO₂e。</p>
+<p>不改论文的模型，直接机械外推：</p>
+<blockquote>
+<p>1吉瓦 ÷ 10.2千瓦 ≈ 9.8万台DGX H100</p>
+<p>9.8万台 × 13.36万公斤 ÷ 5年 ≈ 262万吨CO₂e/年</p>
+</blockquote>
+<p>也就是说，如果在轨稳定运行1吉瓦算力，并按五年一轮更新，年均排放大约262万吨。</p>
+<p>然后把规模往上放。</p>
+<p>马斯克公开讲过一张很激进的时间表：先做到每年1吉瓦太空AI算力，再按数量级往上扩，目标指向10吉瓦、100吉瓦，远期还谈到太瓦级。<sup><a href="#user-content-fn-2" id="user-content-fnref-2" data-footnote-ref="" aria-describedby="footnote-label">2</a></sup></p>
+<p>注意，他讲的是年度新增能力，不等于在轨存量。为了只看数量级，我把1、10、100吉瓦和1太瓦分别当成”稳定运行规模”做压力测试，不把它当预测。</p>
+<table>
+<thead>
+<tr>
+<th align="right">假设的在轨算力规模</th>
+<th align="right">按论文总量折算的年均排放</th>
+<th align="right">占2024年全球温室气体排放</th>
+<th align="right">相当于全球航空年排放</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="right">1 GW</td>
+<td align="right">262万吨</td>
+<td align="right">0.005%</td>
+<td align="right">约0.3%</td>
+</tr>
+<tr>
+<td align="right">10 GW</td>
+<td align="right">2620万吨</td>
+<td align="right">0.05%</td>
+<td align="right">约2.6%</td>
+</tr>
+<tr>
+<td align="right">100 GW</td>
+<td align="right">2.62亿吨</td>
+<td align="right">0.45%</td>
+<td align="right">约四分之一</td>
+</tr>
+<tr>
+<td align="right">1 TW</td>
+<td align="right">26.2亿吨</td>
+<td align="right">4.5%</td>
+<td align="right">约2.6倍</td>
+</tr>
+</tbody>
+</table>
+<p>联合国环境署估算，2024年全球温室气体排放约577亿吨CO₂e；全球航空一年直接CO₂排放接近10亿吨。论文用的是CO₂e，航空统计用的是CO₂，两者只作大数参照，不是严格同口径比较。<sup><a href="#user-content-fn-3" id="user-content-fnref-3" data-footnote-ref="" aria-describedby="footnote-label">3</a></sup><sup><a href="#user-content-fn-4" id="user-content-fnref-4" data-footnote-ref="" aria-describedby="footnote-label">4</a></sup></p>
+<p>这张表跟我最初想的不完全一样。</p>
+<p>做到1吉瓦、10吉瓦，确实还只是全球碳账里的小数点。即使做到100吉瓦，跟全球总排放仍差大约220倍，差着两个数量级。</p>
+<p>但如果真走到1太瓦，就不能再说”无足轻重”了。26亿吨，已经是全球温室气体排放的4.5%左右，比整个航空业的直接CO₂排放还大。</p>
+<p>所以准确的结论应该分两段：</p>
+<p><strong>100吉瓦以前，太空算力碳强度很高，但总量还不是全球碳排的主要矛盾。到了太瓦级，碳账会重新回到主表。</strong></p>
+<p>这也说明，只拿”高5到8倍”，不能直接推出这条路线不该做；只拿”天上太阳能免费”吹它，也吹不起来。</p>
+<p>强度账没有错，总量账也不能少。</p>
+<p>还有一个必要说明：我复核了作者公开代码，论文表里的”每度电排放”和”五年总排放”不能完全互相反算；模型本身也同时存在重复计入和遗漏项目。<sup><a href="#user-content-fn-5" id="user-content-fnref-5" data-footnote-ref="" aria-describedby="footnote-label">5</a></sup></p>
+<p>几个误差方向相反。因此上面这张表只能看数量级，不能当工程预测。</p>
+<p>但看到这里，我真正关心的问题已经不是小数点后面差多少了。</p>
+<p>● ● ●</p>
+<h2 id="二这笔碳账决定不了要不要做">二、这笔碳账，决定不了要不要做</h2>
+<p>丁仲礼院士说过一句话：排放权的实质，就是发展权。<sup><a href="#user-content-fn-6" id="user-content-fnref-6" data-footnote-ref="" aria-describedby="footnote-label">6</a></sup></p>
+<p>这句话讨论的是全球减排责任怎么公平分配。发达国家先排、先发展，发展中国家后上车，不能到了后发国家要工业化的时候，突然把车门锁死。</p>
+<p>这背后有一笔真实的物理账。</p>
+<p>按全球碳项目2025年的测算，若要以50%的概率把长期升温限制在1.5°C，2026年初剩余碳预算约1700亿吨CO₂。按当前排放速度，大约四年就会用完。<sup><a href="#user-content-fn-7" id="user-content-fnref-7" data-footnote-ref="" aria-describedby="footnote-label">7</a></sup></p>
+<p>但碳预算不是一本已经分到各国、谁省下来就自动归别人的配额账。它首先是一个全球物理上限：人类还能向大气里增加多少二氧化碳，取决于我们愿意承受多大升温风险。<sup><a href="#user-content-fn-8" id="user-content-fnref-8" data-footnote-ref="" aria-describedby="footnote-label">8</a></sup></p>
+<p>所以”发展权”不能简单理解成谁还能多排一点碳。</p>
+<p>我更愿意把它说得具体一点：</p>
+<blockquote>
+<p><strong>发展权，是当能源、土地、水和环境容量都开始变紧时，你还有没有能力继续增加算力。</strong></p>
+</blockquote>
+<p>地面数据中心现在碰到的，已经不只是电费。</p>
+<p>电网接入要排队，土地有边界，冷却要水，输电要建线，居民会反对。算力每增加一个吉瓦，都要在已有的城市、能源和环境系统里找位置。</p>
+<p>太空数据中心真正打开的新思路，是把”算力放在哪里”也变成一个可以选择的变量。</p>
+<p>不是今天上天就零碳。</p>
+<p>今天的芯片在地球造，火箭在地球发，燃料在大气层里烧。服务器只是换了个地址，碳排并没有跟着消失。</p>
+<p>但如果往后走：</p>
+<p>第一步，能源在轨获取，先少跟地面电网、土地和水资源抢增量。</p>
+<p>第二步，燃料和部分材料从月球等地获取，减少从地球深重力井往外搬东西。</p>
+<p>第三步，制造和维护也逐步搬到轨道或月面，才有可能真正把新增工业活动的一部分移出生物圈。</p>
+<p>每往外走一步，地球上的约束就少一层。</p>
+<p>贝索斯长期讲的也是这件事：去太空获取资源，把污染最重的工业逐步搬出地球，地球留给居住和相对轻的产业。<sup><a href="#user-content-fn-9" id="user-content-fnref-9" data-footnote-ref="" aria-describedby="footnote-label">9</a></sup></p>
+<p>今天看，这当然很远。</p>
+<p>但它指向的不是一笔”上天以后更便宜”的小账，而是一种选择权：当地球放不下下一吉瓦算力时，你有没有第二个地方可放。</p>
+<p>这才是我理解的”争取发展权”。</p>
+<p>不是逃出碳账，是打开资源边界。</p>
+<p>● ● ●</p>
+<h2 id="三中国要争的是这张入场券">三、中国要争的，是这张入场券</h2>
+<p>落到中国，这个逻辑就更清楚了。</p>
+<p>可回收火箭、卫星星座、探月和空间站，当然不是专门为了太空数据中心建的，不能倒过来硬套。</p>
+<p>但它们共用一组底层能力：低成本进出空间、长期在轨运行、空间能源、在轨组装，以及对地外资源的获取能力。</p>
+<p>这些能力今天服务通信、遥感和科研，明天也可能服务算力。</p>
+<p>所以双碳不只是一张做减法的义务清单。地面提能效、换能源、降碳排，争取的是时间；向外建立能源和工业能力，争取的是下一块增量空间。</p>
+<p>这个系列第一篇讲过四个逻辑：抢轨道、拉需求、留冗余、占规则。</p>
+<p>这篇补上第五条：<strong>开增量。</strong></p>
+<p>前四条，是在已有的盘子里争位置。</p>
+<p>第五条，是给未来多准备一个盘子。</p>
+<p>● ● ●</p>
+<h2 id="结语">结语</h2>
+<p>回到那篇论文。</p>
+<p>它没有白写。它把一个经常被宣传材料略过去的事实算了出来：太空太阳能不等于太空算力零碳，至少在今天，发射和硬件的全生命周期代价很重。</p>
+<p>我补的这笔总量账，也没有推翻它。</p>
+<p>它只是把结论放回量级里：在1到100吉瓦阶段，碳排是问题，但还不是决定这条路线能不能走的主要矛盾；真到太瓦级，碳账又会变成绕不过去的大问题。</p>
+<p>所以太空算力值得做，不是因为它今天更清洁。</p>
+<p>而是因为它让人第一次认真设想：未来新增的算力，不一定全部挤在地球这一个盘子里。</p>
+<p>眼下争的不是”零碳”这个标签。</p>
+<p>争的是当地球的电网、土地、水和环境容量都变紧以后，我们手里还有没有另一张入场券。</p>
+<hr>
+<p><em>参考来源与核算说明：</em></p>
+<section data-footnotes="" class="footnotes"><h2 class="sr-only" id="footnote-label">Footnotes</h2>
+<ol>
+<li id="user-content-fn-1">
+<p>Sarwar, Jiang &#x26; Chen, “Orbital AI Computing: Carbon Tradeoffs Across Satellite Scale”, GLSVLSI 2026 / arXiv:2608.14557：<a href="https://arxiv.org/abs/2608.14557">https://arxiv.org/abs/2608.14557</a> <a href="#user-content-fnref-1" data-footnote-backref="" aria-label="Back to reference 1" class="data-footnote-backref">↩</a> <a href="#user-content-fnref-1-2" data-footnote-backref="" aria-label="Back to reference 1-2" class="data-footnote-backref">↩<sup>2</sup></a> <a href="#user-content-fnref-1-3" data-footnote-backref="" aria-label="Back to reference 1-3" class="data-footnote-backref">↩<sup>3</sup></a></p>
+</li>
+<li id="user-content-fn-2">
+<p>马斯克2026年6月公开访谈所述目标：2027年底达到年产1 GW太空AI算力，之后争取按数量级扩张，指向10 GW、100 GW；这是愿景目标，不是已实现产能。转引及参数汇总：<a href="https://www.tomshardware.com/tech-industry/big-tech/spacex-unveils-11-million-square-foot-gigasat-factory-a-new-manufacturing-facility-for-space-based-data-centers-aims-for-1-gw-year-of-space-ai-compute-by-late-2027-from-its-satellites">https://www.tomshardware.com/tech-industry/big-tech/spacex-unveils-11-million-square-foot-gigasat-factory-a-new-manufacturing-facility-for-space-based-data-centers-aims-for-1-gw-year-of-space-ai-compute-by-late-2027-from-its-satellites</a> <a href="#user-content-fnref-2" data-footnote-backref="" aria-label="Back to reference 2" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-3">
+<p>联合国环境署，<em>Emissions Gap Report 2025</em>：2024年全球温室气体排放约57.7 GtCO₂e：<a href="https://www.unep.org/resources/emissions-gap-report-2025">https://www.unep.org/resources/emissions-gap-report-2025</a> <a href="#user-content-fnref-3" data-footnote-backref="" aria-label="Back to reference 3" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-4">
+<p>国际能源署（IEA），全球航空CO₂年排放接近10亿吨：<a href="https://www.iea.org/energy-system/transport/aviation">https://www.iea.org/energy-system/transport/aviation</a> <a href="#user-content-fnref-4" data-footnote-backref="" aria-label="Back to reference 4" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-5">
+<p>作者公开复现代码：<a href="https://github.com/nishasarwar/orbital-ai-computing-carbon">https://github.com/nishasarwar/orbital-ai-computing-carbon</a> 。本文使用论文表3的DGX H100 / Falcon 9五年总量133,558.4 kgCO₂e，按10.2 kW满功率、五年更新周期机械外推。论文表3的总量与能耗强度无法按10.2 kW × 8,760小时 × 5年直接互相复算；公开脚本在汇总总量时，将已包含于CPU强度项的硬件发射/再入排放再次相加。论文同时声明未计入封装、机箱、供电和组装等系统级部件，可能少计20%—30%，并假设硬件满载。故本文只把结果用于量级比较。 <a href="#user-content-fnref-5" data-footnote-backref="" aria-label="Back to reference 5" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-6">
+<p>中国科学院转引丁仲礼：“排放权的实质，就是发展权，就是基本人权。“<a href="https://www.cas.cn/gdlm/2019lm/xw/zjsd/201002/t20100210_2772591.shtml">https://www.cas.cn/gdlm/2019lm/xw/zjsd/201002/t20100210_2772591.shtml</a> <a href="#user-content-fnref-6" data-footnote-backref="" aria-label="Back to reference 6" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-7">
+<p>Global Carbon Project, <em>Global Carbon Budget 2025</em>：2026年初1.5°C剩余碳预算约170 GtCO₂：<a href="https://globalcarbonbudget.org/gcb-2025/">https://globalcarbonbudget.org/gcb-2025/</a> <a href="#user-content-fnref-7" data-footnote-backref="" aria-label="Back to reference 7" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-8">
+<p>IPCC AR6对剩余碳预算的定义：<a href="https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-5/">https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-5/</a> <a href="#user-content-fnref-8" data-footnote-backref="" aria-label="Back to reference 8" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-9">
+<p>Blue Origin关于”去太空获取资源、把污染最重的工业搬出地球”的长期愿景：<a href="https://www.blueorigin.com/for-the-benefit-of-earth-day">https://www.blueorigin.com/for-the-benefit-of-earth-day</a> <a href="#user-content-fnref-9" data-footnote-backref="" aria-label="Back to reference 9" class="data-footnote-backref">↩</a></p>
+</li>
+</ol>
+</section></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s/UiPXYtm6qmn03y5L0ikigg" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/space-compute-002-planning-projects/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">太空算力002：从2万亿的SpaceX看项目谋划</span> </a><a class="post-nav-item" href="/zh/essays/space-compute-007-why-starship-reaching-orbit-matters/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">太空算力007：SpaceX的星舰入轨，为什么重要</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">我所有文字的中央厨房。人工智能、算力、书影与生活。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/space-compute-006-orbital-data-centers-carbon/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>
