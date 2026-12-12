@@ -5,8 +5,56 @@
   <link href="https://doubixie.com/zh/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://doubixie.com/zh/" rel="alternate" type="text/html"/>
   <id>https://doubixie.com/zh/</id>
-  <updated>2026-12-05T00:00:00.000Z</updated>
+  <updated>2026-12-12T00:00:00.000Z</updated>
   <author><name>赵祖亮</name></author>
+  <entry>
+    <title>深入浅出高质量数据集（4）：高质量数据到底卡在哪一截？</title>
+    <link href="https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/" rel="alternate"/>
+    <id>https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/</id>
+    <published>2026-12-12T00:00:00.000Z</published>
+    <updated>2026-12-12T00:00:00.000Z</updated>
+    <summary>算力能按卡型和卡时租，模型推理能按词元试用；可真要把模型放进医院、电厂或机器人里干活，最卡人的从来不是有没有数据，而是怎么把隐性经验变成模型学得进、合规用得了的数据。</summary>
+  </entry>
+  <entry>
+    <title>采购词元其实不难，难的是最后怎么衡量成效</title>
+    <link href="https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/" rel="alternate"/>
+    <id>https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/</id>
+    <published>2026-12-11T00:00:00.000Z</published>
+    <updated>2026-12-11T00:00:00.000Z</updated>
+    <summary>对于已经标准化的模型接口服务，怎么报价、怎么对账已有清楚写法；真正难答的是：买进来的词元到底把哪项具体工作做得更好了？</summary>
+  </entry>
+  <entry>
+    <title>太空算力020：卫星为什么要在天上解码一段视频？</title>
+    <link href="https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/" rel="alternate"/>
+    <id>https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/</id>
+    <published>2026-12-09T00:00:00.000Z</published>
+    <updated>2026-12-09T00:00:00.000Z</updated>
+    <summary>国星宇航和中国电信人工智能研究院披露了一次在轨试验：先把弱网现场视频压缩为词元流上传，再让卫星在轨解码回视频下发给地面接收点。</summary>
+  </entry>
+  <entry>
+    <title>草蛇灰线，伏脉千里</title>
+    <link href="https://doubixie.com/zh/essays/subtle-threads-running-a-thousand-miles/" rel="alternate"/>
+    <id>https://doubixie.com/zh/essays/subtle-threads-running-a-thousand-miles/</id>
+    <published>2026-12-08T00:00:00.000Z</published>
+    <updated>2026-12-08T00:00:00.000Z</updated>
+    <summary>把荒废多年的个人老博客找回来重新理一遍，翻到 2017、2018 年凭兴趣学深度学习的旧笔记，才发现当年亲手撞墙攒出的手感，十年后几乎全用上了。</summary>
+  </entry>
+  <entry>
+    <title>中美 AI 的后厨，火力（算力）到底差多少？</title>
+    <link href="https://doubixie.com/zh/notes/us-china-ai-compute-kitchen-firepower/" rel="alternate"/>
+    <id>https://doubixie.com/zh/notes/us-china-ai-compute-kitchen-firepower/</id>
+    <published>2026-12-07T00:00:00.000Z</published>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <summary>以前说中美 AI 算力有差距，脑子里大概只有一句话：美国的卡更多。但到底多到什么程度？</summary>
+  </entry>
+  <entry>
+    <title>有了 AI，为什么要经常整理知识库？</title>
+    <link href="https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/" rel="alternate"/>
+    <id>https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/</id>
+    <published>2026-12-07T00:00:00.000Z</published>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <summary>经常有人问我，为什么还要花时间整理知识库？都扔给AI就好了啊。</summary>
+  </entry>
   <entry>
     <title>每隔段时间，都给自己一点鸡汤（三十六）：很久没打过没准备的仗了</title>
     <link href="https://doubixie.com/zh/reading/chicken-soup-36/" rel="alternate"/>

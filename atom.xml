@@ -5,8 +5,56 @@
   <link href="https://doubixie.com/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://doubixie.com/" rel="alternate" type="text/html"/>
   <id>https://doubixie.com/</id>
-  <updated>2026-12-05T00:00:00.000Z</updated>
+  <updated>2026-12-12T00:00:00.000Z</updated>
   <author><name>Zuliang Zhao</name></author>
+  <entry>
+    <title>High-Quality Datasets 4: Where Does the Bottleneck Actually Lie?</title>
+    <link href="https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/" rel="alternate"/>
+    <id>https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/</id>
+    <published>2026-12-12T00:00:00.000Z</published>
+    <updated>2026-12-12T00:00:00.000Z</updated>
+    <summary>Compute can be rented by GPU-hour and inference bought by the token. Once AI enters hospitals, power plants, and robots, the real bottleneck is turning tacit field judgment into usable, compliant training data.</summary>
+  </entry>
+  <entry>
+    <title>Buying Tokens Is Easy. Measuring Results Is the Hard Part.</title>
+    <link href="https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/" rel="alternate"/>
+    <id>https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/</id>
+    <published>2026-12-11T00:00:00.000Z</published>
+    <updated>2026-12-11T00:00:00.000Z</updated>
+    <summary>Public-sector procurement already knows how to price, meter, and reconcile LLM API tokens. What remains unresolved is judging whether those tokens actually improved real work.</summary>
+  </entry>
+  <entry>
+    <title>Space Compute 020: Why Decode a Video Aboard a Satellite?</title>
+    <link href="https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/" rel="alternate"/>
+    <id>https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/</id>
+    <published>2026-12-09T00:00:00.000Z</published>
+    <updated>2026-12-09T00:00:00.000Z</updated>
+    <summary>ADA Space and China Telecom AI demonstrated generative video decoding in orbit. Moving decoding onto the satellite lets ordinary field receivers play live footage from disaster zones.</summary>
+  </entry>
+  <entry>
+    <title>Subtle Threads Running a Thousand Miles</title>
+    <link href="https://doubixie.com/essays/subtle-threads-running-a-thousand-miles/" rel="alternate"/>
+    <id>https://doubixie.com/essays/subtle-threads-running-a-thousand-miles/</id>
+    <published>2026-12-08T00:00:00.000Z</published>
+    <updated>2026-12-08T00:00:00.000Z</updated>
+    <summary>Restoring a decade-old personal blog brought back clumsy 2017 deep learning notes—and showed how curiosity-driven detours quietly shape your instincts ten years later.</summary>
+  </entry>
+  <entry>
+    <title>How Wide Is the Compute Gap in the US–China AI Kitchen?</title>
+    <link href="https://doubixie.com/notes/us-china-ai-compute-kitchen-firepower/" rel="alternate"/>
+    <id>https://doubixie.com/notes/us-china-ai-compute-kitchen-firepower/</id>
+    <published>2026-12-07T00:00:00.000Z</published>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <summary>An IFP estimate puts the top five US AI developers at roughly ten times as much B300-equivalent compute on average as China&apos;s top five. That gap shapes how each side experiments.</summary>
+  </entry>
+  <entry>
+    <title>Why You Still Need to Organize Your Knowledge Base in the AI Era</title>
+    <link href="https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/" rel="alternate"/>
+    <id>https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/</id>
+    <published>2026-12-07T00:00:00.000Z</published>
+    <updated>2026-12-07T00:00:00.000Z</updated>
+    <summary>AI can search your files accurately, but decisions and handoffs often happen outside the chat window. Organizing a knowledge base is really about giving knowledge a timestamp.</summary>
+  </entry>
   <entry>
     <title>A Dose of Chicken Soup Every Now and Then (36): It&apos;s Been a Long Time Since I Fought an Unprepared Battle</title>
     <link href="https://doubixie.com/reading/chicken-soup-36/" rel="alternate"/>

@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>太空算力020：卫星为什么要在天上解码一段视频？ · 赵祖亮</title><meta name="description" content="国星宇航和中国电信人工智能研究院披露了一次在轨试验：先把弱网现场视频压缩为词元流上传，再让卫星在轨解码回视频下发给地面接收点。"><link rel="canonical" href="https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/"><link rel="alternate" hreflang="en" href="https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/"><link rel="alternate" hreflang="zh-CN" href="https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/"><link rel="alternate" hreflang="x-default" href="https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/"><meta property="og:site_name" content="赵祖亮"><meta property="og:title" content="太空算力020：卫星为什么要在天上解码一段视频？ · 赵祖亮"><meta property="og:description" content="国星宇航和中国电信人工智能研究院披露了一次在轨试验：先把弱网现场视频压缩为词元流上传，再让卫星在轨解码回视频下发给地面接收点。"><meta property="og:type" content="article"><meta property="og:url" content="https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/"><meta property="og:image" content="https://doubixie.com/covers/editorial/space-compute-020-decoding-video-in-orbit.jpg"><meta property="article:published_time" content="2026-12-09T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="太空算力020：卫星为什么要在天上解码一段视频？ · 赵祖亮"><meta name="twitter:description" content="国星宇航和中国电信人工智能研究院披露了一次在轨试验：先把弱网现场视频压缩为词元流上传，再让卫星在轨解码回视频下发给地面接收点。"><meta name="twitter:image" content="https://doubixie.com/covers/editorial/space-compute-020-decoding-video-in-orbit.jpg"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="alternate" type="application/rss+xml" title="赵祖亮 (RSS)" href="/zh/rss.xml"><link rel="alternate" type="application/atom+xml" title="赵祖亮 (Atom)" href="/zh/atom.xml"><!-- Google Analytics 4 (doubixie - GA4) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-JDGVFEM2S2"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-JDGVFEM2S2');
+    </script><!-- Google AdSense site verification --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1923114499719387" crossorigin="anonymous"></script><script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          // Default to airy light-blue paper theme unless user explicitly chooses dark
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/index.BYSWNr66.css"></head> <body> <header class="site-header" data-pagefind-ignore> <div class="masthead-top"> <div class="masthead-left"> <a class="monogram-avatar" href="/zh/" aria-label="首页"> <img src="/images/avatar-wechat.png" alt="赵祖亮"> </a> </div> <div class="masthead-center"> <a class="brand" href="/zh/">赵祖亮</a> </div> <div class="masthead-actions"> <a class="icon-btn lang-btn" href="/essays/space-compute-020-decoding-video-in-orbit/" aria-label="Switch to English" lang="en" data-switch-lang="en">EN</a> <a class="icon-btn" href="/zh/search/" aria-label="搜索" title="搜索">⌕</a> <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换浅色或深色主题" title="切换浅色或深色主题"> <span id="theme-icon" aria-hidden="true">☾</span> </button> <a class="btn-primary" href="/zh/rss.xml" title="订阅 RSS">RSS</a> </div> </div> <div class="subnav-bar"> <nav class="subnav-inner" aria-label="主导航"> <a class="nav-link" href="/zh/"> 首页 </a><a class="nav-link" href="/zh/essays/" aria-current="page"> 长文 </a><a class="nav-link" href="/zh/notes/"> 短记 </a><a class="nav-link" href="/zh/reading/"> 书影 </a><a class="nav-link" href="/zh/journal/"> 随笔 </a><a class="nav-link" href="/zh/map/"> 地图 </a><a class="nav-link" href="/zh/about/"> 关于 </a> </nav> </div> </header> <main class="site-main">  <div class="article-shell">  <article data-pagefind-body data-pagefind-filter="scope:main" data-pagefind-meta="section:长文"> <header class="article-header"> <div class="pub-card-meta"> <a href="/zh/essays/">长文</a> <time datetime="2026-12-09T00:00:00.000Z">2026-12-09</time> <span>5 分钟</span> <span class="source-label">公众号「AI新个体研究」</span>   <span id="vercount_container_page_pv" style="display: none;"><span id="vercount_value_page_pv"></span> 次浏览</span>  <span class="badge">太空算力</span> </div> <h1>太空算力020：卫星为什么要在天上解码一段视频？</h1> <p class="entry-desc">国星宇航和中国电信人工智能研究院披露了一次在轨试验：先把弱网现场视频压缩为词元流上传，再让卫星在轨解码回视频下发给地面接收点。</p>  <div class="entry-meta"><span class="badge badge-muted">Space Compute</span><span class="badge badge-muted">Satellites</span><span class="badge badge-muted">Emergency Communications</span><span class="badge badge-muted">Video Compression</span></div> <p class="article-language" data-pagefind-ignore><a class="pill-link" lang="en" href="/essays/space-compute-020-decoding-video-in-orbit/" data-switch-lang="en">Read in English →</a></p> </header> <figure class="article-cover"><img src="/covers/editorial/space-compute-020-decoding-video-in-orbit.jpg" alt="" width="960" height="540"></figure> <div class="prose editorial-essay"><p>你好，我是赵祖亮。</p>
+<p>想象一下，深山里刚下过一场暴雨。巡山的人走到半路，发现前面一截山路塌了。他掏出手机拍了一段，想发给山外的同事，让他们看看塌成了什么样。</p>
+<p>他在手机上点了发送。进度条半天不动，山里的手机信号太差了。队里带了卫星通信设备，找了块开阔地，连上了卫星。可往天上发东西很慢，几行字还能发，刚拍的那段视频太大，还是传不动。</p>
+<p>光发一句「路塌了」，山外的人也不知道路还能不能走。能不能少传一点东西，最后还能让他们看到画面？</p>
+<p><img src="/essays/space-compute-020-decoding-video-in-orbit/figure-01.jpg" alt="2026 年 9 月，江西遂川抢险通信现场"></p>
+<p><em>图1｜2026 年 9 月，江西遂川抢险通信现场。中国电信江西分公司供稿，央广网刊发。</em></p>
+<p>12 月 2 日，国星宇航和中国电信人工智能研究院披露了一次在轨试验，试的就是怎么把弱网现场的视频传出去。他们先把视频压小了发上去，再让卫星把画面解出来、传回地面。除了山区，国星宇航还提到了海上、应急救灾和偏远作业现场。这些都是他们看好的应用场景。[1, 2]</p>
+<p>● ● ●</p>
+<p>回到山里。巡山的人把刚拍的视频交给手边的设备。设备用 AI 把视频压成一串数字。拿这种压缩办法来说，可以留下一些关键画面，再用更少的数据记下画面前后怎么变，给后面重建视频用。这串压小了的数字，就叫「词元流」。[3]</p>
+<p>为什么要传这串数字？因为山里往天上发东西慢，同一条链路上，数据少一点，就能早一点发完。国星宇航说，这次试验里，1080P 视频的压缩比约为 40 倍。现场设备先算一遍，往天上只发压小了的那串数字。[1]</p>
+<p><img src="/essays/space-compute-020-decoding-video-in-orbit/figure-02.png" alt="视频经过编码变成压缩词元，再由模型重建画面"></p>
+<p><em>图2｜视频经过编码变成压缩词元，再由模型重建画面。截取自中国电信人工智能研究院团队论文图 1 下半部分。</em></p>
+<p>● ● ●</p>
+<p>卫星可以把这串数字转发给地面站。指挥中心收到以后，当场就能把画面解出来。人在站里看，这段视频就已经送到了。</p>
+<p><img src="/essays/space-compute-020-decoding-video-in-orbit/figure-03.jpg" alt="NASA 白沙地面站天线"></p>
+<p><em>图3｜NASA 白沙地面站天线，用于说明固定地面接收设施。摄影来源 NASA。</em></p>
+<p>那这次为什么在卫星上解？公告里有一句话，说他们想把视频发给更多没有这套解码能力的地面接收点。</p>
+<p>比如，另外几处救援点也要看。那些地方接得到卫星信号，设备能放视频，却解不了那串数字。指挥中心看到了，其他几处还是看不到。[1, 2]</p>
+<p>能播放视频，和能把词元流变回视频，是两回事。</p>
+<p>后者要装上配套的 AI 模型，还得有设备能及时跑完它。中国电信团队用同一块显卡处理同一小段高清视频，解码比编码花的时间长得多。临时指挥点未必备有这一套。[3]</p>
+<p>试验里的做法，是让卫星用自己的芯片跑解码模型，先把这串数字变回视频，再用相对宽裕的下行把视频发出去。各处只要有设备能接收和播放视频，就能看着现场做判断。[1]</p>
+<p><img src="/essays/space-compute-020-decoding-video-in-orbit/figure-04.png" alt="国星宇航披露的星上解码链路"></p>
+<p><em>图4｜国星宇航披露的星上解码链路。港交所中文版公告第 1 页。</em></p>
+<p><img src="/essays/space-compute-020-decoding-video-in-orbit/figure-05.png" alt="两条路的解码位置与下行内容对照"></p>
+<p><em>图5｜两条路的解码位置与下行内容。左栏为地面方案示意，右栏根据国星宇航公告绘制。</em></p>
+<p>开头那张照片拍的是江西遂川抢险。抢修人员背着卫星站进村，给前方记者接上网，把现场视频发出去。江苏的远洋执法船也做过测试。船上把机舱和甲板的画面压小，再经卫星链路送到指挥中心。[4, 5]</p>
+<p>突发情况很难预先知道哪里会断网，也很难知道谁会临时需要看现场。有设备的地面站可以解码。要是指挥点临时设在别处，手边只有能接收和播放视频的设备，卫星先把画面解好，就多了一种让那里也看到现场的办法。</p>
+<p>到了最坏的时候，山路断了，地面的通信也断了，天上也许还剩一条路。</p>
+<p>遥感卫星沿着轨道经过不同地方，可以从空中看哪里被淹了、哪条路断了。</p>
+<p>通信卫星能把地面的人拍到的画面传出来。如果卫星上还有算力，能先把这段视频解出来，哪怕只有一处临时指挥点及时看到了现场，也可能让救援来得及。[6]</p>
+<p>太空算力用在这里，我觉得有点返璞归真。</p>
+<p>天上那条还能通的路，可能就是救命的路。</p>
+<h2 id="资料来源">资料来源</h2>
+<ol>
+<li>国星宇航，智传网在轨调用太空算力自愿公告，2026 年 12 月 2 日。<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120202176_c.pdf">https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120202176_c.pdf</a></li>
+<li>国星宇航，《國星宇航與中國電信完成智傳網太空算力調用驗證 探索AI通信的下一步》，亚太商讯，2026 年 12 月 3 日。<a href="https://tw.tradingview.com/news/reuters.com,2026-12-03:newsml_ACN112035:0/">https://tw.tradingview.com/news/reuters.com,2026-12-03:newsml_ACN112035:0/</a></li>
+<li>中国电信人工智能研究院团队，Generative Video Compression: Towards 0.01% Compression Rate for Video Transmission，v2，第 2.1 节及表 3。<a href="https://arxiv.org/html/2512.24300v2">https://arxiv.org/html/2512.24300v2</a></li>
+<li>央广网，《中国电信紧急抢通遂川灾区通信“生命线”》，2026 年 9 月 6 日。<a href="https://jx.cnr.cn/dslb/20260906/t20260906_527806179.shtml">https://jx.cnr.cn/dslb/20260906/t20260906_527806179.shtml</a></li>
+<li>新浪科技，《智传网（AI Flow）赋能视联网，破解空天地海弱网场景高清视频传输难题》，2026 年 5 月 8 日。<a href="https://finance.sina.com.cn/tech/roll/2026-05-08/doc-inhxefhp4231873.shtml">https://finance.sina.com.cn/tech/roll/2026-05-08/doc-inhxefhp4231873.shtml</a></li>
+<li>国家航天局，《高分卫星助力陇南泥石流灾害应急救援》。<a href="https://www.cnsa.gov.cn/n6758823/n6758838/c6810077/content.html">https://www.cnsa.gov.cn/n6758823/n6758838/c6810077/content.html</a></li>
+</ol></div> <aside class="archive-banner reading-source" data-pagefind-ignore> <a href="https://mp.weixin.qq.com/s/WR181P66RA3LCmj2vEBjcD3UFFG1ny5zBCQ93fsAxd7wNCgT3OvBZ0FVQ7LeFPR8ss8pACfH86l" target="_blank" rel="noopener noreferrer">公众号「AI新个体研究」 <span aria-hidden="true">↗</span></a> </aside> <nav class="post-nav" aria-label="同栏目文章" data-pagefind-ignore> <a class="post-nav-item" href="/zh/essays/space-compute-019-satellite-environmental-impact/"> <span class="post-nav-label">← 上一篇</span> <span class="post-nav-title">太空算力019：卫星上天，也要做环评？</span> </a><a class="post-nav-item" href="/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/"> <span class="post-nav-label">下一篇 →</span> <span class="post-nav-title">采购词元其实不难，难的是最后怎么衡量成效</span> </a> </nav> </article> </div>  </main> <footer class="site-footer" data-pagefind-ignore> <div class="footer-inner"> <div class="footer-brand">赵祖亮</div> <div style="max-width: 52ch;">写手头的事、读过的书，还有没想明白的问题。</div> <div class="footer-links"> <a href="/zh/essays/">长文</a><a href="/zh/notes/">短记</a><a href="/zh/reading/">书影</a><a href="/zh/journal/">随笔</a><a href="/zh/map/">内容地图与时间线</a><a href="/zh/archive/">早期博客（2013–2019）</a><a href="/zh/about/">关于</a><a href="/zh/privacy/">隐私</a><a href="/zh/rss.xml">RSS</a><a href="/zh/atom.xml">Atom</a><a href="https://github.com/abakane1">GitHub</a> <a href="/essays/space-compute-020-decoding-video-in-orbit/" lang="en" data-switch-lang="en">English</a> </div> <div>
+© 2026 赵祖亮 · doubixie.com
+<span id="vercount_container_site_pv" style="display: none;">  · <span id="vercount_value_site_pv"></span> 次浏览 </span> </div> </div> </footer> <script defer src="https://events.vercount.one/js"></script> <script type="module">document.querySelectorAll("[data-switch-lang]:not([data-legacy-switch])").forEach(t=>{t.addEventListener("click",()=>{try{localStorage.setItem("doubixie-lang",t.dataset.switchLang??"en")}catch{}})});</script> <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        var icon = document.getElementById('theme-icon');
+        if (!btn) return;
+        function syncIcon() {
+          var t = document.documentElement.getAttribute('data-theme');
+          if (icon) icon.textContent = t === 'dark' ? '☀' : '☾';
+        }
+        syncIcon();
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script> </body> </html>
