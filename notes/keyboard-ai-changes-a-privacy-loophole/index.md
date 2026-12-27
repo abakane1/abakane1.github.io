@@ -1,0 +1,24 @@
+# AI Keyboards Accidentally Closed an Old Snooping Loophole
+
+Zuliang Zhao · 2026-09-18 · en
+
+[Canonical article](https://doubixie.com/notes/keyboard-ai-changes-a-privacy-loophole/) · [中文版](https://doubixie.com/zh/notes/keyboard-ai-changes-a-privacy-loophole/)
+· [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485588&idx=1&sn=330db3bb76c9f5163a67e5a1e6f1ed30)
+
+Predictive text once offered clues about what you had typed. A language model mixes those clues with what anybody might say.
+
+---
+
+I typed “thanks” this morning, and my keyboard suggested “thanks, babe” and “thanks, boss,” complete with reaction stickers. That stopped me. I had never typed either phrase.
+
+An older keyboard would suggest language based on what you had typed before. It remembered the words you used and the conversations where you used them. People sometimes looked at those suggestions to guess who somebody was close to or who they had been talking to. It even became a trick for trying to catch someone having an affair.
+
+Add AI and the suggestions change. The keyboard learns from how people generally talk. “Thanks, babe” is something people say to somebody close to them. “Thanks, boss” might be what they say to a client. The keyboard takes those patterns and offers them as things you might say.
+
+Now you can't tell whether a suggestion comes from something somebody really typed or what the AI thought they would say. Personal habits and the model's stock phrases get mixed together. The old snooping trick stops telling you much.
+
+A thing that helped you type the right words has started suggesting what kind of person to sound like. Is that really what we want?
+
+---
+
+[WeChat · AI新个体研究](https://doubixie.com/wechat/)

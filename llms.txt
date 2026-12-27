@@ -1,0 +1,30 @@
+# Zuliang Zhao
+
+> Zuliang Zhao writes from Hangzhou about AI, computing, organizations, books, films and everyday life.
+
+The index is sorted by blog publication date, newest first. Each post has a canonical HTML url for citation, markdown for full text, alternate for the other language and source when available.
+
+## Reading and subscriptions
+
+- [Article index (JSON)](https://doubixie.com/posts.json)
+- [Topic map and older archives](https://doubixie.com/map/)
+- [About the author](https://doubixie.com/about/)
+- [WeChat in Chinese · AI新个体研究](https://doubixie.com/wechat/)
+- [RSS](https://doubixie.com/rss.xml)
+- [Atom](https://doubixie.com/atom.xml)
+- [中文](https://doubixie.com/zh/llms.txt)
+
+## Recent writing
+
+- [After the AI Reorg, How Much Time Will Big Tech Give Its Engineers?](https://doubixie.com/essays/how-much-time-will-big-tech-give-ai/index.md): 2026-12-14 · ByteDance, Alibaba, Tencent and Xiaomi are redrawing their AI teams. Microsoft’s experience makes me wonder which research bets will survive the next quarterly miss.
+- [Why Do Flatter Companies and Hierarchical AI Teams Both Make Sense?](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/index.md): 2026-12-13 · After juggling a dozen agent conversations, I found a better job for a lead assistant. It can handle the handoffs while I keep the decisions that require judgment.
+- [High-Quality Datasets 4: Where Does the Bottleneck Actually Lie?](https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/index.md): 2026-12-12 · Compute can be rented by GPU-hour and inference bought by the token. Once AI enters hospitals, power plants, and robots, the real bottleneck is turning tacit field judgment into usable, compliant training data.
+- [Buying Tokens Is Easy. Measuring Results Is the Hard Part.](https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md): 2026-12-11 · Public-sector procurement already knows how to price, meter, and reconcile LLM API tokens. What remains unresolved is judging whether those tokens actually improved real work.
+- [Space Compute 020: Why Decode a Video Aboard a Satellite?](https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/index.md): 2026-12-09 · ADA Space and China Telecom AI demonstrated generative video decoding in orbit. Moving decoding onto the satellite lets ordinary field receivers play live footage from disaster zones.
+- [Subtle Threads Running a Thousand Miles](https://doubixie.com/essays/subtle-threads-running-a-thousand-miles/index.md): 2026-12-08 · Restoring a decade-old personal blog brought back clumsy 2017 deep learning notes—and showed how curiosity-driven detours quietly shape your instincts ten years later.
+- [How Wide Is the Compute Gap in the US–China AI Kitchen?](https://doubixie.com/notes/us-china-ai-compute-kitchen-firepower/index.md): 2026-12-07 · An IFP estimate puts the top five US AI developers at roughly ten times as much B300-equivalent compute on average as China's top five. That gap shapes how each side experiments.
+- [Why You Still Need to Organize Your Knowledge Base in the AI Era](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md): 2026-12-07 · AI can search your files accurately, but decisions and handoffs often happen outside the chat window. Organizing a knowledge base is really about giving knowledge a timestamp.
+- [A Dose of Chicken Soup Every Now and Then (36): It's Been a Long Time Since I Fought an Unprepared Battle](https://doubixie.com/reading/chicken-soup-36/index.md): 2026-12-05 · An unexpected turn at a visa appointment, the quiet side effect of always having a contingency plan, and surviving the first drop on a roller coaster.
+- [Protect Your Curiosity in the AI Era](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/index.md): 2026-12-03 · When AI takes us straight from question to answer, we lose some of the friction that made us curious in the first place.
+- [The No-Moat Era for AI Model Makers](https://doubixie.com/notes/the-no-moat-era-for-ai-models/index.md): 2026-12-02 · As the leading models draw closer in capability, the tools, tests, and trust built around them become harder to copy.
+- [Standing Up to Work with AI](https://doubixie.com/notes/standing-up-to-work-with-ai/index.md): 2026-11-30 · Give AI a task out loud, step away while it works, and come back when there's something to judge.

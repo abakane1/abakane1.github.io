@@ -1,0 +1,30 @@
+# 赵祖亮
+
+> 杭州的研究者赵祖亮。这里有 AI、算力、组织管理的研究，也有书影笔记和个人随笔。
+
+文章目录按博客发布日期倒序排列。url 是可引用的博客原页，markdown 是全文，alternate 是另一语言版本，source 指向原始出处。
+
+## 阅读与订阅
+
+- [文章目录 (JSON)](https://doubixie.com/zh/posts.json)
+- [内容地图与早期博客](https://doubixie.com/zh/map/)
+- [作者](https://doubixie.com/zh/about/)
+- [微信公众号 · AI新个体研究](https://doubixie.com/zh/wechat/)
+- [RSS](https://doubixie.com/zh/rss.xml)
+- [Atom](https://doubixie.com/zh/atom.xml)
+- [English](https://doubixie.com/llms.txt)
+
+## 最近更新
+
+- [大厂把 AI 收拢之后，能给技术多少时间？](https://doubixie.com/zh/essays/how-much-time-will-big-tech-give-ai/index.md): 2026-12-14 · 字节、阿里、腾讯、小米都在调整 AI 业务。回看微软的手机和云计算两条路，我更关心季度指标落空时，研发团队还能不能把上一轮实验接着做下去。
+- [为什么人的组织正在扁平，但人 + Agent 好像是层级制度更好？](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/index.md): 2026-12-13 · 人要是同时跟十几个 Agent 聊天，很快就成了传话筒。我用一个主窗口拆任务、做核查，自己守住定目标、做取舍和最后拍板这几步。
+- [深入浅出高质量数据集（4）：高质量数据到底卡在哪一截？](https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/index.md): 2026-12-12 · 算力能按卡型和卡时租，模型推理能按词元试用；可真要把模型放进医院、电厂或机器人里干活，最卡人的从来不是有没有数据，而是怎么把隐性经验变成模型学得进、合规用得了的数据。
+- [采购词元其实不难，难的是最后怎么衡量成效](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md): 2026-12-11 · 对于已经标准化的模型接口服务，怎么报价、怎么对账已有清楚写法；真正难答的是：买进来的词元到底把哪项具体工作做得更好了？
+- [太空算力020：卫星为什么要在天上解码一段视频？](https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/index.md): 2026-12-09 · 国星宇航和中国电信人工智能研究院披露了一次在轨试验：先把弱网现场视频压缩为词元流上传，再让卫星在轨解码回视频下发给地面接收点。
+- [草蛇灰线，伏脉千里](https://doubixie.com/zh/essays/subtle-threads-running-a-thousand-miles/index.md): 2026-12-08 · 把荒废多年的个人老博客找回来重新理一遍，翻到 2017、2018 年凭兴趣学深度学习的旧笔记，才发现当年亲手撞墙攒出的手感，十年后几乎全用上了。
+- [中美 AI 的后厨，火力（算力）到底差多少？](https://doubixie.com/zh/notes/us-china-ai-compute-kitchen-firepower/index.md): 2026-12-07 · 以前说中美 AI 算力有差距，脑子里大概只有一句话：美国的卡更多。但到底多到什么程度？
+- [有了 AI，为什么要经常整理知识库？](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md): 2026-12-07 · 经常有人问我，为什么还要花时间整理知识库？都扔给AI就好了啊。
+- [每隔段时间，都给自己一点鸡汤（三十六）：很久没打过没准备的仗了](https://doubixie.com/zh/reading/chicken-soup-36/index.md): 2026-12-05 · 办签证遇到预案之外的状况，看清失控时的厌烦与恐惧，也想起坐过山车冲过第一下后的感受。
+- [AI时代，请珍惜你有限的好奇心](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/index.md): 2026-12-03 · 其中有个算得上很纯粹的技术人，极度勤奋，也极度激进，又处处透露出一种纯粹的利他。
+- [大模型厂商的“无护城河”时代](https://doubixie.com/zh/notes/the-no-moat-era-for-ai-models/index.md): 2026-12-02 · 11 月 18 日，谷歌发布了新模型 Gemini 4 Neon，好评如潮。
+- [站着办公，和 AI 时代更配](https://doubixie.com/zh/notes/standing-up-to-work-with-ai/index.md): 2026-11-30 · 但用最近我用 AI 干活久了发现，站着办公，和 AI 时代的工作方式天生更配。
