@@ -23,6 +23,7 @@
 
 ## 最近更新
 
+- [每隔段时间，都给自己一点鸡汤（三十七）：有些东西，其实不必急着“断舍离”](https://doubixie.com/zh/reading/chicken-soup-37/index.md): 2026-12-27 · 挑轻薄本绕回手头的 MacBook Air，想清了阶段性止损与工具底座的区别，也和当年手头紧的自己和解。
 - [大厂把 AI 收拢之后，能给技术多少时间？](https://doubixie.com/zh/essays/how-much-time-will-big-tech-give-ai/index.md): 2026-12-14 · 字节、阿里、腾讯、小米都在调整 AI 业务。回看微软的手机和云计算两条路，我更关心季度指标落空时，研发团队还能不能把上一轮实验接着做下去。
 - [为什么人的组织正在扁平，但人 + Agent 好像是层级制度更好？](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/index.md): 2026-12-13 · 人要是同时跟十几个 Agent 聊天，很快就成了传话筒。我用一个主窗口拆任务、做核查，自己守住定目标、做取舍和最后拍板这几步。
 - [深入浅出高质量数据集（4）：高质量数据到底卡在哪一截？](https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/index.md): 2026-12-12 · 算力能按卡型和卡时租，模型推理能按词元试用；可真要把模型放进医院、电厂或机器人里干活，最卡人的从来不是有没有数据，而是怎么把隐性经验变成模型学得进、合规用得了的数据。
@@ -34,4 +35,3 @@
 - [每隔段时间，都给自己一点鸡汤（三十六）：很久没打过没准备的仗了](https://doubixie.com/zh/reading/chicken-soup-36/index.md): 2026-12-05 · 办签证遇到预案之外的状况，看清失控时的厌烦与恐惧，也想起坐过山车冲过第一下后的感受。
 - [AI时代，请珍惜你有限的好奇心](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/index.md): 2026-12-03 · 其中有个算得上很纯粹的技术人，极度勤奋，也极度激进，又处处透露出一种纯粹的利他。
 - [大模型厂商的“无护城河”时代](https://doubixie.com/zh/notes/the-no-moat-era-for-ai-models/index.md): 2026-12-02 · 11 月 18 日，谷歌发布了新模型 Gemini 4 Neon，好评如潮。
-- [站着办公，和 AI 时代更配](https://doubixie.com/zh/notes/standing-up-to-work-with-ai/index.md): 2026-11-30 · 但用最近我用 AI 干活久了发现，站着办公，和 AI 时代的工作方式天生更配。
