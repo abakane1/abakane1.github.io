@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-09-25 · en
 
 [Canonical article](https://doubixie.com/essays/token-distribution-versus-arbitrage/) · [中文版](https://doubixie.com/zh/essays/token-distribution-versus-arbitrage/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485667&idx=1&sn=494fd5cf9429fff03ea98be3d21f45f9)
+· [Topic guide](https://doubixie.com/topics/token-economics/)
 
 Jiangsu wants to encourage token distributors and crack down on illicit arbitrage. A startup needs to know where the policy draws the line.
 

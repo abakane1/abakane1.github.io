@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-09-09 · en
 
 [Canonical article](https://doubixie.com/essays/rethinking-human-ai-collaboration/) · [中文版](https://doubixie.com/zh/essays/rethinking-human-ai-collaboration/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485456&idx=1&sn=c6f7e4924f1fbba2fcd0ed9741713157)
+· [Topic guide](https://doubixie.com/topics/working-with-agents/)
 
 The work will change as AI takes a larger role. Figuring out where people contribute requires working with real systems.
 

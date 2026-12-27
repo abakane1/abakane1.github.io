@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-05-30 · en
 
 [Canonical article](https://doubixie.com/essays/what-does-agent-memory-remember/) · [中文版](https://doubixie.com/zh/essays/what-does-agent-memory-remember/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484262&idx=1&sn=275ba3d690044e067aa260056f788277)
+· [Topic guide](https://doubixie.com/topics/working-with-agents/)
 
 An agent brought back an error I had corrected. Four kinds of human memory helped me ask why.
 

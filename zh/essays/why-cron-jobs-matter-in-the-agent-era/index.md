@@ -4,8 +4,9 @@
 
 [博客原页](https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/) · [English](https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/)
 · [原始出处](https://mp.weixin.qq.com/s/JYnKlevS27Ox0fE_4ubpjA)
+· [专题导读](https://doubixie.com/zh/topics/working-with-agents/)
 
-回看这段时间的研究和事情推进，我忽然意识到，智能体有一个看起来很普通的功能，比我原来理解的更重要：。
+研究时遇到一家企业尚未披露结果，先留下待核问题和已经查过的材料。下次让智能体带着上次的记录回来比对，人就可以直接看新证据是否改变了原来的判断。
 
 ---
 

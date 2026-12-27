@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-10-16 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-009-spacex-communications/) · [中文版](https://doubixie.com/zh/essays/space-compute-009-spacex-communications/)
 · [Source](https://mp.weixin.qq.com/s/DJovzwkv66wNIsA_7ZF5qQ)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 From broadband terminals to direct-to-cell partnerships and spectrum deals, Starlink is moving toward a mobile network for everyday use.
 

@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-11-25 · en
 
 [Canonical article](https://doubixie.com/essays/why-open-source-ai-needs-a-benchmark-token-price/) · [中文版](https://doubixie.com/zh/essays/why-open-source-ai-needs-a-benchmark-token-price/)
 · [Source](https://mp.weixin.qq.com/s/l6oLSvEyNhedlzvz8SdI7g)
+· [Topic guide](https://doubixie.com/topics/token-economics/)
 
 Releasing open model weights lowers the technical barrier—but without transparent, transaction-backed benchmark pricing for inference, trust costs will keep pushing enterprise buyers back toward closed APIs.
 

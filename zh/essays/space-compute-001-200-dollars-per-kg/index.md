@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-001-200-dollars-per-kg/) · [English](https://doubixie.com/essays/space-compute-001-200-dollars-per-kg/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484041&idx=1&sn=c6f25dbdd75d7d4f362c2febfec62b31)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
 SpaceX要上市了，最快6月12日纳斯达克挂牌，代码SPCX。
 

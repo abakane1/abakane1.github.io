@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/keep-your-agents-memory-independent/) · [English](https://doubixie.com/essays/keep-your-agents-memory-independent/)
 · [原始出处](https://mp.weixin.qq.com/s/Nwyx3oEzD1CkxNr_u5JAmg)
+· [专题导读](https://doubixie.com/zh/topics/working-with-agents/)
 
 这两天，豆包工作正式发布，AI 办公又热闹起来了。
 

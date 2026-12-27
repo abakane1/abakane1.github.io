@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-07-30 · en
 
 [Canonical article](https://doubixie.com/essays/high-quality-datasets-01-four-distinctions/) · [中文版](https://doubixie.com/zh/essays/high-quality-datasets-01-four-distinctions/)
 · [Source](https://mp.weixin.qq.com/s/tCPoX1sdzuYZPsAz2vk9IA)
+· [Topic guide](https://doubixie.com/topics/data-quality/)
 
 ImageNet illustrates one valuable kind of dataset. An industry also needs data organized around specific work and improved through feedback.
 

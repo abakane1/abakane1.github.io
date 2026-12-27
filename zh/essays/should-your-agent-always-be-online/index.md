@@ -6,6 +6,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/should-your-agent-always-be-online/) · [English](https://doubixie.com/essays/should-your-agent-always-be-online/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485677&idx=1&sn=a0bc8427594b8f6d08d995cd26d32fdb)
+· [专题导读](https://doubixie.com/zh/topics/working-with-agents/)
 
 你用手机或网页交代一件事，关了对话，它也能接着使用工具做下去。[^1] 9 月 18 日 Axios 说，它冲到了美国 iPhone 免费应用榜的头名。
 

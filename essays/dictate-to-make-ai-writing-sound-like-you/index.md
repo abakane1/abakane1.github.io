@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-07-11 · en
 
 [Canonical article](https://doubixie.com/essays/dictate-to-make-ai-writing-sound-like-you/) · [中文版](https://doubixie.com/zh/essays/dictate-to-make-ai-writing-sound-like-you/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484850&idx=1&sn=d669ab4710724ac2ee304250d3eec090)
+· [Topic guide](https://doubixie.com/topics/working-with-agents/)
 
 Friends could still hear my AI collaborator after several edits. Speaking my own draft and restating the evidence changed the process.
 

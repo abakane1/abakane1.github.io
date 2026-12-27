@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/reading-the-2026-ai-economy-report-part-three/) · [English](https://doubixie.com/essays/reading-the-2026-ai-economy-report-part-three/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484712&idx=1&sn=3c2abf7069c12b5c28a7f9bef53e0c95)
+· [专题导读](https://doubixie.com/zh/topics/token-economics/)
 
 全球Token月处理量已超过30Q——Q是quadrillion（千万亿），30Q就是3000万亿Token每月。报告自己承认Token量的统计比收入统计更模糊——不同厂商对"一个Token"的定义不完全一样。
 

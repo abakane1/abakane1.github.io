@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-11-15 · en
 
 [Canonical article](https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/) · [中文版](https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/)
 · [Source](https://mp.weixin.qq.com/s/JYnKlevS27Ox0fE_4ubpjA)
+· [Topic guide](https://doubixie.com/topics/working-with-agents/)
 
 Most promising research dies right after 'worth watching.' Pairing scheduled execution with persistent memory gives open questions a reliable next chapter.
 

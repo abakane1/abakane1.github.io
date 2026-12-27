@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/how-agents-can-earn-trust/) · [English](https://doubixie.com/essays/how-agents-can-earn-trust/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484864&idx=1&sn=cacf648b339d5b8a8b6ac59be2b154dc)
+· [专题导读](https://doubixie.com/zh/topics/working-with-agents/)
 
 单 Agent 大家都用熟了，微信里有、编辑器里有、工作台里有。好几个 Agent 搭在一起协作，各大厂都在做了。
 

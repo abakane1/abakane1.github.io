@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/personal-five-year-plan-with-ai/) · [English](https://doubixie.com/essays/personal-five-year-plan-with-ai/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485547&idx=1&sn=f16f4917de47921b61476af9fb821d21)
+· [专题导读](https://doubixie.com/zh/topics/working-with-agents/)
 
 上一篇《再次反思人机协同》发出后，有读者问我：你提到正在做自己的五年规划，这件事具体是怎么做的。
 

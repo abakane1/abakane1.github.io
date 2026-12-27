@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-12-13 · en
 
 [Canonical article](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/) · [中文版](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/)
 · [Source](https://mp.weixin.qq.com/s/WR181P66RA3LCmj2vEBjcD3UFFG8KPFpoCH43HKAEEG5P3Ve1KWD3qD3w3QD0X7Dll4InF6B41m)
+· [Topic guide](https://doubixie.com/topics/working-with-agents/)
 
 After juggling a dozen agent conversations, I found a better job for a lead assistant. It can handle the handoffs while I keep the decisions that require judgment.
 

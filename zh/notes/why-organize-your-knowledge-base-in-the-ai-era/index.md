@@ -4,8 +4,9 @@
 
 [博客原页](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [English](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/)
 · [原始出处](https://mp.weixin.qq.com/s/WR181P66RA3LCmj2vEBjcD3UFFGEWjFnt8Sh2L7DPf5rr3dbDh98Wz1Y74AK0Gk3EvGJI8rv4v4)
+· [专题导读](https://doubixie.com/zh/topics/working-with-agents/)
 
-经常有人问我，为什么还要花时间整理知识库？都扔给AI就好了啊。
+交稿发生在对话框外，助手看到的最后一条消息可能还在讨论修改。把采用的是哪一版、何时交付、还有什么没办完记下来，下一次检索才有机会找到最新状态。
 
 ---
 

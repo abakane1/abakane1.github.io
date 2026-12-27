@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-11-29 · en
 
 [Canonical article](https://doubixie.com/essays/guangdong-qinghai-token-factories/) · [中文版](https://doubixie.com/zh/essays/guangdong-qinghai-token-factories/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247486098&idx=1&sn=59994fb0f7f64903a2b4736b79375387)
+· [Topic guide](https://doubixie.com/topics/token-economics/)
 
 One province brings manufacturing and cross-border demand, the other abundant renewable power. Both are looking for a way to sell metered model services.
 

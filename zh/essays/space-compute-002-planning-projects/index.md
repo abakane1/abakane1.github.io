@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-002-planning-projects/) · [English](https://doubixie.com/essays/space-compute-002-planning-projects/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484164&idx=1&sn=4f6c49a45f75c1f2685c9e1ab2431d8c)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
 上市在即，财务分析、技术拆解、投资理财，各大博主和自媒体铺天盖地。
 

@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-03-18 · en
 
 [Canonical article](https://doubixie.com/essays/from-tool-to-partner/) · [中文版](https://doubixie.com/zh/essays/from-tool-to-partner/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247483760&idx=1&sn=8bf5b2b016b3ccc82024d2ce39c9484b)
+· [Topic guide](https://doubixie.com/topics/working-with-agents/)
 
 A month with OpenClaw changed how I think about what people and AI bring to working together.
 

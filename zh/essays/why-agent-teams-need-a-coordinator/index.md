@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/) · [English](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/)
 · [原始出处](https://mp.weixin.qq.com/s/WR181P66RA3LCmj2vEBjcD3UFFG8KPFpoCH43HKAEEG5P3Ve1KWD3qD3w3QD0X7Dll4InF6B41m)
+· [专题导读](https://doubixie.com/zh/topics/working-with-agents/)
 
 人要是同时跟十几个 Agent 聊天，很快就成了传话筒。我用一个主窗口拆任务、做核查，自己守住定目标、做取舍和最后拍板这几步。
 

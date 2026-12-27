@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-06-12 · en
 
 [Canonical article](https://doubixie.com/essays/hainan-puts-token-exports-on-the-policy-map/) · [中文版](https://doubixie.com/zh/essays/hainan-puts-token-exports-on-the-policy-map/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484391&idx=1&sn=06b403906bc650c1022015f2236e5fa6)
+· [Topic guide](https://doubixie.com/topics/token-economics/)
 
 A line in a provincial plan asks how places with cheap power and computing can sell model services across borders.
 

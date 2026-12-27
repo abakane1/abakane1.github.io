@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/are-agents-expanding-your-judgment/) · [English](https://doubixie.com/essays/are-agents-expanding-your-judgment/)
 · [原始出处](https://mp.weixin.qq.com/s/5SDMxKRhh0P6L7EQNZZ-9A)
+· [专题导读](https://doubixie.com/zh/topics/working-with-agents/)
 
 前两天读到院里发的通报，李军院长在五四青年座谈会上讲了一句话：青年要做「用AI为自己放大」的智库人。
 

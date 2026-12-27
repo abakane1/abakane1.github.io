@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-09-13 · en
 
 [Canonical article](https://doubixie.com/essays/personal-five-year-plan-with-ai/) · [中文版](https://doubixie.com/zh/essays/personal-five-year-plan-with-ai/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485547&idx=1&sn=f16f4917de47921b61476af9fb821d21)
+· [Topic guide](https://doubixie.com/topics/working-with-agents/)
 
 The plan took shape when I used AI to challenge my assumptions and made my own choices about what I would commit to.
 

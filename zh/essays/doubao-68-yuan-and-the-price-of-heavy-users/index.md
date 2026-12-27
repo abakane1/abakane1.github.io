@@ -6,6 +6,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/doubao-68-yuan-and-the-price-of-heavy-users/) · [English](https://doubixie.com/essays/doubao-68-yuan-and-the-price-of-heavy-users/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484739&idx=1&sn=6a16412501c39df51d7e0291df54bda8)
+· [专题导读](https://doubixie.com/zh/topics/token-economics/)
 
 6 月 24 日，豆包推出付费版，月费三档：68、200、500 元。
 

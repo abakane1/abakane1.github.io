@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/) · [English](https://doubixie.com/essays/space-compute-006-orbital-data-centers-carbon/)
 · [原始出处](https://mp.weixin.qq.com/s/UiPXYtm6qmn03y5L0ikigg)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
 前阵子翻到一篇论文，印第安纳大学一个团队算了一笔太空数据中心的碳账。
 

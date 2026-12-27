@@ -4,8 +4,9 @@
 
 [博客原页](https://doubixie.com/zh/essays/high-quality-datasets-02-transformation/) · [English](https://doubixie.com/essays/high-quality-datasets-02-transformation/)
 · [原始出处](https://mp.weixin.qq.com/s/r04hm0V3mgrlv0b7wcl6RQ)
+· [专题导读](https://doubixie.com/zh/topics/data-quality/)
 
-上一篇写到最后，我留了一个问题，高质量数据集建出来以后，怎么真的被用起来。
+企业内部可以从一项真实任务入手，核对使用数据后节约了多少成本、避免了哪些损失，或能否提供一项新服务。即使没有对外交易，也能据此判断下一年值不值得继续投入。
 
 ---
 

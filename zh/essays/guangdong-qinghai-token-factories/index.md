@@ -6,6 +6,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/guangdong-qinghai-token-factories/) · [English](https://doubixie.com/essays/guangdong-qinghai-token-factories/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247486098&idx=1&sn=59994fb0f7f64903a2b4736b79375387)
+· [专题导读](https://doubixie.com/zh/topics/token-economics/)
 
 11 月 26 日，广东公开《广东省算力发展“十五五”规划》。文件成文于 11 月 6 日，经省政府同意，由省政务服务和数据管理局、省发展改革委联合印发。
 

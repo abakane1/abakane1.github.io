@@ -14,6 +14,13 @@
 - [Atom](https://doubixie.com/zh/atom.xml)
 - [English](https://doubixie.com/llms.txt)
 
+## 专题导读
+
+- [太空算力](https://doubixie.com/zh/topics/space-compute/): 把一段视频放到卫星上解码，地面就能少带一套设备。代价是卫星要为这次计算供电，还得把产生的热排出去。沿着这段视频，可以把太空算力的用途和代价放在一起看。
+- [词元经济学](https://doubixie.com/zh/topics/token-economics/): 买模型服务，报价单、用量表和业务结果回答的是三个问题。一份材料交到手里，最容易漏算的往往是人还要花多久去核对。
+- [人机协作](https://doubixie.com/zh/topics/working-with-agents/): 同时开十几个对话框，人很容易变成传话筒。这里从分工、交接和回访三个环节，讨论哪些事可以交给智能体，哪些决定要留给自己。
+- [高质量数据集](https://doubixie.com/zh/topics/data-quality/): 一套数据集交付以后，谁来判断它好不好？把项目验收、实际使用和下一轮更新分开看，就能找到各自需要的证据。
+
 ## 最近更新
 
 - [大厂把 AI 收拢之后，能给技术多少时间？](https://doubixie.com/zh/essays/how-much-time-will-big-tech-give-ai/index.md): 2026-12-14 · 字节、阿里、腾讯、小米都在调整 AI 业务。回看微软的手机和云计算两条路，我更关心季度指标落空时，研发团队还能不能把上一轮实验接着做下去。
@@ -23,7 +30,7 @@
 - [太空算力020：卫星为什么要在天上解码一段视频？](https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/index.md): 2026-12-09 · 国星宇航和中国电信人工智能研究院披露了一次在轨试验：先把弱网现场视频压缩为词元流上传，再让卫星在轨解码回视频下发给地面接收点。
 - [草蛇灰线，伏脉千里](https://doubixie.com/zh/essays/subtle-threads-running-a-thousand-miles/index.md): 2026-12-08 · 把荒废多年的个人老博客找回来重新理一遍，翻到 2017、2018 年凭兴趣学深度学习的旧笔记，才发现当年亲手撞墙攒出的手感，十年后几乎全用上了。
 - [中美 AI 的后厨，火力（算力）到底差多少？](https://doubixie.com/zh/notes/us-china-ai-compute-kitchen-firepower/index.md): 2026-12-07 · 以前说中美 AI 算力有差距，脑子里大概只有一句话：美国的卡更多。但到底多到什么程度？
-- [有了 AI，为什么要经常整理知识库？](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md): 2026-12-07 · 经常有人问我，为什么还要花时间整理知识库？都扔给AI就好了啊。
+- [有了 AI，为什么要经常整理知识库？](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md): 2026-12-07 · 交稿发生在对话框外，助手看到的最后一条消息可能还在讨论修改。把采用的是哪一版、何时交付、还有什么没办完记下来，下一次检索才有机会找到最新状态。
 - [每隔段时间，都给自己一点鸡汤（三十六）：很久没打过没准备的仗了](https://doubixie.com/zh/reading/chicken-soup-36/index.md): 2026-12-05 · 办签证遇到预案之外的状况，看清失控时的厌烦与恐惧，也想起坐过山车冲过第一下后的感受。
 - [AI时代，请珍惜你有限的好奇心](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/index.md): 2026-12-03 · 其中有个算得上很纯粹的技术人，极度勤奋，也极度激进，又处处透露出一种纯粹的利他。
 - [大模型厂商的“无护城河”时代](https://doubixie.com/zh/notes/the-no-moat-era-for-ai-models/index.md): 2026-12-02 · 11 月 18 日，谷歌发布了新模型 Gemini 4 Neon，好评如潮。

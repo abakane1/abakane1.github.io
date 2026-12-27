@@ -14,6 +14,13 @@ The index is sorted by blog publication date, newest first. Each post has a cano
 - [Atom](https://doubixie.com/atom.xml)
 - [中文](https://doubixie.com/zh/llms.txt)
 
+## Research guides
+
+- [Space computing](https://doubixie.com/topics/space-compute/): Decoding video in orbit can spare a field team the need for a specialized decoder. That puts the power and cooling burden on the satellite. Follow one video transmission to see both sides of the trade.
+- [Token economics](https://doubixie.com/topics/token-economics/): A quote tells you the rate. A usage report tells you the volume. To judge the result, find out how much work remains for the person checking the output.
+- [Working with agents](https://doubixie.com/topics/working-with-agents/): A dozen open conversations can turn a person into a full-time messenger. These notes follow one assignment through delegation, handoff and follow-up, with a decision for the human at each step.
+- [Dataset quality](https://doubixie.com/topics/data-quality/): Who decides whether a dataset is good after delivery? Project acceptance, use in the field and the next round of updates each call for different evidence.
+
 ## Recent writing
 
 - [After the AI Reorg, How Much Time Will Big Tech Give Its Engineers?](https://doubixie.com/essays/how-much-time-will-big-tech-give-ai/index.md): 2026-12-14 · ByteDance, Alibaba, Tencent and Xiaomi are redrawing their AI teams. Microsoft’s experience makes me wonder which research bets will survive the next quarterly miss.

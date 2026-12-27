@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-07-31 · en
 
 [Canonical article](https://doubixie.com/essays/high-quality-datasets-02-transformation/) · [中文版](https://doubixie.com/zh/essays/high-quality-datasets-02-transformation/)
 · [Source](https://mp.weixin.qq.com/s/r04hm0V3mgrlv0b7wcl6RQ)
+· [Topic guide](https://doubixie.com/topics/data-quality/)
 
 Four ways a dataset can earn another year of investment, from preventing losses to enabling a new service.
 

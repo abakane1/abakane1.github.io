@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-018-orbital-compute-marketplaces/) · [English](https://doubixie.com/essays/space-compute-018-orbital-compute-marketplaces/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247486055&idx=1&sn=4fa4bfcbdf120df676419d0912d939b3)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
 前面讨论太空算力，我心里一直有一个默认判断：这件事要么是硬件商来做，从芯片、板卡、供电散热一路往上长；要么是手里握着卫星和遥感数据的数据商来做，顺手把计算搬上天。
 

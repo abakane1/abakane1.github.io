@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-11-18 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/) · [中文版](https://doubixie.com/zh/essays/space-compute-016-amazon-satellite-loss/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247486003&idx=1&sn=250d502b9ba7dc4b4c7a73259c62b447)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 A Starship recovery and a failed Vulcan launch show why sustained orbital computing will depend on teams being able to recover and try again.
 

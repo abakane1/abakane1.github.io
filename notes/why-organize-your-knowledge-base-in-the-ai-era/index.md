@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-12-07 · en
 
 [Canonical article](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [中文版](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/)
 · [Source](https://mp.weixin.qq.com/s/WR181P66RA3LCmj2vEBjcD3UFFGEWjFnt8Sh2L7DPf5rr3dbDh98Wz1Y74AK0Gk3EvGJI8rv4v4)
+· [Topic guide](https://doubixie.com/topics/working-with-agents/)
 
 AI can search your files accurately, but decisions and handoffs often happen outside the chat window. Organizing a knowledge base is really about giving knowledge a timestamp.
 

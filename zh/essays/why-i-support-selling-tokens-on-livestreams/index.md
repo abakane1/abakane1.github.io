@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/why-i-support-selling-tokens-on-livestreams/) · [English](https://doubixie.com/essays/why-i-support-selling-tokens-on-livestreams/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485870&idx=1&sn=89626bb7c695186a65a4a181fcf08435)
+· [专题导读](https://doubixie.com/zh/topics/token-economics/)
 
 这次接受浙江卫视《新闻深一度》采访，聊的是李佳琦直播间卖Token。
 

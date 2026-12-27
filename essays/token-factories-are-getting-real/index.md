@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-05-29 · en
 
 [Canonical article](https://doubixie.com/essays/token-factories-are-getting-real/) · [中文版](https://doubixie.com/zh/essays/token-factories-are-getting-real/)
 · [Source](https://mp.weixin.qq.com/s/3lqUlSTXD2rF_zVEaL72Ng)
+· [Topic guide](https://doubixie.com/topics/token-economics/)
 
 Two-fen cached token prices bring to mind steam engines and mobile data. Lower prices make room for new kinds of work.
 

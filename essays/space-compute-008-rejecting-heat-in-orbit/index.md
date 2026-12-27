@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-10-11 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/) · [中文版](https://doubixie.com/zh/essays/space-compute-008-rejecting-heat-in-orbit/)
 · [Source](https://mp.weixin.qq.com/s/VXEbP8j6C-tsGy_T-33Nbw)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 Google’s Suncatcher prototype illustrates the engineering difference between moving heat and rejecting it to space.
 

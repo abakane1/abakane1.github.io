@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/dont-turn-agent-work-into-a-live-stream/) · [English](https://doubixie.com/essays/dont-turn-agent-work-into-a-live-stream/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485258&idx=1&sn=3407fdb36195e6bcfcc545592ac3d33e)
+· [专题导读](https://doubixie.com/zh/topics/working-with-agents/)
 
 我最近发现，自己用 agent 干活，有两种状态挺舒服。
 

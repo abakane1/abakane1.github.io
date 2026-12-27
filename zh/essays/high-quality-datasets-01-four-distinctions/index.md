@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/high-quality-datasets-01-four-distinctions/) · [English](https://doubixie.com/essays/high-quality-datasets-01-four-distinctions/)
 · [原始出处](https://mp.weixin.qq.com/s/tCPoX1sdzuYZPsAz2vk9IA)
+· [专题导读](https://doubixie.com/zh/topics/data-quality/)
 
 我最早听到"高质量数据集"这五个字时，想到的是 ImageNet。
 

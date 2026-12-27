@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-11-17 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/) · [中文版](https://doubixie.com/zh/essays/space-compute-015-zhongke-tiansuan/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485995&idx=1&sn=9964aac20898093b32fc27825437a6ca)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 The Aurora 5000C prototype grew out of work on onboard computing, software, and testing, then found partners and funding in Shanghai.
 

@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/token-exports-two-signals-of-demand/) · [English](https://doubixie.com/essays/token-exports-two-signals-of-demand/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484398&idx=1&sn=d42534e0584ad01eda92d435d635ac19)
+· [专题导读](https://doubixie.com/zh/topics/token-economics/)
 
 在国外你不能不信马斯克，在国内AI这个领域，你不能不信DeepSeek。
 

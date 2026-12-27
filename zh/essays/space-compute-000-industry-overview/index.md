@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-000-industry-overview/) · [English](https://doubixie.com/essays/space-compute-000-industry-overview/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247483934&idx=1&sn=1718c1be5ebce9fcdfdab64c73795b48)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
 初始投资550亿美元，总额可达1190亿美元。两种芯片：一种地面推理用的，一种太空专用的——抗辐射、耐高温，为了少带散热器上天。
 

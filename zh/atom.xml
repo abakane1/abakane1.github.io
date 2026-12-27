@@ -69,7 +69,7 @@
     <id>https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/</id>
     <published>2026-12-07T00:00:00.000Z</published>
     <updated>2026-12-07T00:00:00.000Z</updated>
-    <summary>经常有人问我，为什么还要花时间整理知识库？都扔给AI就好了啊。</summary>
+    <summary>交稿发生在对话框外，助手看到的最后一条消息可能还在讨论修改。把采用的是哪一版、何时交付、还有什么没办完记下来，下一次检索才有机会找到最新状态。</summary>
   </entry>
   <entry>
     <title>每隔段时间，都给自己一点鸡汤（三十六）：很久没打过没准备的仗了</title>
@@ -165,7 +165,7 @@
     <id>https://doubixie.com/zh/essays/why-open-source-ai-needs-a-benchmark-token-price/</id>
     <published>2026-11-25T00:00:00.000Z</published>
     <updated>2026-11-25T00:00:00.000Z</updated>
-    <summary>观察大模型，我越来越在意一个问题：开源和闭源这两条路，最后谁能真正走通。</summary>
+    <summary>同样写着每百万词元多少钱，运行精度和高峰期的响应保障可能不同。核对两家承诺提供的服务，再看真实成交价，才能分清便宜来自推理效率，还是来自服务条件的变化。</summary>
   </entry>
   <entry>
     <title>第一次动了自己做智能体工作台的念头</title>
@@ -245,7 +245,7 @@
     <id>https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/</id>
     <published>2026-11-15T00:00:00.000Z</published>
     <updated>2026-11-15T00:00:00.000Z</updated>
-    <summary>回看这段时间的研究和事情推进，我忽然意识到，智能体有一个看起来很普通的功能，比我原来理解的更重要：。</summary>
+    <summary>研究时遇到一家企业尚未披露结果，先留下待核问题和已经查过的材料。下次让智能体带着上次的记录回来比对，人就可以直接看新证据是否改变了原来的判断。</summary>
   </entry>
   <entry>
     <title>理解 Token 经济学，不能停留在吹嘘用量上</title>
@@ -253,7 +253,7 @@
     <id>https://doubixie.com/zh/essays/token-economics-beyond-usage/</id>
     <published>2026-11-14T00:00:00.000Z</published>
     <updated>2026-11-14T00:00:00.000Z</updated>
-    <summary>今天有人问了我一个问题：为什么 Token 成了经济学，而互联网的流量，没有成为经济。</summary>
+    <summary>多试几种做法会增加用量，反复返工也会增加用量。把两类任务分开，追问系统替用户做完了哪一步、又留下多少工作，更容易看清用户为什么愿意继续付钱。</summary>
   </entry>
   <entry>
     <title>智能体“普及”了？都才刚开始</title>
@@ -413,7 +413,7 @@
     <id>https://doubixie.com/zh/essays/space-compute-010-satellite-batteries-mass-launch/</id>
     <published>2026-10-17T00:00:00.000Z</published>
     <updated>2026-10-17T00:00:00.000Z</updated>
-    <summary>太空算力008：把芯片上的热搬走，只完成了散热的一半讲散热，有位读者留下了三个问题：。</summary>
+    <summary>卫星进入地影时，要靠电池接过负载。多带电池有机会让每轮放电浅一些，却也增加发射重量。比较方案时，要把地影期的任务负载、充放电次数和能送上去的质量一起算。</summary>
   </entry>
   <entry>
     <title>太空算力009：SpaceX想把通信这门生意做到哪一步？</title>
@@ -437,7 +437,7 @@
     <id>https://doubixie.com/zh/essays/space-compute-008-rejecting-heat-in-orbit/</id>
     <published>2026-10-11T00:00:00.000Z</published>
     <updated>2026-10-11T00:00:00.000Z</updated>
-    <summary>Google这次把TPU送上太空，刚好给了我观察的小切口。</summary>
+    <summary>热管能把热从芯片传到卫星的另一处，热仍在星上。地面机房可以用流动的空气把热带走，卫星外面却是真空，最后要靠辐射板向外辐射能量。判断设备能持续跑多久，要看整条散热路径。</summary>
   </entry>
   <entry>
     <title>中期选举将至，美国两党对AI的想法不止两种</title>
@@ -733,7 +733,7 @@
     <id>https://doubixie.com/zh/essays/high-quality-datasets-03-who-decides/</id>
     <published>2026-08-20T00:00:00.000Z</published>
     <updated>2026-08-20T00:00:00.000Z</updated>
-    <summary>一套数据集，清洗完了，标注完了，项目也验收了。</summary>
+    <summary>先看合同或申报规则认哪套标准、谁的报告。再看模型用上这些数据后，在具体任务上有没有改善。验收报告能回答前一个问题，后一个问题得拿使用记录和评测结果来说话。</summary>
   </entry>
   <entry>
     <title>别把 Agent 玩成一场场直播</title>
@@ -797,7 +797,7 @@
     <id>https://doubixie.com/zh/essays/high-quality-datasets-02-transformation/</id>
     <published>2026-07-31T00:00:00.000Z</published>
     <updated>2026-07-31T00:00:00.000Z</updated>
-    <summary>上一篇写到最后，我留了一个问题，高质量数据集建出来以后，怎么真的被用起来。</summary>
+    <summary>企业内部可以从一项真实任务入手，核对使用数据后节约了多少成本、避免了哪些损失，或能否提供一项新服务。即使没有对外交易，也能据此判断下一年值不值得继续投入。</summary>
   </entry>
   <entry>
     <title>深入浅出高质量数据集（1）：认识四对概念</title>

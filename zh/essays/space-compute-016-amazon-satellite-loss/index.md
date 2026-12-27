@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-016-amazon-satellite-loss/) · [English](https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247486003&idx=1&sn=250d502b9ba7dc4b4c7a73259c62b447)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
 当地时间11月14日，SpaceX的星舰上面级从轨道返回，被发射塔的机械臂接住。
 

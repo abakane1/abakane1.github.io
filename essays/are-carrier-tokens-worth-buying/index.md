@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-06-20 · en
 
 [Canonical article](https://doubixie.com/essays/are-carrier-tokens-worth-buying/) · [中文版](https://doubixie.com/zh/essays/are-carrier-tokens-worth-buying/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484512&idx=1&sn=026223686d2c2138a23f1fe8459bda7c)
+· [Topic guide](https://doubixie.com/topics/token-economics/)
 
 China’s carriers are starting to sell tokens alongside data. For users, the value depends on available models, transparent pricing, and a dependable connection.
 

@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-08-17 · en
 
 [Canonical article](https://doubixie.com/essays/dont-turn-agent-work-into-a-live-stream/) · [中文版](https://doubixie.com/zh/essays/dont-turn-agent-work-into-a-live-stream/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485258&idx=1&sn=3407fdb36195e6bcfcc545592ac3d33e)
+· [Topic guide](https://doubixie.com/topics/working-with-agents/)
 
 I want a result and the freedom to leave the screen while the agent works, with a record I can come back to.
 

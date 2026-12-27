@@ -4,8 +4,9 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-008-rejecting-heat-in-orbit/) · [English](https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/)
 · [原始出处](https://mp.weixin.qq.com/s/VXEbP8j6C-tsGy_T-33Nbw)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
-Google这次把TPU送上太空，刚好给了我观察的小切口。
+热管能把热从芯片传到卫星的另一处，热仍在星上。地面机房可以用流动的空气把热带走，卫星外面却是真空，最后要靠辐射板向外辐射能量。判断设备能持续跑多久，要看整条散热路径。
 
 ---
 

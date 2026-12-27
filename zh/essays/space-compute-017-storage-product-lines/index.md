@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-017-storage-product-lines/) · [English](https://doubixie.com/essays/space-compute-017-storage-product-lines/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247486011&idx=1&sn=2ba5117772c369a64e9da1294722e2f6)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
 11月17日，群联电子在芝加哥发布了一系列面向商业航天的固态硬盘，叫 Pascari Space。
 

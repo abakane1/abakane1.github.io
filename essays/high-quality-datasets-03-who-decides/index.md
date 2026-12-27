@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-08-20 · en
 
 [Canonical article](https://doubixie.com/essays/high-quality-datasets-03-who-decides/) · [中文版](https://doubixie.com/zh/essays/high-quality-datasets-03-who-decides/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485310&idx=1&sn=a6c874a3c5b5b5ea336ea26ffa3c0ed1)
+· [Topic guide](https://doubixie.com/topics/data-quality/)
 
 China has several ways to assess AI datasets. The thresholds and credentials depend on who will accept the result.
 

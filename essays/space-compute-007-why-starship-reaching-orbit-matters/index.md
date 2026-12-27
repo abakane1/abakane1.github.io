@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-09-22 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-007-why-starship-reaching-orbit-matters/) · [中文版](https://doubixie.com/zh/essays/space-compute-007-why-starship-reaching-orbit-matters/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485650&idx=1&sn=e5e4bfa7f5b61c004f246c172d895f07)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 Starship’s orbital flight changes which payloads can get to space and what future infrastructure can be designed around.
 

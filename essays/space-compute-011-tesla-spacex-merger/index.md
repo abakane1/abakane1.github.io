@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-10-28 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-011-tesla-spacex-merger/) · [中文版](https://doubixie.com/zh/essays/space-compute-011-tesla-spacex-merger/)
 · [Source](https://mp.weixin.qq.com/s/alkBs7DDMGz2A6zluYW8jw)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 Chip manufacturing shows why shared projects can outgrow contracts even when the two companies share a leader.
 

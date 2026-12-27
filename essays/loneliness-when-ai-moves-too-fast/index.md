@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-05-11 · en
 
 [Canonical article](https://doubixie.com/essays/loneliness-when-ai-moves-too-fast/) · [中文版](https://doubixie.com/zh/essays/loneliness-when-ai-moves-too-fast/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247483973&idx=1&sn=8f486beb9a35e5a762f72ad920021a5d)
+· [Topic guide](https://doubixie.com/topics/working-with-agents/)
 
 A conversation that never pauses can feel like company until you notice how little room it leaves for anything else.
 

@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/token-distribution-versus-arbitrage/) · [English](https://doubixie.com/essays/token-distribution-versus-arbitrage/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485667&idx=1&sn=494fd5cf9429fff03ea98be3d21f45f9)
+· [专题导读](https://doubixie.com/zh/topics/token-economics/)
 
 这两天，微信接连推了介绍北京、江苏词元经济政策的文章给我。
 

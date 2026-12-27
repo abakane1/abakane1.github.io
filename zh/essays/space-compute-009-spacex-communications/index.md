@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-009-spacex-communications/) · [English](https://doubixie.com/essays/space-compute-009-spacex-communications/)
 · [原始出处](https://mp.weixin.qq.com/s/DJovzwkv66wNIsA_7ZF5qQ)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
 SpaceX除了发射火箭，还有一门重要的生意，叫星链，也就是它的卫星通信服务。
 

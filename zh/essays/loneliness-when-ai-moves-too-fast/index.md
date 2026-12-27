@@ -6,6 +6,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/loneliness-when-ai-moves-too-fast/) · [English](https://doubixie.com/essays/loneliness-when-ai-moves-too-fast/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247483973&idx=1&sn=8f486beb9a35e5a762f72ad920021a5d)
+· [专题导读](https://doubixie.com/zh/topics/working-with-agents/)
 
 早上刷 X 看到一句，AI 带来的最大问题可能是孤独。
 

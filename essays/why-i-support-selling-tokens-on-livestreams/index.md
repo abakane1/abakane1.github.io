@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-11-09 · en
 
 [Canonical article](https://doubixie.com/essays/why-i-support-selling-tokens-on-livestreams/) · [中文版](https://doubixie.com/zh/essays/why-i-support-selling-tokens-on-livestreams/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485870&idx=1&sn=89626bb7c695186a65a4a181fcf08435)
+· [Topic guide](https://doubixie.com/topics/token-economics/)
 
 A cheap trial can get someone to open an AI tool for the first time. Whether they return depends on the help they get with their own work.
 

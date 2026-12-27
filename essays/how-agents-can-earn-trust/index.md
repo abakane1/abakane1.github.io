@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-07-12 · en
 
 [Canonical article](https://doubixie.com/essays/how-agents-can-earn-trust/) · [中文版](https://doubixie.com/zh/essays/how-agents-can-earn-trust/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484864&idx=1&sn=cacf648b339d5b8a8b6ac59be2b154dc)
+· [Topic guide](https://doubixie.com/topics/working-with-agents/)
 
 A survival game makes the cost of checking a teammate visible. Six model snapshots handled that cost differently.
 

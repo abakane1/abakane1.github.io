@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-07-03 · en
 
 [Canonical article](https://doubixie.com/essays/reading-the-2026-ai-economy-report-part-three/) · [中文版](https://doubixie.com/zh/essays/reading-the-2026-ai-economy-report-part-three/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484712&idx=1&sn=3c2abf7069c12b5c28a7f9bef53e0c95)
+· [Topic guide](https://doubixie.com/topics/token-economics/)
 
 Metered AI usage connects costs to projects. Exponential View’s report asks how to measure the value that comes out.
 

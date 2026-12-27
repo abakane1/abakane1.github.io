@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-11-26 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-018-orbital-compute-marketplaces/) · [中文版](https://doubixie.com/zh/essays/space-compute-018-orbital-compute-marketplaces/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247486055&idx=1&sn=4fa4bfcbdf120df676419d0912d939b3)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 Kunlunyuan is trying to organize work across satellites. The business depends on access to capacity, reliable delivery, and customers willing to return.
 

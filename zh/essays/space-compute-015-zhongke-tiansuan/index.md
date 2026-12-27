@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-015-zhongke-tiansuan/) · [English](https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485995&idx=1&sn=9964aac20898093b32fc27825437a6ca)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
 11月14日，解放日报报道，中科天算在上海研制出极光5000C太空超算原型机，准备开展后续在轨验证。
 

@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/) · [English](https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/)
 · [原始出处](https://mp.weixin.qq.com/s/WR181P66RA3LCmj2vEBjcD3UFFG1ny5zBCQ93fsAxd7wNCgT3OvBZ0FVQ7LeFPR8ss8pACfH86l)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
 国星宇航和中国电信人工智能研究院披露了一次在轨试验：先把弱网现场视频压缩为词元流上传，再让卫星在轨解码回视频下发给地面接收点。
 

@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-014-measuring-compute/) · [English](https://doubixie.com/essays/space-compute-014-measuring-compute/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485961&idx=1&sn=c877b121b22f91aa838a7901b1cb13a9)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
 11月10日，广发海外电子通信一份报告上有一个数据：预计SpaceX到2028年将部署约5GW太空算力，对应约1万柜计算设备。
 

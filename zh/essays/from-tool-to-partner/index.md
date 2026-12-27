@@ -6,6 +6,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/from-tool-to-partner/) · [English](https://doubixie.com/essays/from-tool-to-partner/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247483760&idx=1&sn=8bf5b2b016b3ccc82024d2ce39c9484b)
+· [专题导读](https://doubixie.com/zh/topics/working-with-agents/)
 
 一个多月里我常跟 OpenClaw 聊，就是大家叫的那只龙虾。像身边多了个随时找得到的伙伴，问句傻话也没关系。
 

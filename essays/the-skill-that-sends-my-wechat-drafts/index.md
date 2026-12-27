@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-05-31 · en
 
 [Canonical article](https://doubixie.com/essays/the-skill-that-sends-my-wechat-drafts/) · [中文版](https://doubixie.com/zh/essays/the-skill-that-sends-my-wechat-drafts/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484278&idx=1&sn=5943c22a25d336a7a218df686eae167c)
+· [Topic guide](https://doubixie.com/topics/working-with-agents/)
 
 Five small fixes turned the mechanical part of publishing into a request I can make in one sentence.
 

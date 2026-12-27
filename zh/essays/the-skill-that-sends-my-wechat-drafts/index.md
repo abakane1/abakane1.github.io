@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/the-skill-that-sends-my-wechat-drafts/) · [English](https://doubixie.com/essays/the-skill-that-sends-my-wechat-drafts/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484278&idx=1&sn=5943c22a25d336a7a218df686eae167c)
+· [专题导读](https://doubixie.com/zh/topics/working-with-agents/)
 
 前段时间读到一篇文章，《Agent Skill规范、构建与设计模式》。当时认真读了一遍，觉得特别好，还在团队内部做了分享。
 

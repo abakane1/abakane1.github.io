@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-05-09 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-000-industry-overview/) · [中文版](https://doubixie.com/zh/essays/space-compute-000-industry-overview/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247483934&idx=1&sn=1718c1be5ebce9fcdfdab64c73795b48)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 Three reasons are driving computing toward space. The work is spread across five parts of the supply chain, each at a different stage.
 

@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/) · [English](https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/)
 · [原始出处](https://mp.weixin.qq.com/s/WR181P66RA3LCmj2vEBjcD3UFFG03v6jDF5b1aQDK68iF8jW6BQ3Ig7iCEtsDdL8Na0TYENE9og)
+· [专题导读](https://doubixie.com/zh/topics/data-quality/)
 
 算力能按卡型和卡时租，模型推理能按词元试用；可真要把模型放进医院、电厂或机器人里干活，最卡人的从来不是有没有数据，而是怎么把隐性经验变成模型学得进、合规用得了的数据。
 

@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-11-23 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-017-storage-product-lines/) · [中文版](https://doubixie.com/zh/essays/space-compute-017-storage-product-lines/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247486011&idx=1&sn=2ba5117772c369a64e9da1294722e2f6)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 Phison’s space SSDs are divided by workload. That suggests a field in which component suppliers can specialize as demand begins to diversify.
 

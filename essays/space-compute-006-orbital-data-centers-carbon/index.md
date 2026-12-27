@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-08-23 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-006-orbital-data-centers-carbon/) · [中文版](https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/)
 · [Source](https://mp.weixin.qq.com/s/UiPXYtm6qmn03y5L0ikigg)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 A study finds higher lifecycle emissions in orbit. The scale of deployment determines how much that matters.
 

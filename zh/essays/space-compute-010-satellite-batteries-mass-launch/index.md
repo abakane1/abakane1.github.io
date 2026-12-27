@@ -4,8 +4,9 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-010-satellite-batteries-mass-launch/) · [English](https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/)
 · [原始出处](https://mp.weixin.qq.com/s/YFABA8T9NsAfUR3MzMeiJQ)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
-太空算力008：把芯片上的热搬走，只完成了散热的一半讲散热，有位读者留下了三个问题：。
+卫星进入地影时，要靠电池接过负载。多带电池有机会让每轮放电浅一些，却也增加发射重量。比较方案时，要把地影期的任务负载、充放电次数和能送上去的质量一起算。
 
 ---
 

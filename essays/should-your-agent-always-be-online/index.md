@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-09-26 · en
 
 [Canonical article](https://doubixie.com/essays/should-your-agent-always-be-online/) · [中文版](https://doubixie.com/zh/essays/should-your-agent-always-be-online/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485677&idx=1&sn=a0bc8427594b8f6d08d995cd26d32fdb)
+· [Topic guide](https://doubixie.com/topics/working-with-agents/)
 
 Running in the cloud lets a personal agent work while you are away. Knowing when to trust it with that freedom takes experience together.
 

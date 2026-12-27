@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-07-05 · en
 
 [Canonical article](https://doubixie.com/essays/doubao-68-yuan-and-the-price-of-heavy-users/) · [中文版](https://doubixie.com/zh/essays/doubao-68-yuan-and-the-price-of-heavy-users/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484739&idx=1&sn=6a16412501c39df51d7e0291df54bda8)
+· [Topic guide](https://doubixie.com/topics/token-economics/)
 
 Subscription tiers turn the question from what an AI can do to what it costs to finish a real job.
 

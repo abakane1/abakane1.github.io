@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-11-14 · en
 
 [Canonical article](https://doubixie.com/essays/token-economics-beyond-usage/) · [中文版](https://doubixie.com/zh/essays/token-economics-beyond-usage/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485927&idx=1&sn=12561c2137f81f5f40f3bac80718c45d)
+· [Topic guide](https://doubixie.com/topics/token-economics/)
 
 I’m in favor of using AI more while we learn. Growing token counts matter if the experiments lead to services people want to keep buying.
 

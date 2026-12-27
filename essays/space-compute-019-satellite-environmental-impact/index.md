@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-11-28 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-019-satellite-environmental-impact/) · [中文版](https://doubixie.com/zh/essays/space-compute-019-satellite-environmental-impact/)
 · [Source](https://mp.weixin.qq.com/s/Kg283GPd0y31lUCfHkkm6Q)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 When the FCC conditionally approved SpaceX's one-million-satellite Starmind orbital data center, the real fight turned on environmental review—and the 600 km atmospheric drag line separating natural decay from century-long debris.
 

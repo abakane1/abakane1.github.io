@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-011-tesla-spacex-merger/) · [English](https://doubixie.com/essays/space-compute-011-tesla-spacex-merger/)
 · [原始出处](https://mp.weixin.qq.com/s/alkBs7DDMGz2A6zluYW8jw)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
 这几天看到一条新闻：特斯拉和SpaceX正在讨论可能的合并。
 

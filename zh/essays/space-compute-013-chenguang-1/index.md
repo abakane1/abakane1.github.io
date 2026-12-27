@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-013-chenguang-1/) · [English](https://doubixie.com/essays/space-compute-013-chenguang-1/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485910&idx=1&sn=bf9119aceadd8c662d10e3acf599766a)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
 11月10日，北京星辰未来空间技术研究院公布了一条新进展：辰光一号技术试验卫星的在轨测试结果，近期通过第三方专业机构测评。消息提到270伏母线供电、国产加固服务器，以及液冷与石墨烯柔性辐射器配合的散热方案。
 

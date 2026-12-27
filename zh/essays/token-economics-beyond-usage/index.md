@@ -4,8 +4,9 @@
 
 [博客原页](https://doubixie.com/zh/essays/token-economics-beyond-usage/) · [English](https://doubixie.com/essays/token-economics-beyond-usage/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485927&idx=1&sn=12561c2137f81f5f40f3bac80718c45d)
+· [专题导读](https://doubixie.com/zh/topics/token-economics/)
 
-今天有人问了我一个问题：为什么 Token 成了经济学，而互联网的流量，没有成为经济。
+多试几种做法会增加用量，反复返工也会增加用量。把两类任务分开，追问系统替用户做完了哪一步、又留下多少工作，更容易看清用户为什么愿意继续付钱。
 
 ---
 

@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-12-11 · en
 
 [Canonical article](https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/) · [中文版](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/)
 · [Source](https://mp.weixin.qq.com/s/WR181P66RA3LCmj2vEBjcD3UFFGG1K9ZmG7rE1q2GcAJQ0tOBM79Jy7D85ytBKIAcvC4zCp6CwK)
+· [Topic guide](https://doubixie.com/topics/token-economics/)
 
 Public-sector procurement already knows how to price, meter, and reconcile LLM API tokens. What remains unresolved is judging whether those tokens actually improved real work.
 

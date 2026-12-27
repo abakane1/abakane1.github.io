@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/what-does-agent-memory-remember/) · [English](https://doubixie.com/essays/what-does-agent-memory-remember/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484262&idx=1&sn=275ba3d690044e067aa260056f788277)
+· [专题导读](https://doubixie.com/zh/topics/working-with-agents/)
 
 我每天跟AI Agent聊很多——搜资料、写材料、整理文献。它效率很高，但它有个毛病：上周纠正过的事，这周又犯了。
 

@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-10-17 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/) · [中文版](https://doubixie.com/zh/essays/space-compute-010-satellite-batteries-mass-launch/)
 · [Source](https://mp.weixin.qq.com/s/YFABA8T9NsAfUR3MzMeiJQ)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 Eclipse cycles, battery wear, mass, and launch prices all shape the design of an orbital computer.
 

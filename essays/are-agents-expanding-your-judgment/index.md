@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-05-02 · en
 
 [Canonical article](https://doubixie.com/essays/are-agents-expanding-your-judgment/) · [中文版](https://doubixie.com/zh/essays/are-agents-expanding-your-judgment/)
 · [Source](https://mp.weixin.qq.com/s/5SDMxKRhh0P6L7EQNZZ-9A)
+· [Topic guide](https://doubixie.com/topics/working-with-agents/)
 
 An agent can widen what you see, or make you feel you've already done the work. The test is whether it improves the judgment you bring to the next decision.
 

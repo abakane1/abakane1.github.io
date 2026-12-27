@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-09-24 · en
 
 [Canonical article](https://doubixie.com/essays/how-token-engineers-reskill/) · [中文版](https://doubixie.com/zh/essays/how-token-engineers-reskill/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485660&idx=1&sn=925df4480e098549e10abcd427e2c5dd)
+· [Topic guide](https://doubixie.com/topics/token-economics/)
 
 Beijing’s training policy invites a closer look at how software work changes as models take on more implementation.
 

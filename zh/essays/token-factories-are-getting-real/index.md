@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/token-factories-are-getting-real/) · [English](https://doubixie.com/essays/token-factories-are-getting-real/)
 · [原始出处](https://mp.weixin.qq.com/s/3lqUlSTXD2rF_zVEaL72Ng)
+· [专题导读](https://doubixie.com/zh/topics/token-economics/)
 
 5月27日，小米宣布MiMo-V2.5系列API永久降价，最高降幅99%。
 

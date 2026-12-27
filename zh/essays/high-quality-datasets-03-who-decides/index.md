@@ -4,8 +4,9 @@
 
 [博客原页](https://doubixie.com/zh/essays/high-quality-datasets-03-who-decides/) · [English](https://doubixie.com/essays/high-quality-datasets-03-who-decides/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485310&idx=1&sn=a6c874a3c5b5b5ea336ea26ffa3c0ed1)
+· [专题导读](https://doubixie.com/zh/topics/data-quality/)
 
-一套数据集，清洗完了，标注完了，项目也验收了。
+先看合同或申报规则认哪套标准、谁的报告。再看模型用上这些数据后，在具体任务上有没有改善。验收报告能回答前一个问题，后一个问题得拿使用记录和评测结果来说话。
 
 ---
 

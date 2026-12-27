@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/rethinking-human-ai-collaboration/) · [English](https://doubixie.com/essays/rethinking-human-ai-collaboration/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485456&idx=1&sn=c6f7e4924f1fbba2fcd0ed9741713157)
+· [专题导读](https://doubixie.com/zh/topics/working-with-agents/)
 
 我的工作有一部分，是做规划，我工作第一天，也给自己做了一份五年规划，今年又是一个新的五年的开始。
 

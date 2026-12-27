@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-05-20 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-001-200-dollars-per-kg/) · [中文版](https://doubixie.com/zh/essays/space-compute-001-200-dollars-per-kg/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484041&idx=1&sn=c6f25dbdd75d7d4f362c2febfec62b31)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 Google’s projected launch threshold looks different alongside China’s electricity costs, demand for flights, and orbital maintenance.
 

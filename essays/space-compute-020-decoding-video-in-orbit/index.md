@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-12-09 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/) · [中文版](https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/)
 · [Source](https://mp.weixin.qq.com/s/WR181P66RA3LCmj2vEBjcD3UFFG1ny5zBCQ93fsAxd7wNCgT3OvBZ0FVQ7LeFPR8ss8pACfH86l)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 ADA Space and China Telecom AI demonstrated generative video decoding in orbit. Moving decoding onto the satellite lets ordinary field receivers play live footage from disaster zones.
 

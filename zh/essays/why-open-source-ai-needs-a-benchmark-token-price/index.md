@@ -4,8 +4,9 @@
 
 [博客原页](https://doubixie.com/zh/essays/why-open-source-ai-needs-a-benchmark-token-price/) · [English](https://doubixie.com/essays/why-open-source-ai-needs-a-benchmark-token-price/)
 · [原始出处](https://mp.weixin.qq.com/s/l6oLSvEyNhedlzvz8SdI7g)
+· [专题导读](https://doubixie.com/zh/topics/token-economics/)
 
-观察大模型，我越来越在意一个问题：开源和闭源这两条路，最后谁能真正走通。
+同样写着每百万词元多少钱，运行精度和高峰期的响应保障可能不同。核对两家承诺提供的服务，再看真实成交价，才能分清便宜来自推理效率，还是来自服务条件的变化。
 
 ---
 

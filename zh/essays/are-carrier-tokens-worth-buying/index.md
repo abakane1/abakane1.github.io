@@ -6,6 +6,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/are-carrier-tokens-worth-buying/) · [English](https://doubixie.com/essays/are-carrier-tokens-worth-buying/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484512&idx=1&sn=026223686d2c2138a23f1fe8459bda7c)
+· [专题导读](https://doubixie.com/zh/topics/token-economics/)
 
 中国电信出了一个每月 9.90 元、含 1,000 万 Token 的套餐。
 

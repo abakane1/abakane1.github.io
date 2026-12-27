@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-05-25 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-002-planning-projects/) · [中文版](https://doubixie.com/zh/essays/space-compute-002-planning-projects/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484164&idx=1&sn=4f6c49a45f75c1f2685c9e1ab2431d8c)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 Large projects can grow by testing small, useful parts and recombining what survives.
 

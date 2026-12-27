@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-06-13 · en
 
 [Canonical article](https://doubixie.com/essays/token-exports-two-signals-of-demand/) · [中文版](https://doubixie.com/zh/essays/token-exports-two-signals-of-demand/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484398&idx=1&sn=d42534e0584ad01eda92d435d635ac19)
+· [Topic guide](https://doubixie.com/topics/token-economics/)
 
 DeepSeek was hiring to plan infrastructure, while OpenAI was reportedly weighing a price cut. Both give reasons to look at demand more closely.
 

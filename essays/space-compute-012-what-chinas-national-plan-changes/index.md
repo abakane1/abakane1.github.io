@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-10-30 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-012-what-chinas-national-plan-changes/) · [中文版](https://doubixie.com/zh/essays/space-compute-012-what-chinas-national-plan-changes/)
 · [Source](https://mp.weixin.qq.com/s/GmELygLwge7mY7maslBo7Q)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 Three national plans and eight provincial jurisdictions point toward research, engineering, and focused work along the supply chain.
 

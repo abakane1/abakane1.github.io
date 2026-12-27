@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-08-30 · en
 
 [Canonical article](https://doubixie.com/essays/keep-your-agents-memory-independent/) · [中文版](https://doubixie.com/zh/essays/keep-your-agents-memory-independent/)
 · [Source](https://mp.weixin.qq.com/s/Nwyx3oEzD1CkxNr_u5JAmg)
+· [Topic guide](https://doubixie.com/topics/working-with-agents/)
 
 Tools come and go. I want each one to start with the relevant parts of a history I control.
 

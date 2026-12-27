@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-11-13 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-013-chenguang-1/) · [中文版](https://doubixie.com/zh/essays/space-compute-013-chenguang-1/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485910&idx=1&sn=bf9119aceadd8c662d10e3acf599766a)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 Beijing’s test satellite connects component development, launch, and in-orbit jobs. That experience makes future choices more concrete.
 

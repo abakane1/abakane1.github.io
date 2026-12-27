@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-12-12 · en
 
 [Canonical article](https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/) · [中文版](https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/)
 · [Source](https://mp.weixin.qq.com/s/WR181P66RA3LCmj2vEBjcD3UFFG03v6jDF5b1aQDK68iF8jW6BQ3Ig7iCEtsDdL8Na0TYENE9og)
+· [Topic guide](https://doubixie.com/topics/data-quality/)
 
 Compute can be rented by GPU-hour and inference bought by the token. Once AI enters hospitals, power plants, and robots, the real bottleneck is turning tacit field judgment into usable, compliant training data.
 

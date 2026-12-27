@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/hainan-puts-token-exports-on-the-policy-map/) · [English](https://doubixie.com/essays/hainan-puts-token-exports-on-the-policy-map/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484391&idx=1&sn=06b403906bc650c1022015f2236e5fa6)
+· [专题导读](https://doubixie.com/zh/topics/token-economics/)
 
 6月9日，海南省政府办公厅印发《海南省"十五五"高新技术产业发展规划》。
 

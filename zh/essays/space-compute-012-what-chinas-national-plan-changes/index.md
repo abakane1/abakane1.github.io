@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-012-what-chinas-national-plan-changes/) · [English](https://doubixie.com/essays/space-compute-012-what-chinas-national-plan-changes/)
 · [原始出处](https://mp.weixin.qq.com/s/GmELygLwge7mY7maslBo7Q)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
 太空算力已经陆陆续续写了十一篇，从发射成本写到散热、供电和卫星通信。看到这句话，才想起来，国内相关的政策规划，好像还没有专门放在一起梳理过。
 

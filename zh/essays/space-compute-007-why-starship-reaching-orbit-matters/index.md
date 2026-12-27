@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-007-why-starship-reaching-orbit-matters/) · [English](https://doubixie.com/essays/space-compute-007-why-starship-reaching-orbit-matters/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485650&idx=1&sn=e5e4bfa7f5b61c004f246c172d895f07)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
 此前公布的9月22日，调整到了最早9月28日。
 

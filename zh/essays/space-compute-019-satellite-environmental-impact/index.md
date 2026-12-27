@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/space-compute-019-satellite-environmental-impact/) · [English](https://doubixie.com/essays/space-compute-019-satellite-environmental-impact/)
 · [原始出处](https://mp.weixin.qq.com/s/Kg283GPd0y31lUCfHkkm6Q)
+· [专题导读](https://doubixie.com/zh/topics/space-compute/)
 
 11月25日，美国联邦通信委员会（FCC）附条件批准了SpaceX的Starmind轨道数据中心申请，数量上限100万颗。
 

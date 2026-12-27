@@ -6,6 +6,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/token-factories-and-human-productivity/) · [English](https://doubixie.com/essays/token-factories-and-human-productivity/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247483993&idx=1&sn=8e33563516ccb1d4942452dd56719e9d)
+· [专题导读](https://doubixie.com/zh/topics/token-economics/)
 
 词元工厂把 AI 基础设施的产出放到 API 上卖。我不用自己租 GPU、管服务器，也能拿模型干活。
 

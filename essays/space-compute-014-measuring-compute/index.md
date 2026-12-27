@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-11-16 · en
 
 [Canonical article](https://doubixie.com/essays/space-compute-014-measuring-compute/) · [中文版](https://doubixie.com/zh/essays/space-compute-014-measuring-compute/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485961&idx=1&sn=c877b121b22f91aa838a7901b1cb13a9)
+· [Topic guide](https://doubixie.com/topics/space-compute/)
 
 Power, throughput, model size, and actual task performance tell us different things. What would a shared standard measure?
 

@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/how-token-engineers-reskill/) · [English](https://doubixie.com/essays/how-token-engineers-reskill/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485660&idx=1&sn=925df4480e098549e10abcd427e2c5dd)
+· [专题导读](https://doubixie.com/zh/topics/token-economics/)
 
 吸引我的，既是“词元工程师”这个新名字，更是后面那个“再”字。
 

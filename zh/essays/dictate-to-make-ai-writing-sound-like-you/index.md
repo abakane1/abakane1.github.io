@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/dictate-to-make-ai-writing-sound-like-you/) · [English](https://doubixie.com/essays/dictate-to-make-ai-writing-sound-like-you/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484850&idx=1&sn=d669ab4710724ac2ee304250d3eec090)
+· [专题导读](https://doubixie.com/zh/topics/working-with-agents/)
 
 对方说，你有些文章内容不错，除了里面有不少的AI味。
 

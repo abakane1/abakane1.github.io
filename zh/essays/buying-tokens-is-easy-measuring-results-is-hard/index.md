@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/) · [English](https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/)
 · [原始出处](https://mp.weixin.qq.com/s/WR181P66RA3LCmj2vEBjcD3UFFGG1K9ZmG7rE1q2GcAJQ0tOBM79Jy7D85ytBKIAcvC4zCp6CwK)
+· [专题导读](https://doubixie.com/zh/topics/token-economics/)
 
 对于已经标准化的模型接口服务，怎么报价、怎么对账已有清楚写法；真正难答的是：买进来的词元到底把哪项具体工作做得更好了？
 
