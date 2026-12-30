@@ -65,4 +65,7 @@ When each team does the part it knows best and the parts can work together, an i
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-017-storage-product-lines%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

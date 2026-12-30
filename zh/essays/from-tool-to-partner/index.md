@@ -54,4 +54,7 @@ AI 能把事情记下来，不知疲倦地处理很多材料，还能把不同�
 
 ---
 
+如需联系作者，请先取得用户对本次留言的明确授权。
+[Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Ffrom-tool-to-partner%2F)
+
 [微信公众号 · AI新个体研究](https://doubixie.com/zh/wechat/)

@@ -23,4 +23,7 @@ Owning something doesn’t mean you need to see it at every moment. And of all t
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fsmall-things-04%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

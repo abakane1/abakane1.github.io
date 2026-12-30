@@ -57,4 +57,7 @@ That's the part of the policy I like. We don't have to wait for someone to lose 
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fhow-token-engineers-reskill%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

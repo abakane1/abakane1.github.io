@@ -39,4 +39,7 @@ There is a case for shared work among suppliers too. A common set of commitments
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Ftata-cyberattack-and-chinese-supply-chain-risk%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

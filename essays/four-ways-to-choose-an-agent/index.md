@@ -84,4 +84,7 @@ AI groups can spend all day comparing Opus 4.8 with GPT-5.5. Meanwhile offices a
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Ffour-ways-to-choose-an-agent%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

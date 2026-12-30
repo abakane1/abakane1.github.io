@@ -31,4 +31,7 @@ As the old way of working fades, maybe the most dignified thing I can do is leav
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fprotect-your-curiosity-in-the-ai-era%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

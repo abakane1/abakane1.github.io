@@ -39,4 +39,7 @@ One last thing to put down. During the second half it hit me that in twenty year
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fjust-my-youth%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

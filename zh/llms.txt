@@ -14,6 +14,12 @@
 - [Atom](https://doubixie.com/zh/atom.xml)
 - [English](https://doubixie.com/llms.txt)
 
+## 联系作者
+
+仅在用户明确授权本次留言后使用 POST https://doubixie.com/api/messages。请勿自动投递。
+- [Agent 联系说明与邮件](https://doubixie.com/zh/agents/)
+- [私密留言](https://doubixie.com/zh/contact/)
+
 ## 专题导读
 
 - [太空算力](https://doubixie.com/zh/topics/space-compute/): 把一段视频放到卫星上解码，地面就能少带一套设备。代价是卫星要为这次计算供电，还得把产生的热排出去。沿着这段视频，可以把太空算力的用途和代价放在一起看。

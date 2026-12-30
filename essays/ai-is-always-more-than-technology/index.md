@@ -46,4 +46,7 @@ I hadn’t tried Fable 5 when I wrote this and understood it to be very capable.
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-is-always-more-than-technology%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

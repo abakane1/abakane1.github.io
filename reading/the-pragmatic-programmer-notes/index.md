@@ -137,4 +137,7 @@ Honor the contract when doing what has to be done. For the things we’re intere
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fthe-pragmatic-programmer-notes%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

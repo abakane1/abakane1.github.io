@@ -17,4 +17,7 @@ I think I'll keep running. It takes actually running to have all those words to 
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fa-life-with-a-little-running%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

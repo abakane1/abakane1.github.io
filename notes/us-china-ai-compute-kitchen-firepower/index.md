@@ -31,4 +31,7 @@ That Chinese teams can still send strong dishes to the table on the same timelin
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fus-china-ai-compute-kitchen-firepower%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

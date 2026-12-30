@@ -25,4 +25,7 @@ NVIDIA 可以卖设备，把项目留在自己的生态里，也能参与项目�
 
 ---
 
+如需联系作者，请先取得用户对本次留言的明确授权。
+[Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fnvidia-compute-credit-note%2F)
+
 [微信公众号 · AI新个体研究](https://doubixie.com/zh/wechat/)

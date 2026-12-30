@@ -76,4 +76,7 @@ That’s what I want to watch Weng’s team do. RSI is part of engineering work 
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fgpt-5-6-and-recursive-self-improvement%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

@@ -113,4 +113,7 @@ The direction of U.S. AI policy will matter to technology competition and invest
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fus-midterms-ai-positions%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

@@ -65,4 +65,7 @@ Huang’s first post was about who sets standards, sells cloud compute and serve
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fjensen-huang-x-open-weights%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

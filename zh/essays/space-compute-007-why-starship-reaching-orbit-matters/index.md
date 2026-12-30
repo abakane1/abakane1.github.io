@@ -188,4 +188,7 @@ SpaceX招股书引用NASA的数据：2010年首版猎鹰9的单位发射成本�
 
 ---
 
+如需联系作者，请先取得用户对本次留言的明确授权。
+[Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-007-why-starship-reaching-orbit-matters%2F)
+
 [微信公众号 · AI新个体研究](https://doubixie.com/zh/wechat/)

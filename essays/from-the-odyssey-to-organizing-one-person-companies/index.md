@@ -83,4 +83,7 @@ The point of the ancient example isn't to forecast a collapse. It is to think ab
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Ffrom-the-odyssey-to-organizing-one-person-companies%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

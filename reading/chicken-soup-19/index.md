@@ -27,4 +27,7 @@ After returning from two years as a visiting student, two detours back to the li
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fchicken-soup-19%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

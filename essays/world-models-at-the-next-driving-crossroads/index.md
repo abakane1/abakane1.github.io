@@ -58,4 +58,7 @@ The pieces I can see include Geely-linked production vehicles, 949 km of test ro
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fworld-models-at-the-next-driving-crossroads%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

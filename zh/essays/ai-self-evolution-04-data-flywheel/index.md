@@ -286,4 +286,7 @@ LoRA 可以理解成在碑文上贴便利贴：基座模型冻住，只训旁边
 
 ---
 
+如需联系作者，请先取得用户对本次留言的明确授权。
+[Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-self-evolution-04-data-flywheel%2F)
+
 [微信公众号 · AI新个体研究](https://doubixie.com/zh/wechat/)

@@ -84,4 +84,7 @@ For a new project, I'd put the contract, application notice, or platform rules o
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fhigh-quality-datasets-03-who-decides%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

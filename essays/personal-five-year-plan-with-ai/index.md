@@ -56,4 +56,7 @@ I used GPT-6, GLM-5.3, and DeepSeek V4 Flash most in this work. I'm glad it only
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fpersonal-five-year-plan-with-ai%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

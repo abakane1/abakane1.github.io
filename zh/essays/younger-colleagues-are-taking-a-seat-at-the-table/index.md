@@ -137,4 +137,7 @@ AI是你的研究员、你的分析师、你的文案、你的剪辑师，同时
 
 ---
 
+如需联系作者，请先取得用户对本次留言的明确授权。
+[Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fyounger-colleagues-are-taking-a-seat-at-the-table%2F)
+
 [微信公众号 · AI新个体研究](https://doubixie.com/zh/wechat/)

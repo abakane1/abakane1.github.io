@@ -43,4 +43,7 @@ Some sites restrict automated access. For research, I would rather pay for a sma
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fsearch-engines-i-use-with-agents%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

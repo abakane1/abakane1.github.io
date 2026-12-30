@@ -108,4 +108,7 @@ What ultimately decides whether large models take root in the public sector may 
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fbuying-tokens-is-easy-measuring-results-is-hard%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

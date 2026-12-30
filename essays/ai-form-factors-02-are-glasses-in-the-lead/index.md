@@ -49,4 +49,7 @@ They are testing different parts of the category. I think glasses are leading at
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-form-factors-02-are-glasses-in-the-lead%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

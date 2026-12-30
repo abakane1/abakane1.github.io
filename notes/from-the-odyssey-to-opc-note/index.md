@@ -26,4 +26,7 @@ I would judge a new platform by whether it gives people more than one way to rea
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Ffrom-the-odyssey-to-opc-note%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

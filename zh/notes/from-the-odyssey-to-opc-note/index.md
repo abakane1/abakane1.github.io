@@ -28,4 +28,7 @@ AI 让一个人能多做不少事。我更想知道，这些人怎么搭手一�
 
 ---
 
+如需联系作者，请先取得用户对本次留言的明确授权。
+[Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Ffrom-the-odyssey-to-opc-note%2F)
+
 [微信公众号 · AI新个体研究](https://doubixie.com/zh/wechat/)

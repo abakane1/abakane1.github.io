@@ -37,4 +37,7 @@ Chromebook shifted much of the software off the device. An agent also takes on s
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-form-factors-07-does-your-home-need-an-ai-supercomputer%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

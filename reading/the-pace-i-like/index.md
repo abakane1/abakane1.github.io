@@ -29,4 +29,7 @@ If there’s a director’s cut and a full version, I think I’d watch each a f
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fthe-pace-i-like%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

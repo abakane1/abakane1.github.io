@@ -21,4 +21,7 @@ Imagine two graduates, one with slightly higher marks. The other spends the firs
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fdesktop-control-is-the-new-battleground%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

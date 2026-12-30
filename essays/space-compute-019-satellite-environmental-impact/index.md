@@ -120,4 +120,7 @@ There is an old Chinese saying about fishing in muddy waters. If you have read t
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-019-satellite-environmental-impact%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

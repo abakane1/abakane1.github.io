@@ -59,4 +59,7 @@ One small plug to close: I have gathered all of those old notes from the past de
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fsubtle-threads-running-a-thousand-miles%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

@@ -50,4 +50,7 @@ The end demand matters most. Coverage of Shantou described usage going from arou
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fhainan-puts-token-exports-on-the-policy-map%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

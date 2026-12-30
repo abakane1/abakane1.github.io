@@ -52,4 +52,7 @@ Shared memory can still be redundant, stale, or inconsistent. An old error can s
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fkeep-your-agents-memory-independent%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

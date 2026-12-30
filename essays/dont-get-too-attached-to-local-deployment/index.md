@@ -58,4 +58,7 @@ For a substantial build, I would want to see sustained API costs above the full 
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fdont-get-too-attached-to-local-deployment%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

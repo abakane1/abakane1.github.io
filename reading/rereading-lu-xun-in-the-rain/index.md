@@ -31,4 +31,7 @@ All these years later, I’m glad there’s still a day and a mood like this, in
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Frereading-lu-xun-in-the-rain%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

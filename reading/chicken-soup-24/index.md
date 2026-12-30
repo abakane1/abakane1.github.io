@@ -35,4 +35,7 @@ Pay attention to what life feels like. That’s about it.
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fchicken-soup-24%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

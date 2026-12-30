@@ -48,4 +48,7 @@ The aim should be to calibrate checking, including when to increase it and when 
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fhow-agents-can-earn-trust%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

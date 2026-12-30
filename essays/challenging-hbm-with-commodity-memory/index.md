@@ -59,4 +59,7 @@ It doesn't fix my PCIe bottleneck. I still wonder what happens if a GPU can reac
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fchallenging-hbm-with-commodity-memory%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

@@ -23,4 +23,7 @@ The more interesting question is why models from different companies answer the 
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fa-value-map-for-leading-ai-models%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

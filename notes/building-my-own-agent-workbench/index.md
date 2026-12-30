@@ -27,4 +27,7 @@ Looking at that list, I might as well build a workbench that fits the way I work
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fbuilding-my-own-agent-workbench%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

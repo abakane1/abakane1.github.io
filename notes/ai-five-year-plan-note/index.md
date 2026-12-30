@@ -21,4 +21,7 @@ By the time I put numbers on the plan, I could see the difference between a firm
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fai-five-year-plan-note%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

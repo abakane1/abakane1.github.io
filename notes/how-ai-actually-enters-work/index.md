@@ -20,4 +20,7 @@ Using OpenAI Signals data, a16z Growth made a chart about what people in differe
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fhow-ai-actually-enters-work%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

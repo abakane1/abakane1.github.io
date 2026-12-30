@@ -27,4 +27,7 @@ SpaceX's prospectus discussed orbital AI satellites from 2028 as part of its pla
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fspace-compute-003-opportunities-behind-spacexs-listing%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

@@ -61,4 +61,7 @@ When the system works, it may feel like speaking instead of operating a machine.
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-form-factors-03-voice-recording-clips%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

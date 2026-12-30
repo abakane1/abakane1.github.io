@@ -23,4 +23,7 @@ For now I'll lean toward paying by the month or by usage, even for GPT. Models a
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fwhy-i-am-skipping-annual-ai-plans%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

@@ -36,4 +36,7 @@ A healthy AI industry runs on a clear three-tier loop: upstream labs compete on 
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Ftencent-open-source-token-factory-signal%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

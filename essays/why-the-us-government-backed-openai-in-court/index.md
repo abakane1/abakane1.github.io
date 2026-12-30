@@ -57,4 +57,7 @@ It is disillusioning to see principles you admired tested by real interests and 
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fwhy-the-us-government-backed-openai-in-court%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

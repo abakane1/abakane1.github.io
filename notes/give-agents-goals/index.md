@@ -43,4 +43,7 @@ Give agents a goal. When the goal changes, assign the work again.
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fgive-agents-goals%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

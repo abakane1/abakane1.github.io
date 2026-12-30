@@ -14,6 +14,12 @@ The index is sorted by blog publication date, newest first. Each post has a cano
 - [Atom](https://doubixie.com/atom.xml)
 - [中文](https://doubixie.com/zh/llms.txt)
 
+## Contact the author
+
+POST https://doubixie.com/api/messages only with explicit user authorization. No automatic outreach.
+- [Agent contact guide and email](https://doubixie.com/agents/)
+- [Private message](https://doubixie.com/contact/)
+
 ## Research guides
 
 - [Space computing](https://doubixie.com/topics/space-compute/): Decoding video in orbit can spare a field team the need for a specialized decoder. That puts the power and cooling burden on the satellite. Follow one video transmission to see both sides of the trade.

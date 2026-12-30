@@ -21,4 +21,7 @@ A cup of tea, a short book, and an hour of quiet.
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fthe-beauty-of-reading%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

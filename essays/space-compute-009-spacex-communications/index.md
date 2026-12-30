@@ -99,4 +99,7 @@ That’s what first principles mean to me here. Go back to the problem. Use what
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-009-spacex-communications%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

@@ -77,4 +77,7 @@ Data cleaning, annotation, permissions, and compliance can be planned and tested
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fhigh-quality-datasets-02-transformation%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

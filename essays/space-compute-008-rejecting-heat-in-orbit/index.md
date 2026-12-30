@@ -104,4 +104,7 @@ Getting the chip into orbit is the beginning. The useful figures are which loads
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-008-rejecting-heat-in-orbit%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

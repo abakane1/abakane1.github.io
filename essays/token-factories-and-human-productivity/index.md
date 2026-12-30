@@ -55,4 +55,7 @@ A token factory lowers the cost of getting started. It leaves the human jobs of 
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Ftoken-factories-and-human-productivity%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

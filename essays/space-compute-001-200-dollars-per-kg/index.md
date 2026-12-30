@@ -64,4 +64,7 @@ China’s 15th Five-Year Plan calls for building some new infrastructure ahead o
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-001-200-dollars-per-kg%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

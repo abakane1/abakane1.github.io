@@ -25,4 +25,7 @@ Seen that way, the dashboard was a predecessor of the agent. The dashboard used 
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fwill-all-agents-end-up-looking-like-this%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

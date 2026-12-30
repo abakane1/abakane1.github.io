@@ -42,4 +42,7 @@ A good hammer lets me think about the thing I'm building. I notice it again when
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fdont-turn-agent-work-into-a-live-stream%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

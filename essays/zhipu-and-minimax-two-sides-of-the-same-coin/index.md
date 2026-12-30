@@ -47,4 +47,7 @@ I saw an observation on X that stayed with me. Many of the people in AI made it 
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fzhipu-and-minimax-two-sides-of-the-same-coin%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

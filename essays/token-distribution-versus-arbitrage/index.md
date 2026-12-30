@@ -59,4 +59,7 @@ A business has to find out whether the technology works and whether anyone will 
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Ftoken-distribution-versus-arbitrage%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

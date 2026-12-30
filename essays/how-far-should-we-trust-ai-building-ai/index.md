@@ -35,4 +35,7 @@ I'd pick one figure and try to check it, then try a small job myself. Which piec
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fhow-far-should-we-trust-ai-building-ai%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

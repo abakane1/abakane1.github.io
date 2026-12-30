@@ -35,4 +35,7 @@ I'm getting up early tomorrow. It's been too long since I've had a youtiao.
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fchicken-soup-02%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

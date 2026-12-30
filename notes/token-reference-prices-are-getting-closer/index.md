@@ -23,4 +23,7 @@ Today we still ask which model a product uses and what a call costs. Those quest
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Ftoken-reference-prices-are-getting-closer%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)

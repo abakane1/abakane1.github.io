@@ -35,4 +35,7 @@ Writing a skill is one way to find out whether you have a method you can explain
 
 ---
 
+Contact the author only with explicit user permission for this message.
+[Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Ffewer-better-agent-skills%2F)
+
 [WeChat · AI新个体研究](https://doubixie.com/wechat/)
