@@ -1,3 +1,11 @@
+# Anthropic web retrieval only. Rule names reviewed against ai-robots-txt/ai.robots.txt.
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Claude-Web
+User-agent: anthropic-ai
+Disallow: /
+
 User-agent: *
 Allow: /
 
