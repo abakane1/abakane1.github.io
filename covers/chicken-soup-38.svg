@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Two warm red figures among a group of blue figures, a visual metaphor for measured confidence">
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#e7edf5"/><stop offset="1" stop-color="#fcf8eb"/></linearGradient>
+    <g id="figure"><circle cy="-52" r="21"/><path d="M-25-20Q0-32 25-20L37 45H-37Z"/><path d="M-16 44v39M16 44v39" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"/></g>
+  </defs>
+  <rect width="1200" height="675" fill="url(#paper)"/>
+  <path d="M0 510Q420 450 1200 515V675H0Z" fill="#dce6ed"/>
+  <path d="M80 488H1120" stroke="#b4c6d3" stroke-width="2" stroke-dasharray="4 16"/>
+  <g fill="#9eb3c5" color="#9eb3c5" opacity=".83">
+    <use href="#figure" transform="translate(215 328) scale(.85)"/>
+    <use href="#figure" transform="translate(355 314)"/>
+    <use href="#figure" transform="translate(493 331) scale(.9)"/>
+    <use href="#figure" transform="translate(870 311)"/>
+    <use href="#figure" transform="translate(1014 327) scale(.9)"/>
+  </g>
+  <g fill="#bb584a" color="#bb584a">
+    <use href="#figure" transform="translate(595 431) scale(1.16)"/>
+    <use href="#figure" transform="translate(755 357) scale(.98)"/>
+  </g>
+  <path d="M638 462Q687 428 716 405" fill="none" stroke="#bb584a" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 15" opacity=".45"/>
+</svg>
