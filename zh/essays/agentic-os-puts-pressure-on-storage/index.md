@@ -161,6 +161,12 @@ Agentic OS 不会是某个"发布会时刻"。它会像水漫过石头一样，�
 
 ---
 
+## 延伸阅读
+
+- [Agent 还没决出胜负，你应该先把记忆独立出来](https://doubixie.com/zh/essays/keep-your-agents-memory-independent/) · [Markdown](https://doubixie.com/zh/essays/keep-your-agents-memory-independent/index.md)
+- [Agent的记忆，到底记住了什么？](https://doubixie.com/zh/essays/what-does-agent-memory-remember/) · [Markdown](https://doubixie.com/zh/essays/what-does-agent-memory-remember/index.md)
+- [AI时代，请珍惜你有限的好奇心](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fagentic-os-puts-pressure-on-storage%2F)
 

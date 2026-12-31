@@ -43,6 +43,12 @@
 
 ---
 
+## 延伸阅读
+
+- [小事录（四）](https://doubixie.com/zh/reading/small-things-04/) · [Markdown](https://doubixie.com/zh/reading/small-things-04/index.md)
+- [小事录（十五）：我愿意](https://doubixie.com/zh/reading/small-things-15/) · [Markdown](https://doubixie.com/zh/reading/small-things-15/index.md)
+- [小事录（十二）：独居？](https://doubixie.com/zh/reading/small-things-12/) · [Markdown](https://doubixie.com/zh/reading/small-things-12/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Freading%2Fsmall-things-05%2F)
 

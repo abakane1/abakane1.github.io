@@ -67,6 +67,12 @@ DeepSeek 也是一步步来。V2 试混合专家和多头潜在注意力。V3 �
 
 ---
 
+## 延伸阅读
+
+- [从《奥德赛》到OPC：旧秩序松动之后，超级个体应该如何被组织](https://doubixie.com/zh/essays/from-the-odyssey-to-organizing-one-person-companies/) · [Markdown](https://doubixie.com/zh/essays/from-the-odyssey-to-organizing-one-person-companies/index.md)
+- [Codex为什么总“送额度”？OpenAI意外走上的群众路线](https://doubixie.com/zh/essays/why-codex-resets-its-users-credits/) · [Markdown](https://doubixie.com/zh/essays/why-codex-resets-its-users-credits/index.md)
+- [太空算力019：卫星上天，也要做环评？](https://doubixie.com/zh/essays/space-compute-019-satellite-environmental-impact/) · [Markdown](https://doubixie.com/zh/essays/space-compute-019-satellite-environmental-impact/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fthe-two-founders-i-would-bet-on%2F)
 

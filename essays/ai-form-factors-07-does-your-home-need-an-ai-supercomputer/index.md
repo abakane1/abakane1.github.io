@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-06-04 · en
 
 [Canonical article](https://doubixie.com/essays/ai-form-factors-07-does-your-home-need-an-ai-supercomputer/) · [中文版](https://doubixie.com/zh/essays/ai-form-factors-07-does-your-home-need-an-ai-supercomputer/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484356&idx=1&sn=42b579a8ed49432b1e4899e338087ae0)
+· [Topic guide](https://doubixie.com/topics/ai-devices/)
 
 NVIDIA showed a powerful local AI PC. I would rather have a separate voice-first screen that gives my agent a place to work.
 
@@ -36,6 +37,14 @@ Chromebook shifted much of the software off the device. An agent also takes on s
 [^1]: NVIDIA, [Computex 2026 GeForce and RTX Spark announcement](https://www.nvidia.com/en-us/geforce/news/computex-2026-nvidia-geforce-rtx-announcements/), and the [Computex keynote](https://www.youtube.com/watch?v=wSp6AiNIrsY). The Chinese edition also cites [Business Next](https://www.bnext.com.tw/article/91101/nvidia-rtx-spark-ai-pc), [TechRadar's live coverage](https://www.techradar.com/news/live/nvidia-computex-2026), and [Reuters](https://www.reuters.com/world/china/nvidia-ceo-kick-off-dominate-computex-gathering-taipei-2026-05-31).
 
 ---
+
+## Related reading
+
+- [What Agents Can Do for Dashboards](https://doubixie.com/essays/agents-can-make-dashboards-useful/) · [Markdown](https://doubixie.com/essays/agents-can-make-dashboards-useful/index.md)
+- [AI Form Factors 6: How Stories Make Us Try AI](https://doubixie.com/essays/ai-form-factors-06-how-stories-make-us-try-ai/) · [Markdown](https://doubixie.com/essays/ai-form-factors-06-how-stories-make-us-try-ai/index.md)
+- [Protect Your Curiosity in the AI Era](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-devices/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-form-factors-07-does-your-home-need-an-ai-supercomputer%2F)

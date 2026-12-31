@@ -67,6 +67,12 @@ The second installment looks at what that spending means in the rest of the econ
 
 ---
 
+## Related reading
+
+- [How Wide Is the Compute Gap in the US–China AI Kitchen?](https://doubixie.com/notes/us-china-ai-compute-kitchen-firepower/) · [Markdown](https://doubixie.com/notes/us-china-ai-compute-kitchen-firepower/index.md)
+- [NVIDIA Is Bringing Three Central-Bank Functions to Compute](https://doubixie.com/essays/nvidia-compute-credit/) · [Markdown](https://doubixie.com/essays/nvidia-compute-credit/index.md)
+- [NVIDIA Is Bringing Three Central-Bank Functions to Compute](https://doubixie.com/notes/nvidia-compute-credit-note/) · [Markdown](https://doubixie.com/notes/nvidia-compute-credit-note/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-economy-2026-01-adoption%2F)
 

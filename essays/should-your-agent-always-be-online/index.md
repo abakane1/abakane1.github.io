@@ -99,6 +99,14 @@ I think agents will eventually have a world of work of their own, running contin
 
 ---
 
+## Related reading
+
+- [Rethinking Human–AI Collaboration](https://doubixie.com/essays/rethinking-human-ai-collaboration/) · [Markdown](https://doubixie.com/essays/rethinking-human-ai-collaboration/index.md)
+- [Don’t Turn Agent Work Into a Live Stream](https://doubixie.com/essays/dont-turn-agent-work-into-a-live-stream/) · [Markdown](https://doubixie.com/essays/dont-turn-agent-work-into-a-live-stream/index.md)
+- [One Year of OpenClaw](https://doubixie.com/notes/one-year-of-openclaw/) · [Markdown](https://doubixie.com/notes/one-year-of-openclaw/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/working-with-agents/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fshould-your-agent-always-be-online%2F)
 

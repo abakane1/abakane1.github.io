@@ -6,6 +6,7 @@
 
 [博客原页](https://doubixie.com/zh/notes/one-year-of-openclaw/) · [English](https://doubixie.com/notes/one-year-of-openclaw/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247486063&idx=1&sn=4584224c211f8f9f07d69cd595bf9e6b)
+· [专题导读](https://doubixie.com/zh/topics/working-with-agents/)
 
 刚知道龙虾时，我一头扎进去，专门买了台 Mac mini，在飞书群里跟主智能体“虾哥”说话。整天调晨报、配搜索、试飞书文档，琢磨怎样给它装上独立记忆。
 
@@ -40,6 +41,14 @@
 谢谢龙虾。
 
 ---
+
+## 延伸阅读
+
+- [从工具到伙伴：一个人机协作的新开始](https://doubixie.com/zh/essays/from-tool-to-partner/) · [Markdown](https://doubixie.com/zh/essays/from-tool-to-partner/index.md)
+- [你希望你的 Agent 一直在线吗？](https://doubixie.com/zh/essays/should-your-agent-always-be-online/) · [Markdown](https://doubixie.com/zh/essays/should-your-agent-always-be-online/index.md)
+- [再次反思人机协同](https://doubixie.com/zh/essays/rethinking-human-ai-collaboration/) · [Markdown](https://doubixie.com/zh/essays/rethinking-human-ai-collaboration/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/working-with-agents/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fone-year-of-openclaw%2F)

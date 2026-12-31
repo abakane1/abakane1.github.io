@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/ai-form-factors-02-are-glasses-in-the-lead/) · [English](https://doubixie.com/essays/ai-form-factors-02-are-glasses-in-the-lead/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247483972&idx=1&sn=80c6b574a56f67b8912b8dec18624ee6)
+· [专题导读](https://doubixie.com/zh/topics/ai-devices/)
 
 《攻壳机动队》里，草薙素子的电子眼能叠加战场信息。
 
@@ -101,6 +102,14 @@ Vision Pro重600-650克，相当于把一台iPad Pro绑在脸上。
 ---
 
 ---
+
+## 延伸阅读
+
+- [AI的落地形态（一）：为什么？](https://doubixie.com/zh/essays/ai-form-factors-01-why-form-matters/) · [Markdown](https://doubixie.com/zh/essays/ai-form-factors-01-why-form-matters/index.md)
+- [AI的落地形态（三）：录音夹](https://doubixie.com/zh/essays/ai-form-factors-03-voice-recording-clips/) · [Markdown](https://doubixie.com/zh/essays/ai-form-factors-03-voice-recording-clips/index.md)
+- [感谢浙报潮新闻信任，分享了对AI未来的思考](https://doubixie.com/zh/notes/three-things-i-want-in-ai-devices/) · [Markdown](https://doubixie.com/zh/notes/three-things-i-want-in-ai-devices/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-devices/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-form-factors-02-are-glasses-in-the-lead%2F)

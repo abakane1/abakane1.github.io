@@ -103,6 +103,12 @@ Agent架构不该是一张org chart（组织架构图），而该是一张能力
 
 ---
 
+## 延伸阅读
+
+- [有了 AI，为什么要经常整理知识库？](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+- [AI时代，请珍惜你有限的好奇心](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/index.md)
+- [我的双语写作流程](https://doubixie.com/zh/notes/bilingual-writing-workflow/) · [Markdown](https://doubixie.com/zh/notes/bilingual-writing-workflow/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fgive-agents-goals%2F)
 

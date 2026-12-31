@@ -71,6 +71,12 @@ AI 进入汽车、随身设备和日常生活，会怎样影响我们的行为�
 
 ---
 
+## 延伸阅读
+
+- [口述：去AI味的关键一招](https://doubixie.com/zh/essays/dictate-to-make-ai-writing-sound-like-you/) · [Markdown](https://doubixie.com/zh/essays/dictate-to-make-ai-writing-sound-like-you/index.md)
+- [草蛇灰线，伏脉千里](https://doubixie.com/zh/essays/subtle-threads-running-a-thousand-miles/) · [Markdown](https://doubixie.com/zh/essays/subtle-threads-running-a-thousand-miles/index.md)
+- [有了 AI，为什么要经常整理知识库？](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fwhy-i-write-this-newsletter%2F)
 

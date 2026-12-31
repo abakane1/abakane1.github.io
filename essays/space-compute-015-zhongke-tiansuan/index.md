@@ -99,6 +99,14 @@ The 5000C follows naturally from the earlier work on adapting chips, coordinatin
 
 ---
 
+## Related reading
+
+- [Space Compute 016: What the Loss of 40 Amazon Satellites Means for Space Computing](https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/) · [Markdown](https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/index.md)
+- [Space Compute 014: How Should We Measure Compute in Orbit?](https://doubixie.com/essays/space-compute-014-measuring-compute/) · [Markdown](https://doubixie.com/essays/space-compute-014-measuring-compute/index.md)
+- [Space Compute 003: The Supply Chain Behind SpaceX’s Listing](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/space-compute/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-015-zhongke-tiansuan%2F)
 

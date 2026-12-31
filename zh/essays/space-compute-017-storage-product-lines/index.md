@@ -126,6 +126,14 @@ HBM 和 DDR 主存都是 DRAM；负责长期保存数据的 SSD 用的是 NAND �
 
 ---
 
+## 延伸阅读
+
+- [太空算力018：硬件商和数据商之外，太空算力开始出现撮合平台了](https://doubixie.com/zh/essays/space-compute-018-orbital-compute-marketplaces/) · [Markdown](https://doubixie.com/zh/essays/space-compute-018-orbital-compute-marketplaces/index.md)
+- [太空算力016：亚马逊损失40星，再想太空算力](https://doubixie.com/zh/essays/space-compute-016-amazon-satellite-loss/) · [Markdown](https://doubixie.com/zh/essays/space-compute-016-amazon-satellite-loss/index.md)
+- [先半导体，后软件](https://doubixie.com/zh/notes/semiconductors-first-software-next/) · [Markdown](https://doubixie.com/zh/notes/semiconductors-first-software-next/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/space-compute/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-017-storage-product-lines%2F)
 

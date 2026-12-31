@@ -41,6 +41,12 @@ Or maybe consumerism has brainwashed me into reinforcing it myself. :(
 
 ---
 
+## Related reading
+
+- [Small Things (12) — Living Alone?](https://doubixie.com/reading/small-things-12/) · [Markdown](https://doubixie.com/reading/small-things-12/index.md)
+- [Small Things (15) — I’m Willing](https://doubixie.com/reading/small-things-15/) · [Markdown](https://doubixie.com/reading/small-things-15/index.md)
+- [Small Things (8) — Getting Up on December 17, 2018](https://doubixie.com/reading/small-things-08/) · [Markdown](https://doubixie.com/reading/small-things-08/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fsmall-things-11%2F)
 

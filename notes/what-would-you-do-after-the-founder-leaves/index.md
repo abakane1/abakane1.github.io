@@ -29,6 +29,12 @@ What would you do?
 
 ---
 
+## Related reading
+
+- [From the Odyssey to One-Person Companies: Who Connects Independent Workers?](https://doubixie.com/essays/from-the-odyssey-to-organizing-one-person-companies/) · [Markdown](https://doubixie.com/essays/from-the-odyssey-to-organizing-one-person-companies/index.md)
+- [A Short Note on Organizing One-Person Companies](https://doubixie.com/notes/from-the-odyssey-to-opc-note/) · [Markdown](https://doubixie.com/notes/from-the-odyssey-to-opc-note/index.md)
+- [NVIDIA Is Bringing Three Central-Bank Functions to Compute](https://doubixie.com/essays/nvidia-compute-credit/) · [Markdown](https://doubixie.com/essays/nvidia-compute-credit/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fwhat-would-you-do-after-the-founder-leaves%2F)
 

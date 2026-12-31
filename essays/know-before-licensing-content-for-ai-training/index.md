@@ -137,6 +137,10 @@ I have one clear preference whether I’m building a model or creating and expla
 
 ---
 
+## Related reading
+
+- [Why US Government Support for OpenAI in Court Matters](https://doubixie.com/essays/why-the-us-government-backed-openai-in-court/) · [Markdown](https://doubixie.com/essays/why-the-us-government-backed-openai-in-court/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fknow-before-licensing-content-for-ai-training%2F)
 

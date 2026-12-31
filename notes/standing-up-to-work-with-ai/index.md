@@ -23,6 +23,12 @@ When I sit and type, it's easy to get lost in the details. When I stand, talk th
 
 ---
 
+## Related reading
+
+- [Rethinking Human–AI Collaboration](https://doubixie.com/essays/rethinking-human-ai-collaboration/) · [Markdown](https://doubixie.com/essays/rethinking-human-ai-collaboration/index.md)
+- [Why You Still Need to Organize Your Knowledge Base in the AI Era](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+- [Protect Your Curiosity in the AI Era](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fstanding-up-to-work-with-ai%2F)
 

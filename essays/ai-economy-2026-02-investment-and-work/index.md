@@ -103,6 +103,12 @@ The last installment looks at the token as a measurement unit and how revenue is
 
 ---
 
+## Related reading
+
+- [Why Anthropic Would Turn Electricity From a Cost Into an Asset](https://doubixie.com/essays/anthropic-turns-power-into-an-asset/) · [Markdown](https://doubixie.com/essays/anthropic-turns-power-into-an-asset/index.md)
+- [Space Compute 006: Why Pursue Orbital Data Centers If They Emit More Carbon?](https://doubixie.com/essays/space-compute-006-orbital-data-centers-carbon/) · [Markdown](https://doubixie.com/essays/space-compute-006-orbital-data-centers-carbon/index.md)
+- [The AI Economy in 2026, Part 1: Adoption Without China in the Data](https://doubixie.com/essays/ai-economy-2026-01-adoption/) · [Markdown](https://doubixie.com/essays/ai-economy-2026-01-adoption/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-economy-2026-02-investment-and-work%2F)
 

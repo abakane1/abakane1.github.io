@@ -230,6 +230,14 @@ Opus 团队从每局查 4.9 次降到 1.3 次，GPT-5.1 团队从 2.8 次降到 
 
 ---
 
+## 延伸阅读
+
+- [口述：去AI味的关键一招](https://doubixie.com/zh/essays/dictate-to-make-ai-writing-sound-like-you/) · [Markdown](https://doubixie.com/zh/essays/dictate-to-make-ai-writing-sound-like-you/index.md)
+- [你希望你的 Agent 一直在线吗？](https://doubixie.com/zh/essays/should-your-agent-always-be-online/) · [Markdown](https://doubixie.com/zh/essays/should-your-agent-always-be-online/index.md)
+- [龙虾一年了](https://doubixie.com/zh/notes/one-year-of-openclaw/) · [Markdown](https://doubixie.com/zh/notes/one-year-of-openclaw/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/working-with-agents/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fhow-agents-can-earn-trust%2F)
 

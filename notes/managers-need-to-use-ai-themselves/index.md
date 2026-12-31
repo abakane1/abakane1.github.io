@@ -21,6 +21,12 @@ For me this is where working with AI begins. People try it and change how they u
 
 ---
 
+## Related reading
+
+- [Six Ways to Start Adopting AI](https://doubixie.com/essays/six-ways-to-start-adopting-ai/) · [Markdown](https://doubixie.com/essays/six-ways-to-start-adopting-ai/index.md)
+- [After the AI Reorg, How Much Time Will Big Tech Give Its Engineers?](https://doubixie.com/essays/how-much-time-will-big-tech-give-ai/) · [Markdown](https://doubixie.com/essays/how-much-time-will-big-tech-give-ai/index.md)
+- [Why Do Flatter Companies and Hierarchical AI Teams Both Make Sense?](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/) · [Markdown](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fmanagers-need-to-use-ai-themselves%2F)
 

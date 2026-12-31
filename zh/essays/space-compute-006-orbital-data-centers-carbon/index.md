@@ -211,6 +211,14 @@
 
 ---
 
+## 延伸阅读
+
+- [太空算力007：SpaceX的星舰入轨，为什么重要](https://doubixie.com/zh/essays/space-compute-007-why-starship-reaching-orbit-matters/) · [Markdown](https://doubixie.com/zh/essays/space-compute-007-why-starship-reaching-orbit-matters/index.md)
+- [太空算力020：卫星为什么要在天上解码一段视频？](https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/) · [Markdown](https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/index.md)
+- [Anthropic买燃气发电机：电从运营成本变成了资产](https://doubixie.com/zh/essays/anthropic-turns-power-into-an-asset/) · [Markdown](https://doubixie.com/zh/essays/anthropic-turns-power-into-an-asset/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/space-compute/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-006-orbital-data-centers-carbon%2F)
 

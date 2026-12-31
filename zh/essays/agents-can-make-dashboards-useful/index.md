@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/agents-can-make-dashboards-useful/) · [English](https://doubixie.com/essays/agents-can-make-dashboards-useful/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484957&idx=1&sn=a2a83dbaff1401beadf8d4251f4c14be)
+· [专题导读](https://doubixie.com/zh/topics/ai-devices/)
 
 最近看了不少智能体演示，早上和一个同事交流，他说，越看越觉得——这不都是驾驶舱吗。
 
@@ -104,6 +105,14 @@ Thariq 的 20 个实战案例里，每一个都是这样生成的——把需求
 *收录于【产业】AI的落地形态*
 
 ---
+
+## 延伸阅读
+
+- [AI的落地形态（七）：你家需不需要一台AI超级电脑？](https://doubixie.com/zh/essays/ai-form-factors-07-does-your-home-need-an-ai-supercomputer/) · [Markdown](https://doubixie.com/zh/essays/ai-form-factors-07-does-your-home-need-an-ai-supercomputer/index.md)
+- [AI的落地形态（六）：耳边的风，嘴上的仗](https://doubixie.com/zh/essays/ai-form-factors-06-how-stories-make-us-try-ai/) · [Markdown](https://doubixie.com/zh/essays/ai-form-factors-06-how-stories-make-us-try-ai/index.md)
+- [为什么人的组织正在扁平，但人 + Agent 好像是层级制度更好？](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/) · [Markdown](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-devices/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fagents-can-make-dashboards-useful%2F)

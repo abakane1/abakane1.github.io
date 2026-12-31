@@ -204,6 +204,14 @@ SpaceX的Starlink卫星设计寿命只有5年——不是技术做不到更久�
 
 ---
 
+## 延伸阅读
+
+- [太空算力002：从2万亿的SpaceX看项目谋划](https://doubixie.com/zh/essays/space-compute-002-planning-projects/) · [Markdown](https://doubixie.com/zh/essays/space-compute-002-planning-projects/index.md)
+- [太空算力000：是什么以及产业链](https://doubixie.com/zh/essays/space-compute-000-industry-overview/) · [Markdown](https://doubixie.com/zh/essays/space-compute-000-industry-overview/index.md)
+- [太空算力003: SpaceX上市背后的产业链机会](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/space-compute/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-001-200-dollars-per-kg%2F)
 

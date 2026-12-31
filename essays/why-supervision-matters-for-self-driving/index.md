@@ -43,6 +43,12 @@ I expect the vehicles to become less visible for a time as operators adjust. The
 
 ---
 
+## Related reading
+
+- [From a Sandpaper Demo to World Models](https://doubixie.com/essays/from-sandpaper-to-world-models/) · [Markdown](https://doubixie.com/essays/from-sandpaper-to-world-models/index.md)
+- [Why Codex Keeps Giving Users Credits Back](https://doubixie.com/essays/why-codex-resets-its-users-credits/) · [Markdown](https://doubixie.com/essays/why-codex-resets-its-users-credits/index.md)
+- [High-Quality Datasets 4: Where Does the Bottleneck Actually Lie?](https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/) · [Markdown](https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fwhy-supervision-matters-for-self-driving%2F)
 

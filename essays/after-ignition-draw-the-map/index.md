@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-05-13 · en
 
 [Canonical article](https://doubixie.com/essays/after-ignition-draw-the-map/) · [中文版](https://doubixie.com/zh/essays/after-ignition-draw-the-map/)
 · [Source](https://mp.weixin.qq.com/s/a76wuAHHc-SyR4aQIKJXHQ)
+· [Topic guide](https://doubixie.com/topics/ai-at-work/)
 
 Reimbursements get people using AI. A plan makes the work visible and gives it somewhere to go.
 
@@ -70,6 +71,14 @@ Getting people started was the ignition. The next job is to work out where you a
 *A driver checks the route after setting out. Illustration from the original.*
 
 ---
+
+## Related reading
+
+- [Six Ways to Start Adopting AI](https://doubixie.com/essays/six-ways-to-start-adopting-ai/) · [Markdown](https://doubixie.com/essays/six-ways-to-start-adopting-ai/index.md)
+- [Dependence or Growth? A Skills Check for Managers in the AI Era](https://doubixie.com/essays/ai-era-management-dependence-or-growth/) · [Markdown](https://doubixie.com/essays/ai-era-management-dependence-or-growth/index.md)
+- [Younger Colleagues Are Taking a Seat at the Table](https://doubixie.com/essays/younger-colleagues-are-taking-a-seat-at-the-table/) · [Markdown](https://doubixie.com/essays/younger-colleagues-are-taking-a-seat-at-the-table/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-at-work/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fafter-ignition-draw-the-map%2F)

@@ -10,7 +10,6 @@
 
 ---
 
-> **主线**：实践方法论｜层级：支撑
 > [微信原文](https://mp.weixin.qq.com/s/Nwyx3oEzD1CkxNr_u5JAmg)
 
 这两天，豆包工作正式发布，AI 办公又热闹起来了。
@@ -176,6 +175,14 @@ Agent 先从智能体记忆召回必要背景，需要完整证据时，再去�
 OpenViking 我还会继续用，也推荐给同样在折腾多个 Agent 的朋友。
 
 ---
+
+## 延伸阅读
+
+- [别把 Agent 玩成一场场直播](https://doubixie.com/zh/essays/dont-turn-agent-work-into-a-live-stream/) · [Markdown](https://doubixie.com/zh/essays/dont-turn-agent-work-into-a-live-stream/index.md)
+- [Agent的记忆，到底记住了什么？](https://doubixie.com/zh/essays/what-does-agent-memory-remember/) · [Markdown](https://doubixie.com/zh/essays/what-does-agent-memory-remember/index.md)
+- [Agentic OS 开始落地：当 AI 真正在电脑里干活，存储又多了一重紧缺](https://doubixie.com/zh/essays/agentic-os-puts-pressure-on-storage/) · [Markdown](https://doubixie.com/zh/essays/agentic-os-puts-pressure-on-storage/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/working-with-agents/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fkeep-your-agents-memory-independent%2F)

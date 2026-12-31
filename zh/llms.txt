@@ -4,6 +4,8 @@
 
 文章目录按博客发布日期倒序排列。url 是可引用的博客原页，markdown 是全文，alternate 是另一语言版本，source 指向原始出处。
 
+- [全部文章的 Markdown 索引 · 224](https://doubixie.com/zh/llms-index.txt)
+
 ## 阅读与订阅
 
 - [文章目录 (JSON)](https://doubixie.com/zh/posts.json)
@@ -22,10 +24,39 @@
 
 ## 专题导读
 
-- [太空算力](https://doubixie.com/zh/topics/space-compute/): 把一段视频放到卫星上解码，地面就能少带一套设备。代价是卫星要为这次计算供电，还得把产生的热排出去。沿着这段视频，可以把太空算力的用途和代价放在一起看。
-- [词元经济学](https://doubixie.com/zh/topics/token-economics/): 买模型服务，报价单、用量表和业务结果回答的是三个问题。一份材料交到手里，最容易漏算的往往是人还要花多久去核对。
-- [人机协作](https://doubixie.com/zh/topics/working-with-agents/): 同时开十几个对话框，人很容易变成传话筒。这里从分工、交接和回访三个环节，讨论哪些事可以交给智能体，哪些决定要留给自己。
-- [高质量数据集](https://doubixie.com/zh/topics/data-quality/): 一套数据集交付以后，谁来判断它好不好？把项目验收、实际使用和下一轮更新分开看，就能找到各自需要的证据。
+- [太空算力](https://doubixie.com/zh/topics/space-compute/) · [Markdown](https://doubixie.com/zh/topics/space-compute/index.md) · [RSS](https://doubixie.com/zh/topics/space-compute/rss.xml) — 把一段视频放到卫星上解码，地面就能少带一套设备。代价是卫星要为这次计算供电，还得把产生的热排出去。沿着这段视频，可以把太空算力的用途和代价放在一起看。
+- [词元经济学](https://doubixie.com/zh/topics/token-economics/) · [Markdown](https://doubixie.com/zh/topics/token-economics/index.md) · [RSS](https://doubixie.com/zh/topics/token-economics/rss.xml) — 买模型服务，报价单、用量表和业务结果回答的是三个问题。一份材料交到手里，最容易漏算的往往是人还要花多久去核对。
+- [人机协作](https://doubixie.com/zh/topics/working-with-agents/) · [Markdown](https://doubixie.com/zh/topics/working-with-agents/index.md) · [RSS](https://doubixie.com/zh/topics/working-with-agents/rss.xml) — 同时开十几个对话框，人很容易变成传话筒。这里从分工、交接和回访三个环节，讨论哪些事可以交给智能体，哪些决定要留给自己。
+- [高质量数据集](https://doubixie.com/zh/topics/data-quality/) · [Markdown](https://doubixie.com/zh/topics/data-quality/index.md) · [RSS](https://doubixie.com/zh/topics/data-quality/rss.xml) — 一套数据集交付以后，谁来判断它好不好？把项目验收、实际使用和下一轮更新分开看，就能找到各自需要的证据。
+- [AI 自我进化](https://doubixie.com/zh/topics/ai-self-evolution/) · [Markdown](https://doubixie.com/zh/topics/ai-self-evolution/index.md) · [RSS](https://doubixie.com/zh/topics/ai-self-evolution/rss.xml) — 同一个助手，第二次做得更好，究竟改了什么？从图灵的儿童机读起，逐步分清模型参数、提示词和记忆各自起的作用。
+- [AI 与管理](https://doubixie.com/zh/topics/ai-at-work/) · [Markdown](https://doubixie.com/zh/topics/ai-at-work/index.md) · [RSS](https://doubixie.com/zh/topics/ai-at-work/rss.xml) — 团队用上 AI 之后，管理者怎样决定钱花在哪儿、哪些工作值得改、谁来认领判断？这组文章从一张报销单谈起。
+- [AI 的落地形态](https://doubixie.com/zh/topics/ai-devices/) · [Markdown](https://doubixie.com/zh/topics/ai-devices/index.md) · [RSS](https://doubixie.com/zh/topics/ai-devices/rss.xml) — 眼镜戴在脸上，录音夹别在身上，机器人走进房间。把同一个问题放在这三件物品上看，人愿意天天用它吗？
+
+## 按问题找原文
+
+- [卫星上解码视频，谁能受益？](https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/index.md) · [原页](https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/)
+- [为什么把热从芯片上搬走只做了一半？](https://doubixie.com/zh/essays/space-compute-008-rejecting-heat-in-orbit/index.md) · [原页](https://doubixie.com/zh/essays/space-compute-008-rejecting-heat-in-orbit/)
+- [电池多带一点，能解决供电问题吗？](https://doubixie.com/zh/essays/space-compute-010-satellite-batteries-mass-launch/index.md) · [原页](https://doubixie.com/zh/essays/space-compute-010-satellite-batteries-mass-launch/)
+- [同一个开源模型，为什么两家报价很难直接比？](https://doubixie.com/zh/essays/why-open-source-ai-needs-a-benchmark-token-price/index.md) · [原页](https://doubixie.com/zh/essays/why-open-source-ai-needs-a-benchmark-token-price/)
+- [词元用量涨了，能说明 AI 更有用吗？](https://doubixie.com/zh/essays/token-economics-beyond-usage/index.md) · [原页](https://doubixie.com/zh/essays/token-economics-beyond-usage/)
+- [试点结束，怎么判断要不要续买？](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md) · [原页](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/)
+- [用了 OpenClaw 一年，作者最在意什么？](https://doubixie.com/zh/notes/one-year-of-openclaw/index.md) · [原页](https://doubixie.com/zh/notes/one-year-of-openclaw/)
+- [用 AI 做个人五年规划，哪些事要自己定？](https://doubixie.com/zh/essays/personal-five-year-plan-with-ai/index.md) · [原页](https://doubixie.com/zh/essays/personal-five-year-plan-with-ai/)
+- [一个人带多个 Agent，为什么还需要协调者？](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/index.md) · [原页](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/)
+- [明明已经交稿，AI 为什么还在催我修改？](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md) · [原页](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/)
+- [什么问题值得交给定时任务？](https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/index.md) · [原页](https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/)
+- [数据集通过验收，就能叫高质量吗？](https://doubixie.com/zh/essays/high-quality-datasets-03-who-decides/index.md) · [原页](https://doubixie.com/zh/essays/high-quality-datasets-03-who-decides/)
+- [数据集没有卖出去，怎么证明它有用？](https://doubixie.com/zh/essays/high-quality-datasets-02-transformation/index.md) · [原页](https://doubixie.com/zh/essays/high-quality-datasets-02-transformation/)
+- [为什么把现有文件洗干净还不够？](https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/index.md) · [原页](https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/)
+- [图灵为什么提出“儿童机”？](https://doubixie.com/zh/essays/ai-self-evolution-02-turing-child-machine/index.md) · [原页](https://doubixie.com/zh/essays/ai-self-evolution-02-turing-child-machine/)
+- [模型没换，Agent 为什么还能进步？](https://doubixie.com/zh/essays/ai-self-evolution-03-modern-agent-to-rsi/index.md) · [原页](https://doubixie.com/zh/essays/ai-self-evolution-03-modern-agent-to-rsi/)
+- [怎么用反馈修改提示词？](https://doubixie.com/zh/essays/ai-self-evolution-07-prompt-optimization/index.md) · [原页](https://doubixie.com/zh/essays/ai-self-evolution-07-prompt-optimization/)
+- [团队从哪里开始试用 AI？](https://doubixie.com/zh/essays/reimburse-tokens-first/index.md) · [原页](https://doubixie.com/zh/essays/reimburse-tokens-first/)
+- [有了用量记录，下一步看什么？](https://doubixie.com/zh/essays/after-ignition-draw-the-map/index.md) · [原页](https://doubixie.com/zh/essays/after-ignition-draw-the-map/)
+- [AI 给了建议，谁来认领判断？](https://doubixie.com/zh/essays/ai-era-management-dependence-or-growth/index.md) · [原页](https://doubixie.com/zh/essays/ai-era-management-dependence-or-growth/)
+- [眼镜为什么成为 AI 硬件的候选？](https://doubixie.com/zh/essays/ai-form-factors-02-are-glasses-in-the-lead/index.md) · [原页](https://doubixie.com/zh/essays/ai-form-factors-02-are-glasses-in-the-lead/)
+- [手机已经能录音，录音夹还能省哪一步？](https://doubixie.com/zh/essays/ai-form-factors-03-voice-recording-clips/index.md) · [原页](https://doubixie.com/zh/essays/ai-form-factors-03-voice-recording-clips/)
+- [机器人为什么还要讲究美感？](https://doubixie.com/zh/essays/ai-form-factors-04-robots-and-beauty/index.md) · [原页](https://doubixie.com/zh/essays/ai-form-factors-04-robots-and-beauty/)
 
 ## 最近更新
 

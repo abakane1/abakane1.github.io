@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-07-19 · en
 
 [Canonical article](https://doubixie.com/essays/agents-can-make-dashboards-useful/) · [中文版](https://doubixie.com/zh/essays/agents-can-make-dashboards-useful/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484957&idx=1&sn=a2a83dbaff1401beadf8d4251f4c14be)
+· [Topic guide](https://doubixie.com/topics/ai-devices/)
 
 Agent-generated interfaces can refresh data, answer a question in context, and make the results visible while the work runs.
 
@@ -59,6 +60,14 @@ Traditional systems made individual customization expensive. An agent can genera
 - [BI practitioner discussion](https://zhuanlan.zhihu.com/p/666075699)
 
 ---
+
+## Related reading
+
+- [AI Form Factors 07: Does Your Home Need an AI Supercomputer?](https://doubixie.com/essays/ai-form-factors-07-does-your-home-need-an-ai-supercomputer/) · [Markdown](https://doubixie.com/essays/ai-form-factors-07-does-your-home-need-an-ai-supercomputer/index.md)
+- [AI Form Factors 6: How Stories Make Us Try AI](https://doubixie.com/essays/ai-form-factors-06-how-stories-make-us-try-ai/) · [Markdown](https://doubixie.com/essays/ai-form-factors-06-how-stories-make-us-try-ai/index.md)
+- [Why Do Flatter Companies and Hierarchical AI Teams Both Make Sense?](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/) · [Markdown](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-devices/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fagents-can-make-dashboards-useful%2F)

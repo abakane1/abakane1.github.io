@@ -49,6 +49,12 @@ Search can find an individual post. A book slows you down enough to put pages 47
 
 ---
 
+## Related reading
+
+- [What Does It Mean to Reskill a Token Engineer?](https://doubixie.com/essays/how-token-engineers-reskill/) · [Markdown](https://doubixie.com/essays/how-token-engineers-reskill/index.md)
+- [You Trusted the Man Who Pulled an iPhone From His Pocket. Now There Are Two More](https://doubixie.com/essays/the-two-founders-i-would-bet-on/) · [Markdown](https://doubixie.com/essays/the-two-founders-i-would-bet-on/index.md)
+- [When AI Builds AI, How Much of the Story Should I Believe?](https://doubixie.com/essays/how-far-should-we-trust-ai-building-ai/) · [Markdown](https://doubixie.com/essays/how-far-should-we-trust-ai-building-ai/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fwhy-i-bought-the-book-of-elon%2F)
 

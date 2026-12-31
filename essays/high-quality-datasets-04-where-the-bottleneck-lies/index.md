@@ -158,6 +158,14 @@ The road is long—walking it is the only way there.
 
 ---
 
+## Related reading
+
+- [High-Quality Datasets 3: Who Decides What Counts as Quality?](https://doubixie.com/essays/high-quality-datasets-03-who-decides/) · [Markdown](https://doubixie.com/essays/high-quality-datasets-03-who-decides/index.md)
+- [High-Quality Datasets 2: The Hard Work Is Transformation](https://doubixie.com/essays/high-quality-datasets-02-transformation/) · [Markdown](https://doubixie.com/essays/high-quality-datasets-02-transformation/index.md)
+- [Everyone Talks About World Models. Which World Do They Mean?](https://doubixie.com/essays/which-world-does-your-world-model-model/) · [Markdown](https://doubixie.com/essays/which-world-does-your-world-model-model/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/data-quality/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fhigh-quality-datasets-04-where-the-bottleneck-lies%2F)
 

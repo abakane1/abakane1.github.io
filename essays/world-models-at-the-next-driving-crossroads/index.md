@@ -58,6 +58,12 @@ The pieces I can see include Geely-linked production vehicles, 949 km of test ro
 
 ---
 
+## Related reading
+
+- [Everyone Talks About World Models. Which World Do They Mean?](https://doubixie.com/essays/which-world-does-your-world-model-model/) · [Markdown](https://doubixie.com/essays/which-world-does-your-world-model-model/index.md)
+- [A Zhuque-3 Delay Made Me Think About a Home Port for Zhejiang Rockets](https://doubixie.com/essays/zhuque-3-delay-and-zhejiang-launch-home-port/) · [Markdown](https://doubixie.com/essays/zhuque-3-delay-and-zhejiang-launch-home-port/index.md)
+- [From a Sandpaper Demo to World Models](https://doubixie.com/essays/from-sandpaper-to-world-models/) · [Markdown](https://doubixie.com/essays/from-sandpaper-to-world-models/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fworld-models-at-the-next-driving-crossroads%2F)
 

@@ -243,6 +243,12 @@ OpenAI 原文并没有宣布“Sora 就是世界模拟器”。它说得更克�
 
 ---
 
+## 延伸阅读
+
+- [Codex为什么总“送额度”？OpenAI意外走上的群众路线](https://doubixie.com/zh/essays/why-codex-resets-its-users-credits/) · [Markdown](https://doubixie.com/zh/essays/why-codex-resets-its-users-credits/index.md)
+- [从消失的无人快递车，理解特斯拉FSD“监督版”](https://doubixie.com/zh/essays/why-supervision-matters-for-self-driving/) · [Markdown](https://doubixie.com/zh/essays/why-supervision-matters-for-self-driving/index.md)
+- [深入浅出高质量数据集（4）：高质量数据到底卡在哪一截？](https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/) · [Markdown](https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fwhich-world-does-your-world-model-model%2F)
 

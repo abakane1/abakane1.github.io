@@ -80,6 +80,14 @@ ImageNet is still a good way into this subject. Industry datasets ask for severa
 
 ---
 
+## Related reading
+
+- [High-Quality Datasets 2: The Hard Work Is Transformation](https://doubixie.com/essays/high-quality-datasets-02-transformation/) · [Markdown](https://doubixie.com/essays/high-quality-datasets-02-transformation/index.md)
+- [High-Quality Datasets 4: Where Does the Bottleneck Actually Lie?](https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/) · [Markdown](https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/index.md)
+- [High-Quality Datasets 3: Who Decides What Counts as Quality?](https://doubixie.com/essays/high-quality-datasets-03-who-decides/) · [Markdown](https://doubixie.com/essays/high-quality-datasets-03-who-decides/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/data-quality/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fhigh-quality-datasets-01-four-distinctions%2F)
 

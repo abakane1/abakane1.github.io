@@ -48,6 +48,14 @@ The aim should be to calibrate checking, including when to increase it and when 
 
 ---
 
+## Related reading
+
+- [Dictate First if You Want the Writing to Sound Like You](https://doubixie.com/essays/dictate-to-make-ai-writing-sound-like-you/) · [Markdown](https://doubixie.com/essays/dictate-to-make-ai-writing-sound-like-you/index.md)
+- [Would You Want Your Agent Online All the Time?](https://doubixie.com/essays/should-your-agent-always-be-online/) · [Markdown](https://doubixie.com/essays/should-your-agent-always-be-online/index.md)
+- [One Year of OpenClaw](https://doubixie.com/notes/one-year-of-openclaw/) · [Markdown](https://doubixie.com/notes/one-year-of-openclaw/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/working-with-agents/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fhow-agents-can-earn-trust%2F)
 

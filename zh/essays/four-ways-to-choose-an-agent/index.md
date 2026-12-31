@@ -162,6 +162,12 @@ AI Agent 这件事，信息茧房很严重。AI 群里聊的是 Opus 4.8 和 GPT
 
 ---
 
+## 延伸阅读
+
+- [为什么人的组织正在扁平，但人 + Agent 好像是层级制度更好？](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/) · [Markdown](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/index.md)
+- [有了 AI，为什么要经常整理知识库？](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+- [我的双语写作流程](https://doubixie.com/zh/notes/bilingual-writing-workflow/) · [Markdown](https://doubixie.com/zh/notes/bilingual-writing-workflow/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Ffour-ways-to-choose-an-agent%2F)
 

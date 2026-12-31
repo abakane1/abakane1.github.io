@@ -29,6 +29,12 @@ Keep going.
 
 ---
 
+## Related reading
+
+- [Small Things (12) — Living Alone?](https://doubixie.com/reading/small-things-12/) · [Markdown](https://doubixie.com/reading/small-things-12/index.md)
+- [Small Things (11) — A Phone Case](https://doubixie.com/reading/small-things-11/) · [Markdown](https://doubixie.com/reading/small-things-11/index.md)
+- [Small Things (8) — Getting Up on December 17, 2018](https://doubixie.com/reading/small-things-08/) · [Markdown](https://doubixie.com/reading/small-things-08/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fsmall-things-15%2F)
 

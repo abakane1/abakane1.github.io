@@ -25,6 +25,12 @@
 
 ---
 
+## 延伸阅读
+
+- [为什么人的组织正在扁平，但人 + Agent 好像是层级制度更好？](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/) · [Markdown](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/index.md)
+- [智能体时代，我忽然理解了定时任务的重要性](https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/) · [Markdown](https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/index.md)
+- [以后写文章，要先过读者的 AI 这一关？](https://doubixie.com/zh/notes/writing-for-the-readers-ai/) · [Markdown](https://doubixie.com/zh/notes/writing-for-the-readers-ai/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fwill-all-agents-end-up-looking-like-this%2F)
 

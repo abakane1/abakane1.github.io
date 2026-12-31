@@ -173,6 +173,12 @@ Agent 真正的工作流是这样的：
 
 ---
 
+## 延伸阅读
+
+- [一张图，看懂 AI 是怎么真正进入工作](https://doubixie.com/zh/notes/how-ai-actually-enters-work/) · [Markdown](https://doubixie.com/zh/notes/how-ai-actually-enters-work/index.md)
+- [你是在用agent扩展自己，还是在逃避自己？](https://doubixie.com/zh/essays/are-agents-expanding-your-judgment/) · [Markdown](https://doubixie.com/zh/essays/are-agents-expanding-your-judgment/index.md)
+- [AI时代，请珍惜你有限的好奇心](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fsearch-engines-i-use-with-agents%2F)
 

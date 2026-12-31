@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-09-19 · en
 
 [Canonical article](https://doubixie.com/essays/ai-self-evolution-06-language/) · [中文版](https://doubixie.com/zh/essays/ai-self-evolution-06-language/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485593&idx=1&sn=eac3dca5605098f33a8466923b1c0f19)
+· [Topic guide](https://doubixie.com/topics/ai-self-evolution/)
 
 Expressing an error and its cause in words gives the next attempt a more useful direction than a score alone.
 
@@ -45,6 +46,14 @@ The first part of this series considered how prior knowledge and language can na
 [^4]: Ren et al., [survey introduction](https://arxiv.org/html/2607.13104v1). The interpretation connecting both ends of the improvement process is the author's.
 
 ---
+
+## Related reading
+
+- [AI Self-Evolution 07: How AI Can Improve Its Own Prompts](https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/index.md)
+- [AI Self-Evolution 05: How a Model Can Learn From Its Own Feedback](https://doubixie.com/essays/ai-self-evolution-05-learning-from-self-generated-feedback/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-05-learning-from-self-generated-feedback/index.md)
+- [AI Keyboards Accidentally Closed an Old Snooping Loophole](https://doubixie.com/notes/keyboard-ai-changes-a-privacy-loophole/) · [Markdown](https://doubixie.com/notes/keyboard-ai-changes-a-privacy-loophole/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-self-evolution/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-self-evolution-06-language%2F)

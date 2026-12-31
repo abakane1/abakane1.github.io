@@ -55,6 +55,12 @@ AI 正在悄悄透支我们本来就有限的好奇心。
 
 ---
 
+## 延伸阅读
+
+- [龙虾一年了](https://doubixie.com/zh/notes/one-year-of-openclaw/) · [Markdown](https://doubixie.com/zh/notes/one-year-of-openclaw/index.md)
+- [你希望你的 Agent 一直在线吗？](https://doubixie.com/zh/essays/should-your-agent-always-be-online/) · [Markdown](https://doubixie.com/zh/essays/should-your-agent-always-be-online/index.md)
+- [再次反思人机协同](https://doubixie.com/zh/essays/rethinking-human-ai-collaboration/) · [Markdown](https://doubixie.com/zh/essays/rethinking-human-ai-collaboration/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fprotect-your-curiosity-in-the-ai-era%2F)
 

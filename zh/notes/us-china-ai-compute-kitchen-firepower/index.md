@@ -33,6 +33,12 @@
 
 ---
 
+## 延伸阅读
+
+- [不要过分迷恋本地部署](https://doubixie.com/zh/essays/dont-get-too-attached-to-local-deployment/) · [Markdown](https://doubixie.com/zh/essays/dont-get-too-attached-to-local-deployment/index.md)
+- [NVIDIA正在把央行的三件事搬进算力市场](https://doubixie.com/zh/essays/nvidia-compute-credit/) · [Markdown](https://doubixie.com/zh/essays/nvidia-compute-credit/index.md)
+- [NVIDIA正在把央行的三件事搬进算力市场](https://doubixie.com/zh/notes/nvidia-compute-credit-note/) · [Markdown](https://doubixie.com/zh/notes/nvidia-compute-credit-note/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fus-china-ai-compute-kitchen-firepower%2F)
 

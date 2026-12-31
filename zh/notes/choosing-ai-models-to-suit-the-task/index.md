@@ -21,6 +21,12 @@
 
 ---
 
+## 延伸阅读
+
+- [有了 AI，为什么要经常整理知识库？](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+- [大模型厂商的“无护城河”时代](https://doubixie.com/zh/notes/the-no-moat-era-for-ai-models/) · [Markdown](https://doubixie.com/zh/notes/the-no-moat-era-for-ai-models/index.md)
+- [我的双语写作流程](https://doubixie.com/zh/notes/bilingual-writing-workflow/) · [Markdown](https://doubixie.com/zh/notes/bilingual-writing-workflow/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fchoosing-ai-models-to-suit-the-task%2F)
 

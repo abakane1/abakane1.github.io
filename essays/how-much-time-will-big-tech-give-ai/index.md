@@ -148,6 +148,12 @@ Let's see where we are after the New Year.
 
 ---
 
+## Related reading
+
+- [Why Do Flatter Companies and Hierarchical AI Teams Both Make Sense?](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/) · [Markdown](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/index.md)
+- [Managers Need to Use AI Themselves](https://doubixie.com/notes/managers-need-to-use-ai-themselves/) · [Markdown](https://doubixie.com/notes/managers-need-to-use-ai-themselves/index.md)
+- [Six Ways to Start Adopting AI](https://doubixie.com/essays/six-ways-to-start-adopting-ai/) · [Markdown](https://doubixie.com/essays/six-ways-to-start-adopting-ai/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fhow-much-time-will-big-tech-give-ai%2F)
 

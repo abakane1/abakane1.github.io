@@ -88,6 +88,14 @@ I find that a beautiful idea. People on Earth could use computing from orbit the
 
 ---
 
+## Related reading
+
+- [Space Compute 015: Zhongke Tiansuan’s Route From Onboard Computers to a Platform](https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/) · [Markdown](https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/index.md)
+- [Space Compute 013: Chenguang-1 and the Ability to Choose](https://doubixie.com/essays/space-compute-013-chenguang-1/) · [Markdown](https://doubixie.com/essays/space-compute-013-chenguang-1/index.md)
+- [Why Guangdong and Qinghai Both Put Token Factories in Their Computing Plans](https://doubixie.com/essays/guangdong-qinghai-token-factories/) · [Markdown](https://doubixie.com/essays/guangdong-qinghai-token-factories/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/space-compute/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-014-measuring-compute%2F)
 

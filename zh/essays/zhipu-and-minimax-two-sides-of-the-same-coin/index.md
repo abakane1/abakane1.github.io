@@ -47,6 +47,10 @@ MiniMax 的股价走了个倒 V。上市 165 港元，最高约 1,330 港元，�
 
 ---
 
+## 延伸阅读
+
+- [大模型厂商的“无护城河”时代](https://doubixie.com/zh/notes/the-no-moat-era-for-ai-models/) · [Markdown](https://doubixie.com/zh/notes/the-no-moat-era-for-ai-models/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fzhipu-and-minimax-two-sides-of-the-same-coin%2F)
 

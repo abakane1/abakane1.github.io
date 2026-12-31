@@ -26,6 +26,12 @@ A few impressions from someone who uses several models regularly.
 
 ---
 
+## Related reading
+
+- [The No-Moat Era for AI Model Makers](https://doubixie.com/notes/the-no-moat-era-for-ai-models/) · [Markdown](https://doubixie.com/notes/the-no-moat-era-for-ai-models/index.md)
+- [The First Time I Considered Building My Own Agent Workbench](https://doubixie.com/notes/building-my-own-agent-workbench/) · [Markdown](https://doubixie.com/notes/building-my-own-agent-workbench/index.md)
+- [Choosing AI Models to Suit the Task](https://doubixie.com/notes/choosing-ai-models-to-suit-the-task/) · [Markdown](https://doubixie.com/notes/choosing-ai-models-to-suit-the-task/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Ffour-models-a-heavy-user-compares%2F)
 

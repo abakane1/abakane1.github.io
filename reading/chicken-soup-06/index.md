@@ -69,6 +69,12 @@ That's about it.
 
 ---
 
+## Related reading
+
+- [Chicken Soup Notes (7)](https://doubixie.com/reading/chicken-soup-07/) · [Markdown](https://doubixie.com/reading/chicken-soup-07/index.md)
+- [Chicken Soup Notes (5)](https://doubixie.com/reading/chicken-soup-05/) · [Markdown](https://doubixie.com/reading/chicken-soup-05/index.md)
+- [Chicken Soup Notes (38): Confidence with a Sense of Proportion](https://doubixie.com/reading/chicken-soup-38/) · [Markdown](https://doubixie.com/reading/chicken-soup-38/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fchicken-soup-06%2F)
 

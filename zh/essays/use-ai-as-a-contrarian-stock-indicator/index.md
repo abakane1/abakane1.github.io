@@ -121,6 +121,12 @@ AI不会直接帮你赚钱。但如果你愿意换一个角度用它——它可
 
 ---
 
+## 延伸阅读
+
+- [采购词元其实不难，难的是最后怎么衡量成效](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/) · [Markdown](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md)
+- [大模型厂商的“无护城河”时代](https://doubixie.com/zh/notes/the-no-moat-era-for-ai-models/) · [Markdown](https://doubixie.com/zh/notes/the-no-moat-era-for-ai-models/index.md)
+- [开源要赢，为什么 Token 一定要有个基准价？](https://doubixie.com/zh/essays/why-open-source-ai-needs-a-benchmark-token-price/) · [Markdown](https://doubixie.com/zh/essays/why-open-source-ai-needs-a-benchmark-token-price/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fuse-ai-as-a-contrarian-stock-indicator%2F)
 

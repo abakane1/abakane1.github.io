@@ -42,6 +42,14 @@
 
 ---
 
+## 延伸阅读
+
+- [龙虾一年了](https://doubixie.com/zh/notes/one-year-of-openclaw/) · [Markdown](https://doubixie.com/zh/notes/one-year-of-openclaw/index.md)
+- [你希望你的 Agent 一直在线吗？](https://doubixie.com/zh/essays/should-your-agent-always-be-online/) · [Markdown](https://doubixie.com/zh/essays/should-your-agent-always-be-online/index.md)
+- [我用三个月，让 AI 陪我写一份个人五年规划](https://doubixie.com/zh/essays/personal-five-year-plan-with-ai/) · [Markdown](https://doubixie.com/zh/essays/personal-five-year-plan-with-ai/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/working-with-agents/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fwhy-organize-your-knowledge-base-in-the-ai-era%2F)
 

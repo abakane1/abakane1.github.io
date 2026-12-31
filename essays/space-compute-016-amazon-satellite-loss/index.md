@@ -103,6 +103,14 @@ When a field attracts attention, it draws resources. That is a good time to reme
 
 ---
 
+## Related reading
+
+- [Space Compute 017: Orbital Computing Gets a Storage Product Line](https://doubixie.com/essays/space-compute-017-storage-product-lines/) · [Markdown](https://doubixie.com/essays/space-compute-017-storage-product-lines/index.md)
+- [Space Compute 015: Zhongke Tiansuan’s Route From Onboard Computers to a Platform](https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/) · [Markdown](https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/index.md)
+- [Space Compute 003: The Supply Chain Behind SpaceX’s Listing](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/space-compute/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-016-amazon-satellite-loss%2F)
 

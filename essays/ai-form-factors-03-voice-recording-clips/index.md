@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-05-16 · en
 
 [Canonical article](https://doubixie.com/essays/ai-form-factors-03-voice-recording-clips/) · [中文版](https://doubixie.com/zh/essays/ai-form-factors-03-voice-recording-clips/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484007&idx=1&sn=94dfda082e80035d749cb59fbe85a610)
+· [Topic guide](https://doubixie.com/topics/ai-devices/)
 
 Humane’s AI Pin pointed in a useful direction. A microphone that clips on may do the job with less hardware.
 
@@ -60,6 +61,14 @@ When the system works, it may feel like speaking instead of operating a machine.
 - [GetSeed recording card product information](https://ai-bot.cn/getseed-ai/)
 
 ---
+
+## Related reading
+
+- [AI Form Factors 4: Robots Should Be More Beautiful](https://doubixie.com/essays/ai-form-factors-04-robots-and-beauty/) · [Markdown](https://doubixie.com/essays/ai-form-factors-04-robots-and-beauty/index.md)
+- [AI Form Factors 02: Are Glasses in the Lead?](https://doubixie.com/essays/ai-form-factors-02-are-glasses-in-the-lead/) · [Markdown](https://doubixie.com/essays/ai-form-factors-02-are-glasses-in-the-lead/index.md)
+- [Three Things I Want in Everyday AI Hardware](https://doubixie.com/notes/three-things-i-want-in-ai-devices/) · [Markdown](https://doubixie.com/notes/three-things-i-want-in-ai-devices/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-devices/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-form-factors-03-voice-recording-clips%2F)

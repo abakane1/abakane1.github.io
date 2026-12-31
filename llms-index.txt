@@ -1,0 +1,371 @@
+# Zuliang Zhao · Article directory
+
+Newest first. Each link opens Markdown. For citation, use the canonical page and byline at the top of the article.
+
+[JSON](https://doubixie.com/posts.json) · [RSS](https://doubixie.com/rss.xml) · [WeChat · AI新个体研究](https://doubixie.com/wechat/)
+
+
+## 2026-12
+
+- 2026-12-31 [Chicken Soup Notes (38): Confidence with a Sense of Proportion](https://doubixie.com/reading/chicken-soup-38/index.md)
+- 2026-12-27 [A Dose of Chicken Soup Every Now and Then (37): Some Things Don't Need to Be Cut Loose So Fast](https://doubixie.com/reading/chicken-soup-37/index.md)
+- 2026-12-14 [After the AI Reorg, How Much Time Will Big Tech Give Its Engineers?](https://doubixie.com/essays/how-much-time-will-big-tech-give-ai/index.md)
+- 2026-12-13 [Why Do Flatter Companies and Hierarchical AI Teams Both Make Sense?](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/index.md)
+- 2026-12-12 [High-Quality Datasets 4: Where Does the Bottleneck Actually Lie?](https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/index.md)
+- 2026-12-11 [Buying Tokens Is Easy. Measuring Results Is the Hard Part.](https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md)
+- 2026-12-09 [Space Compute 020: Why Decode a Video Aboard a Satellite?](https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/index.md)
+- 2026-12-08 [Subtle Threads Running a Thousand Miles](https://doubixie.com/essays/subtle-threads-running-a-thousand-miles/index.md)
+- 2026-12-07 [How Wide Is the Compute Gap in the US–China AI Kitchen?](https://doubixie.com/notes/us-china-ai-compute-kitchen-firepower/index.md)
+- 2026-12-07 [Why You Still Need to Organize Your Knowledge Base in the AI Era](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+- 2026-12-05 [A Dose of Chicken Soup Every Now and Then (36): It's Been a Long Time Since I Fought an Unprepared Battle](https://doubixie.com/reading/chicken-soup-36/index.md)
+- 2026-12-03 [Protect Your Curiosity in the AI Era](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/index.md)
+- 2026-12-02 [The No-Moat Era for AI Model Makers](https://doubixie.com/notes/the-no-moat-era-for-ai-models/index.md)
+
+## 2026-11
+
+- 2026-11-30 [Standing Up to Work with AI](https://doubixie.com/notes/standing-up-to-work-with-ai/index.md)
+- 2026-11-29 [Why Guangdong and Qinghai Both Put Token Factories in Their Computing Plans](https://doubixie.com/essays/guangdong-qinghai-token-factories/index.md)
+- 2026-11-29 [Restarting doubixie.com: A Digital Study for AI Systems and Individual Agency](https://doubixie.com/essays/restarting-doubixie/index.md)
+- 2026-11-29 [Notes on a Zero-Friction Static Site Setup (Astro + Pagefind + GitHub Pages)](https://doubixie.com/notes/bilingual-writing-workflow/index.md)
+- 2026-11-29 [Why Tencent's Cross-Model Inference Release Matters for Token Factories](https://doubixie.com/notes/tencent-open-source-token-factory-signal/index.md)
+- 2026-11-28 [Space Compute 019: Do Satellites Need Environmental Impact Assessments?](https://doubixie.com/essays/space-compute-019-satellite-environmental-impact/index.md)
+- 2026-11-27 [One Year of OpenClaw](https://doubixie.com/notes/one-year-of-openclaw/index.md)
+- 2026-11-26 [Space Compute 018: Who Will Match Customers With Computing in Orbit?](https://doubixie.com/essays/space-compute-018-orbital-compute-marketplaces/index.md)
+- 2026-11-25 [Why Open-Source AI Needs a Benchmark Token Price to Win](https://doubixie.com/essays/why-open-source-ai-needs-a-benchmark-token-price/index.md)
+- 2026-11-24 [The First Time I Considered Building My Own Agent Workbench](https://doubixie.com/notes/building-my-own-agent-workbench/index.md)
+- 2026-11-23 [Space Compute 017: Orbital Computing Gets a Storage Product Line](https://doubixie.com/essays/space-compute-017-storage-product-lines/index.md)
+- 2026-11-19 [Spark a Question, Widen the Horizon, Make the Call](https://doubixie.com/notes/human-ai-collaboration-spark-horizon-decision/index.md)
+- 2026-11-18 [Space Compute 016: What the Loss of 40 Amazon Satellites Means for Space Computing](https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/index.md)
+- 2026-11-17 [Space Compute 015: Zhongke Tiansuan’s Route From Onboard Computers to a Platform](https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/index.md)
+- 2026-11-17 [What Would You Do After the Founder Leaves?](https://doubixie.com/notes/what-would-you-do-after-the-founder-leaves/index.md)
+- 2026-11-16 [Space Compute 014: How Should We Measure Compute in Orbit?](https://doubixie.com/essays/space-compute-014-measuring-compute/index.md)
+- 2026-11-15 [Why Scheduled Tasks Suddenly Matter Again in the Agent Era](https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/index.md)
+- 2026-11-14 [Token Economics Goes Beyond Bragging About Usage](https://doubixie.com/essays/token-economics-beyond-usage/index.md)
+- 2026-11-13 [Space Compute 013: Chenguang-1 and the Ability to Choose](https://doubixie.com/essays/space-compute-013-chenguang-1/index.md)
+- 2026-11-13 [Why I Write This Newsletter](https://doubixie.com/essays/why-i-write-this-newsletter/index.md)
+- 2026-11-11 [Why Anthropic Would Turn Electricity From a Cost Into an Asset](https://doubixie.com/essays/anthropic-turns-power-into-an-asset/index.md)
+- 2026-11-10 [Why I’m Skipping Annual AI Plans for Now](https://doubixie.com/notes/why-i-am-skipping-annual-ai-plans/index.md)
+- 2026-11-09 [Why I Support Selling AI Tokens on Livestreams](https://doubixie.com/essays/why-i-support-selling-tokens-on-livestreams/index.md)
+- 2026-11-06 [Managers Need to Use AI Themselves](https://doubixie.com/notes/managers-need-to-use-ai-themselves/index.md)
+- 2026-11-01 [Will All Agents End Up Looking Like This?](https://doubixie.com/notes/will-all-agents-end-up-looking-like-this/index.md)
+
+## 2026-10
+
+- 2026-10-30 [Space Compute 012: What Changes When Space Compute Enters China’s National Plan?](https://doubixie.com/essays/space-compute-012-what-chinas-national-plan-changes/index.md)
+- 2026-10-29 [What to Consider Before Licensing Your Work for AI Training](https://doubixie.com/essays/know-before-licensing-content-for-ai-training/index.md)
+- 2026-10-28 [Space Compute 011: Why Tesla and SpaceX Are Considering a Merger](https://doubixie.com/essays/space-compute-011-tesla-spacex-merger/index.md)
+- 2026-10-23 [Token Reference Prices Are Getting Closer](https://doubixie.com/notes/token-reference-prices-are-getting-closer/index.md)
+- 2026-10-22 [Semiconductors First, Software Next](https://doubixie.com/notes/semiconductors-first-software-next/index.md)
+- 2026-10-21 [Choosing AI Models to Suit the Task](https://doubixie.com/notes/choosing-ai-models-to-suit-the-task/index.md)
+- 2026-10-20 [Will Your Writing Have to Get Past the Reader’s AI?](https://doubixie.com/notes/writing-for-the-readers-ai/index.md)
+- 2026-10-17 [Space Compute 010: Making Satellite Batteries Last Means Counting Mass and Launch Capacity](https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/index.md)
+- 2026-10-16 [Space Compute 009: How Far Does SpaceX Want to Take Its Communications Business?](https://doubixie.com/essays/space-compute-009-spacex-communications/index.md)
+- 2026-10-15 [AI Self-Evolution 8: How Agents Can Improve Their Own Memory](https://doubixie.com/essays/ai-self-evolution-008-memory/index.md)
+- 2026-10-11 [Space Compute 008: Moving Heat Off the Chip Is Only Half the Job](https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/index.md)
+- 2026-10-05 [America’s Parties Have More Than Two Positions on AI](https://doubixie.com/essays/us-midterms-ai-positions/index.md)
+- 2026-10-02 [What the Micron Case Tells Us About Becoming the Fourth Memory Power](https://doubixie.com/essays/micron-lawsuits-and-the-fourth-memory-power/index.md)
+- 2026-10-01 [A Chart of How AI Is Entering the Workplace](https://doubixie.com/notes/how-ai-actually-enters-work/index.md)
+
+## 2026-09
+
+- 2026-09-26 [Would You Want Your Agent Online All the Time?](https://doubixie.com/essays/should-your-agent-always-be-online/index.md)
+- 2026-09-25 [Where Does Token Distribution End and Arbitrage Begin?](https://doubixie.com/essays/token-distribution-versus-arbitrage/index.md)
+- 2026-09-24 [What Does It Mean to Reskill a Token Engineer?](https://doubixie.com/essays/how-token-engineers-reskill/index.md)
+- 2026-09-22 [Space Compute 007: Why Starship Reaching Orbit Matters](https://doubixie.com/essays/space-compute-007-why-starship-reaching-orbit-matters/index.md)
+- 2026-09-21 [AI Self-Evolution 07: How AI Can Improve Its Own Prompts](https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/index.md)
+- 2026-09-21 [A Value Map for Leading AI Models](https://doubixie.com/notes/a-value-map-for-leading-ai-models/index.md)
+- 2026-09-20 [Five New Products in China’s Advanced Memory Plan](https://doubixie.com/essays/five-advanced-memory-products/index.md)
+- 2026-09-19 [AI Self-Evolution 05: How a Model Can Learn From Its Own Feedback](https://doubixie.com/essays/ai-self-evolution-05-learning-from-self-generated-feedback/index.md)
+- 2026-09-19 [AI Self-Evolution 06: Why Language Is a Key to Improvement](https://doubixie.com/essays/ai-self-evolution-06-language/index.md)
+- 2026-09-18 [AI Keyboards Accidentally Closed an Old Snooping Loophole](https://doubixie.com/notes/keyboard-ai-changes-a-privacy-loophole/index.md)
+- 2026-09-17 [Desktop Control Is the New AI Battleground](https://doubixie.com/notes/desktop-control-is-the-new-battleground/index.md)
+- 2026-09-14 [One Note on Making a Five-Year Plan With AI](https://doubixie.com/notes/ai-five-year-plan-note/index.md)
+- 2026-09-13 [I Spent Three Months Making a Personal Five-Year Plan With AI](https://doubixie.com/essays/personal-five-year-plan-with-ai/index.md)
+- 2026-09-12 [Why China Gave Advanced Storage Its Own Line in the Five-Year Plan](https://doubixie.com/essays/why-memory-made-the-five-year-plan/index.md)
+- 2026-09-11 [AI Self-Evolution 04: How the Training Data Flywheel Works](https://doubixie.com/essays/ai-self-evolution-04-data-flywheel/index.md)
+- 2026-09-11 [Can AI Generate Its Own Training Data?](https://doubixie.com/notes/ai-self-evolution-04-training-data-note/index.md)
+- 2026-09-10 [From the Odyssey to One-Person Companies: Who Connects Independent Workers?](https://doubixie.com/essays/from-the-odyssey-to-organizing-one-person-companies/index.md)
+- 2026-09-10 [A Short Note on Organizing One-Person Companies](https://doubixie.com/notes/from-the-odyssey-to-opc-note/index.md)
+- 2026-09-09 [Rethinking Human–AI Collaboration](https://doubixie.com/essays/rethinking-human-ai-collaboration/index.md)
+- 2026-09-06 [Why US Government Support for OpenAI in Court Matters](https://doubixie.com/essays/why-the-us-government-backed-openai-in-court/index.md)
+- 2026-09-05 [Samsung Stacks Memory Over the GPU](https://doubixie.com/essays/samsung-stacks-memory-over-the-gpu/index.md)
+- 2026-09-04 [Don’t Get Too Attached to Local AI Deployment](https://doubixie.com/essays/dont-get-too-attached-to-local-deployment/index.md)
+- 2026-09-03 [AI Self-Evolution 03: From Modern Agents to Self-Improvement](https://doubixie.com/essays/ai-self-evolution-03-modern-agent-to-rsi/index.md)
+- 2026-09-01 [CXMT’s LPDDR6 Debut and Its Bid to Become the Fourth Pillar of Memory](https://doubixie.com/essays/cxmt-lpddr6-and-the-fourth-pole/index.md)
+
+## 2026-08
+
+- 2026-08-31 [AI Self-Evolution 2: Why Turing Wanted to Build a Child Machine](https://doubixie.com/essays/ai-self-evolution-02-turing-child-machine/index.md)
+- 2026-08-30 [Keep Your Memory Independent While the Agents Compete](https://doubixie.com/essays/keep-your-agents-memory-independent/index.md)
+- 2026-08-29 [AI Self-Evolution 1: What Gauss Did When Ceres Disappeared](https://doubixie.com/essays/ai-self-evolution-01-gauss-ceres/index.md)
+- 2026-08-28 [Why Codex Keeps Giving Users Credits Back](https://doubixie.com/essays/why-codex-resets-its-users-credits/index.md)
+- 2026-08-23 [Space Compute 006: Why Pursue Orbital Data Centers If They Emit More Carbon?](https://doubixie.com/essays/space-compute-006-orbital-data-centers-carbon/index.md)
+- 2026-08-22 [Agentic Operating Systems Put New Pressure on Memory and Storage](https://doubixie.com/essays/agentic-os-puts-pressure-on-storage/index.md)
+- 2026-08-20 [High-Quality Datasets 3: Who Decides What Counts as Quality?](https://doubixie.com/essays/high-quality-datasets-03-who-decides/index.md)
+- 2026-08-17 [Don’t Turn Agent Work Into a Live Stream](https://doubixie.com/essays/dont-turn-agent-work-into-a-live-stream/index.md)
+- 2026-08-16 [Everyone Talks About World Models. Which World Do They Mean?](https://doubixie.com/essays/which-world-does-your-world-model-model/index.md)
+- 2026-08-15 [A Zhuque-3 Delay Made Me Think About a Home Port for Zhejiang Rockets](https://doubixie.com/essays/zhuque-3-delay-and-zhejiang-launch-home-port/index.md)
+- 2026-08-14 [NVIDIA Is Bringing Three Central-Bank Functions to Compute](https://doubixie.com/essays/nvidia-compute-credit/index.md)
+- 2026-08-14 [NVIDIA Is Bringing Three Central-Bank Functions to Compute](https://doubixie.com/notes/nvidia-compute-credit-note/index.md)
+- 2026-08-02 [GPT-5.6 Is Helping Build Its Successor](https://doubixie.com/essays/gpt-5-6-and-recursive-self-improvement/index.md)
+
+## 2026-07
+
+- 2026-07-31 [High-Quality Datasets 2: The Hard Work Is Transformation](https://doubixie.com/essays/high-quality-datasets-02-transformation/index.md)
+- 2026-07-30 [High-Quality Datasets 1: Four Distinctions Worth Making](https://doubixie.com/essays/high-quality-datasets-01-four-distinctions/index.md)
+- 2026-07-27 [Jensen Huang Used His X Debut to Argue for Open Weights](https://doubixie.com/essays/jensen-huang-x-open-weights/index.md)
+- 2026-07-26 [Beijing Is Using AI to Explain Its AI Policy](https://doubixie.com/essays/beijing-ai-policy-explains-itself/index.md)
+- 2026-07-25 [Agents Will Eventually Face the Fallacy of Composition](https://doubixie.com/essays/agents-fallacy-of-composition/index.md)
+- 2026-07-19 [What Agents Can Do for Dashboards](https://doubixie.com/essays/agents-can-make-dashboards-useful/index.md)
+- 2026-07-17 [The Real Test Is Whether You Can Use AI](https://doubixie.com/essays/the-test-is-whether-you-can-use-ai/index.md)
+- 2026-07-16 [A Dedicated Machine for Your AI Agent](https://doubixie.com/essays/a-dedicated-machine-for-your-ai-agent/index.md)
+- 2026-07-15 [Fewer, Better Agent Skills](https://doubixie.com/essays/fewer-better-agent-skills/index.md)
+- 2026-07-14 [Zhipu and MiniMax: Two Sides of the Same Coin](https://doubixie.com/essays/zhipu-and-minimax-two-sides-of-the-same-coin/index.md)
+- 2026-07-13 [The Search Engines I Use With Agents](https://doubixie.com/essays/search-engines-i-use-with-agents/index.md)
+- 2026-07-12 [How Can AI Agents Learn to Trust One Another?](https://doubixie.com/essays/how-agents-can-earn-trust/index.md)
+- 2026-07-11 [Dictate First if You Want the Writing to Sound Like You](https://doubixie.com/essays/dictate-to-make-ai-writing-sound-like-you/index.md)
+- 2026-07-10 [Anthropic’s New Discovery Comes Dressed in Philosophy](https://doubixie.com/essays/anthropic-constitutional-geometry/index.md)
+- 2026-07-08 [What I Want From a Personal Knowledge Base in the AI Era](https://doubixie.com/essays/personal-knowledge-bases-in-the-ai-era/index.md)
+- 2026-07-07 [Does AI Inference Need HBM at Every Stage?](https://doubixie.com/essays/challenging-hbm-with-commodity-memory/index.md)
+- 2026-07-06 [To Understand China’s Push for Huge AI Clusters, Read the Verbs](https://doubixie.com/essays/read-the-verbs-in-policy-on-compute-clusters/index.md)
+- 2026-07-05 [What Doubao’s 68-Yuan Plan Says About Who Pays for AI](https://doubixie.com/essays/doubao-68-yuan-and-the-price-of-heavy-users/index.md)
+- 2026-07-04 [What the Tata Cyberattack Means for China’s Supply Chain](https://doubixie.com/essays/tata-cyberattack-and-chinese-supply-chain-risk/index.md)
+- 2026-07-03 [Reading the 2026 AI Economy Report, Part III: Tokens and Revenue](https://doubixie.com/essays/reading-the-2026-ai-economy-report-part-three/index.md)
+- 2026-07-02 [The AI Economy in 2026, Part 2: Investment and Work](https://doubixie.com/essays/ai-economy-2026-02-investment-and-work/index.md)
+- 2026-07-01 [The AI Economy in 2026, Part 1: Adoption Without China in the Data](https://doubixie.com/essays/ai-economy-2026-01-adoption/index.md)
+
+## 2026-06
+
+- 2026-06-30 [Why I Bought The Book of Elon](https://doubixie.com/essays/why-i-bought-the-book-of-elon/index.md)
+- 2026-06-29 [Four Ways to Choose an AI Agent](https://doubixie.com/essays/four-ways-to-choose-an-agent/index.md)
+- 2026-06-28 [Should Tokens Have a Reference Price?](https://doubixie.com/essays/should-tokens-have-a-reference-price/index.md)
+- 2026-06-26 [AI Is Always About More Than Technology](https://doubixie.com/essays/ai-is-always-more-than-technology/index.md)
+- 2026-06-23 [One Possible Endgame for AI Alignment](https://doubixie.com/essays/possible-endgame-for-ai-alignment/index.md)
+- 2026-06-21 [The Return of the Consulting Engineer](https://doubixie.com/essays/fde-and-the-return-of-consulting-engineering/index.md)
+- 2026-06-20 [Are the Telecom Carriers’ Token Plans Worth Buying?](https://doubixie.com/essays/are-carrier-tokens-worth-buying/index.md)
+- 2026-06-19 [You Trusted the Man Who Pulled an iPhone From His Pocket. Now There Are Two More](https://doubixie.com/essays/the-two-founders-i-would-bet-on/index.md)
+- 2026-06-16 [Using AI as a Contrarian Signal in a Sideways Market](https://doubixie.com/essays/use-ai-as-a-contrarian-stock-indicator/index.md)
+- 2026-06-15 [Space Compute 003: The Supply Chain Behind SpaceX’s Listing](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+- 2026-06-13 [Two Signs of Demand for AI Tokens Abroad](https://doubixie.com/essays/token-exports-two-signals-of-demand/index.md)
+- 2026-06-12 [Hainan Puts Token Exports on the Policy Map](https://doubixie.com/essays/hainan-puts-token-exports-on-the-policy-map/index.md)
+- 2026-06-09 [When AI Builds AI, How Much of the Story Should I Believe?](https://doubixie.com/essays/how-far-should-we-trust-ai-building-ai/index.md)
+- 2026-06-04 [AI Form Factors 07: Does Your Home Need an AI Supercomputer?](https://doubixie.com/essays/ai-form-factors-07-does-your-home-need-an-ai-supercomputer/index.md)
+- 2026-06-03 [Can AI Plan a Trip You Can Trust?](https://doubixie.com/essays/can-ai-plan-a-trip-you-can-trust/index.md)
+- 2026-06-01 [AI Form Factors 6: How Stories Make Us Try AI](https://doubixie.com/essays/ai-form-factors-06-how-stories-make-us-try-ai/index.md)
+
+## 2026-05
+
+- 2026-05-31 [The Skill That Sends My Articles to the WeChat Draft Box](https://doubixie.com/essays/the-skill-that-sends-my-wechat-drafts/index.md)
+- 2026-05-30 [What Does Agent Memory Actually Remember?](https://doubixie.com/essays/what-does-agent-memory-remember/index.md)
+- 2026-05-29 [Token Factories Are Getting Real](https://doubixie.com/essays/token-factories-are-getting-real/index.md)
+- 2026-05-28 [Six Ways to Start Adopting AI](https://doubixie.com/essays/six-ways-to-start-adopting-ai/index.md)
+- 2026-05-26 [Why Supervision Matters for Self-Driving](https://doubixie.com/essays/why-supervision-matters-for-self-driving/index.md)
+- 2026-05-25 [Space Compute 002: What a $2 Trillion SpaceX Tells Us About Planning Projects](https://doubixie.com/essays/space-compute-002-planning-projects/index.md)
+- 2026-05-23 [How Four Models Feel to One Heavy User](https://doubixie.com/notes/four-models-a-heavy-user-compares/index.md)
+- 2026-05-22 [Three Things I Want in Everyday AI Hardware](https://doubixie.com/notes/three-things-i-want-in-ai-devices/index.md)
+- 2026-05-20 [Space Compute 001: What a $200-per-Kilogram Launch Would Mean](https://doubixie.com/essays/space-compute-001-200-dollars-per-kg/index.md)
+- 2026-05-19 [What Farming Taught Me About H200s and Compute Networks](https://doubixie.com/essays/farming-h200-and-the-compute-grid/index.md)
+- 2026-05-18 [AI Form Factors 4: Robots Should Be More Beautiful](https://doubixie.com/essays/ai-form-factors-04-robots-and-beauty/index.md)
+- 2026-05-16 [AI Form Factors 3: The Recording Clip](https://doubixie.com/essays/ai-form-factors-03-voice-recording-clips/index.md)
+- 2026-05-15 [Token Factories Are Changing How We Count Productivity](https://doubixie.com/essays/token-factories-and-human-productivity/index.md)
+- 2026-05-13 [After Ignition, Draw the Map](https://doubixie.com/essays/after-ignition-draw-the-map/index.md)
+- 2026-05-12 [AI Form Factors 02: Are Glasses in the Lead?](https://doubixie.com/essays/ai-form-factors-02-are-glasses-in-the-lead/index.md)
+- 2026-05-11 [The Loneliness of AI That Moves Too Fast](https://doubixie.com/essays/loneliness-when-ai-moves-too-fast/index.md)
+- 2026-05-10 [AI Form Factors 01: Why Form Matters](https://doubixie.com/essays/ai-form-factors-01-why-form-matters/index.md)
+- 2026-05-09 [Space Compute 000: What the Industry Is Trying to Build](https://doubixie.com/essays/space-compute-000-industry-overview/index.md)
+- 2026-05-07 [Dependence or Growth? A Skills Check for Managers in the AI Era](https://doubixie.com/essays/ai-era-management-dependence-or-growth/index.md)
+- 2026-05-06 [Younger Colleagues Are Taking a Seat at the Table](https://doubixie.com/essays/younger-colleagues-are-taking-a-seat-at-the-table/index.md)
+- 2026-05-03 [World Models at the Next Crossroads in Assisted Driving](https://doubixie.com/essays/world-models-at-the-next-driving-crossroads/index.md)
+- 2026-05-02 [Are You Using Agents to Extend Yourself or Avoid Yourself?](https://doubixie.com/essays/are-agents-expanding-your-judgment/index.md)
+- 2026-05-01 [Tokens First: A Manager’s First Move in the AI Era](https://doubixie.com/essays/reimburse-tokens-first/index.md)
+
+## 2026-04
+
+- 2026-04-30 [When Your Boss Is an Algorithm](https://doubixie.com/essays/when-your-boss-is-an-algorithm/index.md)
+- 2026-04-29 [Give Agents Goals](https://doubixie.com/notes/give-agents-goals/index.md)
+- 2026-04-28 [From a Sandpaper Demo to World Models](https://doubixie.com/essays/from-sandpaper-to-world-models/index.md)
+- 2026-04-27 [A Long Enough Context Lets an Agent Remember What It’s Doing](https://doubixie.com/notes/long-context-lets-ai-remember/index.md)
+
+## 2026-03
+
+- 2026-03-18 [From Tool to Partner: A New Beginning for Human–AI Collaboration](https://doubixie.com/essays/from-tool-to-partner/index.md)
+
+## 2019-04
+
+- 2019-04-21 [Small Things (15) — I’m Willing](https://doubixie.com/reading/small-things-15/index.md)
+
+## 2019-01
+
+- 2019-01-31 [Chicken Soup Notes (34) — Evolution and Opposition](https://doubixie.com/reading/chicken-soup-34/index.md)
+- 2019-01-20 [The Beauty of Reading](https://doubixie.com/reading/the-beauty-of-reading/index.md)
+- 2019-01-09 [Chicken Soup Notes (33) — Will the World Get Better?](https://doubixie.com/reading/chicken-soup-33/index.md)
+- 2019-01-07 [Small Things (12) — Living Alone?](https://doubixie.com/reading/small-things-12/index.md)
+- 2019-01-03 [Small Things (11) — A Phone Case](https://doubixie.com/reading/small-things-11/index.md)
+
+## 2018-12
+
+- 2018-12-31 [Chicken Soup Notes (32) — Looking Back on 2018](https://doubixie.com/reading/chicken-soup-32/index.md)
+- 2018-12-18 [Small Things (8) — Getting Up on December 17, 2018](https://doubixie.com/reading/small-things-08/index.md)
+- 2018-12-15 [Small Things (7) — Showing Off Is the Hormone of Progress](https://doubixie.com/reading/small-things-07/index.md)
+- 2018-12-05 [Chicken Soup Notes (28)](https://doubixie.com/reading/chicken-soup-28/index.md)
+- 2018-12-04 [Small Things (5) — A Domestic Flight](https://doubixie.com/reading/small-things-05/index.md)
+
+## 2018-11
+
+- 2018-11-30 [Small Things (4)](https://doubixie.com/reading/small-things-04/index.md)
+- 2018-11-28 [Chicken Soup Notes (27)](https://doubixie.com/reading/chicken-soup-27/index.md)
+- 2018-11-26 [Small Things (3)](https://doubixie.com/reading/small-things-03/index.md)
+- 2018-11-24 [Small Things (2)](https://doubixie.com/reading/small-things-02/index.md)
+- 2018-11-22 [Small Things (1)](https://doubixie.com/reading/small-things-01/index.md)
+- 2018-11-20 [Chicken Soup Notes (26)](https://doubixie.com/reading/chicken-soup-26/index.md)
+- 2018-11-14 [Chicken Soup Notes (25)](https://doubixie.com/reading/chicken-soup-25/index.md)
+- 2018-11-07 [Chicken Soup Notes (24)](https://doubixie.com/reading/chicken-soup-24/index.md)
+
+## 2018-10
+
+- 2018-10-31 [Chicken Soup Notes (23)](https://doubixie.com/reading/chicken-soup-23/index.md)
+- 2018-10-24 [Chicken Soup Notes (22)](https://doubixie.com/reading/chicken-soup-22/index.md)
+- 2018-10-17 [Chicken Soup Notes (21)](https://doubixie.com/reading/chicken-soup-21/index.md)
+- 2018-10-10 [Chicken Soup Notes (20)](https://doubixie.com/reading/chicken-soup-20/index.md)
+
+## 2018-09
+
+- 2018-09-20 [Chicken Soup Notes (19)](https://doubixie.com/reading/chicken-soup-19/index.md)
+
+## 2018-08
+
+- 2018-08-03 [Chicken Soup Notes (18)](https://doubixie.com/reading/chicken-soup-18/index.md)
+
+## 2018-06
+
+- 2018-06-26 [Chicken Soup Notes (17)](https://doubixie.com/reading/chicken-soup-17/index.md)
+
+## 2018-05
+
+- 2018-05-16 [Chicken Soup Notes (16)](https://doubixie.com/reading/chicken-soup-16/index.md)
+
+## 2018-04
+
+- 2018-04-11 [Chicken Soup Notes (15)](https://doubixie.com/reading/chicken-soup-15/index.md)
+
+## 2017-03
+
+- 2017-03-05 [Ge You Is Still the Boss](https://doubixie.com/reading/the-wasted-times-ge-you/index.md)
+
+## 2017-02
+
+- 2017-02-24 [Murakami Is Good Company When You Live Abroad](https://doubixie.com/reading/reading-murakami-abroad/index.md)
+- 2017-02-08 [You Might Need Despair](https://doubixie.com/reading/you-might-need-despair/index.md)
+
+## 2015-12
+
+- 2015-12-06 [Listen with Care](https://doubixie.com/reading/listen-with-care/index.md)
+
+## 2015-09
+
+- 2015-09-13 [Chicken Soup Notes (14)](https://doubixie.com/reading/chicken-soup-14/index.md)
+- 2015-09-07 [Chicken Soup Notes (13)](https://doubixie.com/reading/chicken-soup-13/index.md)
+
+## 2015-04
+
+- 2015-04-11 [Chicken Soup Notes (12)](https://doubixie.com/reading/chicken-soup-12/index.md)
+
+## 2015-03
+
+- 2015-03-15 [Chicken Soup Notes (11)](https://doubixie.com/reading/chicken-soup-11/index.md)
+- 2015-03-08 [Chicken Soup Notes (10)](https://doubixie.com/reading/chicken-soup-10/index.md)
+
+## 2015-01
+
+- 2015-01-25 [Chicken Soup Notes (9)](https://doubixie.com/reading/chicken-soup-09/index.md)
+- 2015-01-10 [With the Buddha in Your Heart, You See Him Everywhere](https://doubixie.com/reading/the-lives-of-others-seeing-the-buddha/index.md)
+
+## 2014-10
+
+- 2014-10-08 [How Can I Become More Inventive?](https://doubixie.com/reading/how-can-i-become-more-inventive/index.md)
+
+## 2014-09
+
+- 2014-09-09 [Chicken Soup Notes (8)](https://doubixie.com/reading/chicken-soup-08/index.md)
+
+## 2014-08
+
+- 2014-08-20 [Chicken Soup Notes (7)](https://doubixie.com/reading/chicken-soup-07/index.md)
+- 2014-08-04 [A Life With a Little Running](https://doubixie.com/reading/a-life-with-a-little-running/index.md)
+
+## 2014-05
+
+- 2014-05-25 [Chicken Soup Notes (6)](https://doubixie.com/reading/chicken-soup-06/index.md)
+
+## 2014-03
+
+- 2014-03-20 [You Are Not Me](https://doubixie.com/reading/you-are-not-me/index.md)
+
+## 2013-12
+
+- 2013-12-03 [Thank You](https://doubixie.com/reading/tribute-to-jun-thank-you/index.md)
+
+## 2013-10
+
+- 2013-10-12 [Chicken Soup Notes (5)](https://doubixie.com/reading/chicken-soup-05/index.md)
+
+## 2013-08
+
+- 2013-08-18 [Chicken Soup Notes (4)](https://doubixie.com/reading/chicken-soup-04/index.md)
+
+## 2013-05
+
+- 2013-05-14 [Chicken Soup Notes (3)](https://doubixie.com/reading/chicken-soup-03/index.md)
+- 2013-05-12 [summer of silence](https://doubixie.com/reading/summer-of-silence/index.md)
+
+## 2013-04
+
+- 2013-04-27 [Just My Youth](https://doubixie.com/reading/just-my-youth/index.md)
+
+## 2013-01
+
+- 2013-01-29 [Last Year](https://doubixie.com/reading/last-year/index.md)
+- 2013-01-28 [Curiosity Is the Best Teacher](https://doubixie.com/reading/curiosity-is-the-best-teacher/index.md)
+- 2013-01-14 [A Review That Hardly Counts as One](https://doubixie.com/reading/a-review-that-hardly-counts/index.md)
+- 2013-01-14 [The Pace I Like](https://doubixie.com/reading/the-pace-i-like/index.md)
+
+## 2012-12
+
+- 2012-12-20 [I Should Be a Little Warmer](https://doubixie.com/reading/i-should-be-a-little-warmer/index.md)
+- 2012-12-12 [Chicken Soup Notes (2)](https://doubixie.com/reading/chicken-soup-02/index.md)
+
+## 2012-11
+
+- 2012-11-17 [Chicken Soup Notes (1)](https://doubixie.com/reading/chicken-soup-01/index.md)
+
+## 2012-10
+
+- 2012-10-29 [My Long Battle With the GRE](https://doubixie.com/reading/my-long-battle-with-the-gre/index.md)
+- 2012-10-26 [Ah, Jazz Hip-Hop](https://doubixie.com/reading/ah-jazz-hip-hop/index.md)
+- 2012-10-10 [Invention and Discovery](https://doubixie.com/reading/invention-and-discovery/index.md)
+
+## 2012-07
+
+- 2012-07-23 [Before Starting My Own PhD](https://doubixie.com/reading/the-phd-grind-before-starting/index.md)
+
+## 2012-06
+
+- 2012-06-20 [Looking Back: Why Do Research?](https://doubixie.com/reading/looking-back-why-do-research/index.md)
+
+## 2012-05
+
+- 2012-05-21 [Notes on The Pragmatic Programmer](https://doubixie.com/reading/the-pragmatic-programmer-notes/index.md)
+
+## 2012-04
+
+- 2012-04-24 [I Suppose This Doesn’t Count as a Review](https://doubixie.com/reading/rereading-lu-xun-in-the-rain/index.md)
+
+## 2012-02
+
+- 2012-02-15 [Notes on Concept of the Corporation](https://doubixie.com/reading/concept-of-the-corporation-notes/index.md)
+- 2012-02-15 [The Logic of the Market and China’s Reforms: Notes From Zhang Weiying’s February 14 Lecture](https://doubixie.com/reading/the-logic-of-the-market-and-chinas-reforms/index.md)
+- 2012-02-02 [Page 75](https://doubixie.com/reading/my-spiritual-home-page-75/index.md)
+
+## 2011-11
+
+- 2011-11-20 [Reading Notes on The Lady Tasting Tea](https://doubixie.com/reading/lady-tasting-tea-notes/index.md)

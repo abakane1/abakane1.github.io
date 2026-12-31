@@ -68,6 +68,12 @@
 
 ---
 
+## 延伸阅读
+
+- [重新开张，回到 doubixie.com](https://doubixie.com/zh/essays/restarting-doubixie/) · [Markdown](https://doubixie.com/zh/essays/restarting-doubixie/index.md)
+- [写这个公众号，是因为我喜欢](https://doubixie.com/zh/essays/why-i-write-this-newsletter/) · [Markdown](https://doubixie.com/zh/essays/why-i-write-this-newsletter/index.md)
+- [以后写文章，要先过读者的 AI 这一关？](https://doubixie.com/zh/notes/writing-for-the-readers-ai/) · [Markdown](https://doubixie.com/zh/notes/writing-for-the-readers-ai/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fsubtle-threads-running-a-thousand-miles%2F)
 

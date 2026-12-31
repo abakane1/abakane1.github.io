@@ -4,17 +4,18 @@
 
 [博客原页](https://doubixie.com/zh/essays/ai-self-evolution-008-memory/) · [English](https://doubixie.com/essays/ai-self-evolution-008-memory/)
 · [原始出处](https://mp.weixin.qq.com/s/LqhF19Giq1rTbjdqvGA1vw)
+· [专题导读](https://doubixie.com/zh/topics/ai-self-evolution/)
 
 上篇讲提示词从 0 读懂 AI 自我进化（七）：AI 怎样改进自己的提示词，这次读到记忆。
 
 ---
 
 > [微信原文](https://mp.weixin.qq.com/s/LqhF19Giq1rTbjdqvGA1vw)
-> 系列上一篇（已发布）：33-系列第七篇发布稿（§6.1 提示词）——本篇进入 §6.2 记忆；即原"提示词/记忆/工具"合篇拆分后的记忆独立成篇，篇次第八
 
-> 骨架素材：Q58–Q66（三分框架出处／隐式对象／可读性-效率洞见〔Q60 原话入文〕／创建三模式／MemGen 机制／触发器判断／LoRA 台阶／结构感知检索／检索门控）；Q67 已入工具章，本篇未用
 
-> 已补登全局已发布文章清单（2026-11-27，累计 136 篇）
+
+
+
 
 你好，我是赵祖亮，论文继续往下读。
 
@@ -199,6 +200,14 @@ AI 的一项任务也能拆成许多细节和环节。记忆只是其中一部�
 项目公告及其记忆修订方式均为教学示例。文中关于 RSI 的连接为作者理解。配图依据论文机制中文重绘，由AI协助制作。
 
 ---
+
+## 延伸阅读
+
+- [从 0 读懂 AI 自我进化（七）：AI 怎样改进自己的提示词](https://doubixie.com/zh/essays/ai-self-evolution-07-prompt-optimization/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-07-prompt-optimization/index.md)
+- [智能体时代，我忽然理解了定时任务的重要性](https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/) · [Markdown](https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/index.md)
+- [从 0 读懂 AI 自我进化（五）：AI 怎么教会自己](https://doubixie.com/zh/essays/ai-self-evolution-05-learning-from-self-generated-feedback/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-05-learning-from-self-generated-feedback/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-self-evolution/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-self-evolution-008-memory%2F)

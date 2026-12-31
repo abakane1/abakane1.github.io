@@ -58,6 +58,12 @@ For a substantial build, I would want to see sustained API costs above the full 
 
 ---
 
+## Related reading
+
+- [How Wide Is the Compute Gap in the US–China AI Kitchen?](https://doubixie.com/notes/us-china-ai-compute-kitchen-firepower/) · [Markdown](https://doubixie.com/notes/us-china-ai-compute-kitchen-firepower/index.md)
+- [AI Keyboards Accidentally Closed an Old Snooping Loophole](https://doubixie.com/notes/keyboard-ai-changes-a-privacy-loophole/) · [Markdown](https://doubixie.com/notes/keyboard-ai-changes-a-privacy-loophole/index.md)
+- [The Real Test Is Whether You Can Use AI](https://doubixie.com/essays/the-test-is-whether-you-can-use-ai/) · [Markdown](https://doubixie.com/essays/the-test-is-whether-you-can-use-ai/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fdont-get-too-attached-to-local-deployment%2F)
 

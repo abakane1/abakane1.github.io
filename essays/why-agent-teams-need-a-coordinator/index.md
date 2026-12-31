@@ -127,6 +127,14 @@ I'll save that for another essay.
 
 ---
 
+## Related reading
+
+- [Why Scheduled Tasks Suddenly Matter Again in the Agent Era](https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/) · [Markdown](https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/index.md)
+- [Spark a Question, Widen the Horizon, Make the Call](https://doubixie.com/notes/human-ai-collaboration-spark-horizon-decision/) · [Markdown](https://doubixie.com/notes/human-ai-collaboration-spark-horizon-decision/index.md)
+- [After the AI Reorg, How Much Time Will Big Tech Give Its Engineers?](https://doubixie.com/essays/how-much-time-will-big-tech-give-ai/) · [Markdown](https://doubixie.com/essays/how-much-time-will-big-tech-give-ai/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/working-with-agents/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fwhy-agent-teams-need-a-coordinator%2F)
 

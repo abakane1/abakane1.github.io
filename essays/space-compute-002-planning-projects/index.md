@@ -62,6 +62,14 @@ I think this is an important part of patient capital. Waiting ten years can be u
 
 ---
 
+## Related reading
+
+- [Space Compute 001: What a $200-per-Kilogram Launch Would Mean](https://doubixie.com/essays/space-compute-001-200-dollars-per-kg/) · [Markdown](https://doubixie.com/essays/space-compute-001-200-dollars-per-kg/index.md)
+- [Space Compute 020: Why Decode a Video Aboard a Satellite?](https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/) · [Markdown](https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/index.md)
+- [Space Compute 003: The Supply Chain Behind SpaceX’s Listing](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/space-compute/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-002-planning-projects%2F)
 

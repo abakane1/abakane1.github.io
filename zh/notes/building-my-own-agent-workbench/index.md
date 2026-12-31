@@ -29,6 +29,12 @@
 
 ---
 
+## 延伸阅读
+
+- [桌面控制，才是新战场](https://doubixie.com/zh/notes/desktop-control-is-the-new-battleground/) · [Markdown](https://doubixie.com/zh/notes/desktop-control-is-the-new-battleground/index.md)
+- [AI时代，请珍惜你有限的好奇心](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/index.md)
+- [龙虾一年了](https://doubixie.com/zh/notes/one-year-of-openclaw/) · [Markdown](https://doubixie.com/zh/notes/one-year-of-openclaw/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fbuilding-my-own-agent-workbench%2F)
 

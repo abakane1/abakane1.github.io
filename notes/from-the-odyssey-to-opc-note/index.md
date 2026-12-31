@@ -26,6 +26,12 @@ I would judge a new platform by whether it gives people more than one way to rea
 
 ---
 
+## Related reading
+
+- [From the Odyssey to One-Person Companies: Who Connects Independent Workers?](https://doubixie.com/essays/from-the-odyssey-to-organizing-one-person-companies/) · [Markdown](https://doubixie.com/essays/from-the-odyssey-to-organizing-one-person-companies/index.md)
+- [Standing Up to Work with AI](https://doubixie.com/notes/standing-up-to-work-with-ai/) · [Markdown](https://doubixie.com/notes/standing-up-to-work-with-ai/index.md)
+- [What Would You Do After the Founder Leaves?](https://doubixie.com/notes/what-would-you-do-after-the-founder-leaves/) · [Markdown](https://doubixie.com/notes/what-would-you-do-after-the-founder-leaves/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Ffrom-the-odyssey-to-opc-note%2F)
 

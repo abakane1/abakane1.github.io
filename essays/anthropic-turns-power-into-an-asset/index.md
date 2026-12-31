@@ -69,6 +69,12 @@ Putting power generation on the balance sheet is one of those choices. It comes 
 
 ---
 
+## Related reading
+
+- [Space Compute 006: Why Pursue Orbital Data Centers If They Emit More Carbon?](https://doubixie.com/essays/space-compute-006-orbital-data-centers-carbon/) · [Markdown](https://doubixie.com/essays/space-compute-006-orbital-data-centers-carbon/index.md)
+- [Anthropic’s New Discovery Comes Dressed in Philosophy](https://doubixie.com/essays/anthropic-constitutional-geometry/) · [Markdown](https://doubixie.com/essays/anthropic-constitutional-geometry/index.md)
+- [The AI Economy in 2026, Part 2: Investment and Work](https://doubixie.com/essays/ai-economy-2026-02-investment-and-work/) · [Markdown](https://doubixie.com/essays/ai-economy-2026-02-investment-and-work/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fanthropic-turns-power-into-an-asset%2F)
 

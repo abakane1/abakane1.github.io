@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/when-your-boss-is-an-algorithm/) · [English](https://doubixie.com/essays/when-your-boss-is-an-algorithm/)
 · [原始出处](https://mp.weixin.qq.com/s/5s1E9LviHlg7VyK8KQNfTw)
+· [专题导读](https://doubixie.com/zh/topics/ai-at-work/)
 
 前阵子，再帮一个企业的人事部门，搭一个人事智能数字员工。
 
@@ -129,6 +130,14 @@ AI 的目标不是替代人的判断，是让人有精力去做更有判断力�
 ---
 
 ---
+
+## 延伸阅读
+
+- [Token先行——AI时代管理者的第一动作](https://doubixie.com/zh/essays/reimburse-tokens-first/) · [Markdown](https://doubixie.com/zh/essays/reimburse-tokens-first/index.md)
+- [优势、系统、实践——AI时代管理者该怎么画那张图](https://doubixie.com/zh/essays/six-ways-to-start-adopting-ai/) · [Markdown](https://doubixie.com/zh/essays/six-ways-to-start-adopting-ai/index.md)
+- [AI时代，请珍惜你有限的好奇心](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-at-work/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fwhen-your-boss-is-an-algorithm%2F)

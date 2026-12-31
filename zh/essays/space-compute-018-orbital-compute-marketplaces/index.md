@@ -166,6 +166,14 @@ Crusoe与Starcloud合作公告配图，计划在合作卫星专用模块上部�
 
 ---
 
+## 延伸阅读
+
+- [太空算力019：卫星上天，也要做环评？](https://doubixie.com/zh/essays/space-compute-019-satellite-environmental-impact/) · [Markdown](https://doubixie.com/zh/essays/space-compute-019-satellite-environmental-impact/index.md)
+- [太空算力017：太空算力开始有自己的存储产品线了](https://doubixie.com/zh/essays/space-compute-017-storage-product-lines/) · [Markdown](https://doubixie.com/zh/essays/space-compute-017-storage-product-lines/index.md)
+- [太空算力003: SpaceX上市背后的产业链机会](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/space-compute/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-018-orbital-compute-marketplaces%2F)
 

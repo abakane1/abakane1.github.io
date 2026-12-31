@@ -31,6 +31,12 @@ If you want badly enough to make something happen, even God will give you a hand
 
 ---
 
+## Related reading
+
+- [Chicken Soup Notes (2)](https://doubixie.com/reading/chicken-soup-02/) · [Markdown](https://doubixie.com/reading/chicken-soup-02/index.md)
+- [Chicken Soup Notes (38): Confidence with a Sense of Proportion](https://doubixie.com/reading/chicken-soup-38/) · [Markdown](https://doubixie.com/reading/chicken-soup-38/index.md)
+- [A Dose of Chicken Soup Every Now and Then (37): Some Things Don't Need to Be Cut Loose So Fast](https://doubixie.com/reading/chicken-soup-37/) · [Markdown](https://doubixie.com/reading/chicken-soup-37/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fchicken-soup-01%2F)
 

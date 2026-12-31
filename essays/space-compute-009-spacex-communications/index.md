@@ -99,6 +99,14 @@ That’s what first principles mean to me here. Go back to the problem. Use what
 
 ---
 
+## Related reading
+
+- [Space Compute 010: Making Satellite Batteries Last Means Counting Mass and Launch Capacity](https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/) · [Markdown](https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/index.md)
+- [Space Compute 008: Moving Heat Off the Chip Is Only Half the Job](https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/) · [Markdown](https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/index.md)
+- [Space Compute 003: The Supply Chain Behind SpaceX’s Listing](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/space-compute/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-009-spacex-communications%2F)
 

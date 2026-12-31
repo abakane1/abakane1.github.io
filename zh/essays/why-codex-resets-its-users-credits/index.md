@@ -9,9 +9,6 @@
 
 ---
 
-> **主线**：概念迁移（调查研究/群众路线 × AI 产品运营）｜层级：锚点
-> **「两种语言之间」栏目归属**：待用户拍板（发布版未见栏目标注）
-
 最近圈里面有很多朋友，全天候盯着一个工程师的推特，就为等一个词：Reset。
 
 如果你没用过Codex，这里得先补两句。
@@ -123,6 +120,12 @@ AI带来效率。但是，解决问题最好的地方，永远在问题发生的
 > 转发一个工程师的推特，就得到两千万积分——这事儿怎么听起来这么耳熟？
 
 ---
+
+## 延伸阅读
+
+- [人人都在谈“世界模型”，但他们谈的不是同一个世界](https://doubixie.com/zh/essays/which-world-does-your-world-model-model/) · [Markdown](https://doubixie.com/zh/essays/which-world-does-your-world-model-model/index.md)
+- [从消失的无人快递车，理解特斯拉FSD“监督版”](https://doubixie.com/zh/essays/why-supervision-matters-for-self-driving/) · [Markdown](https://doubixie.com/zh/essays/why-supervision-matters-for-self-driving/index.md)
+- [从《奥德赛》到OPC：旧秩序松动之后，超级个体应该如何被组织](https://doubixie.com/zh/essays/from-the-odyssey-to-organizing-one-person-companies/) · [Markdown](https://doubixie.com/zh/essays/from-the-odyssey-to-organizing-one-person-companies/index.md)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fwhy-codex-resets-its-users-credits%2F)

@@ -25,6 +25,12 @@ Seen that way, the dashboard was a predecessor of the agent. The dashboard used 
 
 ---
 
+## Related reading
+
+- [Why Do Flatter Companies and Hierarchical AI Teams Both Make Sense?](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/) · [Markdown](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/index.md)
+- [Why Scheduled Tasks Suddenly Matter Again in the Agent Era](https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/) · [Markdown](https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/index.md)
+- [Will Your Writing Have to Get Past the Reader’s AI?](https://doubixie.com/notes/writing-for-the-readers-ai/) · [Markdown](https://doubixie.com/notes/writing-for-the-readers-ai/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fwill-all-agents-end-up-looking-like-this%2F)
 

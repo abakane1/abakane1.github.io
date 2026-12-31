@@ -333,6 +333,12 @@ Jukan那篇文章给我的最大启发，是把"内存涨价"背后的权力变�
 
 ---
 
+## 延伸阅读
+
+- [从美光的官司，看存储“第四极”要面对的问题：专利](https://doubixie.com/zh/essays/micron-lawsuits-and-the-fourth-memory-power/) · [Markdown](https://doubixie.com/zh/essays/micron-lawsuits-and-the-fourth-memory-power/index.md)
+- [先进存力里被点名研发的五种新产品](https://doubixie.com/zh/essays/five-advanced-memory-products/) · [Markdown](https://doubixie.com/zh/essays/five-advanced-memory-products/index.md)
+- [三星把内存摞到了GPU头顶上，芯片的边界开始消失](https://doubixie.com/zh/essays/samsung-stacks-memory-over-the-gpu/) · [Markdown](https://doubixie.com/zh/essays/samsung-stacks-memory-over-the-gpu/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fcxmt-lpddr6-and-the-fourth-pole%2F)
 

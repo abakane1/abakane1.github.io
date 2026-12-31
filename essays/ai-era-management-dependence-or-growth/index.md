@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-05-07 · en
 
 [Canonical article](https://doubixie.com/essays/ai-era-management-dependence-or-growth/) · [中文版](https://doubixie.com/zh/essays/ai-era-management-dependence-or-growth/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247483894&idx=1&sn=be49aa4992f18b2b6e708094a9541a80)
+· [Topic guide](https://doubixie.com/topics/ai-at-work/)
 
 Does AI give the team new ways to judge problems? Look at what people do with the time, who owns decisions, and how they think unaided.
 
@@ -32,6 +33,14 @@ I've written about [an agent as something that extends you](https://mp.weixin.qq
 The habit matters more than whether we use AI. Make it part of how a team sees and decides more, and it can extend the team. Lean on it whenever judgment is uncomfortable, and you can forget how to walk without it. Look forward at what the team is learning to do.
 
 ---
+
+## Related reading
+
+- [Younger Colleagues Are Taking a Seat at the Table](https://doubixie.com/essays/younger-colleagues-are-taking-a-seat-at-the-table/) · [Markdown](https://doubixie.com/essays/younger-colleagues-are-taking-a-seat-at-the-table/index.md)
+- [After Ignition, Draw the Map](https://doubixie.com/essays/after-ignition-draw-the-map/) · [Markdown](https://doubixie.com/essays/after-ignition-draw-the-map/index.md)
+- [Why You Still Need to Organize Your Knowledge Base in the AI Era](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-at-work/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-era-management-dependence-or-growth%2F)

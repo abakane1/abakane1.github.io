@@ -21,6 +21,12 @@ I’d rather keep writing. Get down what I see and what I think, often and while
 
 ---
 
+## Related reading
+
+- [Why Do Flatter Companies and Hierarchical AI Teams Both Make Sense?](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/) · [Markdown](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/index.md)
+- [Subtle Threads Running a Thousand Miles](https://doubixie.com/essays/subtle-threads-running-a-thousand-miles/) · [Markdown](https://doubixie.com/essays/subtle-threads-running-a-thousand-miles/index.md)
+- [Restarting doubixie.com: A Digital Study for AI Systems and Individual Agency](https://doubixie.com/essays/restarting-doubixie/) · [Markdown](https://doubixie.com/essays/restarting-doubixie/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fwriting-for-the-readers-ai%2F)
 

@@ -48,6 +48,14 @@ The difference I care about is whether the agent can use memory at the right tim
 
 ---
 
+## Related reading
+
+- [The Skill That Sends My Articles to the WeChat Draft Box](https://doubixie.com/essays/the-skill-that-sends-my-wechat-drafts/) · [Markdown](https://doubixie.com/essays/the-skill-that-sends-my-wechat-drafts/index.md)
+- [Keep Your Memory Independent While the Agents Compete](https://doubixie.com/essays/keep-your-agents-memory-independent/) · [Markdown](https://doubixie.com/essays/keep-your-agents-memory-independent/index.md)
+- [Agentic Operating Systems Put New Pressure on Memory and Storage](https://doubixie.com/essays/agentic-os-puts-pressure-on-storage/) · [Markdown](https://doubixie.com/essays/agentic-os-puts-pressure-on-storage/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/working-with-agents/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fwhat-does-agent-memory-remember%2F)
 

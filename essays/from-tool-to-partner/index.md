@@ -52,6 +52,14 @@ Our generation gets to live through that change. The internet, the mobile intern
 
 ---
 
+## Related reading
+
+- [Are You Using Agents to Extend Yourself or Avoid Yourself?](https://doubixie.com/essays/are-agents-expanding-your-judgment/) · [Markdown](https://doubixie.com/essays/are-agents-expanding-your-judgment/index.md)
+- [Would You Want Your Agent Online All the Time?](https://doubixie.com/essays/should-your-agent-always-be-online/) · [Markdown](https://doubixie.com/essays/should-your-agent-always-be-online/index.md)
+- [One Year of OpenClaw](https://doubixie.com/notes/one-year-of-openclaw/) · [Markdown](https://doubixie.com/notes/one-year-of-openclaw/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/working-with-agents/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Ffrom-tool-to-partner%2F)
 

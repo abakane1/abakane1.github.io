@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-08-29 · en
 
 [Canonical article](https://doubixie.com/essays/ai-self-evolution-01-gauss-ceres/) · [中文版](https://doubixie.com/zh/essays/ai-self-evolution-01-gauss-ceres/)
 · [Source](https://mp.weixin.qq.com/s/OxLOWXObtVBj_mHv-iCbHg)
+· [Topic guide](https://doubixie.com/topics/ai-self-evolution/)
 
 An early feedback loop for correcting a model, and why language gives modern agents something different they can change.
 
@@ -59,6 +60,14 @@ I was following a small feedback loop of my own. I got stuck, took feedback, tri
 4. Jürgen Schmidhuber, [Annotated History of Modern AI and Deep Learning](https://arxiv.org/abs/2212.11279).
 
 ---
+
+## Related reading
+
+- [AI Self-Evolution 2: Why Turing Wanted to Build a Child Machine](https://doubixie.com/essays/ai-self-evolution-02-turing-child-machine/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-02-turing-child-machine/index.md)
+- [AI Self-Evolution 03: From Modern Agents to Self-Improvement](https://doubixie.com/essays/ai-self-evolution-03-modern-agent-to-rsi/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-03-modern-agent-to-rsi/index.md)
+- [Protect Your Curiosity in the AI Era](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-self-evolution/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-self-evolution-01-gauss-ceres%2F)

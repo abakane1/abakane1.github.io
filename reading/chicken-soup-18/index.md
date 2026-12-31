@@ -23,6 +23,12 @@ People say you should develop a lifelong sport and that competitive sports don鈥
 
 ---
 
+## Related reading
+
+- [Chicken Soup Notes (19)](https://doubixie.com/reading/chicken-soup-19/) 路 [Markdown](https://doubixie.com/reading/chicken-soup-19/index.md)
+- [Chicken Soup Notes (17)](https://doubixie.com/reading/chicken-soup-17/) 路 [Markdown](https://doubixie.com/reading/chicken-soup-17/index.md)
+- [Chicken Soup Notes (38): Confidence with a Sense of Proportion](https://doubixie.com/reading/chicken-soup-38/) 路 [Markdown](https://doubixie.com/reading/chicken-soup-38/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) 路 [Private message](https://doubixie.com/contact/?article=%2Freading%2Fchicken-soup-18%2F)
 

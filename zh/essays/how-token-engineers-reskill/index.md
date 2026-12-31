@@ -121,6 +121,14 @@ DeepSeek工程师刘胜与的那篇文章，就把这种变化写得很具体。
 
 ---
 
+## 延伸阅读
+
+- [鼓励词元分销，又打击词元套利：这条线怎么划？](https://doubixie.com/zh/essays/token-distribution-versus-arbitrage/) · [Markdown](https://doubixie.com/zh/essays/token-distribution-versus-arbitrage/index.md)
+- [采购词元其实不难，难的是最后怎么衡量成效](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/) · [Markdown](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md)
+- [腾讯这次开源，为什么对词元工厂很有意义？](https://doubixie.com/zh/notes/tencent-open-source-token-factory-signal/) · [Markdown](https://doubixie.com/zh/notes/tencent-open-source-token-factory-signal/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/token-economics/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fhow-token-engineers-reskill%2F)
 

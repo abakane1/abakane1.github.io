@@ -82,6 +82,14 @@ To decide whether to build space data centers, you first need the capability to 
 
 ---
 
+## Related reading
+
+- [Space Compute 014: How Should We Measure Compute in Orbit?](https://doubixie.com/essays/space-compute-014-measuring-compute/) · [Markdown](https://doubixie.com/essays/space-compute-014-measuring-compute/index.md)
+- [Space Compute 012: What Changes When Space Compute Enters China’s National Plan?](https://doubixie.com/essays/space-compute-012-what-chinas-national-plan-changes/) · [Markdown](https://doubixie.com/essays/space-compute-012-what-chinas-national-plan-changes/index.md)
+- [Space Compute 003: The Supply Chain Behind SpaceX’s Listing](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/space-compute/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-013-chenguang-1%2F)
 

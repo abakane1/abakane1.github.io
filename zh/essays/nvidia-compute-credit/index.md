@@ -373,6 +373,12 @@ GPU的残值由谁维护。
 
 ---
 
+## 延伸阅读
+
+- [NVIDIA正在把央行的三件事搬进算力市场](https://doubixie.com/zh/notes/nvidia-compute-credit-note/) · [Markdown](https://doubixie.com/zh/notes/nvidia-compute-credit-note/index.md)
+- [中美 AI 的后厨，火力（算力）到底差多少？](https://doubixie.com/zh/notes/us-china-ai-compute-kitchen-firepower/) · [Markdown](https://doubixie.com/zh/notes/us-china-ai-compute-kitchen-firepower/index.md)
+- [换做你，你怎么选？](https://doubixie.com/zh/notes/what-would-you-do-after-the-founder-leaves/) · [Markdown](https://doubixie.com/zh/notes/what-would-you-do-after-the-founder-leaves/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fnvidia-compute-credit%2F)
 

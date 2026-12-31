@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/reimburse-tokens-first/) · [English](https://doubixie.com/essays/reimburse-tokens-first/)
 · [原始出处](https://mp.weixin.qq.com/s/4DWZmAum8Qv6BYMyBYL7Hg)
+· [专题导读](https://doubixie.com/zh/topics/ai-at-work/)
 
 最近和几个搞企业内部AI赋能的伙伴在群里聊，大家都很关注——"从哪下手。
 
@@ -174,6 +175,14 @@ Token报销也是这个道理。你报了，员工去买；买了就会用；用
 [8]: 脉脉，《阿里腾讯都在发token，人均算力22W》。https://maimai.cn/article/detail?fid=1907445497&efid=On_kFZa8WZejxA5Tqnm83g
 
 ---
+
+## 延伸阅读
+
+- [当你的老板是一个算法](https://doubixie.com/zh/essays/when-your-boss-is-an-algorithm/) · [Markdown](https://doubixie.com/zh/essays/when-your-boss-is-an-algorithm/index.md)
+- [优势、系统、实践——AI时代管理者该怎么画那张图](https://doubixie.com/zh/essays/six-ways-to-start-adopting-ai/) · [Markdown](https://doubixie.com/zh/essays/six-ways-to-start-adopting-ai/index.md)
+- [采购词元其实不难，难的是最后怎么衡量成效](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/) · [Markdown](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-at-work/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Freimburse-tokens-first%2F)

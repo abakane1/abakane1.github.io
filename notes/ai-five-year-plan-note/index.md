@@ -21,6 +21,12 @@ By the time I put numbers on the plan, I could see the difference between a firm
 
 ---
 
+## Related reading
+
+- [I Spent Three Months Making a Personal Five-Year Plan With AI](https://doubixie.com/essays/personal-five-year-plan-with-ai/) · [Markdown](https://doubixie.com/essays/personal-five-year-plan-with-ai/index.md)
+- [Why You Still Need to Organize Your Knowledge Base in the AI Era](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+- [Protect Your Curiosity in the AI Era](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fai-five-year-plan-note%2F)
 

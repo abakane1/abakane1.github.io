@@ -19,6 +19,12 @@ High-quality human text is in short supply, so models are increasingly asked to 
 
 ---
 
+## Related reading
+
+- [AI Self-Evolution 05: How a Model Can Learn From Its Own Feedback](https://doubixie.com/essays/ai-self-evolution-05-learning-from-self-generated-feedback/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-05-learning-from-self-generated-feedback/index.md)
+- [AI Self-Evolution 04: How the Training Data Flywheel Works](https://doubixie.com/essays/ai-self-evolution-04-data-flywheel/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-04-data-flywheel/index.md)
+- [AI Self-Evolution 07: How AI Can Improve Its Own Prompts](https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fai-self-evolution-04-training-data-note%2F)
 

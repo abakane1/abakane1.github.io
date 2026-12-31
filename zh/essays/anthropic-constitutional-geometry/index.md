@@ -117,6 +117,11 @@ Anthropic 招哲学团队：36kr 报道，Amanda Askell 牵头撰写 AI 宪法�
 
 ---
 
+## 延伸阅读
+
+- [Anthropic买燃气发电机：电从运营成本变成了资产](https://doubixie.com/zh/essays/anthropic-turns-power-into-an-asset/) · [Markdown](https://doubixie.com/zh/essays/anthropic-turns-power-into-an-asset/index.md)
+- [当AI开始写AI，我该信几分？](https://doubixie.com/zh/essays/how-far-should-we-trust-ai-building-ai/) · [Markdown](https://doubixie.com/zh/essays/how-far-should-we-trust-ai-building-ai/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fanthropic-constitutional-geometry%2F)
 

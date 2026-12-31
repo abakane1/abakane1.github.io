@@ -71,6 +71,14 @@ The paper is right to count launch and hardware over the whole lifetime. My extr
 
 ---
 
+## Related reading
+
+- [Space Compute 007: Why Starship Reaching Orbit Matters](https://doubixie.com/essays/space-compute-007-why-starship-reaching-orbit-matters/) · [Markdown](https://doubixie.com/essays/space-compute-007-why-starship-reaching-orbit-matters/index.md)
+- [Space Compute 020: Why Decode a Video Aboard a Satellite?](https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/) · [Markdown](https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/index.md)
+- [Why Anthropic Would Turn Electricity From a Cost Into an Asset](https://doubixie.com/essays/anthropic-turns-power-into-an-asset/) · [Markdown](https://doubixie.com/essays/anthropic-turns-power-into-an-asset/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/space-compute/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-006-orbital-data-centers-carbon%2F)
 

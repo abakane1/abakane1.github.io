@@ -41,6 +41,12 @@ Vibe coding 能传开也有这个缘故。很多人拿手上已有的模型就�
 
 ---
 
+## 延伸阅读
+
+- [中期选举将至，美国两党对AI的想法不止两种](https://doubixie.com/zh/essays/us-midterms-ai-positions/) · [Markdown](https://doubixie.com/zh/essays/us-midterms-ai-positions/index.md)
+- [不要过分迷恋本地部署](https://doubixie.com/zh/essays/dont-get-too-attached-to-local-deployment/) · [Markdown](https://doubixie.com/zh/essays/dont-get-too-attached-to-local-deployment/index.md)
+- [深入浅出高质量数据集（3）：高质量，到底谁说了算？](https://doubixie.com/zh/essays/high-quality-datasets-03-who-decides/) · [Markdown](https://doubixie.com/zh/essays/high-quality-datasets-03-who-decides/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fthe-test-is-whether-you-can-use-ai%2F)
 

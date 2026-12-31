@@ -23,6 +23,12 @@ That’s about it.
 
 ---
 
+## Related reading
+
+- [Chicken Soup Notes (22)](https://doubixie.com/reading/chicken-soup-22/) · [Markdown](https://doubixie.com/reading/chicken-soup-22/index.md)
+- [Chicken Soup Notes (20)](https://doubixie.com/reading/chicken-soup-20/) · [Markdown](https://doubixie.com/reading/chicken-soup-20/index.md)
+- [Chicken Soup Notes (38): Confidence with a Sense of Proportion](https://doubixie.com/reading/chicken-soup-38/) · [Markdown](https://doubixie.com/reading/chicken-soup-38/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fchicken-soup-21%2F)
 

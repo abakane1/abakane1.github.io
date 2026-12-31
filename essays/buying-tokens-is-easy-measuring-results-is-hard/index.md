@@ -108,6 +108,14 @@ What ultimately decides whether large models take root in the public sector may 
 
 ---
 
+## Related reading
+
+- [Why Guangdong and Qinghai Both Put Token Factories in Their Computing Plans](https://doubixie.com/essays/guangdong-qinghai-token-factories/) · [Markdown](https://doubixie.com/essays/guangdong-qinghai-token-factories/index.md)
+- [Why Open-Source AI Needs a Benchmark Token Price to Win](https://doubixie.com/essays/why-open-source-ai-needs-a-benchmark-token-price/) · [Markdown](https://doubixie.com/essays/why-open-source-ai-needs-a-benchmark-token-price/index.md)
+- [Why Tencent's Cross-Model Inference Release Matters for Token Factories](https://doubixie.com/notes/tencent-open-source-token-factory-signal/) · [Markdown](https://doubixie.com/notes/tencent-open-source-token-factory-signal/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/token-economics/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fbuying-tokens-is-easy-measuring-results-is-hard%2F)
 

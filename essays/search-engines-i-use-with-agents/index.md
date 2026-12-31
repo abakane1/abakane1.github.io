@@ -43,6 +43,12 @@ Some sites restrict automated access. For research, I would rather pay for a sma
 
 ---
 
+## Related reading
+
+- [A Chart of How AI Is Entering the Workplace](https://doubixie.com/notes/how-ai-actually-enters-work/) · [Markdown](https://doubixie.com/notes/how-ai-actually-enters-work/index.md)
+- [Are You Using Agents to Extend Yourself or Avoid Yourself?](https://doubixie.com/essays/are-agents-expanding-your-judgment/) · [Markdown](https://doubixie.com/essays/are-agents-expanding-your-judgment/index.md)
+- [Protect Your Curiosity in the AI Era](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fsearch-engines-i-use-with-agents%2F)
 

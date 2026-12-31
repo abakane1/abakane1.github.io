@@ -273,6 +273,10 @@
 
 ---
 
+## 延伸阅读
+
+- [世界模型：智驾的下一个十字路口—— 一个浙江人的技术观察](https://doubixie.com/zh/essays/world-models-at-the-next-driving-crossroads/) · [Markdown](https://doubixie.com/zh/essays/world-models-at-the-next-driving-crossroads/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fzhuque-3-delay-and-zhejiang-launch-home-port%2F)
 

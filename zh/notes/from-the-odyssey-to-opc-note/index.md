@@ -28,6 +28,12 @@ AI 让一个人能多做不少事。我更想知道，这些人怎么搭手一�
 
 ---
 
+## 延伸阅读
+
+- [从《奥德赛》到OPC：旧秩序松动之后，超级个体应该如何被组织](https://doubixie.com/zh/essays/from-the-odyssey-to-organizing-one-person-companies/) · [Markdown](https://doubixie.com/zh/essays/from-the-odyssey-to-organizing-one-person-companies/index.md)
+- [站着办公，和 AI 时代更配](https://doubixie.com/zh/notes/standing-up-to-work-with-ai/) · [Markdown](https://doubixie.com/zh/notes/standing-up-to-work-with-ai/index.md)
+- [换做你，你怎么选？](https://doubixie.com/zh/notes/what-would-you-do-after-the-founder-leaves/) · [Markdown](https://doubixie.com/zh/notes/what-would-you-do-after-the-founder-leaves/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Ffrom-the-odyssey-to-opc-note%2F)
 

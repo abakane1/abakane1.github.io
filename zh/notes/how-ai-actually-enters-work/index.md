@@ -22,6 +22,12 @@ a16z Growth 用 OpenAI Signals 的数据做了张图，看看各部门拿 ChatGP
 
 ---
 
+## 延伸阅读
+
+- [再次反思人机协同](https://doubixie.com/zh/essays/rethinking-human-ai-collaboration/) · [Markdown](https://doubixie.com/zh/essays/rethinking-human-ai-collaboration/index.md)
+- [Agent 搜不准？分享几个我在用的搜索引擎](https://doubixie.com/zh/essays/search-engines-i-use-with-agents/) · [Markdown](https://doubixie.com/zh/essays/search-engines-i-use-with-agents/index.md)
+- [你是在用agent扩展自己，还是在逃避自己？](https://doubixie.com/zh/essays/are-agents-expanding-your-judgment/) · [Markdown](https://doubixie.com/zh/essays/are-agents-expanding-your-judgment/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fhow-ai-actually-enters-work%2F)
 

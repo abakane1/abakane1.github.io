@@ -47,6 +47,10 @@ I saw an observation on X that stayed with me. Many of the people in AI made it 
 
 ---
 
+## Related reading
+
+- [The No-Moat Era for AI Model Makers](https://doubixie.com/notes/the-no-moat-era-for-ai-models/) · [Markdown](https://doubixie.com/notes/the-no-moat-era-for-ai-models/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fzhipu-and-minimax-two-sides-of-the-same-coin%2F)
 

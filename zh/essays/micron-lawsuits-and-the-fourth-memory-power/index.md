@@ -93,6 +93,12 @@ HBM也已经卷入了专利争议。今年7月的一项调查就涉及HBM，申�
 
 ---
 
+## 延伸阅读
+
+- [先进存力里被点名研发的五种新产品](https://doubixie.com/zh/essays/five-advanced-memory-products/) · [Markdown](https://doubixie.com/zh/essays/five-advanced-memory-products/index.md)
+- [三星把内存摞到了GPU头顶上，芯片的边界开始消失](https://doubixie.com/zh/essays/samsung-stacks-memory-over-the-gpu/) · [Markdown](https://doubixie.com/zh/essays/samsung-stacks-memory-over-the-gpu/index.md)
+- [长鑫抢到LPDDR6"全球首发"，它真正在冲刺的是"第四极"](https://doubixie.com/zh/essays/cxmt-lpddr6-and-the-fourth-pole/) · [Markdown](https://doubixie.com/zh/essays/cxmt-lpddr6-and-the-fourth-pole/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fmicron-lawsuits-and-the-fourth-memory-power%2F)
 

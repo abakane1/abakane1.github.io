@@ -55,6 +55,12 @@ The demand for loops grew once people could afford the calls. A common way to co
 
 ---
 
+## Related reading
+
+- [Token Factories Are Getting Real](https://doubixie.com/essays/token-factories-are-getting-real/) · [Markdown](https://doubixie.com/essays/token-factories-are-getting-real/index.md)
+- [Buying Tokens Is Easy. Measuring Results Is the Hard Part.](https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/) · [Markdown](https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md)
+- [How Wide Is the Compute Gap in the US–China AI Kitchen?](https://doubixie.com/notes/us-china-ai-compute-kitchen-firepower/) · [Markdown](https://doubixie.com/notes/us-china-ai-compute-kitchen-firepower/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fshould-tokens-have-a-reference-price%2F)
 

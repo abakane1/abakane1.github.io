@@ -37,6 +37,12 @@ It's already worth it to keep looking at things I like and talk about them with 
 
 ---
 
+## Related reading
+
+- [Dictate First if You Want the Writing to Sound Like You](https://doubixie.com/essays/dictate-to-make-ai-writing-sound-like-you/) · [Markdown](https://doubixie.com/essays/dictate-to-make-ai-writing-sound-like-you/index.md)
+- [Subtle Threads Running a Thousand Miles](https://doubixie.com/essays/subtle-threads-running-a-thousand-miles/) · [Markdown](https://doubixie.com/essays/subtle-threads-running-a-thousand-miles/index.md)
+- [Why You Still Need to Organize Your Knowledge Base in the AI Era](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fwhy-i-write-this-newsletter%2F)
 

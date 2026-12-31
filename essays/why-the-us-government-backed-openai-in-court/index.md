@@ -57,6 +57,12 @@ It is disillusioning to see principles you admired tested by real interests and 
 
 ---
 
+## Related reading
+
+- [What to Consider Before Licensing Your Work for AI Training](https://doubixie.com/essays/know-before-licensing-content-for-ai-training/) · [Markdown](https://doubixie.com/essays/know-before-licensing-content-for-ai-training/index.md)
+- [Where Does Token Distribution End and Arbitrage Begin?](https://doubixie.com/essays/token-distribution-versus-arbitrage/) · [Markdown](https://doubixie.com/essays/token-distribution-versus-arbitrage/index.md)
+- [Five New Products in China’s Advanced Memory Plan](https://doubixie.com/essays/five-advanced-memory-products/) · [Markdown](https://doubixie.com/essays/five-advanced-memory-products/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fwhy-the-us-government-backed-openai-in-court%2F)
 

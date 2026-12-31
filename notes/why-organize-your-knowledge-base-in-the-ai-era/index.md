@@ -36,6 +36,14 @@ Hope that helps.
 
 ---
 
+## Related reading
+
+- [One Year of OpenClaw](https://doubixie.com/notes/one-year-of-openclaw/) · [Markdown](https://doubixie.com/notes/one-year-of-openclaw/index.md)
+- [Would You Want Your Agent Online All the Time?](https://doubixie.com/essays/should-your-agent-always-be-online/) · [Markdown](https://doubixie.com/essays/should-your-agent-always-be-online/index.md)
+- [I Spent Three Months Making a Personal Five-Year Plan With AI](https://doubixie.com/essays/personal-five-year-plan-with-ai/) · [Markdown](https://doubixie.com/essays/personal-five-year-plan-with-ai/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/working-with-agents/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fwhy-organize-your-knowledge-base-in-the-ai-era%2F)
 

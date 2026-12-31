@@ -45,6 +45,12 @@
 
 ---
 
+## 延伸阅读
+
+- [站着办公，和 AI 时代更配](https://doubixie.com/zh/notes/standing-up-to-work-with-ai/) · [Markdown](https://doubixie.com/zh/notes/standing-up-to-work-with-ai/index.md)
+- [智能体时代，我忽然理解了定时任务的重要性](https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/) · [Markdown](https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/index.md)
+- [模型确实在分化，用也要“因地制宜”了](https://doubixie.com/zh/notes/choosing-ai-models-to-suit-the-task/) · [Markdown](https://doubixie.com/zh/notes/choosing-ai-models-to-suit-the-task/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fthe-no-moat-era-for-ai-models%2F)
 

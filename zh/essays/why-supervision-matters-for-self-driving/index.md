@@ -129,6 +129,12 @@ Robotaxi、干线物流、城市NOA，迟早都要走一遍这条路。
 
 ---
 
+## 延伸阅读
+
+- [从砂纸擦屏到世界模型](https://doubixie.com/zh/essays/from-sandpaper-to-world-models/) · [Markdown](https://doubixie.com/zh/essays/from-sandpaper-to-world-models/index.md)
+- [Codex为什么总“送额度”？OpenAI意外走上的群众路线](https://doubixie.com/zh/essays/why-codex-resets-its-users-credits/) · [Markdown](https://doubixie.com/zh/essays/why-codex-resets-its-users-credits/index.md)
+- [深入浅出高质量数据集（4）：高质量数据到底卡在哪一截？](https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/) · [Markdown](https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fwhy-supervision-matters-for-self-driving%2F)
 

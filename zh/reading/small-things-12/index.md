@@ -31,6 +31,12 @@
 
 ---
 
+## 延伸阅读
+
+- [小事录（十一）：手机壳](https://doubixie.com/zh/reading/small-things-11/) · [Markdown](https://doubixie.com/zh/reading/small-things-11/index.md)
+- [小事录（十五）：我愿意](https://doubixie.com/zh/reading/small-things-15/) · [Markdown](https://doubixie.com/zh/reading/small-things-15/index.md)
+- [小事录（八）：20181217 起床事](https://doubixie.com/zh/reading/small-things-08/) · [Markdown](https://doubixie.com/zh/reading/small-things-08/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Freading%2Fsmall-things-12%2F)
 

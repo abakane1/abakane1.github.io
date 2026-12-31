@@ -39,6 +39,11 @@ There is a case for shared work among suppliers too. A common set of commitments
 
 ---
 
+## Related reading
+
+- [Space Compute 003: The Supply Chain Behind SpaceX’s Listing](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+- [Space Compute 000: What the Industry Is Trying to Build](https://doubixie.com/essays/space-compute-000-industry-overview/) · [Markdown](https://doubixie.com/essays/space-compute-000-industry-overview/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Ftata-cyberattack-and-chinese-supply-chain-risk%2F)
 

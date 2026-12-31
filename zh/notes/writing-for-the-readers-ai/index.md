@@ -29,6 +29,12 @@
 
 ---
 
+## 延伸阅读
+
+- [为什么人的组织正在扁平，但人 + Agent 好像是层级制度更好？](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/) · [Markdown](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/index.md)
+- [草蛇灰线，伏脉千里](https://doubixie.com/zh/essays/subtle-threads-running-a-thousand-miles/) · [Markdown](https://doubixie.com/zh/essays/subtle-threads-running-a-thousand-miles/index.md)
+- [重新开张，回到 doubixie.com](https://doubixie.com/zh/essays/restarting-doubixie/) · [Markdown](https://doubixie.com/zh/essays/restarting-doubixie/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fwriting-for-the-readers-ai%2F)
 

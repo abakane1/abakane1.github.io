@@ -163,6 +163,14 @@ Cursor 工程师 Wilson Lin 在 2026 年 1 月复盘过他们的早期原型：�
 
 ---
 
+## 延伸阅读
+
+- [智能体时代，我忽然理解了定时任务的重要性](https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/) · [Markdown](https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/index.md)
+- [人机协同要起个念头，打开眼界，拿定主意](https://doubixie.com/zh/notes/human-ai-collaboration-spark-horizon-decision/) · [Markdown](https://doubixie.com/zh/notes/human-ai-collaboration-spark-horizon-decision/index.md)
+- [大厂把 AI 收拢之后，能给技术多少时间？](https://doubixie.com/zh/essays/how-much-time-will-big-tech-give-ai/) · [Markdown](https://doubixie.com/zh/essays/how-much-time-will-big-tech-give-ai/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/working-with-agents/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fwhy-agent-teams-need-a-coordinator%2F)
 

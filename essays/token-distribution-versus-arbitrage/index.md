@@ -59,6 +59,14 @@ A business has to find out whether the technology works and whether anyone will 
 
 ---
 
+## Related reading
+
+- [What Does It Mean to Reskill a Token Engineer?](https://doubixie.com/essays/how-token-engineers-reskill/) · [Markdown](https://doubixie.com/essays/how-token-engineers-reskill/index.md)
+- [Hainan Puts Token Exports on the Policy Map](https://doubixie.com/essays/hainan-puts-token-exports-on-the-policy-map/) · [Markdown](https://doubixie.com/essays/hainan-puts-token-exports-on-the-policy-map/index.md)
+- [Why Tencent's Cross-Model Inference Release Matters for Token Factories](https://doubixie.com/notes/tencent-open-source-token-factory-signal/) · [Markdown](https://doubixie.com/notes/tencent-open-source-token-factory-signal/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/token-economics/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Ftoken-distribution-versus-arbitrage%2F)
 

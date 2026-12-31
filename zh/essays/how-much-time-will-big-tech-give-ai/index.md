@@ -152,6 +152,12 @@
 
 ---
 
+## 延伸阅读
+
+- [为什么人的组织正在扁平，但人 + Agent 好像是层级制度更好？](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/) · [Markdown](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/index.md)
+- [人机协同，人是第一位。](https://doubixie.com/zh/notes/managers-need-to-use-ai-themselves/) · [Markdown](https://doubixie.com/zh/notes/managers-need-to-use-ai-themselves/index.md)
+- [优势、系统、实践——AI时代管理者该怎么画那张图](https://doubixie.com/zh/essays/six-ways-to-start-adopting-ai/) · [Markdown](https://doubixie.com/zh/essays/six-ways-to-start-adopting-ai/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fhow-much-time-will-big-tech-give-ai%2F)
 

@@ -144,6 +144,12 @@ VLA（Vision-Language-Action）讲的是把视觉理解、语言推理和驾驶�
 
 ---
 
+## 延伸阅读
+
+- [从消失的无人快递车，理解特斯拉FSD“监督版”](https://doubixie.com/zh/essays/why-supervision-matters-for-self-driving/) · [Markdown](https://doubixie.com/zh/essays/why-supervision-matters-for-self-driving/index.md)
+- [人人都在谈“世界模型”，但他们谈的不是同一个世界](https://doubixie.com/zh/essays/which-world-does-your-world-model-model/) · [Markdown](https://doubixie.com/zh/essays/which-world-does-your-world-model-model/index.md)
+- [世界模型：智驾的下一个十字路口—— 一个浙江人的技术观察](https://doubixie.com/zh/essays/world-models-at-the-next-driving-crossroads/) · [Markdown](https://doubixie.com/zh/essays/world-models-at-the-next-driving-crossroads/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Ffrom-sandpaper-to-world-models%2F)
 

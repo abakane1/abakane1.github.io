@@ -37,6 +37,12 @@
 
 ---
 
+## 延伸阅读
+
+- [每隔段时间，都给自己一点鸡汤（五）](https://doubixie.com/zh/reading/chicken-soup-05/) · [Markdown](https://doubixie.com/zh/reading/chicken-soup-05/index.md)
+- [每隔段时间，都给自己一点鸡汤（三）](https://doubixie.com/zh/reading/chicken-soup-03/) · [Markdown](https://doubixie.com/zh/reading/chicken-soup-03/index.md)
+- [每隔段时间，都给自己一点鸡汤（三十八）：一种有分寸的自信](https://doubixie.com/zh/reading/chicken-soup-38/) · [Markdown](https://doubixie.com/zh/reading/chicken-soup-38/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Freading%2Fchicken-soup-04%2F)
 

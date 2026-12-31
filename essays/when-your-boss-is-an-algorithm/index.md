@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-04-30 · en
 
 [Canonical article](https://doubixie.com/essays/when-your-boss-is-an-algorithm/) · [中文版](https://doubixie.com/zh/essays/when-your-boss-is-an-algorithm/)
 · [Source](https://mp.weixin.qq.com/s/5s1E9LviHlg7VyK8KQNfTw)
+· [Topic guide](https://doubixie.com/topics/ai-at-work/)
 
 Building an HR chatbot made me ask how far a company should let AI go in judging the people who work there.
 
@@ -60,6 +61,14 @@ I once wrote that you should give an agent a goal instead of a job title. The sa
 It may take only a few months to turn the bot into a digital employee. It has already left me with a bigger question. As algorithms get better at understanding us, how can we get better at understanding one another?
 
 ---
+
+## Related reading
+
+- [Tokens First: A Manager’s First Move in the AI Era](https://doubixie.com/essays/reimburse-tokens-first/) · [Markdown](https://doubixie.com/essays/reimburse-tokens-first/index.md)
+- [Six Ways to Start Adopting AI](https://doubixie.com/essays/six-ways-to-start-adopting-ai/) · [Markdown](https://doubixie.com/essays/six-ways-to-start-adopting-ai/index.md)
+- [Protect Your Curiosity in the AI Era](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-at-work/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fwhen-your-boss-is-an-algorithm%2F)

@@ -55,6 +55,12 @@ Patents will enter those relationships in practical ways. Where can the customer
 
 ---
 
+## Related reading
+
+- [Five New Products in China’s Advanced Memory Plan](https://doubixie.com/essays/five-advanced-memory-products/) · [Markdown](https://doubixie.com/essays/five-advanced-memory-products/index.md)
+- [Samsung Stacks Memory Over the GPU](https://doubixie.com/essays/samsung-stacks-memory-over-the-gpu/) · [Markdown](https://doubixie.com/essays/samsung-stacks-memory-over-the-gpu/index.md)
+- [CXMT’s LPDDR6 Debut and Its Bid to Become the Fourth Pillar of Memory](https://doubixie.com/essays/cxmt-lpddr6-and-the-fourth-pole/) · [Markdown](https://doubixie.com/essays/cxmt-lpddr6-and-the-fourth-pole/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fmicron-lawsuits-and-the-fourth-memory-power%2F)
 

@@ -27,6 +27,12 @@ pnpm run build && pnpm run verify
 
 ---
 
+## Related reading
+
+- [Why You Still Need to Organize Your Knowledge Base in the AI Era](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+- [Choosing AI Models to Suit the Task](https://doubixie.com/notes/choosing-ai-models-to-suit-the-task/) · [Markdown](https://doubixie.com/notes/choosing-ai-models-to-suit-the-task/index.md)
+- [Four Ways to Choose an AI Agent](https://doubixie.com/essays/four-ways-to-choose-an-agent/) · [Markdown](https://doubixie.com/essays/four-ways-to-choose-an-agent/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fbilingual-writing-workflow%2F)
 

@@ -137,6 +137,12 @@ Zuckerberg自己说得最直白："最坏情况是我们提前建了两年的量
 
 ---
 
+## 延伸阅读
+
+- [Anthropic买燃气发电机：电从运营成本变成了资产](https://doubixie.com/zh/essays/anthropic-turns-power-into-an-asset/) · [Markdown](https://doubixie.com/zh/essays/anthropic-turns-power-into-an-asset/index.md)
+- [太空算力006：碳排更高，为什么还要把数据中心送上天？](https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/) · [Markdown](https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/index.md)
+- [一份不含中国数据的2026年AI经济现状报告，我替大家读完了（上）](https://doubixie.com/zh/essays/ai-economy-2026-01-adoption/) · [Markdown](https://doubixie.com/zh/essays/ai-economy-2026-01-adoption/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-economy-2026-02-investment-and-work%2F)
 

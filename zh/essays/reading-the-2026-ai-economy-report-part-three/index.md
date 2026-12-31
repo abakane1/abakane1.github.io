@@ -119,6 +119,14 @@ OpenRouter上的数据：开源模型的Token份额从2023年的~28%涨到了~67
 
 ---
 
+## 延伸阅读
+
+- [李佳琦卖Token，借采访再多说几句](https://doubixie.com/zh/essays/why-i-support-selling-tokens-on-livestreams/) · [Markdown](https://doubixie.com/zh/essays/why-i-support-selling-tokens-on-livestreams/index.md)
+- [采购词元其实不难，难的是最后怎么衡量成效](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/) · [Markdown](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md)
+- [腾讯这次开源，为什么对词元工厂很有意义？](https://doubixie.com/zh/notes/tencent-open-source-token-factory-signal/) · [Markdown](https://doubixie.com/zh/notes/tencent-open-source-token-factory-signal/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/token-economics/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Freading-the-2026-ai-economy-report-part-three%2F)
 

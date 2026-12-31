@@ -4,16 +4,16 @@
 
 [博客原页](https://doubixie.com/zh/essays/ai-self-evolution-05-learning-from-self-generated-feedback/) · [English](https://doubixie.com/essays/ai-self-evolution-05-learning-from-self-generated-feedback/)
 · [原始出处](https://mp.weixin.qq.com/s/a0dqI3sd3wqdmlh-DDHh4g)
+· [专题导读](https://doubixie.com/zh/topics/ai-self-evolution/)
 
 上一篇讲模型怎样给自己造教材：出题、写答案、筛选，再拿来训练。
 
 ---
 
-> **主线**：概念迁移｜层级：锚点
 > [微信原文](https://mp.weixin.qq.com/s/a0dqI3sd3wqdmlh-DDHh4g)
 
-> 系列上一篇：24-系列第四篇发布稿；同日早间已先发 29-系列第六篇发布稿（本篇内容是其引子，发布顺序为六先五后）
-> 骨架素材：Q34–Q38（§5.2 内生评价：多数投票/熵/自确定性/自奖励训练及其退化）
+
+
 
 你好，我是赵祖亮，我们继续。
 
@@ -176,6 +176,14 @@ EMPO 看回答在含义上有多集中，用与语义熵有关的奖励引导训
 ---
 
 ---
+
+## 延伸阅读
+
+- [从 0 读懂 AI 自我进化（四）：数据是怎么飞轮起来的](https://doubixie.com/zh/essays/ai-self-evolution-04-data-flywheel/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-04-data-flywheel/index.md)
+- [从 0 读懂 AI 自我进化（六）：语言为什么是自我改进的钥匙](https://doubixie.com/zh/essays/ai-self-evolution-06-language/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-06-language/index.md)
+- [AI 自我进化（四）：训练数据怎么来](https://doubixie.com/zh/notes/ai-self-evolution-04-training-data-note/) · [Markdown](https://doubixie.com/zh/notes/ai-self-evolution-04-training-data-note/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-self-evolution/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-self-evolution-05-learning-from-self-generated-feedback%2F)

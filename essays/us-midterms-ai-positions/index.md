@@ -113,6 +113,12 @@ The direction of U.S. AI policy will matter to technology competition and invest
 
 ---
 
+## Related reading
+
+- [High-Quality Datasets 3: Who Decides What Counts as Quality?](https://doubixie.com/essays/high-quality-datasets-03-who-decides/) · [Markdown](https://doubixie.com/essays/high-quality-datasets-03-who-decides/index.md)
+- [Beijing Is Using AI to Explain Its AI Policy](https://doubixie.com/essays/beijing-ai-policy-explains-itself/) · [Markdown](https://doubixie.com/essays/beijing-ai-policy-explains-itself/index.md)
+- [The Real Test Is Whether You Can Use AI](https://doubixie.com/essays/the-test-is-whether-you-can-use-ai/) · [Markdown](https://doubixie.com/essays/the-test-is-whether-you-can-use-ai/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fus-midterms-ai-positions%2F)
 

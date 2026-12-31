@@ -4,15 +4,15 @@
 
 [博客原页](https://doubixie.com/zh/essays/ai-self-evolution-04-data-flywheel/) · [English](https://doubixie.com/essays/ai-self-evolution-04-data-flywheel/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485493&idx=1&sn=b7d3cf4dec0d1051662d4107495b904d)
+· [专题导读](https://doubixie.com/zh/topics/ai-self-evolution/)
 
 上一篇停在定义上：现代 Agent 等于基础模型加 harness。
 
 ---
 
-> **主线**：概念迁移｜层级：锚点
 > [微信原文](https://mp.weixin.qq.com/s/_6VzkbFRAo3N2e_WZY5CVQ)
 
-> 系列上一篇：19-系列第三篇发布稿
+
 
 你好，我是赵祖亮，论文继续往下读。
 
@@ -285,6 +285,14 @@ LoRA 可以理解成在碑文上贴便利贴：基座模型冻住，只训旁边
 ---
 
 ---
+
+## 延伸阅读
+
+- [从 0 读懂 AI 自我进化（五）：AI 怎么教会自己](https://doubixie.com/zh/essays/ai-self-evolution-05-learning-from-self-generated-feedback/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-05-learning-from-self-generated-feedback/index.md)
+- [从 0 读懂 AI 自我进化（三）：我终于看懂了现代 Agent，RSI 是顺着这张图纸自然出现的下一步](https://doubixie.com/zh/essays/ai-self-evolution-03-modern-agent-to-rsi/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-03-modern-agent-to-rsi/index.md)
+- [AI 自我进化（四）：训练数据怎么来](https://doubixie.com/zh/notes/ai-self-evolution-04-training-data-note/) · [Markdown](https://doubixie.com/zh/notes/ai-self-evolution-04-training-data-note/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-self-evolution/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-self-evolution-04-data-flywheel%2F)

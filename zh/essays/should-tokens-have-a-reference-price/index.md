@@ -118,6 +118,12 @@ Token需不需要政府出手？纯市场定价行不行？
 
 ---
 
+## 延伸阅读
+
+- [Token工厂正在走进现实](https://doubixie.com/zh/essays/token-factories-are-getting-real/) · [Markdown](https://doubixie.com/zh/essays/token-factories-are-getting-real/index.md)
+- [采购词元其实不难，难的是最后怎么衡量成效](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/) · [Markdown](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md)
+- [中美 AI 的后厨，火力（算力）到底差多少？](https://doubixie.com/zh/notes/us-china-ai-compute-kitchen-firepower/) · [Markdown](https://doubixie.com/zh/notes/us-china-ai-compute-kitchen-firepower/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fshould-tokens-have-a-reference-price%2F)
 

@@ -20,6 +20,12 @@ Using OpenAI Signals data, a16z Growth made a chart about what people in differe
 
 ---
 
+## Related reading
+
+- [Rethinking Human–AI Collaboration](https://doubixie.com/essays/rethinking-human-ai-collaboration/) · [Markdown](https://doubixie.com/essays/rethinking-human-ai-collaboration/index.md)
+- [The Search Engines I Use With Agents](https://doubixie.com/essays/search-engines-i-use-with-agents/) · [Markdown](https://doubixie.com/essays/search-engines-i-use-with-agents/index.md)
+- [Are You Using Agents to Extend Yourself or Avoid Yourself?](https://doubixie.com/essays/are-agents-expanding-your-judgment/) · [Markdown](https://doubixie.com/essays/are-agents-expanding-your-judgment/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fhow-ai-actually-enters-work%2F)
 

@@ -65,6 +65,12 @@
 
 ---
 
+## 延伸阅读
+
+- [AI时代，请珍惜你有限的好奇心](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/index.md)
+- [龙虾一年了](https://doubixie.com/zh/notes/one-year-of-openclaw/) · [Markdown](https://doubixie.com/zh/notes/one-year-of-openclaw/index.md)
+- [第一次动了自己做智能体工作台的念头](https://doubixie.com/zh/notes/building-my-own-agent-workbench/) · [Markdown](https://doubixie.com/zh/notes/building-my-own-agent-workbench/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Flong-context-lets-ai-remember%2F)
 

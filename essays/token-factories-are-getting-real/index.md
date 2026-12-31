@@ -40,6 +40,14 @@ A small team doesn't need to build a computing center or train a large model to 
 
 ---
 
+## Related reading
+
+- [Buying Tokens Is Easy. Measuring Results Is the Hard Part.](https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/) · [Markdown](https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md)
+- [Why Guangdong and Qinghai Both Put Token Factories in Their Computing Plans](https://doubixie.com/essays/guangdong-qinghai-token-factories/) · [Markdown](https://doubixie.com/essays/guangdong-qinghai-token-factories/index.md)
+- [Should Tokens Have a Reference Price?](https://doubixie.com/essays/should-tokens-have-a-reference-price/) · [Markdown](https://doubixie.com/essays/should-tokens-have-a-reference-price/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/token-economics/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Ftoken-factories-are-getting-real%2F)
 

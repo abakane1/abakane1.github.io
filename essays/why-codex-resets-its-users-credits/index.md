@@ -41,6 +41,12 @@ Companies can agree with that and still hesitate when responding means giving up
 
 ---
 
+## Related reading
+
+- [Everyone Talks About World Models. Which World Do They Mean?](https://doubixie.com/essays/which-world-does-your-world-model-model/) · [Markdown](https://doubixie.com/essays/which-world-does-your-world-model-model/index.md)
+- [Why Supervision Matters for Self-Driving](https://doubixie.com/essays/why-supervision-matters-for-self-driving/) · [Markdown](https://doubixie.com/essays/why-supervision-matters-for-self-driving/index.md)
+- [From the Odyssey to One-Person Companies: Who Connects Independent Workers?](https://doubixie.com/essays/from-the-odyssey-to-organizing-one-person-companies/) · [Markdown](https://doubixie.com/essays/from-the-odyssey-to-organizing-one-person-companies/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fwhy-codex-resets-its-users-credits%2F)
 

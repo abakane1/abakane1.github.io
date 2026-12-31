@@ -35,6 +35,12 @@ Keep going.
 
 ---
 
+## Related reading
+
+- [Chicken Soup Notes (34) — Evolution and Opposition](https://doubixie.com/reading/chicken-soup-34/) · [Markdown](https://doubixie.com/reading/chicken-soup-34/index.md)
+- [Chicken Soup Notes (32) — Looking Back on 2018](https://doubixie.com/reading/chicken-soup-32/) · [Markdown](https://doubixie.com/reading/chicken-soup-32/index.md)
+- [Chicken Soup Notes (38): Confidence with a Sense of Proportion](https://doubixie.com/reading/chicken-soup-38/) · [Markdown](https://doubixie.com/reading/chicken-soup-38/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fchicken-soup-33%2F)
 

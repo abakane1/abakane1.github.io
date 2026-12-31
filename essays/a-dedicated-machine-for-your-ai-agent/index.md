@@ -41,6 +41,12 @@ Agents may go from writing code to operating servers or working with databases o
 
 ---
 
+## Related reading
+
+- [Why Do Flatter Companies and Hierarchical AI Teams Both Make Sense?](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/) · [Markdown](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/index.md)
+- [Why Scheduled Tasks Suddenly Matter Again in the Agent Era](https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/) · [Markdown](https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/index.md)
+- [Will All Agents End Up Looking Like This?](https://doubixie.com/notes/will-all-agents-end-up-looking-like-this/) · [Markdown](https://doubixie.com/notes/will-all-agents-end-up-looking-like-this/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fa-dedicated-machine-for-your-ai-agent%2F)
 

@@ -258,6 +258,14 @@
 
 ---
 
+## 延伸阅读
+
+- [太空算力001：看懂“一发200美元/公斤算力火箭”的“性价比”与“适度超前”](https://doubixie.com/zh/essays/space-compute-001-200-dollars-per-kg/) · [Markdown](https://doubixie.com/zh/essays/space-compute-001-200-dollars-per-kg/index.md)
+- [太空算力020：卫星为什么要在天上解码一段视频？](https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/) · [Markdown](https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/index.md)
+- [太空算力003: SpaceX上市背后的产业链机会](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/space-compute/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-000-industry-overview%2F)
 

@@ -41,6 +41,11 @@ Group-IB 报告称 World Leaks 与原 Hunters International 有关联。公开�
 
 ---
 
+## 延伸阅读
+
+- [太空算力003: SpaceX上市背后的产业链机会](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+- [太空算力000：是什么以及产业链](https://doubixie.com/zh/essays/space-compute-000-industry-overview/) · [Markdown](https://doubixie.com/zh/essays/space-compute-000-industry-overview/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Ftata-cyberattack-and-chinese-supply-chain-risk%2F)
 

@@ -168,6 +168,12 @@ AI训练要读取数据，运行中的模型要访问参数和中间结果，训
 
 ---
 
+## 延伸阅读
+
+- [先进存力里被点名研发的五种新产品](https://doubixie.com/zh/essays/five-advanced-memory-products/) · [Markdown](https://doubixie.com/zh/essays/five-advanced-memory-products/index.md)
+- [广东和青海，为什么都把“词元工厂”写进算力规划？](https://doubixie.com/zh/essays/guangdong-qinghai-token-factories/) · [Markdown](https://doubixie.com/zh/essays/guangdong-qinghai-token-factories/index.md)
+- [太空算力014：算力到底该用什么来量？](https://doubixie.com/zh/essays/space-compute-014-measuring-compute/) · [Markdown](https://doubixie.com/zh/essays/space-compute-014-measuring-compute/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fwhy-memory-made-the-five-year-plan%2F)
 

@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/ai-era-management-dependence-or-growth/) · [English](https://doubixie.com/essays/ai-era-management-dependence-or-growth/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247483894&idx=1&sn=be49aa4992f18b2b6e708094a9541a80)
+· [专题导读](https://doubixie.com/zh/topics/ai-at-work/)
 
 上次聊了，AI时代管理者的第一动作是发铲子——给团队报销Token费用。
 
@@ -122,6 +123,14 @@ AI再强，有些东西它现在还做不到——
 你用AI的困惑，欢迎评论区或私信讨论。
 
 ---
+
+## 延伸阅读
+
+- [年轻人正在上桌——AI时代管理者必须看见的新规则](https://doubixie.com/zh/essays/younger-colleagues-are-taking-a-seat-at-the-table/) · [Markdown](https://doubixie.com/zh/essays/younger-colleagues-are-taking-a-seat-at-the-table/index.md)
+- [点火之后——AI时代管理者为什么必须画那张图](https://doubixie.com/zh/essays/after-ignition-draw-the-map/) · [Markdown](https://doubixie.com/zh/essays/after-ignition-draw-the-map/index.md)
+- [有了 AI，为什么要经常整理知识库？](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-at-work/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-era-management-dependence-or-growth%2F)

@@ -239,6 +239,14 @@ https://new.tzxm.gov.cn/zckd/cyzc/202603/W020260311659677319010.pdf
 
 ---
 
+## 延伸阅读
+
+- [太空算力013：北京的辰光一号，有能力，才有选择](https://doubixie.com/zh/essays/space-compute-013-chenguang-1/) · [Markdown](https://doubixie.com/zh/essays/space-compute-013-chenguang-1/index.md)
+- [太空算力011：特斯拉和SpaceX，为什么开始考虑合并？](https://doubixie.com/zh/essays/space-compute-011-tesla-spacex-merger/) · [Markdown](https://doubixie.com/zh/essays/space-compute-011-tesla-spacex-merger/index.md)
+- [太空算力003: SpaceX上市背后的产业链机会](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/space-compute/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-012-what-chinas-national-plan-changes%2F)
 

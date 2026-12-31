@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/ai-form-factors-01-why-form-matters/) · [English](https://doubixie.com/essays/ai-form-factors-01-why-form-matters/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247483941&idx=1&sn=8bc177cdf882c749709973f4c6679a34)
+· [专题导读](https://doubixie.com/zh/topics/ai-devices/)
 
 需要解释的东西，说明它还没找到自己的落地形态。
 
@@ -105,6 +106,14 @@ ChatGPT出来两年多了，所有人都在说"AI时代来了"。但你认真想
 ---
 
 ---
+
+## 延伸阅读
+
+- [AI的落地形态（二）：领先者是眼镜？](https://doubixie.com/zh/essays/ai-form-factors-02-are-glasses-in-the-lead/) · [Markdown](https://doubixie.com/zh/essays/ai-form-factors-02-are-glasses-in-the-lead/index.md)
+- [AI的落地形态（六）：耳边的风，嘴上的仗](https://doubixie.com/zh/essays/ai-form-factors-06-how-stories-make-us-try-ai/) · [Markdown](https://doubixie.com/zh/essays/ai-form-factors-06-how-stories-make-us-try-ai/index.md)
+- [感谢浙报潮新闻信任，分享了对AI未来的思考](https://doubixie.com/zh/notes/three-things-i-want-in-ai-devices/) · [Markdown](https://doubixie.com/zh/notes/three-things-i-want-in-ai-devices/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-devices/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-form-factors-01-why-form-matters%2F)

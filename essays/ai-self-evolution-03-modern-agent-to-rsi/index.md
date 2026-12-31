@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-09-03 · en
 
 [Canonical article](https://doubixie.com/essays/ai-self-evolution-03-modern-agent-to-rsi/) · [中文版](https://doubixie.com/zh/essays/ai-self-evolution-03-modern-agent-to-rsi/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485431&idx=1&sn=82c176dd15a2c2240a9405ac525f77df)
+· [Topic guide](https://doubixie.com/topics/ai-self-evolution/)
 
 Once an agent has a model, tools, memory, and feedback from the world, it becomes possible to ask how that system can improve itself.
 
@@ -56,6 +57,14 @@ A lot still depends on the quality of the feedback, whether a change carries acr
 [^1]: Zhe Ren et al., [“Self-Improvements in Modern Agentic Systems: A Survey”](https://arxiv.org/html/2607.13104v1), July 14, 2026, sections 3.1–3.2.
 
 ---
+
+## Related reading
+
+- [AI Self-Evolution 04: How the Training Data Flywheel Works](https://doubixie.com/essays/ai-self-evolution-04-data-flywheel/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-04-data-flywheel/index.md)
+- [AI Self-Evolution 2: Why Turing Wanted to Build a Child Machine](https://doubixie.com/essays/ai-self-evolution-02-turing-child-machine/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-02-turing-child-machine/index.md)
+- [Protect Your Curiosity in the AI Era](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-self-evolution/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-self-evolution-03-modern-agent-to-rsi%2F)

@@ -59,6 +59,12 @@ It doesn't fix my PCIe bottleneck. I still wonder what happens if a GPU can reac
 
 ---
 
+## Related reading
+
+- [What the Micron Case Tells Us About Becoming the Fourth Memory Power](https://doubixie.com/essays/micron-lawsuits-and-the-fourth-memory-power/) · [Markdown](https://doubixie.com/essays/micron-lawsuits-and-the-fourth-memory-power/index.md)
+- [Five New Products in China’s Advanced Memory Plan](https://doubixie.com/essays/five-advanced-memory-products/) · [Markdown](https://doubixie.com/essays/five-advanced-memory-products/index.md)
+- [Samsung Stacks Memory Over the GPU](https://doubixie.com/essays/samsung-stacks-memory-over-the-gpu/) · [Markdown](https://doubixie.com/essays/samsung-stacks-memory-over-the-gpu/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fchallenging-hbm-with-commodity-memory%2F)
 

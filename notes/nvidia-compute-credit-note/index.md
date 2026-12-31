@@ -23,6 +23,12 @@ NVIDIA gets a way to sell equipment, keep projects within its ecosystem, and par
 
 ---
 
+## Related reading
+
+- [NVIDIA Is Bringing Three Central-Bank Functions to Compute](https://doubixie.com/essays/nvidia-compute-credit/) · [Markdown](https://doubixie.com/essays/nvidia-compute-credit/index.md)
+- [How Wide Is the Compute Gap in the US–China AI Kitchen?](https://doubixie.com/notes/us-china-ai-compute-kitchen-firepower/) · [Markdown](https://doubixie.com/notes/us-china-ai-compute-kitchen-firepower/index.md)
+- [What Would You Do After the Founder Leaves?](https://doubixie.com/notes/what-would-you-do-after-the-founder-leaves/) · [Markdown](https://doubixie.com/notes/what-would-you-do-after-the-founder-leaves/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fnvidia-compute-credit-note%2F)
 

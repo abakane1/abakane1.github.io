@@ -214,6 +214,14 @@ SpaceX官方订票器在2026付款口径下，50公斤显示35万美元，100公
 
 ---
 
+## 延伸阅读
+
+- [太空算力011：特斯拉和SpaceX，为什么开始考虑合并？](https://doubixie.com/zh/essays/space-compute-011-tesla-spacex-merger/) · [Markdown](https://doubixie.com/zh/essays/space-compute-011-tesla-spacex-merger/index.md)
+- [太空算力009：SpaceX想把通信这门生意做到哪一步？](https://doubixie.com/zh/essays/space-compute-009-spacex-communications/) · [Markdown](https://doubixie.com/zh/essays/space-compute-009-spacex-communications/index.md)
+- [太空算力003: SpaceX上市背后的产业链机会](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/space-compute/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-010-satellite-batteries-mass-launch%2F)
 

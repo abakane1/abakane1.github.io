@@ -48,6 +48,11 @@ People such as Wittgenstein and Jobs can be difficult to understand and provoke 
 
 ---
 
+## Related reading
+
+- [Why Anthropic Would Turn Electricity From a Cost Into an Asset](https://doubixie.com/essays/anthropic-turns-power-into-an-asset/) · [Markdown](https://doubixie.com/essays/anthropic-turns-power-into-an-asset/index.md)
+- [When AI Builds AI, How Much of the Story Should I Believe?](https://doubixie.com/essays/how-far-should-we-trust-ai-building-ai/) · [Markdown](https://doubixie.com/essays/how-far-should-we-trust-ai-building-ai/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fanthropic-constitutional-geometry%2F)
 

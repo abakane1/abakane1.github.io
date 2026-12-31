@@ -96,6 +96,14 @@ That reminds me of Musk’s emphasis on testing and learning from failures in St
 
 ---
 
+## Related reading
+
+- [Space Compute 011: Why Tesla and SpaceX Are Considering a Merger](https://doubixie.com/essays/space-compute-011-tesla-spacex-merger/) · [Markdown](https://doubixie.com/essays/space-compute-011-tesla-spacex-merger/index.md)
+- [Space Compute 009: How Far Does SpaceX Want to Take Its Communications Business?](https://doubixie.com/essays/space-compute-009-spacex-communications/) · [Markdown](https://doubixie.com/essays/space-compute-009-spacex-communications/index.md)
+- [Space Compute 003: The Supply Chain Behind SpaceX’s Listing](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/space-compute/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-010-satellite-batteries-mass-launch%2F)
 

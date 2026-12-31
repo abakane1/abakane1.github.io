@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-05-18 · en
 
 [Canonical article](https://doubixie.com/essays/ai-form-factors-04-robots-and-beauty/) · [中文版](https://doubixie.com/zh/essays/ai-form-factors-04-robots-and-beauty/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484028&idx=1&sn=4567eaaa7949f4ff6e9ac547a03dc637)
+· [Topic guide](https://doubixie.com/topics/ai-devices/)
 
 Figure’s warehouse stream shows why credible performance and movements people can read both matter to deployment.
 
@@ -50,6 +51,14 @@ I think robots should be beautiful in the sense that their appearance and moveme
 - [AgiBot and Longcheer’s announcement, April 15, 2026](https://www.prnewswire.com/news-releases/agibot-and-longcheer-technology-achieve-worlds-first-embodied-ai-deployment-in-consumer-electronics-precision-manufacturing-mass-production-line-302742853.html)
 
 ---
+
+## Related reading
+
+- [AI Form Factors 3: The Recording Clip](https://doubixie.com/essays/ai-form-factors-03-voice-recording-clips/) · [Markdown](https://doubixie.com/essays/ai-form-factors-03-voice-recording-clips/index.md)
+- [AI Form Factors 6: How Stories Make Us Try AI](https://doubixie.com/essays/ai-form-factors-06-how-stories-make-us-try-ai/) · [Markdown](https://doubixie.com/essays/ai-form-factors-06-how-stories-make-us-try-ai/index.md)
+- [High-Quality Datasets 4: Where Does the Bottleneck Actually Lie?](https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/) · [Markdown](https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-devices/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-form-factors-04-robots-and-beauty%2F)

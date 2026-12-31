@@ -27,6 +27,12 @@ Looking at that list, I might as well build a workbench that fits the way I work
 
 ---
 
+## Related reading
+
+- [Desktop Control Is the New AI Battleground](https://doubixie.com/notes/desktop-control-is-the-new-battleground/) · [Markdown](https://doubixie.com/notes/desktop-control-is-the-new-battleground/index.md)
+- [Protect Your Curiosity in the AI Era](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/index.md)
+- [One Year of OpenClaw](https://doubixie.com/notes/one-year-of-openclaw/) · [Markdown](https://doubixie.com/notes/one-year-of-openclaw/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fbuilding-my-own-agent-workbench%2F)
 

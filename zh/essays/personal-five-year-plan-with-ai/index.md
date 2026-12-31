@@ -148,6 +148,14 @@ AI 可以帮我逐条追问、寻找冲突、检查口径。但哪些指标必�
 
 ---
 
+## 延伸阅读
+
+- [你希望你的 Agent 一直在线吗？](https://doubixie.com/zh/essays/should-your-agent-always-be-online/) · [Markdown](https://doubixie.com/zh/essays/should-your-agent-always-be-online/index.md)
+- [我用三个月，让 AI 陪我写一份个人五年规划](https://doubixie.com/zh/notes/ai-five-year-plan-note/) · [Markdown](https://doubixie.com/zh/notes/ai-five-year-plan-note/index.md)
+- [再次反思人机协同](https://doubixie.com/zh/essays/rethinking-human-ai-collaboration/) · [Markdown](https://doubixie.com/zh/essays/rethinking-human-ai-collaboration/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/working-with-agents/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fpersonal-five-year-plan-with-ai%2F)
 

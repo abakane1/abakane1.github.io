@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-09-21 · en
 
 [Canonical article](https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/) · [中文版](https://doubixie.com/zh/essays/ai-self-evolution-07-prompt-optimization/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485623&idx=1&sn=a3f003f4f78220f8afa9017ce496dc8b)
+· [Topic guide](https://doubixie.com/topics/ai-self-evolution/)
 
 Textual feedback, prompt candidates, and testing offer a route to improve behavior without changing the model’s weights.
 
@@ -50,6 +51,14 @@ Reading these methods made me think of Tang Jie's comment in January that the pr
 [^7]: Tang Jie, [AGI-Next Summit remarks of January 10, 2026, as transcribed by QbitAI and republished by Sina Finance](https://finance.sina.com.cn/hy/hyjz/2026-01-12/doc-inhfziuv6987215.shtml). The link to these prompt-optimization methods is my own reading.
 
 ---
+
+## Related reading
+
+- [AI Self-Evolution 06: Why Language Is a Key to Improvement](https://doubixie.com/essays/ai-self-evolution-06-language/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-06-language/index.md)
+- [AI Self-Evolution 8: How Agents Can Improve Their Own Memory](https://doubixie.com/essays/ai-self-evolution-008-memory/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-008-memory/index.md)
+- [AI Keyboards Accidentally Closed an Old Snooping Loophole](https://doubixie.com/notes/keyboard-ai-changes-a-privacy-loophole/) · [Markdown](https://doubixie.com/notes/keyboard-ai-changes-a-privacy-loophole/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-self-evolution/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-self-evolution-07-prompt-optimization%2F)

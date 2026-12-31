@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-05-12 · en
 
 [Canonical article](https://doubixie.com/essays/ai-form-factors-02-are-glasses-in-the-lead/) · [中文版](https://doubixie.com/zh/essays/ai-form-factors-02-are-glasses-in-the-lead/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247483972&idx=1&sn=80c6b574a56f67b8912b8dec18624ee6)
+· [Topic guide](https://doubixie.com/topics/ai-devices/)
 
 Phones, pins, headsets, and glasses take different routes into daily life. Glasses have a head start because people already wear them.
 
@@ -48,6 +49,14 @@ They are testing different parts of the category. I think glasses are leading at
 [^5]: Sina Finance, [report on Alibaba’s Quark glasses](https://finance.sina.cn/2025-07-27/detail-infhxqvn0655329.d.html).
 
 ---
+
+## Related reading
+
+- [AI Form Factors 01: Why Form Matters](https://doubixie.com/essays/ai-form-factors-01-why-form-matters/) · [Markdown](https://doubixie.com/essays/ai-form-factors-01-why-form-matters/index.md)
+- [AI Form Factors 3: The Recording Clip](https://doubixie.com/essays/ai-form-factors-03-voice-recording-clips/) · [Markdown](https://doubixie.com/essays/ai-form-factors-03-voice-recording-clips/index.md)
+- [Three Things I Want in Everyday AI Hardware](https://doubixie.com/notes/three-things-i-want-in-ai-devices/) · [Markdown](https://doubixie.com/notes/three-things-i-want-in-ai-devices/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-devices/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-form-factors-02-are-glasses-in-the-lead%2F)

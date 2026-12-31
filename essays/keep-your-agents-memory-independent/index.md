@@ -52,6 +52,14 @@ Shared memory can still be redundant, stale, or inconsistent. An old error can s
 
 ---
 
+## Related reading
+
+- [Don’t Turn Agent Work Into a Live Stream](https://doubixie.com/essays/dont-turn-agent-work-into-a-live-stream/) · [Markdown](https://doubixie.com/essays/dont-turn-agent-work-into-a-live-stream/index.md)
+- [What Does Agent Memory Actually Remember?](https://doubixie.com/essays/what-does-agent-memory-remember/) · [Markdown](https://doubixie.com/essays/what-does-agent-memory-remember/index.md)
+- [Agentic Operating Systems Put New Pressure on Memory and Storage](https://doubixie.com/essays/agentic-os-puts-pressure-on-storage/) · [Markdown](https://doubixie.com/essays/agentic-os-puts-pressure-on-storage/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/working-with-agents/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fkeep-your-agents-memory-independent%2F)
 

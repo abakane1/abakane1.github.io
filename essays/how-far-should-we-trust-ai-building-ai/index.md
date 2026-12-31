@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-06-09 · en
 
 [Canonical article](https://doubixie.com/essays/how-far-should-we-trust-ai-building-ai/) · [中文版](https://doubixie.com/zh/essays/how-far-should-we-trust-ai-building-ai/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484371&idx=1&sn=4a3a3721c46fe7210f2b1f123073344a)
+· [Topic guide](https://doubixie.com/topics/ai-self-evolution/)
 
 Anthropic’s internal results are striking. They also leave questions about what engineering productivity measures and what it feels like to lose a familiar craft.
 
@@ -34,6 +35,14 @@ I'd pick one figure and try to check it, then try a small job myself. Which piec
 [^1]: Anthropic Institute, [“When AI builds itself”](https://www.anthropic.com/institute/recursive-self-improvement). The results above are presented as the company's internal measurements, with the scopes and caveats described in the report.
 
 ---
+
+## Related reading
+
+- [AI Self-Evolution 07: How AI Can Improve Its Own Prompts](https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/index.md)
+- [AI Self-Evolution 05: How a Model Can Learn From Its Own Feedback](https://doubixie.com/essays/ai-self-evolution-05-learning-from-self-generated-feedback/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-05-learning-from-self-generated-feedback/index.md)
+- [Why Anthropic Would Turn Electricity From a Cost Into an Asset](https://doubixie.com/essays/anthropic-turns-power-into-an-asset/) · [Markdown](https://doubixie.com/essays/anthropic-turns-power-into-an-asset/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-self-evolution/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fhow-far-should-we-trust-ai-building-ai%2F)

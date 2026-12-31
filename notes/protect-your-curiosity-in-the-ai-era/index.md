@@ -31,6 +31,12 @@ As the old way of working fades, maybe the most dignified thing I can do is leav
 
 ---
 
+## Related reading
+
+- [One Year of OpenClaw](https://doubixie.com/notes/one-year-of-openclaw/) · [Markdown](https://doubixie.com/notes/one-year-of-openclaw/index.md)
+- [Would You Want Your Agent Online All the Time?](https://doubixie.com/essays/should-your-agent-always-be-online/) · [Markdown](https://doubixie.com/essays/should-your-agent-always-be-online/index.md)
+- [Rethinking Human–AI Collaboration](https://doubixie.com/essays/rethinking-human-ai-collaboration/) · [Markdown](https://doubixie.com/essays/rethinking-human-ai-collaboration/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fprotect-your-curiosity-in-the-ai-era%2F)
 

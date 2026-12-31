@@ -35,6 +35,12 @@ Goodbye, my old friend.
 
 ---
 
+## Related reading
+
+- [Chicken Soup Notes (17)](https://doubixie.com/reading/chicken-soup-17/) · [Markdown](https://doubixie.com/reading/chicken-soup-17/index.md)
+- [Chicken Soup Notes (15)](https://doubixie.com/reading/chicken-soup-15/) · [Markdown](https://doubixie.com/reading/chicken-soup-15/index.md)
+- [Chicken Soup Notes (38): Confidence with a Sense of Proportion](https://doubixie.com/reading/chicken-soup-38/) · [Markdown](https://doubixie.com/reading/chicken-soup-38/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fchicken-soup-16%2F)
 

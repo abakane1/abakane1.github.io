@@ -167,6 +167,14 @@
 
 ---
 
+## 延伸阅读
+
+- [你是在用agent扩展自己，还是在逃避自己？](https://doubixie.com/zh/essays/are-agents-expanding-your-judgment/) · [Markdown](https://doubixie.com/zh/essays/are-agents-expanding-your-judgment/index.md)
+- [Agent 还没决出胜负，你应该先把记忆独立出来](https://doubixie.com/zh/essays/keep-your-agents-memory-independent/) · [Markdown](https://doubixie.com/zh/essays/keep-your-agents-memory-independent/index.md)
+- [为什么人的组织正在扁平，但人 + Agent 好像是层级制度更好？](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/) · [Markdown](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/working-with-agents/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fwhy-cron-jobs-matter-in-the-agent-era%2F)
 

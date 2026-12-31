@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-05-10 · en
 
 [Canonical article](https://doubixie.com/essays/ai-form-factors-01-why-form-matters/) · [中文版](https://doubixie.com/zh/essays/ai-form-factors-01-why-form-matters/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247483941&idx=1&sn=8bc177cdf882c749709973f4c6679a34)
+· [Topic guide](https://doubixie.com/topics/ai-devices/)
 
 A technology reaches more people when they can see how it fits their lives. AI is still looking for that everyday object.
 
@@ -50,6 +51,14 @@ I think AI still needs a device that makes its use that natural, something you c
 [^7]: OpenAI, [announcement of the OpenAI Deployment Company, May 11, 2026](https://openai.com/index/openai-launches-the-deployment-company/). The Chinese edition cites earlier reporting about deployment services in Sina Finance and Wallstreetcn.
 
 ---
+
+## Related reading
+
+- [AI Form Factors 02: Are Glasses in the Lead?](https://doubixie.com/essays/ai-form-factors-02-are-glasses-in-the-lead/) · [Markdown](https://doubixie.com/essays/ai-form-factors-02-are-glasses-in-the-lead/index.md)
+- [AI Form Factors 6: How Stories Make Us Try AI](https://doubixie.com/essays/ai-form-factors-06-how-stories-make-us-try-ai/) · [Markdown](https://doubixie.com/essays/ai-form-factors-06-how-stories-make-us-try-ai/index.md)
+- [Three Things I Want in Everyday AI Hardware](https://doubixie.com/notes/three-things-i-want-in-ai-devices/) · [Markdown](https://doubixie.com/notes/three-things-i-want-in-ai-devices/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-devices/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-form-factors-01-why-form-matters%2F)

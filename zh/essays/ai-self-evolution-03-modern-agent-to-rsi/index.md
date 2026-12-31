@@ -4,15 +4,15 @@
 
 [博客原页](https://doubixie.com/zh/essays/ai-self-evolution-03-modern-agent-to-rsi/) · [English](https://doubixie.com/essays/ai-self-evolution-03-modern-agent-to-rsi/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485431&idx=1&sn=82c176dd15a2c2240a9405ac525f77df)
+· [专题导读](https://doubixie.com/zh/topics/ai-self-evolution/)
 
 后面的 Σ，论文叫 scaffold，或者 harness，包括提示词、记忆、工具，以及路由、调度、安全限制这些控制逻辑。
 
 ---
 
-> **主线**：概念迁移｜层级：锚点
 > [微信原文](https://mp.weixin.qq.com/s/jnXdLuy30y8ZAblgkPBW2Q)
-> 底稿：18-系列第三篇初稿（fast weights 框架，已废弃）→ 本稿=用户重写的"定义图纸"框架
-> 系列上一篇：17-系列第二篇发布稿
+
+
 
 前两篇，从高斯转到图灵，历史差不多了。
 
@@ -145,6 +145,14 @@ RSI 是顺着这张图纸自然出现的下一步。
 ---
 
 ---
+
+## 延伸阅读
+
+- [从 0 读懂 AI 自我进化（四）：数据是怎么飞轮起来的](https://doubixie.com/zh/essays/ai-self-evolution-04-data-flywheel/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-04-data-flywheel/index.md)
+- [从 0 读懂 AI 自我进化（二）：图灵为什么要造一台“儿童机”（Child Machine）](https://doubixie.com/zh/essays/ai-self-evolution-02-turing-child-machine/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-02-turing-child-machine/index.md)
+- [AI时代，请珍惜你有限的好奇心](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-self-evolution/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-self-evolution-03-modern-agent-to-rsi%2F)

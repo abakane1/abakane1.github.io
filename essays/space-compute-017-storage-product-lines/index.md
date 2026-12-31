@@ -65,6 +65,14 @@ When each team does the part it knows best and the parts can work together, an i
 
 ---
 
+## Related reading
+
+- [Space Compute 018: Who Will Match Customers With Computing in Orbit?](https://doubixie.com/essays/space-compute-018-orbital-compute-marketplaces/) · [Markdown](https://doubixie.com/essays/space-compute-018-orbital-compute-marketplaces/index.md)
+- [Space Compute 016: What the Loss of 40 Amazon Satellites Means for Space Computing](https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/) · [Markdown](https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/index.md)
+- [Semiconductors First, Software Next](https://doubixie.com/notes/semiconductors-first-software-next/) · [Markdown](https://doubixie.com/notes/semiconductors-first-software-next/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/space-compute/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-017-storage-product-lines%2F)
 

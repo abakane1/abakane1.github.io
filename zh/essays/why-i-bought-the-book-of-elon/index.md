@@ -84,6 +84,12 @@ SpaceX 早期的星舰装配场，是在停车场的**帐篷**里。
 
 ---
 
+## 延伸阅读
+
+- [如何理解词元工程师再技能化](https://doubixie.com/zh/essays/how-token-engineers-reskill/) · [Markdown](https://doubixie.com/zh/essays/how-token-engineers-reskill/index.md)
+- [你信过那个从口袋里掏出 iPhone 的男人。现在，还有两个。](https://doubixie.com/zh/essays/the-two-founders-i-would-bet-on/) · [Markdown](https://doubixie.com/zh/essays/the-two-founders-i-would-bet-on/index.md)
+- [当AI开始写AI，我该信几分？](https://doubixie.com/zh/essays/how-far-should-we-trust-ai-building-ai/) · [Markdown](https://doubixie.com/zh/essays/how-far-should-we-trust-ai-building-ai/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fwhy-i-bought-the-book-of-elon%2F)
 

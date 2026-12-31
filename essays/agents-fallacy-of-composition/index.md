@@ -93,6 +93,12 @@ A bold guess to leave on the table: maybe the human solution to all of this is *
 
 ---
 
+## Related reading
+
+- [Why Supervision Matters for Self-Driving](https://doubixie.com/essays/why-supervision-matters-for-self-driving/) · [Markdown](https://doubixie.com/essays/why-supervision-matters-for-self-driving/index.md)
+- [From the Odyssey to One-Person Companies: Who Connects Independent Workers?](https://doubixie.com/essays/from-the-odyssey-to-organizing-one-person-companies/) · [Markdown](https://doubixie.com/essays/from-the-odyssey-to-organizing-one-person-companies/index.md)
+- [Restarting doubixie.com: A Digital Study for AI Systems and Individual Agency](https://doubixie.com/essays/restarting-doubixie/) · [Markdown](https://doubixie.com/essays/restarting-doubixie/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fagents-fallacy-of-composition%2F)
 

@@ -4,6 +4,8 @@
 
 The index is sorted by blog publication date, newest first. Each post has a canonical HTML url for citation, markdown for full text, alternate for the other language and source when available.
 
+- [Complete Markdown index · 224](https://doubixie.com/llms-index.txt)
+
 ## Reading and subscriptions
 
 - [Article index (JSON)](https://doubixie.com/posts.json)
@@ -22,10 +24,39 @@ POST https://doubixie.com/api/messages only with explicit user authorization. No
 
 ## Research guides
 
-- [Space computing](https://doubixie.com/topics/space-compute/): Decoding video in orbit can spare a field team the need for a specialized decoder. That puts the power and cooling burden on the satellite. Follow one video transmission to see both sides of the trade.
-- [Token economics](https://doubixie.com/topics/token-economics/): A quote tells you the rate. A usage report tells you the volume. To judge the result, find out how much work remains for the person checking the output.
-- [Working with agents](https://doubixie.com/topics/working-with-agents/): A dozen open conversations can turn a person into a full-time messenger. These notes follow one assignment through delegation, handoff and follow-up, with a decision for the human at each step.
-- [Dataset quality](https://doubixie.com/topics/data-quality/): Who decides whether a dataset is good after delivery? Project acceptance, use in the field and the next round of updates each call for different evidence.
+- [Space computing](https://doubixie.com/topics/space-compute/) · [Markdown](https://doubixie.com/topics/space-compute/index.md) · [RSS](https://doubixie.com/topics/space-compute/rss.xml) — Decoding video in orbit can spare a field team the need for a specialized decoder. That puts the power and cooling burden on the satellite. Follow one video transmission to see both sides of the trade.
+- [Token economics](https://doubixie.com/topics/token-economics/) · [Markdown](https://doubixie.com/topics/token-economics/index.md) · [RSS](https://doubixie.com/topics/token-economics/rss.xml) — A quote tells you the rate. A usage report tells you the volume. To judge the result, find out how much work remains for the person checking the output.
+- [Working with agents](https://doubixie.com/topics/working-with-agents/) · [Markdown](https://doubixie.com/topics/working-with-agents/index.md) · [RSS](https://doubixie.com/topics/working-with-agents/rss.xml) — A dozen open conversations can turn a person into a full-time messenger. These notes follow one assignment through delegation, handoff and follow-up, with a decision for the human at each step.
+- [Dataset quality](https://doubixie.com/topics/data-quality/) · [Markdown](https://doubixie.com/topics/data-quality/index.md) · [RSS](https://doubixie.com/topics/data-quality/rss.xml) — Who decides whether a dataset is good after delivery? Project acceptance, use in the field and the next round of updates each call for different evidence.
+- [AI self-improvement](https://doubixie.com/topics/ai-self-evolution/) · [Markdown](https://doubixie.com/topics/ai-self-evolution/index.md) · [RSS](https://doubixie.com/topics/ai-self-evolution/rss.xml) — An assistant does better on its second attempt. What changed? Start with Turing’s child machine and trace the roles of model weights, prompts and memory.
+- [Managing with AI](https://doubixie.com/topics/ai-at-work/) · [Markdown](https://doubixie.com/topics/ai-at-work/index.md) · [RSS](https://doubixie.com/topics/ai-at-work/rss.xml) — What should a team fund, which jobs should change and who owns a decision informed by AI? These essays begin with an expense claim.
+- [AI devices](https://doubixie.com/topics/ai-devices/) · [Markdown](https://doubixie.com/topics/ai-devices/index.md) · [RSS](https://doubixie.com/topics/ai-devices/rss.xml) — Glasses sit on your face, a recorder clips to your clothes and a robot moves through a room. What would make you want to live with each one every day?
+
+## Find a source by question
+
+- [Who benefits from decoding video in orbit?](https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/index.md) · [HTML](https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/)
+- [Where does the heat go after it leaves the chip?](https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/index.md) · [HTML](https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/)
+- [Why not carry a bigger battery?](https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/index.md) · [HTML](https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/)
+- [Why can two prices for the same open model be hard to compare?](https://doubixie.com/essays/why-open-source-ai-needs-a-benchmark-token-price/index.md) · [HTML](https://doubixie.com/essays/why-open-source-ai-needs-a-benchmark-token-price/)
+- [What does higher token usage tell us?](https://doubixie.com/essays/token-economics-beyond-usage/index.md) · [HTML](https://doubixie.com/essays/token-economics-beyond-usage/)
+- [How do you decide whether to renew after a pilot?](https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md) · [HTML](https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/)
+- [What mattered after a year with OpenClaw?](https://doubixie.com/notes/one-year-of-openclaw/index.md) · [HTML](https://doubixie.com/notes/one-year-of-openclaw/)
+- [Which parts of a five-year plan should you decide yourself?](https://doubixie.com/essays/personal-five-year-plan-with-ai/index.md) · [HTML](https://doubixie.com/essays/personal-five-year-plan-with-ai/)
+- [Why put a coordinator between one person and several agents?](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/index.md) · [HTML](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/)
+- [Why does the assistant keep chasing a draft I already delivered?](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md) · [HTML](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/)
+- [Which questions deserve a scheduled follow-up?](https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/index.md) · [HTML](https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/)
+- [Does passing acceptance tests establish dataset quality?](https://doubixie.com/essays/high-quality-datasets-03-who-decides/index.md) · [HTML](https://doubixie.com/essays/high-quality-datasets-03-who-decides/)
+- [Can a dataset earn its keep without being sold?](https://doubixie.com/essays/high-quality-datasets-02-transformation/index.md) · [HTML](https://doubixie.com/essays/high-quality-datasets-02-transformation/)
+- [What is missing after the files are cleaned?](https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/index.md) · [HTML](https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/)
+- [Why did Turing propose a child machine?](https://doubixie.com/essays/ai-self-evolution-02-turing-child-machine/index.md) · [HTML](https://doubixie.com/essays/ai-self-evolution-02-turing-child-machine/)
+- [How can an agent improve with the same model?](https://doubixie.com/essays/ai-self-evolution-03-modern-agent-to-rsi/index.md) · [HTML](https://doubixie.com/essays/ai-self-evolution-03-modern-agent-to-rsi/)
+- [What makes feedback useful for revising a prompt?](https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/index.md) · [HTML](https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/)
+- [Where should a team start experimenting with AI?](https://doubixie.com/essays/reimburse-tokens-first/index.md) · [HTML](https://doubixie.com/essays/reimburse-tokens-first/)
+- [What can a manager learn from usage records?](https://doubixie.com/essays/after-ignition-draw-the-map/index.md) · [HTML](https://doubixie.com/essays/after-ignition-draw-the-map/)
+- [Who owns an AI-assisted decision?](https://doubixie.com/essays/ai-era-management-dependence-or-growth/index.md) · [HTML](https://doubixie.com/essays/ai-era-management-dependence-or-growth/)
+- [Why put AI in glasses?](https://doubixie.com/essays/ai-form-factors-02-are-glasses-in-the-lead/index.md) · [HTML](https://doubixie.com/essays/ai-form-factors-02-are-glasses-in-the-lead/)
+- [Why use a dedicated recorder when a phone can record?](https://doubixie.com/essays/ai-form-factors-03-voice-recording-clips/index.md) · [HTML](https://doubixie.com/essays/ai-form-factors-03-voice-recording-clips/)
+- [Why does a robot’s appearance matter?](https://doubixie.com/essays/ai-form-factors-04-robots-and-beauty/index.md) · [HTML](https://doubixie.com/essays/ai-form-factors-04-robots-and-beauty/)
 
 ## Recent writing
 

@@ -141,6 +141,14 @@ https://www.lightreading.com/satellite/with-nvidia-on-board-spacex-orbital-data-
 
 ---
 
+## 延伸阅读
+
+- [太空算力015：上海的中科天算，从星载计算机走向太空计算平台](https://doubixie.com/zh/essays/space-compute-015-zhongke-tiansuan/) · [Markdown](https://doubixie.com/zh/essays/space-compute-015-zhongke-tiansuan/index.md)
+- [太空算力013：北京的辰光一号，有能力，才有选择](https://doubixie.com/zh/essays/space-compute-013-chenguang-1/) · [Markdown](https://doubixie.com/zh/essays/space-compute-013-chenguang-1/index.md)
+- [广东和青海，为什么都把“词元工厂”写进算力规划？](https://doubixie.com/zh/essays/guangdong-qinghai-token-factories/) · [Markdown](https://doubixie.com/zh/essays/guangdong-qinghai-token-factories/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/space-compute/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-014-measuring-compute%2F)
 

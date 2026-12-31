@@ -131,6 +131,14 @@ https://kyzq.gov.cn/kyzq/2026-09/08/article_2026090815370584606.html
 
 ---
 
+## 延伸阅读
+
+- [如何理解词元工程师再技能化](https://doubixie.com/zh/essays/how-token-engineers-reskill/) · [Markdown](https://doubixie.com/zh/essays/how-token-engineers-reskill/index.md)
+- [Token出海：海南写了四个字，各省都该兴奋](https://doubixie.com/zh/essays/hainan-puts-token-exports-on-the-policy-map/) · [Markdown](https://doubixie.com/zh/essays/hainan-puts-token-exports-on-the-policy-map/index.md)
+- [腾讯这次开源，为什么对词元工厂很有意义？](https://doubixie.com/zh/notes/tencent-open-source-token-factory-signal/) · [Markdown](https://doubixie.com/zh/notes/tencent-open-source-token-factory-signal/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/token-economics/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Ftoken-distribution-versus-arbitrage%2F)
 

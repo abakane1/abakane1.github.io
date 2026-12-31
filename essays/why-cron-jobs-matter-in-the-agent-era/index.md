@@ -97,6 +97,14 @@ That, to me, is why scheduled tasks matter in the agent era—**giving the thing
 
 ---
 
+## Related reading
+
+- [Are You Using Agents to Extend Yourself or Avoid Yourself?](https://doubixie.com/essays/are-agents-expanding-your-judgment/) · [Markdown](https://doubixie.com/essays/are-agents-expanding-your-judgment/index.md)
+- [Keep Your Memory Independent While the Agents Compete](https://doubixie.com/essays/keep-your-agents-memory-independent/) · [Markdown](https://doubixie.com/essays/keep-your-agents-memory-independent/index.md)
+- [Why Do Flatter Companies and Hierarchical AI Teams Both Make Sense?](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/) · [Markdown](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/working-with-agents/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fwhy-cron-jobs-matter-in-the-agent-era%2F)
 

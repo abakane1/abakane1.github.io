@@ -345,6 +345,14 @@ CQC按自己的规则做评价和发证。[5]
 
 ---
 
+## 延伸阅读
+
+- [深入浅出高质量数据集（4）：高质量数据到底卡在哪一截？](https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/) · [Markdown](https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/index.md)
+- [深入浅出高质量数据集（2）：理数据不难，转化才难](https://doubixie.com/zh/essays/high-quality-datasets-02-transformation/) · [Markdown](https://doubixie.com/zh/essays/high-quality-datasets-02-transformation/index.md)
+- [中期选举将至，美国两党对AI的想法不止两种](https://doubixie.com/zh/essays/us-midterms-ai-positions/) · [Markdown](https://doubixie.com/zh/essays/us-midterms-ai-positions/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/data-quality/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fhigh-quality-datasets-03-who-decides%2F)
 

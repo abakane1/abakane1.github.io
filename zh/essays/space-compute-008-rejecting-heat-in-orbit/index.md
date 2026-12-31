@@ -198,6 +198,14 @@ Google说，冷却系统已在模拟太空热环境和真空条件的舱内测�
 
 ---
 
+## 延伸阅读
+
+- [太空算力009：SpaceX想把通信这门生意做到哪一步？](https://doubixie.com/zh/essays/space-compute-009-spacex-communications/) · [Markdown](https://doubixie.com/zh/essays/space-compute-009-spacex-communications/index.md)
+- [太空算力007：SpaceX的星舰入轨，为什么重要](https://doubixie.com/zh/essays/space-compute-007-why-starship-reaching-orbit-matters/) · [Markdown](https://doubixie.com/zh/essays/space-compute-007-why-starship-reaching-orbit-matters/index.md)
+- [太空算力003: SpaceX上市背后的产业链机会](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/space-compute/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-008-rejecting-heat-in-orbit%2F)
 

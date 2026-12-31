@@ -46,6 +46,12 @@ I hadn’t tried Fable 5 when I wrote this and understood it to be very capable.
 
 ---
 
+## Related reading
+
+- [America’s Parties Have More Than Two Positions on AI](https://doubixie.com/essays/us-midterms-ai-positions/) · [Markdown](https://doubixie.com/essays/us-midterms-ai-positions/index.md)
+- [High-Quality Datasets 3: Who Decides What Counts as Quality?](https://doubixie.com/essays/high-quality-datasets-03-who-decides/) · [Markdown](https://doubixie.com/essays/high-quality-datasets-03-who-decides/index.md)
+- [Beijing Is Using AI to Explain Its AI Policy](https://doubixie.com/essays/beijing-ai-policy-explains-itself/) · [Markdown](https://doubixie.com/essays/beijing-ai-policy-explains-itself/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-is-always-more-than-technology%2F)
 

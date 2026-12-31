@@ -4,12 +4,12 @@
 
 [博客原页](https://doubixie.com/zh/essays/ai-self-evolution-01-gauss-ceres/) · [English](https://doubixie.com/essays/ai-self-evolution-01-gauss-ceres/)
 · [原始出处](https://mp.weixin.qq.com/s/OxLOWXObtVBj_mHv-iCbHg)
+· [专题导读](https://doubixie.com/zh/topics/ai-self-evolution/)
 
 这两天，我开始认真读一篇 97 页的综述：《Self-Improvements in Modern Agentic Systems》。
 
 ---
 
-> **主线**：概念迁移｜层级：锚点
 > [微信原文](https://mp.weixin.qq.com/s/OxLOWXObtVBj_mHv-iCbHg)
 
 这两天，我开始认真读一篇 97 页的综述：《Self-Improvements in Modern Agentic Systems》。[1]
@@ -160,6 +160,14 @@
 - Jürgen Schmidhuber：《Annotated History of Modern AI and Deep Learning》，arXiv:2212.11279。https://arxiv.org/abs/2212.11279
 
 ---
+
+## 延伸阅读
+
+- [从 0 读懂 AI 自我进化（二）：图灵为什么要造一台“儿童机”（Child Machine）](https://doubixie.com/zh/essays/ai-self-evolution-02-turing-child-machine/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-02-turing-child-machine/index.md)
+- [从 0 读懂 AI 自我进化（三）：我终于看懂了现代 Agent，RSI 是顺着这张图纸自然出现的下一步](https://doubixie.com/zh/essays/ai-self-evolution-03-modern-agent-to-rsi/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-03-modern-agent-to-rsi/index.md)
+- [AI时代，请珍惜你有限的好奇心](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-self-evolution/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-self-evolution-01-gauss-ceres%2F)

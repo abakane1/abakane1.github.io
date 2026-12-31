@@ -188,6 +188,14 @@ SpaceX招股书引用NASA的数据：2010年首版猎鹰9的单位发射成本�
 
 ---
 
+## 延伸阅读
+
+- [太空算力008：把芯片上的热搬走，只完成了散热的一半](https://doubixie.com/zh/essays/space-compute-008-rejecting-heat-in-orbit/) · [Markdown](https://doubixie.com/zh/essays/space-compute-008-rejecting-heat-in-orbit/index.md)
+- [太空算力006：碳排更高，为什么还要把数据中心送上天？](https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/) · [Markdown](https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/index.md)
+- [太空算力003: SpaceX上市背后的产业链机会](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/space-compute/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-007-why-starship-reaching-orbit-matters%2F)
 

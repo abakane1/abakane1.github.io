@@ -138,6 +138,14 @@
 
 ---
 
+## 延伸阅读
+
+- [一个"长"出来的Skill：一条命令把稿子推到公众号草稿箱](https://doubixie.com/zh/essays/the-skill-that-sends-my-wechat-drafts/) · [Markdown](https://doubixie.com/zh/essays/the-skill-that-sends-my-wechat-drafts/index.md)
+- [Agent 还没决出胜负，你应该先把记忆独立出来](https://doubixie.com/zh/essays/keep-your-agents-memory-independent/) · [Markdown](https://doubixie.com/zh/essays/keep-your-agents-memory-independent/index.md)
+- [Agentic OS 开始落地：当 AI 真正在电脑里干活，存储又多了一重紧缺](https://doubixie.com/zh/essays/agentic-os-puts-pressure-on-storage/) · [Markdown](https://doubixie.com/zh/essays/agentic-os-puts-pressure-on-storage/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/working-with-agents/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fwhat-does-agent-memory-remember%2F)
 

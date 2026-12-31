@@ -221,6 +221,14 @@
 
 ---
 
+## 延伸阅读
+
+- [你希望你的 Agent 一直在线吗？](https://doubixie.com/zh/essays/should-your-agent-always-be-online/) · [Markdown](https://doubixie.com/zh/essays/should-your-agent-always-be-online/index.md)
+- [别把 Agent 玩成一场场直播](https://doubixie.com/zh/essays/dont-turn-agent-work-into-a-live-stream/) · [Markdown](https://doubixie.com/zh/essays/dont-turn-agent-work-into-a-live-stream/index.md)
+- [龙虾一年了](https://doubixie.com/zh/notes/one-year-of-openclaw/) · [Markdown](https://doubixie.com/zh/notes/one-year-of-openclaw/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/working-with-agents/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Frethinking-human-ai-collaboration%2F)
 

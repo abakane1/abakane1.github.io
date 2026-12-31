@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-06-01 · en
 
 [Canonical article](https://doubixie.com/essays/ai-form-factors-06-how-stories-make-us-try-ai/) · [中文版](https://doubixie.com/zh/essays/ai-form-factors-06-how-stories-make-us-try-ai/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484293&idx=1&sn=50e7337d49ae260dad9dabb66d9e475b)
+· [Topic guide](https://doubixie.com/topics/ai-devices/)
 
 Podcasts, profiles, celebrity appearances, and word of mouth shape whether people try the AI a company has built.
 
@@ -51,6 +52,14 @@ Hardware can put AI where it can be used. A story gives someone a reason to try 
 6. *The Hill*, [Reporting on Anthropic’s controlled Mythos release](https://thehill.com/policy/technology/5824219-anthropic-new-ai-dangerous-public).
 
 ---
+
+## Related reading
+
+- [AI Form Factors 07: Does Your Home Need an AI Supercomputer?](https://doubixie.com/essays/ai-form-factors-07-does-your-home-need-an-ai-supercomputer/) · [Markdown](https://doubixie.com/essays/ai-form-factors-07-does-your-home-need-an-ai-supercomputer/index.md)
+- [AI Form Factors 4: Robots Should Be More Beautiful](https://doubixie.com/essays/ai-form-factors-04-robots-and-beauty/) · [Markdown](https://doubixie.com/essays/ai-form-factors-04-robots-and-beauty/index.md)
+- [Three Things I Want in Everyday AI Hardware](https://doubixie.com/notes/three-things-i-want-in-ai-devices/) · [Markdown](https://doubixie.com/notes/three-things-i-want-in-ai-devices/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-devices/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-form-factors-06-how-stories-make-us-try-ai%2F)

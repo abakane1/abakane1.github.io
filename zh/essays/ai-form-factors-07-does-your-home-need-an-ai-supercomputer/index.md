@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/ai-form-factors-07-does-your-home-need-an-ai-supercomputer/) · [English](https://doubixie.com/essays/ai-form-factors-07-does-your-home-need-an-ai-supercomputer/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484356&idx=1&sn=42b579a8ed49432b1e4899e338087ae0)
+· [专题导读](https://doubixie.com/zh/topics/ai-devices/)
 
 上台前一天，NVIDIA、微软、Arm 三家在 X 上发了同一条推文——"A new era of PC."，附了一组坐标：25.0528, 121.5990，指向台北流行音乐中心。
 
@@ -152,6 +153,14 @@ AI 终端不需要替代手机。它**独立于手机**——Agent 在平板上�
 ---
 
 ---
+
+## 延伸阅读
+
+- [智能体是激活驾驶舱的关键变量](https://doubixie.com/zh/essays/agents-can-make-dashboards-useful/) · [Markdown](https://doubixie.com/zh/essays/agents-can-make-dashboards-useful/index.md)
+- [AI的落地形态（六）：耳边的风，嘴上的仗](https://doubixie.com/zh/essays/ai-form-factors-06-how-stories-make-us-try-ai/) · [Markdown](https://doubixie.com/zh/essays/ai-form-factors-06-how-stories-make-us-try-ai/index.md)
+- [AI时代，请珍惜你有限的好奇心](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-devices/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-form-factors-07-does-your-home-need-an-ai-supercomputer%2F)

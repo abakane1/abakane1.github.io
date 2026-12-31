@@ -23,6 +23,12 @@
 
 ---
 
+## 延伸阅读
+
+- [我用三个月，让 AI 陪我写一份个人五年规划](https://doubixie.com/zh/essays/personal-five-year-plan-with-ai/) · [Markdown](https://doubixie.com/zh/essays/personal-five-year-plan-with-ai/index.md)
+- [有了 AI，为什么要经常整理知识库？](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+- [AI时代，请珍惜你有限的好奇心](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fai-five-year-plan-note%2F)
 

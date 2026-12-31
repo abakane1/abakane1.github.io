@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-05-28 · en
 
 [Canonical article](https://doubixie.com/essays/six-ways-to-start-adopting-ai/) · [中文版](https://doubixie.com/zh/essays/six-ways-to-start-adopting-ai/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484198&idx=1&sn=88fab66907fecbba9588538fe714dce0)
+· [Topic guide](https://doubixie.com/topics/ai-at-work/)
 
 Start where your organization has a real advantage. Let the work show you what the next dependency is.
 
@@ -49,6 +50,14 @@ I'd give an initial effort three months and then look again. Are documents still
 Begin with the strongest thing you have. As soon as the work is running, the next part of the plan gets easier to see.
 
 ---
+
+## Related reading
+
+- [After Ignition, Draw the Map](https://doubixie.com/essays/after-ignition-draw-the-map/) · [Markdown](https://doubixie.com/essays/after-ignition-draw-the-map/index.md)
+- [Managers Need to Use AI Themselves](https://doubixie.com/notes/managers-need-to-use-ai-themselves/) · [Markdown](https://doubixie.com/notes/managers-need-to-use-ai-themselves/index.md)
+- [Dependence or Growth? A Skills Check for Managers in the AI Era](https://doubixie.com/essays/ai-era-management-dependence-or-growth/) · [Markdown](https://doubixie.com/essays/ai-era-management-dependence-or-growth/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-at-work/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fsix-ways-to-start-adopting-ai%2F)

@@ -73,6 +73,12 @@ The next time a company says it has built one, my first question will be about t
 
 ---
 
+## Related reading
+
+- [Why Codex Keeps Giving Users Credits Back](https://doubixie.com/essays/why-codex-resets-its-users-credits/) · [Markdown](https://doubixie.com/essays/why-codex-resets-its-users-credits/index.md)
+- [Why Supervision Matters for Self-Driving](https://doubixie.com/essays/why-supervision-matters-for-self-driving/) · [Markdown](https://doubixie.com/essays/why-supervision-matters-for-self-driving/index.md)
+- [High-Quality Datasets 4: Where Does the Bottleneck Actually Lie?](https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/) · [Markdown](https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fwhich-world-does-your-world-model-model%2F)
 

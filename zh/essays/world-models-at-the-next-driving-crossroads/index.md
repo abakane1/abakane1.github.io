@@ -147,6 +147,12 @@ HERMES++做了一件很聪明的事：它没有在"世界模型还是VLA"之间�
 
 ---
 
+## 延伸阅读
+
+- [人人都在谈“世界模型”，但他们谈的不是同一个世界](https://doubixie.com/zh/essays/which-world-does-your-world-model-model/) · [Markdown](https://doubixie.com/zh/essays/which-world-does-your-world-model-model/index.md)
+- [一枚推迟的朱雀三号，让我想起了浙江发射母港](https://doubixie.com/zh/essays/zhuque-3-delay-and-zhejiang-launch-home-port/) · [Markdown](https://doubixie.com/zh/essays/zhuque-3-delay-and-zhejiang-launch-home-port/index.md)
+- [从砂纸擦屏到世界模型](https://doubixie.com/zh/essays/from-sandpaper-to-world-models/) · [Markdown](https://doubixie.com/zh/essays/from-sandpaper-to-world-models/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fworld-models-at-the-next-driving-crossroads%2F)
 

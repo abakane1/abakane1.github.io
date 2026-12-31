@@ -84,6 +84,14 @@ For a new project, I'd put the contract, application notice, or platform rules o
 
 ---
 
+## Related reading
+
+- [High-Quality Datasets 4: Where Does the Bottleneck Actually Lie?](https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/) · [Markdown](https://doubixie.com/essays/high-quality-datasets-04-where-the-bottleneck-lies/index.md)
+- [High-Quality Datasets 2: The Hard Work Is Transformation](https://doubixie.com/essays/high-quality-datasets-02-transformation/) · [Markdown](https://doubixie.com/essays/high-quality-datasets-02-transformation/index.md)
+- [America’s Parties Have More Than Two Positions on AI](https://doubixie.com/essays/us-midterms-ai-positions/) · [Markdown](https://doubixie.com/essays/us-midterms-ai-positions/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/data-quality/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fhigh-quality-datasets-03-who-decides%2F)
 

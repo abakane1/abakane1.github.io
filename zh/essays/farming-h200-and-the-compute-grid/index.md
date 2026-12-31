@@ -170,6 +170,12 @@ H200进不进来，在这个视角下已经不重要了。
 
 ---
 
+## 延伸阅读
+
+- [太空算力017：太空算力开始有自己的存储产品线了](https://doubixie.com/zh/essays/space-compute-017-storage-product-lines/) · [Markdown](https://doubixie.com/zh/essays/space-compute-017-storage-product-lines/index.md)
+- [太空算力011：特斯拉和SpaceX，为什么开始考虑合并？](https://doubixie.com/zh/essays/space-compute-011-tesla-spacex-merger/) · [Markdown](https://doubixie.com/zh/essays/space-compute-011-tesla-spacex-merger/index.md)
+- [先半导体，后软件](https://doubixie.com/zh/notes/semiconductors-first-software-next/) · [Markdown](https://doubixie.com/zh/notes/semiconductors-first-software-next/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Ffarming-h200-and-the-compute-grid%2F)
 

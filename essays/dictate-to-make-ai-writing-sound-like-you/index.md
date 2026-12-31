@@ -42,6 +42,14 @@ People sometimes treat removing the AI sound as a way to satisfy a platform filt
 
 ---
 
+## Related reading
+
+- [How Can AI Agents Learn to Trust One Another?](https://doubixie.com/essays/how-agents-can-earn-trust/) · [Markdown](https://doubixie.com/essays/how-agents-can-earn-trust/index.md)
+- [Would You Want Your Agent Online All the Time?](https://doubixie.com/essays/should-your-agent-always-be-online/) · [Markdown](https://doubixie.com/essays/should-your-agent-always-be-online/index.md)
+- [Why I Write This Newsletter](https://doubixie.com/essays/why-i-write-this-newsletter/) · [Markdown](https://doubixie.com/essays/why-i-write-this-newsletter/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/working-with-agents/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fdictate-to-make-ai-writing-sound-like-you%2F)
 

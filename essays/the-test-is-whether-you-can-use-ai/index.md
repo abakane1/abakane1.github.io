@@ -39,6 +39,12 @@ Working with AI is part of how you get good at it. Whatever cat you have today, 
 
 ---
 
+## Related reading
+
+- [America’s Parties Have More Than Two Positions on AI](https://doubixie.com/essays/us-midterms-ai-positions/) · [Markdown](https://doubixie.com/essays/us-midterms-ai-positions/index.md)
+- [Don’t Get Too Attached to Local AI Deployment](https://doubixie.com/essays/dont-get-too-attached-to-local-deployment/) · [Markdown](https://doubixie.com/essays/dont-get-too-attached-to-local-deployment/index.md)
+- [High-Quality Datasets 3: Who Decides What Counts as Quality?](https://doubixie.com/essays/high-quality-datasets-03-who-decides/) · [Markdown](https://doubixie.com/essays/high-quality-datasets-03-who-decides/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fthe-test-is-whether-you-can-use-ai%2F)
 

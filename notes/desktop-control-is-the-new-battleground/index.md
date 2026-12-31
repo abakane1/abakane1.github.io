@@ -21,6 +21,12 @@ Imagine two graduates, one with slightly higher marks. The other spends the firs
 
 ---
 
+## Related reading
+
+- [The First Time I Considered Building My Own Agent Workbench](https://doubixie.com/notes/building-my-own-agent-workbench/) · [Markdown](https://doubixie.com/notes/building-my-own-agent-workbench/index.md)
+- [Protect Your Curiosity in the AI Era](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/index.md)
+- [One Year of OpenClaw](https://doubixie.com/notes/one-year-of-openclaw/) · [Markdown](https://doubixie.com/notes/one-year-of-openclaw/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fdesktop-control-is-the-new-battleground%2F)
 

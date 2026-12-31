@@ -64,6 +64,12 @@ I'm interested in whether a practical product philosophy can travel from one ind
 
 ---
 
+## Related reading
+
+- [Why Supervision Matters for Self-Driving](https://doubixie.com/essays/why-supervision-matters-for-self-driving/) · [Markdown](https://doubixie.com/essays/why-supervision-matters-for-self-driving/index.md)
+- [Everyone Talks About World Models. Which World Do They Mean?](https://doubixie.com/essays/which-world-does-your-world-model-model/) · [Markdown](https://doubixie.com/essays/which-world-does-your-world-model-model/index.md)
+- [World Models at the Next Crossroads in Assisted Driving](https://doubixie.com/essays/world-models-at-the-next-driving-crossroads/) · [Markdown](https://doubixie.com/essays/world-models-at-the-next-driving-crossroads/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Ffrom-sandpaper-to-world-models%2F)
 

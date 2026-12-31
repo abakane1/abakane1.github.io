@@ -83,6 +83,12 @@ The point of the ancient example isn't to forecast a collapse. It is to think ab
 
 ---
 
+## Related reading
+
+- [A Short Note on Organizing One-Person Companies](https://doubixie.com/notes/from-the-odyssey-to-opc-note/) · [Markdown](https://doubixie.com/notes/from-the-odyssey-to-opc-note/index.md)
+- [Why Codex Keeps Giving Users Credits Back](https://doubixie.com/essays/why-codex-resets-its-users-credits/) · [Markdown](https://doubixie.com/essays/why-codex-resets-its-users-credits/index.md)
+- [Everyone Talks About World Models. Which World Do They Mean?](https://doubixie.com/essays/which-world-does-your-world-model-model/) · [Markdown](https://doubixie.com/essays/which-world-does-your-world-model-model/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Ffrom-the-odyssey-to-organizing-one-person-companies%2F)
 

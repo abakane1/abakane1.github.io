@@ -23,6 +23,12 @@
 
 ---
 
+## 延伸阅读
+
+- [大模型厂商的“无护城河”时代](https://doubixie.com/zh/notes/the-no-moat-era-for-ai-models/) · [Markdown](https://doubixie.com/zh/notes/the-no-moat-era-for-ai-models/index.md)
+- [模型确实在分化，用也要“因地制宜”了](https://doubixie.com/zh/notes/choosing-ai-models-to-suit-the-task/) · [Markdown](https://doubixie.com/zh/notes/choosing-ai-models-to-suit-the-task/index.md)
+- [AI问股的新思路：把它当反向风向标](https://doubixie.com/zh/essays/use-ai-as-a-contrarian-stock-indicator/) · [Markdown](https://doubixie.com/zh/essays/use-ai-as-a-contrarian-stock-indicator/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fa-value-map-for-leading-ai-models%2F)
 

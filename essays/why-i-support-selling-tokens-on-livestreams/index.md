@@ -60,6 +60,14 @@ I hope some of the people who got the membership will open the software a few da
 
 ---
 
+## Related reading
+
+- [Reading the 2026 AI Economy Report, Part III: Tokens and Revenue](https://doubixie.com/essays/reading-the-2026-ai-economy-report-part-three/) · [Markdown](https://doubixie.com/essays/reading-the-2026-ai-economy-report-part-three/index.md)
+- [Buying Tokens Is Easy. Measuring Results Is the Hard Part.](https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/) · [Markdown](https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md)
+- [Why Tencent's Cross-Model Inference Release Matters for Token Factories](https://doubixie.com/notes/tencent-open-source-token-factory-signal/) · [Markdown](https://doubixie.com/notes/tencent-open-source-token-factory-signal/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/token-economics/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fwhy-i-support-selling-tokens-on-livestreams%2F)
 

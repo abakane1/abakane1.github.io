@@ -167,6 +167,14 @@ Agent可以帮你看到十个角度，但最终说「我认为」的，必须是
 
 ---
 
+## 延伸阅读
+
+- [从工具到伙伴：一个人机协作的新开始](https://doubixie.com/zh/essays/from-tool-to-partner/) · [Markdown](https://doubixie.com/zh/essays/from-tool-to-partner/index.md)
+- [一个"长"出来的Skill：一条命令把稿子推到公众号草稿箱](https://doubixie.com/zh/essays/the-skill-that-sends-my-wechat-drafts/) · [Markdown](https://doubixie.com/zh/essays/the-skill-that-sends-my-wechat-drafts/index.md)
+- [龙虾一年了](https://doubixie.com/zh/notes/one-year-of-openclaw/) · [Markdown](https://doubixie.com/zh/notes/one-year-of-openclaw/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/working-with-agents/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fare-agents-expanding-your-judgment%2F)
 

@@ -59,6 +59,12 @@ One small plug to close: I have gathered all of those old notes from the past de
 
 ---
 
+## Related reading
+
+- [Restarting doubixie.com: A Digital Study for AI Systems and Individual Agency](https://doubixie.com/essays/restarting-doubixie/) · [Markdown](https://doubixie.com/essays/restarting-doubixie/index.md)
+- [Why I Write This Newsletter](https://doubixie.com/essays/why-i-write-this-newsletter/) · [Markdown](https://doubixie.com/essays/why-i-write-this-newsletter/index.md)
+- [Will Your Writing Have to Get Past the Reader’s AI?](https://doubixie.com/notes/writing-for-the-readers-ai/) · [Markdown](https://doubixie.com/notes/writing-for-the-readers-ai/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fsubtle-threads-running-a-thousand-miles%2F)
 

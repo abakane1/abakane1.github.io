@@ -104,6 +104,14 @@ Start with something interesting and make it real. You’ll develop teams and ca
 
 ---
 
+## Related reading
+
+- [Space Compute 012: What Changes When Space Compute Enters China’s National Plan?](https://doubixie.com/essays/space-compute-012-what-chinas-national-plan-changes/) · [Markdown](https://doubixie.com/essays/space-compute-012-what-chinas-national-plan-changes/index.md)
+- [Space Compute 010: Making Satellite Batteries Last Means Counting Mass and Launch Capacity](https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/) · [Markdown](https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/index.md)
+- [Semiconductors First, Software Next](https://doubixie.com/notes/semiconductors-first-software-next/) · [Markdown](https://doubixie.com/notes/semiconductors-first-software-next/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/space-compute/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-011-tesla-spacex-merger%2F)
 

@@ -235,6 +235,12 @@ FDE 可以被替代。但你在一个行业里二十年的体感，替代不了�
 
 ---
 
+## 延伸阅读
+
+- [从《奥德赛》到OPC：旧秩序松动之后，超级个体应该如何被组织](https://doubixie.com/zh/essays/from-the-odyssey-to-organizing-one-person-companies/) · [Markdown](https://doubixie.com/zh/essays/from-the-odyssey-to-organizing-one-person-companies/index.md)
+- [Codex为什么总“送额度”？OpenAI意外走上的群众路线](https://doubixie.com/zh/essays/why-codex-resets-its-users-credits/) · [Markdown](https://doubixie.com/zh/essays/why-codex-resets-its-users-credits/index.md)
+- [李佳琦卖Token，借采访再多说几句](https://doubixie.com/zh/essays/why-i-support-selling-tokens-on-livestreams/) · [Markdown](https://doubixie.com/zh/essays/why-i-support-selling-tokens-on-livestreams/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Ffde-and-the-return-of-consulting-engineering%2F)
 

@@ -27,6 +27,12 @@ pnpm run build && pnpm run verify
 
 ---
 
+## 延伸阅读
+
+- [有了 AI，为什么要经常整理知识库？](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [Markdown](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+- [模型确实在分化，用也要“因地制宜”了](https://doubixie.com/zh/notes/choosing-ai-models-to-suit-the-task/) · [Markdown](https://doubixie.com/zh/notes/choosing-ai-models-to-suit-the-task/index.md)
+- [广东政府都用上 WorkBuddy 了，普通人选 Agent 的四个方案](https://doubixie.com/zh/essays/four-ways-to-choose-an-agent/) · [Markdown](https://doubixie.com/zh/essays/four-ways-to-choose-an-agent/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fbilingual-writing-workflow%2F)
 

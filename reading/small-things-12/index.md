@@ -31,6 +31,12 @@ If you chase something as a way of running away from something else, both usuall
 
 ---
 
+## Related reading
+
+- [Small Things (11) — A Phone Case](https://doubixie.com/reading/small-things-11/) · [Markdown](https://doubixie.com/reading/small-things-11/index.md)
+- [Small Things (15) — I’m Willing](https://doubixie.com/reading/small-things-15/) · [Markdown](https://doubixie.com/reading/small-things-15/index.md)
+- [Small Things (8) — Getting Up on December 17, 2018](https://doubixie.com/reading/small-things-08/) · [Markdown](https://doubixie.com/reading/small-things-08/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fsmall-things-12%2F)
 

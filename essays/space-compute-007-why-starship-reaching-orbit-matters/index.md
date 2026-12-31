@@ -67,6 +67,14 @@ Come back to that ship at sea. This time, if things go to plan, the ship can ret
 
 ---
 
+## Related reading
+
+- [Space Compute 008: Moving Heat Off the Chip Is Only Half the Job](https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/) · [Markdown](https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/index.md)
+- [Space Compute 006: Why Pursue Orbital Data Centers If They Emit More Carbon?](https://doubixie.com/essays/space-compute-006-orbital-data-centers-carbon/) · [Markdown](https://doubixie.com/essays/space-compute-006-orbital-data-centers-carbon/index.md)
+- [Space Compute 003: The Supply Chain Behind SpaceX’s Listing](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/space-compute/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-007-why-starship-reaching-orbit-matters%2F)
 

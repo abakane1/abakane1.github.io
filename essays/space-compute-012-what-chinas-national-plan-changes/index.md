@@ -152,6 +152,14 @@ I’m optimistic about space compute. For China, a better way to handle aerospac
 
 ---
 
+## Related reading
+
+- [Space Compute 013: Chenguang-1 and the Ability to Choose](https://doubixie.com/essays/space-compute-013-chenguang-1/) · [Markdown](https://doubixie.com/essays/space-compute-013-chenguang-1/index.md)
+- [Space Compute 011: Why Tesla and SpaceX Are Considering a Merger](https://doubixie.com/essays/space-compute-011-tesla-spacex-merger/) · [Markdown](https://doubixie.com/essays/space-compute-011-tesla-spacex-merger/index.md)
+- [Space Compute 003: The Supply Chain Behind SpaceX’s Listing](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/space-compute/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-012-what-chinas-national-plan-changes%2F)
 

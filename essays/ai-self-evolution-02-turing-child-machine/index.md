@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-08-31 · en
 
 [Canonical article](https://doubixie.com/essays/ai-self-evolution-02-turing-child-machine/) · [中文版](https://doubixie.com/zh/essays/ai-self-evolution-02-turing-child-machine/)
 · [Source](https://mp.weixin.qq.com/s/gvxBGn9JGfN1FrAt3tkPfQ)
+· [Topic guide](https://doubixie.com/topics/ai-self-evolution/)
 
 Turing had a blueprint for machines that learn from experience. Making it work took advances in algorithms, data, and compute.
 
@@ -75,6 +76,14 @@ Turing ended his paper with a thought that still seems right. We can see only a 
 - Alex Krizhevsky, Ilya Sutskever, and Geoffrey E. Hinton, [ImageNet Classification with Deep Convolutional Neural Networks](https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html), NIPS, 2012.
 
 ---
+
+## Related reading
+
+- [AI Self-Evolution 03: From Modern Agents to Self-Improvement](https://doubixie.com/essays/ai-self-evolution-03-modern-agent-to-rsi/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-03-modern-agent-to-rsi/index.md)
+- [AI Self-Evolution 1: What Gauss Did When Ceres Disappeared](https://doubixie.com/essays/ai-self-evolution-01-gauss-ceres/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-01-gauss-ceres/index.md)
+- [Can AI Generate Its Own Training Data?](https://doubixie.com/notes/ai-self-evolution-04-training-data-note/) · [Markdown](https://doubixie.com/notes/ai-self-evolution-04-training-data-note/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-self-evolution/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-self-evolution-02-turing-child-machine%2F)

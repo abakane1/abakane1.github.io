@@ -92,6 +92,14 @@ Token在降价，算力在涨价。百度AI算力涨了5%到30%，腾讯涨了�
 
 ---
 
+## 延伸阅读
+
+- [采购词元其实不难，难的是最后怎么衡量成效](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/) · [Markdown](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md)
+- [广东和青海，为什么都把“词元工厂”写进算力规划？](https://doubixie.com/zh/essays/guangdong-qinghai-token-factories/) · [Markdown](https://doubixie.com/zh/essays/guangdong-qinghai-token-factories/index.md)
+- [Token，是不是该有个指导价？](https://doubixie.com/zh/essays/should-tokens-have-a-reference-price/) · [Markdown](https://doubixie.com/zh/essays/should-tokens-have-a-reference-price/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/token-economics/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Ftoken-factories-are-getting-real%2F)
 

@@ -245,6 +245,12 @@ OpenAI在今年2月11日通过官方文章系统阐述Harness Engineering。随�
 
 ---
 
+## 延伸阅读
+
+- [为什么人的组织正在扁平，但人 + Agent 好像是层级制度更好？](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/) · [Markdown](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/index.md)
+- [智能体时代，我忽然理解了定时任务的重要性](https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/) · [Markdown](https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/index.md)
+- [智能体，最后都会长成这个样子？](https://doubixie.com/zh/notes/will-all-agents-end-up-looking-like-this/) · [Markdown](https://doubixie.com/zh/notes/will-all-agents-end-up-looking-like-this/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fbeijing-ai-policy-explains-itself%2F)
 

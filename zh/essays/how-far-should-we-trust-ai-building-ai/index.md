@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/how-far-should-we-trust-ai-building-ai/) · [English](https://doubixie.com/essays/how-far-should-we-trust-ai-building-ai/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484371&idx=1&sn=4a3a3721c46fe7210f2b1f123073344a)
+· [专题导读](https://doubixie.com/zh/topics/ai-self-evolution/)
 
 工程师每天合并的代码量是2024年的8倍——不是加班，是一个人干了八个人的活。4月，Claude交付了800多个修复，把一类API错误率降了1000倍，工程师估算人类要花四年。
 
@@ -100,6 +101,14 @@ Anthropic这组数据，可以质疑，可以打折。但趋势是真的。如�
 ---
 
 ---
+
+## 延伸阅读
+
+- [从 0 读懂 AI 自我进化（七）：AI 怎样改进自己的提示词](https://doubixie.com/zh/essays/ai-self-evolution-07-prompt-optimization/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-07-prompt-optimization/index.md)
+- [从 0 读懂 AI 自我进化（五）：AI 怎么教会自己](https://doubixie.com/zh/essays/ai-self-evolution-05-learning-from-self-generated-feedback/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-05-learning-from-self-generated-feedback/index.md)
+- [Anthropic买燃气发电机：电从运营成本变成了资产](https://doubixie.com/zh/essays/anthropic-turns-power-into-an-asset/) · [Markdown](https://doubixie.com/zh/essays/anthropic-turns-power-into-an-asset/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-self-evolution/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fhow-far-should-we-trust-ai-building-ai%2F)

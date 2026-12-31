@@ -58,6 +58,14 @@ For China's Youth Day on May 4, that's the wish I'd make for young researchers. 
 
 ---
 
+## Related reading
+
+- [From Tool to Partner: A New Beginning for Human–AI Collaboration](https://doubixie.com/essays/from-tool-to-partner/) · [Markdown](https://doubixie.com/essays/from-tool-to-partner/index.md)
+- [The Skill That Sends My Articles to the WeChat Draft Box](https://doubixie.com/essays/the-skill-that-sends-my-wechat-drafts/) · [Markdown](https://doubixie.com/essays/the-skill-that-sends-my-wechat-drafts/index.md)
+- [One Year of OpenClaw](https://doubixie.com/notes/one-year-of-openclaw/) · [Markdown](https://doubixie.com/notes/one-year-of-openclaw/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/working-with-agents/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fare-agents-expanding-your-judgment%2F)
 

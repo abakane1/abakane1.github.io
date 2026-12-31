@@ -60,6 +60,12 @@ zHBM is still a concept. Shorter paths could save energy while adding manufactur
 
 ---
 
+## Related reading
+
+- [What the Micron Case Tells Us About Becoming the Fourth Memory Power](https://doubixie.com/essays/micron-lawsuits-and-the-fourth-memory-power/) · [Markdown](https://doubixie.com/essays/micron-lawsuits-and-the-fourth-memory-power/index.md)
+- [Five New Products in China’s Advanced Memory Plan](https://doubixie.com/essays/five-advanced-memory-products/) · [Markdown](https://doubixie.com/essays/five-advanced-memory-products/index.md)
+- [CXMT’s LPDDR6 Debut and Its Bid to Become the Fourth Pillar of Memory](https://doubixie.com/essays/cxmt-lpddr6-and-the-fourth-pole/) · [Markdown](https://doubixie.com/essays/cxmt-lpddr6-and-the-fourth-pole/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fsamsung-stacks-memory-over-the-gpu%2F)
 

@@ -87,6 +87,12 @@
 
 ---
 
+## 延伸阅读
+
+- [深入浅出高质量数据集（3）：高质量，到底谁说了算？](https://doubixie.com/zh/essays/high-quality-datasets-03-who-decides/) · [Markdown](https://doubixie.com/zh/essays/high-quality-datasets-03-who-decides/index.md)
+- [北京不光在写一份AI时代的政策，还在用AI时代的方式传播它](https://doubixie.com/zh/essays/beijing-ai-policy-explains-itself/) · [Markdown](https://doubixie.com/zh/essays/beijing-ai-policy-explains-itself/index.md)
+- [AI时代，能用上才是真功夫](https://doubixie.com/zh/essays/the-test-is-whether-you-can-use-ai/) · [Markdown](https://doubixie.com/zh/essays/the-test-is-whether-you-can-use-ai/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fus-midterms-ai-positions%2F)
 

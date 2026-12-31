@@ -21,6 +21,12 @@ A thing that helped you type the right words has started suggesting what kind of
 
 ---
 
+## Related reading
+
+- [AI Self-Evolution 07: How AI Can Improve Its Own Prompts](https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/index.md)
+- [AI Self-Evolution 06: Why Language Is a Key to Improvement](https://doubixie.com/essays/ai-self-evolution-06-language/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-06-language/index.md)
+- [Don’t Get Too Attached to Local AI Deployment](https://doubixie.com/essays/dont-get-too-attached-to-local-deployment/) · [Markdown](https://doubixie.com/essays/dont-get-too-attached-to-local-deployment/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fkeyboard-ai-changes-a-privacy-loophole%2F)
 

@@ -4,15 +4,15 @@
 
 [博客原页](https://doubixie.com/zh/essays/ai-self-evolution-06-language/) · [English](https://doubixie.com/essays/ai-self-evolution-06-language/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485593&idx=1&sn=eac3dca5605098f33a8466923b1c0f19)
+· [专题导读](https://doubixie.com/zh/topics/ai-self-evolution/)
 
 模型给自己出题、写答案，还能从多次回答里找共识，给自己打分，再拿这些分数来训练。
 
 ---
 
-> **主线**：概念迁移｜层级：锚点
 > [微信原文](https://mp.weixin.qq.com/s/FkNmgUza23pyo1iPLaJupw)
 
-> 系列上一篇（已发布）：24-系列第四篇发布稿；第五篇《AI 怎么教会自己》已于同日 15:02 发布（晚于本篇 07:05），发布版存档见 31-系列第五篇发布稿——本篇开头以其内容为引
+
 
 你好，我是赵祖亮，继续往下读。
 
@@ -212,6 +212,14 @@ AI 能把“哪里出了问题”读成下一步行动，再把改对的东西�
 [4] Zhe Ren 等，Self-Improvements in Modern Agentic Systems: A Survey，arXiv:2607.13104v1，§1 Introduction。综述全文（https://arxiv.org/html/2607.13104v1）。英文为句中短语摘录，中文为本文译文。“语言是自我改进的一把钥匙”及“把改进的两头接上”，是本文结合引言与 §5.2 提出的理解，不是论文原话，也不是对无限自我改进的保证。
 
 ---
+
+## 延伸阅读
+
+- [从 0 读懂 AI 自我进化（七）：AI 怎样改进自己的提示词](https://doubixie.com/zh/essays/ai-self-evolution-07-prompt-optimization/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-07-prompt-optimization/index.md)
+- [从 0 读懂 AI 自我进化（五）：AI 怎么教会自己](https://doubixie.com/zh/essays/ai-self-evolution-05-learning-from-self-generated-feedback/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-05-learning-from-self-generated-feedback/index.md)
+- [输入法+AI，意外堵住了一个抓小三的路子](https://doubixie.com/zh/notes/keyboard-ai-changes-a-privacy-loophole/) · [Markdown](https://doubixie.com/zh/notes/keyboard-ai-changes-a-privacy-loophole/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-self-evolution/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-self-evolution-06-language%2F)

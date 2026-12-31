@@ -65,6 +65,12 @@ SpaceX shares had crossed $200 when I wrote this. The market will keep judging i
 
 ---
 
+## Related reading
+
+- [From the Odyssey to One-Person Companies: Who Connects Independent Workers?](https://doubixie.com/essays/from-the-odyssey-to-organizing-one-person-companies/) · [Markdown](https://doubixie.com/essays/from-the-odyssey-to-organizing-one-person-companies/index.md)
+- [Why Codex Keeps Giving Users Credits Back](https://doubixie.com/essays/why-codex-resets-its-users-credits/) · [Markdown](https://doubixie.com/essays/why-codex-resets-its-users-credits/index.md)
+- [Space Compute 019: Do Satellites Need Environmental Impact Assessments?](https://doubixie.com/essays/space-compute-019-satellite-environmental-impact/) · [Markdown](https://doubixie.com/essays/space-compute-019-satellite-environmental-impact/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fthe-two-founders-i-would-bet-on%2F)
 

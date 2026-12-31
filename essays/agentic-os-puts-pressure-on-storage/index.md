@@ -63,6 +63,12 @@ I already use WorkBuddy, ZCode, and Codex. They are early examples of an AI syst
 
 ---
 
+## Related reading
+
+- [Keep Your Memory Independent While the Agents Compete](https://doubixie.com/essays/keep-your-agents-memory-independent/) · [Markdown](https://doubixie.com/essays/keep-your-agents-memory-independent/index.md)
+- [What Does Agent Memory Actually Remember?](https://doubixie.com/essays/what-does-agent-memory-remember/) · [Markdown](https://doubixie.com/essays/what-does-agent-memory-remember/index.md)
+- [Protect Your Curiosity in the AI Era](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fagentic-os-puts-pressure-on-storage%2F)
 

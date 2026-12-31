@@ -84,6 +84,12 @@ AI groups can spend all day comparing Opus 4.8 with GPT-5.5. Meanwhile offices a
 
 ---
 
+## Related reading
+
+- [Why Do Flatter Companies and Hierarchical AI Teams Both Make Sense?](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/) · [Markdown](https://doubixie.com/essays/why-agent-teams-need-a-coordinator/index.md)
+- [Why You Still Need to Organize Your Knowledge Base in the AI Era](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+- [Notes on a Zero-Friction Static Site Setup (Astro + Pagefind + GitHub Pages)](https://doubixie.com/notes/bilingual-writing-workflow/) · [Markdown](https://doubixie.com/notes/bilingual-writing-workflow/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Ffour-ways-to-choose-an-agent%2F)
 

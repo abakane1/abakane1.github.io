@@ -1,0 +1,371 @@
+# 赵祖亮 · 可引用文章目录
+
+按发布时间倒序排列。链接直达 Markdown 全文，引用时请使用文首的博客原页和署名。
+
+[JSON](https://doubixie.com/zh/posts.json) · [RSS](https://doubixie.com/zh/rss.xml) · [WeChat · AI新个体研究](https://doubixie.com/zh/wechat/)
+
+
+## 2026-12
+
+- 2026-12-31 [每隔段时间，都给自己一点鸡汤（三十八）：一种有分寸的自信](https://doubixie.com/zh/reading/chicken-soup-38/index.md)
+- 2026-12-27 [每隔段时间，都给自己一点鸡汤（三十七）：有些东西，其实不必急着“断舍离”](https://doubixie.com/zh/reading/chicken-soup-37/index.md)
+- 2026-12-14 [大厂把 AI 收拢之后，能给技术多少时间？](https://doubixie.com/zh/essays/how-much-time-will-big-tech-give-ai/index.md)
+- 2026-12-13 [为什么人的组织正在扁平，但人 + Agent 好像是层级制度更好？](https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/index.md)
+- 2026-12-12 [深入浅出高质量数据集（4）：高质量数据到底卡在哪一截？](https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/index.md)
+- 2026-12-11 [采购词元其实不难，难的是最后怎么衡量成效](https://doubixie.com/zh/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md)
+- 2026-12-09 [太空算力020：卫星为什么要在天上解码一段视频？](https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/index.md)
+- 2026-12-08 [草蛇灰线，伏脉千里](https://doubixie.com/zh/essays/subtle-threads-running-a-thousand-miles/index.md)
+- 2026-12-07 [中美 AI 的后厨，火力（算力）到底差多少？](https://doubixie.com/zh/notes/us-china-ai-compute-kitchen-firepower/index.md)
+- 2026-12-07 [有了 AI，为什么要经常整理知识库？](https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+- 2026-12-05 [每隔段时间，都给自己一点鸡汤（三十六）：很久没打过没准备的仗了](https://doubixie.com/zh/reading/chicken-soup-36/index.md)
+- 2026-12-03 [AI时代，请珍惜你有限的好奇心](https://doubixie.com/zh/notes/protect-your-curiosity-in-the-ai-era/index.md)
+- 2026-12-02 [大模型厂商的“无护城河”时代](https://doubixie.com/zh/notes/the-no-moat-era-for-ai-models/index.md)
+
+## 2026-11
+
+- 2026-11-30 [站着办公，和 AI 时代更配](https://doubixie.com/zh/notes/standing-up-to-work-with-ai/index.md)
+- 2026-11-29 [广东和青海，为什么都把“词元工厂”写进算力规划？](https://doubixie.com/zh/essays/guangdong-qinghai-token-factories/index.md)
+- 2026-11-29 [重新开张，回到 doubixie.com](https://doubixie.com/zh/essays/restarting-doubixie/index.md)
+- 2026-11-29 [我的双语写作流程](https://doubixie.com/zh/notes/bilingual-writing-workflow/index.md)
+- 2026-11-29 [腾讯这次开源，为什么对词元工厂很有意义？](https://doubixie.com/zh/notes/tencent-open-source-token-factory-signal/index.md)
+- 2026-11-28 [太空算力019：卫星上天，也要做环评？](https://doubixie.com/zh/essays/space-compute-019-satellite-environmental-impact/index.md)
+- 2026-11-27 [龙虾一年了](https://doubixie.com/zh/notes/one-year-of-openclaw/index.md)
+- 2026-11-26 [太空算力018：硬件商和数据商之外，太空算力开始出现撮合平台了](https://doubixie.com/zh/essays/space-compute-018-orbital-compute-marketplaces/index.md)
+- 2026-11-25 [开源要赢，为什么 Token 一定要有个基准价？](https://doubixie.com/zh/essays/why-open-source-ai-needs-a-benchmark-token-price/index.md)
+- 2026-11-24 [第一次动了自己做智能体工作台的念头](https://doubixie.com/zh/notes/building-my-own-agent-workbench/index.md)
+- 2026-11-23 [太空算力017：太空算力开始有自己的存储产品线了](https://doubixie.com/zh/essays/space-compute-017-storage-product-lines/index.md)
+- 2026-11-19 [人机协同要起个念头，打开眼界，拿定主意](https://doubixie.com/zh/notes/human-ai-collaboration-spark-horizon-decision/index.md)
+- 2026-11-18 [太空算力016：亚马逊损失40星，再想太空算力](https://doubixie.com/zh/essays/space-compute-016-amazon-satellite-loss/index.md)
+- 2026-11-17 [太空算力015：上海的中科天算，从星载计算机走向太空计算平台](https://doubixie.com/zh/essays/space-compute-015-zhongke-tiansuan/index.md)
+- 2026-11-17 [换做你，你怎么选？](https://doubixie.com/zh/notes/what-would-you-do-after-the-founder-leaves/index.md)
+- 2026-11-16 [太空算力014：算力到底该用什么来量？](https://doubixie.com/zh/essays/space-compute-014-measuring-compute/index.md)
+- 2026-11-15 [智能体时代，我忽然理解了定时任务的重要性](https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/index.md)
+- 2026-11-14 [理解 Token 经济学，不能停留在吹嘘用量上](https://doubixie.com/zh/essays/token-economics-beyond-usage/index.md)
+- 2026-11-13 [太空算力013：北京的辰光一号，有能力，才有选择](https://doubixie.com/zh/essays/space-compute-013-chenguang-1/index.md)
+- 2026-11-13 [写这个公众号，是因为我喜欢](https://doubixie.com/zh/essays/why-i-write-this-newsletter/index.md)
+- 2026-11-11 [Anthropic买燃气发电机：电从运营成本变成了资产](https://doubixie.com/zh/essays/anthropic-turns-power-into-an-asset/index.md)
+- 2026-11-10 [最近觉得，大模型的会员，还是别急着一次买年付，应该用月付，甚至就是即用即付（API）](https://doubixie.com/zh/notes/why-i-am-skipping-annual-ai-plans/index.md)
+- 2026-11-09 [李佳琦卖Token，借采访再多说几句](https://doubixie.com/zh/essays/why-i-support-selling-tokens-on-livestreams/index.md)
+- 2026-11-06 [人机协同，人是第一位。](https://doubixie.com/zh/notes/managers-need-to-use-ai-themselves/index.md)
+- 2026-11-01 [智能体，最后都会长成这个样子？](https://doubixie.com/zh/notes/will-all-agents-end-up-looking-like-this/index.md)
+
+## 2026-10
+
+- 2026-10-30 [太空算力012：太空算力写进国家规划，接下来怎么干？](https://doubixie.com/zh/essays/space-compute-012-what-chinas-national-plan-changes/index.md)
+- 2026-10-29 [如果有人想用你的内容训练AI，你需要考虑什么？](https://doubixie.com/zh/essays/know-before-licensing-content-for-ai-training/index.md)
+- 2026-10-28 [太空算力011：特斯拉和SpaceX，为什么开始考虑合并？](https://doubixie.com/zh/essays/space-compute-011-tesla-spacex-merger/index.md)
+- 2026-10-23 [离 Token 的 “指导价” 不远了](https://doubixie.com/zh/notes/token-reference-prices-are-getting-closer/index.md)
+- 2026-10-22 [先半导体，后软件](https://doubixie.com/zh/notes/semiconductors-first-software-next/index.md)
+- 2026-10-21 [模型确实在分化，用也要“因地制宜”了](https://doubixie.com/zh/notes/choosing-ai-models-to-suit-the-task/index.md)
+- 2026-10-20 [以后写文章，要先过读者的 AI 这一关？](https://doubixie.com/zh/notes/writing-for-the-readers-ai/index.md)
+- 2026-10-17 [太空算力010：让卫星电池用得久，还得算重量和运力](https://doubixie.com/zh/essays/space-compute-010-satellite-batteries-mass-launch/index.md)
+- 2026-10-16 [太空算力009：SpaceX想把通信这门生意做到哪一步？](https://doubixie.com/zh/essays/space-compute-009-spacex-communications/index.md)
+- 2026-10-15 [从 0 读懂 AI 自我进化（八）：记忆里面，还有这么多自我优化](https://doubixie.com/zh/essays/ai-self-evolution-008-memory/index.md)
+- 2026-10-11 [太空算力008：把芯片上的热搬走，只完成了散热的一半](https://doubixie.com/zh/essays/space-compute-008-rejecting-heat-in-orbit/index.md)
+- 2026-10-05 [中期选举将至，美国两党对AI的想法不止两种](https://doubixie.com/zh/essays/us-midterms-ai-positions/index.md)
+- 2026-10-02 [从美光的官司，看存储“第四极”要面对的问题：专利](https://doubixie.com/zh/essays/micron-lawsuits-and-the-fourth-memory-power/index.md)
+- 2026-10-01 [一张图，看懂 AI 是怎么真正进入工作](https://doubixie.com/zh/notes/how-ai-actually-enters-work/index.md)
+
+## 2026-09
+
+- 2026-09-26 [你希望你的 Agent 一直在线吗？](https://doubixie.com/zh/essays/should-your-agent-always-be-online/index.md)
+- 2026-09-25 [鼓励词元分销，又打击词元套利：这条线怎么划？](https://doubixie.com/zh/essays/token-distribution-versus-arbitrage/index.md)
+- 2026-09-24 [如何理解词元工程师再技能化](https://doubixie.com/zh/essays/how-token-engineers-reskill/index.md)
+- 2026-09-22 [太空算力007：SpaceX的星舰入轨，为什么重要](https://doubixie.com/zh/essays/space-compute-007-why-starship-reaching-orbit-matters/index.md)
+- 2026-09-21 [从 0 读懂 AI 自我进化（七）：AI 怎样改进自己的提示词](https://doubixie.com/zh/essays/ai-self-evolution-07-prompt-optimization/index.md)
+- 2026-09-21 [马斯克转发：看懂主流 AI 的“价值坐标”](https://doubixie.com/zh/notes/a-value-map-for-leading-ai-models/index.md)
+- 2026-09-20 [先进存力里被点名研发的五种新产品](https://doubixie.com/zh/essays/five-advanced-memory-products/index.md)
+- 2026-09-19 [从 0 读懂 AI 自我进化（五）：AI 怎么教会自己](https://doubixie.com/zh/essays/ai-self-evolution-05-learning-from-self-generated-feedback/index.md)
+- 2026-09-19 [从 0 读懂 AI 自我进化（六）：语言为什么是自我改进的钥匙](https://doubixie.com/zh/essays/ai-self-evolution-06-language/index.md)
+- 2026-09-18 [输入法+AI，意外堵住了一个抓小三的路子](https://doubixie.com/zh/notes/keyboard-ai-changes-a-privacy-loophole/index.md)
+- 2026-09-17 [桌面控制，才是新战场](https://doubixie.com/zh/notes/desktop-control-is-the-new-battleground/index.md)
+- 2026-09-14 [我用三个月，让 AI 陪我写一份个人五年规划](https://doubixie.com/zh/notes/ai-five-year-plan-note/index.md)
+- 2026-09-13 [我用三个月，让 AI 陪我写一份个人五年规划](https://doubixie.com/zh/essays/personal-five-year-plan-with-ai/index.md)
+- 2026-09-12 [先进存力：五年规划为什么给存储单列一行](https://doubixie.com/zh/essays/why-memory-made-the-five-year-plan/index.md)
+- 2026-09-11 [从 0 读懂 AI 自我进化（四）：数据是怎么飞轮起来的](https://doubixie.com/zh/essays/ai-self-evolution-04-data-flywheel/index.md)
+- 2026-09-11 [AI 自我进化（四）：训练数据怎么来](https://doubixie.com/zh/notes/ai-self-evolution-04-training-data-note/index.md)
+- 2026-09-10 [从《奥德赛》到OPC：旧秩序松动之后，超级个体应该如何被组织](https://doubixie.com/zh/essays/from-the-odyssey-to-organizing-one-person-companies/index.md)
+- 2026-09-10 [从《奥德赛》到OPC：旧秩序松动之后，超级](https://doubixie.com/zh/notes/from-the-odyssey-to-opc-note/index.md)
+- 2026-09-09 [再次反思人机协同](https://doubixie.com/zh/essays/rethinking-human-ai-collaboration/index.md)
+- 2026-09-06 [美国政府为 OpenAI 背书，这场官司不简单](https://doubixie.com/zh/essays/why-the-us-government-backed-openai-in-court/index.md)
+- 2026-09-05 [三星把内存摞到了GPU头顶上，芯片的边界开始消失](https://doubixie.com/zh/essays/samsung-stacks-memory-over-the-gpu/index.md)
+- 2026-09-04 [不要过分迷恋本地部署](https://doubixie.com/zh/essays/dont-get-too-attached-to-local-deployment/index.md)
+- 2026-09-03 [从 0 读懂 AI 自我进化（三）：我终于看懂了现代 Agent，RSI 是顺着这张图纸自然出现的下一步](https://doubixie.com/zh/essays/ai-self-evolution-03-modern-agent-to-rsi/index.md)
+- 2026-09-01 [长鑫抢到LPDDR6"全球首发"，它真正在冲刺的是"第四极"](https://doubixie.com/zh/essays/cxmt-lpddr6-and-the-fourth-pole/index.md)
+
+## 2026-08
+
+- 2026-08-31 [从 0 读懂 AI 自我进化（二）：图灵为什么要造一台“儿童机”（Child Machine）](https://doubixie.com/zh/essays/ai-self-evolution-02-turing-child-machine/index.md)
+- 2026-08-30 [Agent 还没决出胜负，你应该先把记忆独立出来](https://doubixie.com/zh/essays/keep-your-agents-memory-independent/index.md)
+- 2026-08-29 [从 0 读懂 AI 自我进化（一）：从高斯找一颗星星讲起](https://doubixie.com/zh/essays/ai-self-evolution-01-gauss-ceres/index.md)
+- 2026-08-28 [Codex为什么总“送额度”？OpenAI意外走上的群众路线](https://doubixie.com/zh/essays/why-codex-resets-its-users-credits/index.md)
+- 2026-08-23 [太空算力006：碳排更高，为什么还要把数据中心送上天？](https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/index.md)
+- 2026-08-22 [Agentic OS 开始落地：当 AI 真正在电脑里干活，存储又多了一重紧缺](https://doubixie.com/zh/essays/agentic-os-puts-pressure-on-storage/index.md)
+- 2026-08-20 [深入浅出高质量数据集（3）：高质量，到底谁说了算？](https://doubixie.com/zh/essays/high-quality-datasets-03-who-decides/index.md)
+- 2026-08-17 [别把 Agent 玩成一场场直播](https://doubixie.com/zh/essays/dont-turn-agent-work-into-a-live-stream/index.md)
+- 2026-08-16 [人人都在谈“世界模型”，但他们谈的不是同一个世界](https://doubixie.com/zh/essays/which-world-does-your-world-model-model/index.md)
+- 2026-08-15 [一枚推迟的朱雀三号，让我想起了浙江发射母港](https://doubixie.com/zh/essays/zhuque-3-delay-and-zhejiang-launch-home-port/index.md)
+- 2026-08-14 [NVIDIA正在把央行的三件事搬进算力市场](https://doubixie.com/zh/essays/nvidia-compute-credit/index.md)
+- 2026-08-14 [NVIDIA正在把央行的三件事搬进算力市场](https://doubixie.com/zh/notes/nvidia-compute-credit-note/index.md)
+- 2026-08-02 [GPT-5.6 开始参与造下一代模型：RSI 不再只是一个赌注](https://doubixie.com/zh/essays/gpt-5-6-and-recursive-self-improvement/index.md)
+
+## 2026-07
+
+- 2026-07-31 [深入浅出高质量数据集（2）：理数据不难，转化才难](https://doubixie.com/zh/essays/high-quality-datasets-02-transformation/index.md)
+- 2026-07-30 [深入浅出高质量数据集（1）：认识四对概念](https://doubixie.com/zh/essays/high-quality-datasets-01-four-distinctions/index.md)
+- 2026-07-27 [老黄的 X 首秀，没有聊 GPU，却替“开放权重”站台](https://doubixie.com/zh/essays/jensen-huang-x-open-weights/index.md)
+- 2026-07-26 [北京不光在写一份AI时代的政策，还在用AI时代的方式传播它](https://doubixie.com/zh/essays/beijing-ai-policy-explains-itself/index.md)
+- 2026-07-25 [Agent终究要面对合成谬误](https://doubixie.com/zh/essays/agents-fallacy-of-composition/index.md)
+- 2026-07-19 [智能体是激活驾驶舱的关键变量](https://doubixie.com/zh/essays/agents-can-make-dashboards-useful/index.md)
+- 2026-07-17 [AI时代，能用上才是真功夫](https://doubixie.com/zh/essays/the-test-is-whether-you-can-use-ai/index.md)
+- 2026-07-16 [给智能体配一台专用机：普通人用 AI 的第一道物理防线](https://doubixie.com/zh/essays/a-dedicated-machine-for-your-ai-agent/index.md)
+- 2026-07-15 [Skill宜精不宜多](https://doubixie.com/zh/essays/fewer-better-agent-skills/index.md)
+- 2026-07-14 [智谱和MiniMax的两封内部信，刚好是硬币的正反面](https://doubixie.com/zh/essays/zhipu-and-minimax-two-sides-of-the-same-coin/index.md)
+- 2026-07-13 [Agent 搜不准？分享几个我在用的搜索引擎](https://doubixie.com/zh/essays/search-engines-i-use-with-agents/index.md)
+- 2026-07-12 [Agent 之间的信任该怎么建立？](https://doubixie.com/zh/essays/how-agents-can-earn-trust/index.md)
+- 2026-07-11 [口述：去AI味的关键一招](https://doubixie.com/zh/essays/dictate-to-make-ai-writing-sound-like-you/index.md)
+- 2026-07-10 [Anthropic 又给了一个真发现，这次穿的是哲学西装](https://doubixie.com/zh/essays/anthropic-constitutional-geometry/index.md)
+- 2026-07-08 [我眼中在 AI 时代，个人知识库怎么玩](https://doubixie.com/zh/essays/personal-knowledge-bases-in-the-ai-era/index.md)
+- 2026-07-07 [HBM不是必须的：一篇8页的论文，想拆某些内存厂商最贵的护城河](https://doubixie.com/zh/essays/challenging-hbm-with-commodity-memory/index.md)
+- 2026-07-06 [超大规模智算集群：当一个新名词进入政策文件，先看它的动词](https://doubixie.com/zh/essays/read-the-verbs-in-policy-on-compute-clusters/index.md)
+- 2026-07-05 [豆包68元月费背后：AI公司正在从"抢用户"变成"挑用户"](https://doubixie.com/zh/essays/doubao-68-yuan-and-the-price-of-heavy-users/index.md)
+- 2026-07-04 [Tata 被黑，中国供应链多了一份筹码，还是多了一份风险？](https://doubixie.com/zh/essays/tata-cyberattack-and-chinese-supply-chain-risk/index.md)
+- 2026-07-03 [一份不含中国数据的2026年AI经济现状报告，我替大家读完了（下）](https://doubixie.com/zh/essays/reading-the-2026-ai-economy-report-part-three/index.md)
+- 2026-07-02 [一份不含中国数据的2026年AI经济现状报告，我替大家读完了（中）](https://doubixie.com/zh/essays/ai-economy-2026-02-investment-and-work/index.md)
+- 2026-07-01 [一份不含中国数据的2026年AI经济现状报告，我替大家读完了（上）](https://doubixie.com/zh/essays/ai-economy-2026-01-adoption/index.md)
+
+## 2026-06
+
+- 2026-06-30 [买本不亏：《马斯克原理》](https://doubixie.com/zh/essays/why-i-bought-the-book-of-elon/index.md)
+- 2026-06-29 [广东政府都用上 WorkBuddy 了，普通人选 Agent 的四个方案](https://doubixie.com/zh/essays/four-ways-to-choose-an-agent/index.md)
+- 2026-06-28 [Token，是不是该有个指导价？](https://doubixie.com/zh/essays/should-tokens-have-a-reference-price/index.md)
+- 2026-06-26 [AI，永远不单单是技术的事情](https://doubixie.com/zh/essays/ai-is-always-more-than-technology/index.md)
+- 2026-06-23 [AI 对齐的终局：一个可能的答案](https://doubixie.com/zh/essays/possible-endgame-for-ai-alignment/index.md)
+- 2026-06-21 [FDE，咨询的另类轮回](https://doubixie.com/zh/essays/fde-and-the-return-of-consulting-engineering/index.md)
+- 2026-06-20 [从卖流量到卖 Token：运营商的Token值得买吗？](https://doubixie.com/zh/essays/are-carrier-tokens-worth-buying/index.md)
+- 2026-06-19 [你信过那个从口袋里掏出 iPhone 的男人。现在，还有两个。](https://doubixie.com/zh/essays/the-two-founders-i-would-bet-on/index.md)
+- 2026-06-16 [AI问股的新思路：把它当反向风向标](https://doubixie.com/zh/essays/use-ai-as-a-contrarian-stock-indicator/index.md)
+- 2026-06-15 [太空算力003: SpaceX上市背后的产业链机会](https://doubixie.com/zh/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+- 2026-06-13 [Token出海：两个信号，看需求大到什么程度了](https://doubixie.com/zh/essays/token-exports-two-signals-of-demand/index.md)
+- 2026-06-12 [Token出海：海南写了四个字，各省都该兴奋](https://doubixie.com/zh/essays/hainan-puts-token-exports-on-the-policy-map/index.md)
+- 2026-06-09 [当AI开始写AI，我该信几分？](https://doubixie.com/zh/essays/how-far-should-we-trust-ai-building-ai/index.md)
+- 2026-06-04 [AI的落地形态（七）：你家需不需要一台AI超级电脑？](https://doubixie.com/zh/essays/ai-form-factors-07-does-your-home-need-an-ai-supercomputer/index.md)
+- 2026-06-03 [用AI做旅行攻略，靠不靠谱](https://doubixie.com/zh/essays/can-ai-plan-a-trip-you-can-trust/index.md)
+- 2026-06-01 [AI的落地形态（六）：耳边的风，嘴上的仗](https://doubixie.com/zh/essays/ai-form-factors-06-how-stories-make-us-try-ai/index.md)
+
+## 2026-05
+
+- 2026-05-31 [一个"长"出来的Skill：一条命令把稿子推到公众号草稿箱](https://doubixie.com/zh/essays/the-skill-that-sends-my-wechat-drafts/index.md)
+- 2026-05-30 [Agent的记忆，到底记住了什么？](https://doubixie.com/zh/essays/what-does-agent-memory-remember/index.md)
+- 2026-05-29 [Token工厂正在走进现实](https://doubixie.com/zh/essays/token-factories-are-getting-real/index.md)
+- 2026-05-28 [优势、系统、实践——AI时代管理者该怎么画那张图](https://doubixie.com/zh/essays/six-ways-to-start-adopting-ai/index.md)
+- 2026-05-26 [从消失的无人快递车，理解特斯拉FSD“监督版”](https://doubixie.com/zh/essays/why-supervision-matters-for-self-driving/index.md)
+- 2026-05-25 [太空算力002：从2万亿的SpaceX看项目谋划](https://doubixie.com/zh/essays/space-compute-002-planning-projects/index.md)
+- 2026-05-23 [各家大模型短评](https://doubixie.com/zh/notes/four-models-a-heavy-user-compares/index.md)
+- 2026-05-22 [感谢浙报潮新闻信任，分享了对AI未来的思考](https://doubixie.com/zh/notes/three-things-i-want-in-ai-devices/index.md)
+- 2026-05-20 [太空算力001：看懂“一发200美元/公斤算力火箭”的“性价比”与“适度超前”](https://doubixie.com/zh/essays/space-compute-001-200-dollars-per-kg/index.md)
+- 2026-05-19 [种地与算力：一个老农人眼里的H200和算力网](https://doubixie.com/zh/essays/farming-h200-and-the-compute-grid/index.md)
+- 2026-05-18 [AI的落地形态（四）：机器人，应该美一些](https://doubixie.com/zh/essays/ai-form-factors-04-robots-and-beauty/index.md)
+- 2026-05-16 [AI的落地形态（三）：录音夹](https://doubixie.com/zh/essays/ai-form-factors-03-voice-recording-clips/index.md)
+- 2026-05-15 [Token工厂来了，你的"人效"是否该换个算法？](https://doubixie.com/zh/essays/token-factories-and-human-productivity/index.md)
+- 2026-05-13 [点火之后——AI时代管理者为什么必须画那张图](https://doubixie.com/zh/essays/after-ignition-draw-the-map/index.md)
+- 2026-05-12 [AI的落地形态（二）：领先者是眼镜？](https://doubixie.com/zh/essays/ai-form-factors-02-are-glasses-in-the-lead/index.md)
+- 2026-05-11 [AI时代的孤独：太快了](https://doubixie.com/zh/essays/loneliness-when-ai-moves-too-fast/index.md)
+- 2026-05-10 [AI的落地形态（一）：为什么？](https://doubixie.com/zh/essays/ai-form-factors-01-why-form-matters/index.md)
+- 2026-05-09 [太空算力000：是什么以及产业链](https://doubixie.com/zh/essays/space-compute-000-industry-overview/index.md)
+- 2026-05-07 [依赖还是进化？——AI时代管理者的能力体检](https://doubixie.com/zh/essays/ai-era-management-dependence-or-growth/index.md)
+- 2026-05-06 [年轻人正在上桌——AI时代管理者必须看见的新规则](https://doubixie.com/zh/essays/younger-colleagues-are-taking-a-seat-at-the-table/index.md)
+- 2026-05-03 [世界模型：智驾的下一个十字路口—— 一个浙江人的技术观察](https://doubixie.com/zh/essays/world-models-at-the-next-driving-crossroads/index.md)
+- 2026-05-02 [你是在用agent扩展自己，还是在逃避自己？](https://doubixie.com/zh/essays/are-agents-expanding-your-judgment/index.md)
+- 2026-05-01 [Token先行——AI时代管理者的第一动作](https://doubixie.com/zh/essays/reimburse-tokens-first/index.md)
+
+## 2026-04
+
+- 2026-04-30 [当你的老板是一个算法](https://doubixie.com/zh/essays/when-your-boss-is-an-algorithm/index.md)
+- 2026-04-29 [别给AI分工，给AI定目标](https://doubixie.com/zh/notes/give-agents-goals/index.md)
+- 2026-04-28 [从砂纸擦屏到世界模型](https://doubixie.com/zh/essays/from-sandpaper-to-world-models/index.md)
+- 2026-04-27 [上下文够长，AI才能真正“记住”](https://doubixie.com/zh/notes/long-context-lets-ai-remember/index.md)
+
+## 2026-03
+
+- 2026-03-18 [从工具到伙伴：一个人机协作的新开始](https://doubixie.com/zh/essays/from-tool-to-partner/index.md)
+
+## 2019-04
+
+- 2019-04-21 [小事录（十五）：我愿意](https://doubixie.com/zh/reading/small-things-15/index.md)
+
+## 2019-01
+
+- 2019-01-31 [每隔段时间，都给自己一点鸡汤（三十四）：进化与对立](https://doubixie.com/zh/reading/chicken-soup-34/index.md)
+- 2019-01-20 [阅读之美](https://doubixie.com/zh/reading/the-beauty-of-reading/index.md)
+- 2019-01-09 [每隔段时间，都给自己一点鸡汤（三十三）：这个世界会好吗？](https://doubixie.com/zh/reading/chicken-soup-33/index.md)
+- 2019-01-07 [小事录（十二）：独居？](https://doubixie.com/zh/reading/small-things-12/index.md)
+- 2019-01-03 [小事录（十一）：手机壳](https://doubixie.com/zh/reading/small-things-11/index.md)
+
+## 2018-12
+
+- 2018-12-31 [每隔段时间，都给自己一点鸡汤（三十二）：2018总结](https://doubixie.com/zh/reading/chicken-soup-32/index.md)
+- 2018-12-18 [小事录（八）：20181217 起床事](https://doubixie.com/zh/reading/small-things-08/index.md)
+- 2018-12-15 [小事录（七）：装X是进步的荷尔蒙](https://doubixie.com/zh/reading/small-things-07/index.md)
+- 2018-12-05 [每隔段时间，都给自己一点鸡汤（二十八）](https://doubixie.com/zh/reading/chicken-soup-28/index.md)
+- 2018-12-04 [小事录（五）：国内航班](https://doubixie.com/zh/reading/small-things-05/index.md)
+
+## 2018-11
+
+- 2018-11-30 [小事录（四）](https://doubixie.com/zh/reading/small-things-04/index.md)
+- 2018-11-28 [每隔段时间，都给自己一点鸡汤（二十七）](https://doubixie.com/zh/reading/chicken-soup-27/index.md)
+- 2018-11-26 [小事录（三）](https://doubixie.com/zh/reading/small-things-03/index.md)
+- 2018-11-24 [小事录（二）](https://doubixie.com/zh/reading/small-things-02/index.md)
+- 2018-11-22 [小事录（一）](https://doubixie.com/zh/reading/small-things-01/index.md)
+- 2018-11-20 [每隔段时间，都给自己一点鸡汤（二十六）](https://doubixie.com/zh/reading/chicken-soup-26/index.md)
+- 2018-11-14 [每隔段时间，都给自己一点鸡汤（二十五）](https://doubixie.com/zh/reading/chicken-soup-25/index.md)
+- 2018-11-07 [每隔段时间，都给自己一点鸡汤（二十四）](https://doubixie.com/zh/reading/chicken-soup-24/index.md)
+
+## 2018-10
+
+- 2018-10-31 [每隔段时间，都给自己一点鸡汤（二十三）](https://doubixie.com/zh/reading/chicken-soup-23/index.md)
+- 2018-10-24 [每隔段时间，都给自己一点鸡汤（二十二）](https://doubixie.com/zh/reading/chicken-soup-22/index.md)
+- 2018-10-17 [每隔段时间，都给自己一点鸡汤（二十一）](https://doubixie.com/zh/reading/chicken-soup-21/index.md)
+- 2018-10-10 [每隔段时间，都给自己一点鸡汤（二十）](https://doubixie.com/zh/reading/chicken-soup-20/index.md)
+
+## 2018-09
+
+- 2018-09-20 [每隔段时间，都给自己一点鸡汤（十九）](https://doubixie.com/zh/reading/chicken-soup-19/index.md)
+
+## 2018-08
+
+- 2018-08-03 [每隔段时间，都给自己一点鸡汤（十八）](https://doubixie.com/zh/reading/chicken-soup-18/index.md)
+
+## 2018-06
+
+- 2018-06-26 [每隔段时间，都给自己一点鸡汤（十七）](https://doubixie.com/zh/reading/chicken-soup-17/index.md)
+
+## 2018-05
+
+- 2018-05-16 [每隔段时间，都给自己一点鸡汤（十六）](https://doubixie.com/zh/reading/chicken-soup-16/index.md)
+
+## 2018-04
+
+- 2018-04-11 [每隔段时间，都给自己一点鸡汤（十五）](https://doubixie.com/zh/reading/chicken-soup-15/index.md)
+
+## 2017-03
+
+- 2017-03-05 [葛大爷终究还是你大爷](https://doubixie.com/zh/reading/the-wasted-times-ge-you/index.md)
+
+## 2017-02
+
+- 2017-02-24 [旅居适合读村上春树](https://doubixie.com/zh/reading/reading-murakami-abroad/index.md)
+- 2017-02-08 [你可能需要绝望](https://doubixie.com/zh/reading/you-might-need-despair/index.md)
+
+## 2015-12
+
+- 2015-12-06 [听歌要注意安全](https://doubixie.com/zh/reading/listen-with-care/index.md)
+
+## 2015-09
+
+- 2015-09-13 [每隔段时间，都给自己一点鸡汤（十四）](https://doubixie.com/zh/reading/chicken-soup-14/index.md)
+- 2015-09-07 [每隔段时间，都给自己一点鸡汤（十三）](https://doubixie.com/zh/reading/chicken-soup-13/index.md)
+
+## 2015-04
+
+- 2015-04-11 [每隔段时间，都给自己一点鸡汤（十二）](https://doubixie.com/zh/reading/chicken-soup-12/index.md)
+
+## 2015-03
+
+- 2015-03-15 [每隔段时间，都给自己一点鸡汤（十一）](https://doubixie.com/zh/reading/chicken-soup-11/index.md)
+- 2015-03-08 [每隔段时间，都给自己一点鸡汤（十）](https://doubixie.com/zh/reading/chicken-soup-10/index.md)
+
+## 2015-01
+
+- 2015-01-25 [每隔段时间，都给自己一点鸡汤（九）](https://doubixie.com/zh/reading/chicken-soup-09/index.md)
+- 2015-01-10 [心中与佛，看什么都有佛](https://doubixie.com/zh/reading/the-lives-of-others-seeing-the-buddha/index.md)
+
+## 2014-10
+
+- 2014-10-08 [从个人实际情况出发，你认为应当如何提升自己的创新能力](https://doubixie.com/zh/reading/how-can-i-become-more-inventive/index.md)
+
+## 2014-09
+
+- 2014-09-09 [每隔段时间，都给自己一点鸡汤（八）](https://doubixie.com/zh/reading/chicken-soup-08/index.md)
+
+## 2014-08
+
+- 2014-08-20 [每隔段时间，都给自己一点鸡汤（七）](https://doubixie.com/zh/reading/chicken-soup-07/index.md)
+- 2014-08-04 [跑跑步，有生活](https://doubixie.com/zh/reading/a-life-with-a-little-running/index.md)
+
+## 2014-05
+
+- 2014-05-25 [每隔段时间，都给自己一点鸡汤（六）](https://doubixie.com/zh/reading/chicken-soup-06/index.md)
+
+## 2014-03
+
+- 2014-03-20 [你不是我](https://doubixie.com/zh/reading/you-are-not-me/index.md)
+
+## 2013-12
+
+- 2013-12-03 [谢谢你们](https://doubixie.com/zh/reading/tribute-to-jun-thank-you/index.md)
+
+## 2013-10
+
+- 2013-10-12 [每隔段时间，都给自己一点鸡汤（五）](https://doubixie.com/zh/reading/chicken-soup-05/index.md)
+
+## 2013-08
+
+- 2013-08-18 [每隔段时间，都给自己一点鸡汤（四）](https://doubixie.com/zh/reading/chicken-soup-04/index.md)
+
+## 2013-05
+
+- 2013-05-14 [每隔段时间，都给自己一点鸡汤（三）](https://doubixie.com/zh/reading/chicken-soup-03/index.md)
+- 2013-05-12 [summer of silence](https://doubixie.com/zh/reading/summer-of-silence/index.md)
+
+## 2013-04
+
+- 2013-04-27 [我的青春而已](https://doubixie.com/zh/reading/just-my-youth/index.md)
+
+## 2013-01
+
+- 2013-01-29 [去年的时候](https://doubixie.com/zh/reading/last-year/index.md)
+- 2013-01-28 [兴趣是最好的老师](https://doubixie.com/zh/reading/curiosity-is-the-best-teacher/index.md)
+- 2013-01-14 [不算评论的评论](https://doubixie.com/zh/reading/a-review-that-hardly-counts/index.md)
+- 2013-01-14 [我喜欢的节奏](https://doubixie.com/zh/reading/the-pace-i-like/index.md)
+
+## 2012-12
+
+- 2012-12-20 [我应该更温暖一些](https://doubixie.com/zh/reading/i-should-be-a-little-warmer/index.md)
+- 2012-12-12 [每隔段时间，都给自己一点鸡汤（二）](https://doubixie.com/zh/reading/chicken-soup-02/index.md)
+
+## 2012-11
+
+- 2012-11-17 [每隔段时间，都给自己一点鸡汤](https://doubixie.com/zh/reading/chicken-soup-01/index.md)
+
+## 2012-10
+
+- 2012-10-29 [GRE之殇](https://doubixie.com/zh/reading/my-long-battle-with-the-gre/index.md)
+- 2012-10-26 [啊~Jazz-Hiphop](https://doubixie.com/zh/reading/ah-jazz-hip-hop/index.md)
+- 2012-10-10 [发明与发现](https://doubixie.com/zh/reading/invention-and-discovery/index.md)
+
+## 2012-07
+
+- 2012-07-23 [写在自己的Ph.D旅程之前](https://doubixie.com/zh/reading/the-phd-grind-before-starting/index.md)
+
+## 2012-06
+
+- 2012-06-20 [再回首，想想为什么科研](https://doubixie.com/zh/reading/looking-back-why-do-research/index.md)
+
+## 2012-05
+
+- 2012-05-21 [《程序员修炼之道》全书笔记](https://doubixie.com/zh/reading/the-pragmatic-programmer-notes/index.md)
+
+## 2012-04
+
+- 2012-04-24 [不算评论的评论吧](https://doubixie.com/zh/reading/rereading-lu-xun-in-the-rain/index.md)
+
+## 2012-02
+
+- 2012-02-15 [《公司的概念》全本](https://doubixie.com/zh/reading/concept-of-the-corporation-notes/index.md)
+- 2012-02-15 [市场的逻辑与中国的改革-2月14日 张维迎 课程笔记](https://doubixie.com/zh/reading/the-logic-of-the-market-and-chinas-reforms/index.md)
+- 2012-02-02 [《我的精神家园》第75页](https://doubixie.com/zh/reading/my-spiritual-home-page-75/index.md)
+
+## 2011-11
+
+- 2011-11-20 [《女士品茶》读书笔记](https://doubixie.com/zh/reading/lady-tasting-tea-notes/index.md)

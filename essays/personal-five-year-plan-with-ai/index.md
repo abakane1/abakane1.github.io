@@ -56,6 +56,14 @@ I used GPT-6, GLM-5.3, and DeepSeek V4 Flash most in this work. I'm glad it only
 
 ---
 
+## Related reading
+
+- [Would You Want Your Agent Online All the Time?](https://doubixie.com/essays/should-your-agent-always-be-online/) · [Markdown](https://doubixie.com/essays/should-your-agent-always-be-online/index.md)
+- [One Note on Making a Five-Year Plan With AI](https://doubixie.com/notes/ai-five-year-plan-note/) · [Markdown](https://doubixie.com/notes/ai-five-year-plan-note/index.md)
+- [Rethinking Human–AI Collaboration](https://doubixie.com/essays/rethinking-human-ai-collaboration/) · [Markdown](https://doubixie.com/essays/rethinking-human-ai-collaboration/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/working-with-agents/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fpersonal-five-year-plan-with-ai%2F)
 

@@ -36,6 +36,12 @@ A healthy AI industry runs on a clear three-tier loop: upstream labs compete on 
 
 ---
 
+## Related reading
+
+- [Why Open-Source AI Needs a Benchmark Token Price to Win](https://doubixie.com/essays/why-open-source-ai-needs-a-benchmark-token-price/) · [Markdown](https://doubixie.com/essays/why-open-source-ai-needs-a-benchmark-token-price/index.md)
+- [Token Reference Prices Are Getting Closer](https://doubixie.com/notes/token-reference-prices-are-getting-closer/) · [Markdown](https://doubixie.com/notes/token-reference-prices-are-getting-closer/index.md)
+- [Buying Tokens Is Easy. Measuring Results Is the Hard Part.](https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/) · [Markdown](https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Ftencent-open-source-token-factory-signal%2F)
 

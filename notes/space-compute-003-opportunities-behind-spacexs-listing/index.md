@@ -27,6 +27,12 @@ SpaceX's prospectus discussed orbital AI satellites from 2028 as part of its pla
 
 ---
 
+## Related reading
+
+- [Space Compute 019: Do Satellites Need Environmental Impact Assessments?](https://doubixie.com/essays/space-compute-019-satellite-environmental-impact/) · [Markdown](https://doubixie.com/essays/space-compute-019-satellite-environmental-impact/index.md)
+- [Space Compute 000: What the Industry Is Trying to Build](https://doubixie.com/essays/space-compute-000-industry-overview/) · [Markdown](https://doubixie.com/essays/space-compute-000-industry-overview/index.md)
+- [Space Compute 020: Why Decode a Video Aboard a Satellite?](https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/) · [Markdown](https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fspace-compute-003-opportunities-behind-spacexs-listing%2F)
 

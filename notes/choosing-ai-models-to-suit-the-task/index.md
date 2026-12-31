@@ -19,6 +19,12 @@ Models have temperaments. Some can talk an idea through with you for miles. Othe
 
 ---
 
+## Related reading
+
+- [Why You Still Need to Organize Your Knowledge Base in the AI Era](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+- [The No-Moat Era for AI Model Makers](https://doubixie.com/notes/the-no-moat-era-for-ai-models/) · [Markdown](https://doubixie.com/notes/the-no-moat-era-for-ai-models/index.md)
+- [Notes on a Zero-Friction Static Site Setup (Astro + Pagefind + GitHub Pages)](https://doubixie.com/notes/bilingual-writing-workflow/) · [Markdown](https://doubixie.com/notes/bilingual-writing-workflow/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fchoosing-ai-models-to-suit-the-task%2F)
 

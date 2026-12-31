@@ -4,17 +4,17 @@
 
 [博客原页](https://doubixie.com/zh/essays/ai-self-evolution-07-prompt-optimization/) · [English](https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247485623&idx=1&sn=a3f003f4f78220f8afa9017ce496dc8b)
+· [专题导读](https://doubixie.com/zh/topics/ai-self-evolution/)
 
 前面几篇，我们读的是 AI 怎样改进自己的“脑子”：给自己造教材、评价答案、从反馈中学习，最后通过训练更新模型参数。
 
 ---
 
-> **主线**：概念迁移｜层级：锚点
 > [微信原文](https://mp.weixin.qq.com/s/7_6tMtqkT1sv3YT-6vutfg)
 
-> 系列上一篇（已发布）：24-系列第四篇发布稿；（五）（六）已于 2026-09-17 同日发布（六先五后），见 29-系列第六篇发布稿、31-系列第五篇发布稿——本篇自 §5 改参数转入 §6.1 脚手架·提示词
 
-> 骨架素材：Q51–Q57（§6.1 提示词改进：标量反馈优化/文本梯度/种群进化/上下文坍塌）
+
+
 
 你好，我是赵祖亮，我们继续。
 
@@ -155,6 +155,14 @@ AI 在回答问题这件事上，还会出错，改进也远没有停止，但�
 ---
 
 ---
+
+## 延伸阅读
+
+- [从 0 读懂 AI 自我进化（六）：语言为什么是自我改进的钥匙](https://doubixie.com/zh/essays/ai-self-evolution-06-language/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-06-language/index.md)
+- [从 0 读懂 AI 自我进化（八）：记忆里面，还有这么多自我优化](https://doubixie.com/zh/essays/ai-self-evolution-008-memory/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-008-memory/index.md)
+- [输入法+AI，意外堵住了一个抓小三的路子](https://doubixie.com/zh/notes/keyboard-ai-changes-a-privacy-loophole/) · [Markdown](https://doubixie.com/zh/notes/keyboard-ai-changes-a-privacy-loophole/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-self-evolution/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-self-evolution-07-prompt-optimization%2F)

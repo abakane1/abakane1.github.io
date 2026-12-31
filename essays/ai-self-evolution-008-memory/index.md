@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-10-15 · en
 
 [Canonical article](https://doubixie.com/essays/ai-self-evolution-008-memory/) · [中文版](https://doubixie.com/zh/essays/ai-self-evolution-008-memory/)
 · [Source](https://mp.weixin.qq.com/s/LqhF19Giq1rTbjdqvGA1vw)
+· [Topic guide](https://doubixie.com/topics/ai-self-evolution/)
 
 What an agent remembers, how it organizes it, and when it retrieves it are all opportunities for improvement.
 
@@ -90,6 +91,14 @@ This gives me a more concrete expectation for recursive self-improvement. If exp
 5. [Asai et al., 2023, Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection](https://arxiv.org/html/2310.11511v1)
 
 ---
+
+## Related reading
+
+- [AI Self-Evolution 07: How AI Can Improve Its Own Prompts](https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-07-prompt-optimization/index.md)
+- [Why Scheduled Tasks Suddenly Matter Again in the Agent Era](https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/) · [Markdown](https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/index.md)
+- [AI Self-Evolution 05: How a Model Can Learn From Its Own Feedback](https://doubixie.com/essays/ai-self-evolution-05-learning-from-self-generated-feedback/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-05-learning-from-self-generated-feedback/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-self-evolution/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-self-evolution-008-memory%2F)

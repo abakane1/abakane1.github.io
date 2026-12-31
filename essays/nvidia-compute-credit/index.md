@@ -62,6 +62,12 @@ When rents fall or a borrower fails, the lender will ask what the equipment is w
 
 ---
 
+## Related reading
+
+- [NVIDIA Is Bringing Three Central-Bank Functions to Compute](https://doubixie.com/notes/nvidia-compute-credit-note/) · [Markdown](https://doubixie.com/notes/nvidia-compute-credit-note/index.md)
+- [How Wide Is the Compute Gap in the US–China AI Kitchen?](https://doubixie.com/notes/us-china-ai-compute-kitchen-firepower/) · [Markdown](https://doubixie.com/notes/us-china-ai-compute-kitchen-firepower/index.md)
+- [What Would You Do After the Founder Leaves?](https://doubixie.com/notes/what-would-you-do-after-the-founder-leaves/) · [Markdown](https://doubixie.com/notes/what-would-you-do-after-the-founder-leaves/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fnvidia-compute-credit%2F)
 

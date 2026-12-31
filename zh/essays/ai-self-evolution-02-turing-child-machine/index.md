@@ -4,14 +4,14 @@
 
 [博客原页](https://doubixie.com/zh/essays/ai-self-evolution-02-turing-child-machine/) · [English](https://doubixie.com/essays/ai-self-evolution-02-turing-child-machine/)
 · [原始出处](https://mp.weixin.qq.com/s/gvxBGn9JGfN1FrAt3tkPfQ)
+· [专题导读](https://doubixie.com/zh/topics/ai-self-evolution/)
 
 “儿童机”是图灵原文里的 Child Machine，不是给儿童使用的机器。它指的是一台模拟儿童初始心智、可以通过教育逐渐成长的机器。
 
 ---
 
-> **主线**：概念迁移｜层级：锚点
 > [微信原文](https://mp.weixin.qq.com/s/gvxBGn9JGfN1FrAt3tkPfQ)
-> 底稿：16-系列第二篇初稿｜材料：15-系列第二篇材料整理｜图灵原文核验：14-图灵1950儿童机原文摘录
+
 
 周六下午有点时间，继续。
 
@@ -178,6 +178,14 @@ AlexNet 网络结构示意图。图片：Daniel Voigt Godoy / Wikimedia Commons�
 : Alex Krizhevsky、Ilya Sutskever、Geoffrey E. Hinton：《ImageNet Classification with Deep Convolutional Neural Networks》，NIPS，2012。NIPS 论文页
 
 ---
+
+## 延伸阅读
+
+- [从 0 读懂 AI 自我进化（三）：我终于看懂了现代 Agent，RSI 是顺着这张图纸自然出现的下一步](https://doubixie.com/zh/essays/ai-self-evolution-03-modern-agent-to-rsi/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-03-modern-agent-to-rsi/index.md)
+- [从 0 读懂 AI 自我进化（一）：从高斯找一颗星星讲起](https://doubixie.com/zh/essays/ai-self-evolution-01-gauss-ceres/) · [Markdown](https://doubixie.com/zh/essays/ai-self-evolution-01-gauss-ceres/index.md)
+- [AI 自我进化（四）：训练数据怎么来](https://doubixie.com/zh/notes/ai-self-evolution-04-training-data-note/) · [Markdown](https://doubixie.com/zh/notes/ai-self-evolution-04-training-data-note/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-self-evolution/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-self-evolution-02-turing-child-machine%2F)

@@ -139,6 +139,12 @@ X 讨论是利空还是利好，我的第一反应，这怕又是 AI 觉醒那�
 
 ---
 
+## 延伸阅读
+
+- [从消失的无人快递车，理解特斯拉FSD“监督版”](https://doubixie.com/zh/essays/why-supervision-matters-for-self-driving/) · [Markdown](https://doubixie.com/zh/essays/why-supervision-matters-for-self-driving/index.md)
+- [从《奥德赛》到OPC：旧秩序松动之后，超级个体应该如何被组织](https://doubixie.com/zh/essays/from-the-odyssey-to-organizing-one-person-companies/) · [Markdown](https://doubixie.com/zh/essays/from-the-odyssey-to-organizing-one-person-companies/index.md)
+- [重新开张，回到 doubixie.com](https://doubixie.com/zh/essays/restarting-doubixie/) · [Markdown](https://doubixie.com/zh/essays/restarting-doubixie/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fagents-fallacy-of-composition%2F)
 

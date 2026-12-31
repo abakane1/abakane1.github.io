@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/ai-form-factors-04-robots-and-beauty/) · [English](https://doubixie.com/essays/ai-form-factors-04-robots-and-beauty/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484028&idx=1&sn=4567eaaa7949f4ff6e9ac547a03dc637)
+· [专题导读](https://doubixie.com/zh/topics/ai-devices/)
 
 点题：Figure AI卖的不是分拣能力，是"被注视的优雅"。
 
@@ -127,6 +128,14 @@
    Humanoid.guide数据库 https://humanoid.guide/product/figure-03/
 
 ---
+
+## 延伸阅读
+
+- [AI的落地形态（三）：录音夹](https://doubixie.com/zh/essays/ai-form-factors-03-voice-recording-clips/) · [Markdown](https://doubixie.com/zh/essays/ai-form-factors-03-voice-recording-clips/index.md)
+- [AI的落地形态（六）：耳边的风，嘴上的仗](https://doubixie.com/zh/essays/ai-form-factors-06-how-stories-make-us-try-ai/) · [Markdown](https://doubixie.com/zh/essays/ai-form-factors-06-how-stories-make-us-try-ai/index.md)
+- [深入浅出高质量数据集（4）：高质量数据到底卡在哪一截？](https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/) · [Markdown](https://doubixie.com/zh/essays/high-quality-datasets-04-where-the-bottleneck-lies/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-devices/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-form-factors-04-robots-and-beauty%2F)

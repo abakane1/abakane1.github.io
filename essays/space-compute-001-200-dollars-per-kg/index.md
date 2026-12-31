@@ -64,6 +64,14 @@ China’s 15th Five-Year Plan calls for building some new infrastructure ahead o
 
 ---
 
+## Related reading
+
+- [Space Compute 002: What a $2 Trillion SpaceX Tells Us About Planning Projects](https://doubixie.com/essays/space-compute-002-planning-projects/) · [Markdown](https://doubixie.com/essays/space-compute-002-planning-projects/index.md)
+- [Space Compute 000: What the Industry Is Trying to Build](https://doubixie.com/essays/space-compute-000-industry-overview/) · [Markdown](https://doubixie.com/essays/space-compute-000-industry-overview/index.md)
+- [Space Compute 003: The Supply Chain Behind SpaceX’s Listing](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/) · [Markdown](https://doubixie.com/notes/space-compute-003-opportunities-behind-spacexs-listing/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/space-compute/rss.xml)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fspace-compute-001-200-dollars-per-kg%2F)
 

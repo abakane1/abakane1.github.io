@@ -21,6 +21,12 @@ Seen this way, the lack of a moat at the model layer may be good news. It's the 
 
 ---
 
+## Related reading
+
+- [Standing Up to Work with AI](https://doubixie.com/notes/standing-up-to-work-with-ai/) · [Markdown](https://doubixie.com/notes/standing-up-to-work-with-ai/index.md)
+- [Why Scheduled Tasks Suddenly Matter Again in the Agent Era](https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/) · [Markdown](https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/index.md)
+- [Choosing AI Models to Suit the Task](https://doubixie.com/notes/choosing-ai-models-to-suit-the-task/) · [Markdown](https://doubixie.com/notes/choosing-ai-models-to-suit-the-task/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fthe-no-moat-era-for-ai-models%2F)
 

@@ -143,6 +143,12 @@ FLI 官网原文：希望创作者持续讨论 AI 安全，并将其融入常规
 
 ---
 
+## 延伸阅读
+
+- [如果有人想用你的内容训练AI，你需要考虑什么？](https://doubixie.com/zh/essays/know-before-licensing-content-for-ai-training/) · [Markdown](https://doubixie.com/zh/essays/know-before-licensing-content-for-ai-training/index.md)
+- [鼓励词元分销，又打击词元套利：这条线怎么划？](https://doubixie.com/zh/essays/token-distribution-versus-arbitrage/) · [Markdown](https://doubixie.com/zh/essays/token-distribution-versus-arbitrage/index.md)
+- [先进存力里被点名研发的五种新产品](https://doubixie.com/zh/essays/five-advanced-memory-products/) · [Markdown](https://doubixie.com/zh/essays/five-advanced-memory-products/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fwhy-the-us-government-backed-openai-in-court%2F)
 

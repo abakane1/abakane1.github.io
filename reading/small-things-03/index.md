@@ -31,6 +31,12 @@ That’s about it.
 
 ---
 
+## Related reading
+
+- [Small Things (4)](https://doubixie.com/reading/small-things-04/) · [Markdown](https://doubixie.com/reading/small-things-04/index.md)
+- [Small Things (2)](https://doubixie.com/reading/small-things-02/) · [Markdown](https://doubixie.com/reading/small-things-02/index.md)
+- [Small Things (15) — I’m Willing](https://doubixie.com/reading/small-things-15/) · [Markdown](https://doubixie.com/reading/small-things-15/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Freading%2Fsmall-things-03%2F)
 

@@ -31,6 +31,12 @@ That Chinese teams can still send strong dishes to the table on the same timelin
 
 ---
 
+## Related reading
+
+- [Don’t Get Too Attached to Local AI Deployment](https://doubixie.com/essays/dont-get-too-attached-to-local-deployment/) · [Markdown](https://doubixie.com/essays/dont-get-too-attached-to-local-deployment/index.md)
+- [NVIDIA Is Bringing Three Central-Bank Functions to Compute](https://doubixie.com/essays/nvidia-compute-credit/) · [Markdown](https://doubixie.com/essays/nvidia-compute-credit/index.md)
+- [NVIDIA Is Bringing Three Central-Bank Functions to Compute](https://doubixie.com/notes/nvidia-compute-credit-note/) · [Markdown](https://doubixie.com/notes/nvidia-compute-credit-note/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fus-china-ai-compute-kitchen-firepower%2F)
 

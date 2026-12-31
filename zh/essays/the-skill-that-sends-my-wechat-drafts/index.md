@@ -124,6 +124,14 @@ Agent 做的是意图匹配。你说"帮我把这篇发到草稿箱"，它去所
 
 ---
 
+## 延伸阅读
+
+- [Agent的记忆，到底记住了什么？](https://doubixie.com/zh/essays/what-does-agent-memory-remember/) · [Markdown](https://doubixie.com/zh/essays/what-does-agent-memory-remember/index.md)
+- [你是在用agent扩展自己，还是在逃避自己？](https://doubixie.com/zh/essays/are-agents-expanding-your-judgment/) · [Markdown](https://doubixie.com/zh/essays/are-agents-expanding-your-judgment/index.md)
+- [龙虾一年了](https://doubixie.com/zh/notes/one-year-of-openclaw/) · [Markdown](https://doubixie.com/zh/notes/one-year-of-openclaw/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/working-with-agents/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fthe-skill-that-sends-my-wechat-drafts%2F)
 

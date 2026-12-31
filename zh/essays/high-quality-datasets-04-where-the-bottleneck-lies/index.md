@@ -164,6 +164,14 @@ NVIDIA 的 OpenMathInstruct-2 以 GSM8K 和 MATH 训练材料等为种子，用 
 
 ---
 
+## 延伸阅读
+
+- [深入浅出高质量数据集（3）：高质量，到底谁说了算？](https://doubixie.com/zh/essays/high-quality-datasets-03-who-decides/) · [Markdown](https://doubixie.com/zh/essays/high-quality-datasets-03-who-decides/index.md)
+- [深入浅出高质量数据集（2）：理数据不难，转化才难](https://doubixie.com/zh/essays/high-quality-datasets-02-transformation/) · [Markdown](https://doubixie.com/zh/essays/high-quality-datasets-02-transformation/index.md)
+- [人人都在谈“世界模型”，但他们谈的不是同一个世界](https://doubixie.com/zh/essays/which-world-does-your-world-model-model/) · [Markdown](https://doubixie.com/zh/essays/which-world-does-your-world-model-model/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/data-quality/rss.xml)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fhigh-quality-datasets-04-where-the-bottleneck-lies%2F)
 

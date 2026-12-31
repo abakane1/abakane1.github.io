@@ -149,6 +149,12 @@ AI让个体拥有了更多生产工具，但问题是，谁能让这些个体持
 
 ---
 
+## 延伸阅读
+
+- [从《奥德赛》到OPC：旧秩序松动之后，超级](https://doubixie.com/zh/notes/from-the-odyssey-to-opc-note/) · [Markdown](https://doubixie.com/zh/notes/from-the-odyssey-to-opc-note/index.md)
+- [Codex为什么总“送额度”？OpenAI意外走上的群众路线](https://doubixie.com/zh/essays/why-codex-resets-its-users-credits/) · [Markdown](https://doubixie.com/zh/essays/why-codex-resets-its-users-credits/index.md)
+- [人人都在谈“世界模型”，但他们谈的不是同一个世界](https://doubixie.com/zh/essays/which-world-does-your-world-model-model/) · [Markdown](https://doubixie.com/zh/essays/which-world-does-your-world-model-model/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Ffrom-the-odyssey-to-organizing-one-person-companies%2F)
 

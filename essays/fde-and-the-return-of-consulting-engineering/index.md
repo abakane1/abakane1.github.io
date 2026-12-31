@@ -115,6 +115,12 @@ I would build depth in a field. Time spent with its data, processes, people, and
 
 ---
 
+## Related reading
+
+- [From the Odyssey to One-Person Companies: Who Connects Independent Workers?](https://doubixie.com/essays/from-the-odyssey-to-organizing-one-person-companies/) · [Markdown](https://doubixie.com/essays/from-the-odyssey-to-organizing-one-person-companies/index.md)
+- [Why Codex Keeps Giving Users Credits Back](https://doubixie.com/essays/why-codex-resets-its-users-credits/) · [Markdown](https://doubixie.com/essays/why-codex-resets-its-users-credits/index.md)
+- [Why I Support Selling AI Tokens on Livestreams](https://doubixie.com/essays/why-i-support-selling-tokens-on-livestreams/) · [Markdown](https://doubixie.com/essays/why-i-support-selling-tokens-on-livestreams/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Ffde-and-the-return-of-consulting-engineering%2F)
 

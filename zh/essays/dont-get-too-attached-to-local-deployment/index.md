@@ -145,6 +145,12 @@
 
 ---
 
+## 延伸阅读
+
+- [中美 AI 的后厨，火力（算力）到底差多少？](https://doubixie.com/zh/notes/us-china-ai-compute-kitchen-firepower/) · [Markdown](https://doubixie.com/zh/notes/us-china-ai-compute-kitchen-firepower/index.md)
+- [输入法+AI，意外堵住了一个抓小三的路子](https://doubixie.com/zh/notes/keyboard-ai-changes-a-privacy-loophole/) · [Markdown](https://doubixie.com/zh/notes/keyboard-ai-changes-a-privacy-loophole/index.md)
+- [AI时代，能用上才是真功夫](https://doubixie.com/zh/essays/the-test-is-whether-you-can-use-ai/) · [Markdown](https://doubixie.com/zh/essays/the-test-is-whether-you-can-use-ai/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fdont-get-too-attached-to-local-deployment%2F)
 

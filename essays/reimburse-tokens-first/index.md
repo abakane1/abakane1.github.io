@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-05-01 · en
 
 [Canonical article](https://doubixie.com/essays/reimburse-tokens-first/) · [中文版](https://doubixie.com/zh/essays/reimburse-tokens-first/)
 · [Source](https://mp.weixin.qq.com/s/4DWZmAum8Qv6BYMyBYL7Hg)
+· [Topic guide](https://doubixie.com/topics/ai-at-work/)
 
 Before mapping AI use cases across a company, pay for employees to use the tools on real work and see where they find value.
 
@@ -71,6 +72,14 @@ If you're a manager trying to work out how to bring AI in, start by deciding how
 - Maimai, [Employee token allowances at Alibaba and Tencent](https://maimai.cn/article/detail?fid=1907445497&efid=On_kFZa8WZejxA5Tqnm83g).
 
 ---
+
+## Related reading
+
+- [When Your Boss Is an Algorithm](https://doubixie.com/essays/when-your-boss-is-an-algorithm/) · [Markdown](https://doubixie.com/essays/when-your-boss-is-an-algorithm/index.md)
+- [Six Ways to Start Adopting AI](https://doubixie.com/essays/six-ways-to-start-adopting-ai/) · [Markdown](https://doubixie.com/essays/six-ways-to-start-adopting-ai/index.md)
+- [Buying Tokens Is Easy. Measuring Results Is the Hard Part.](https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/) · [Markdown](https://doubixie.com/essays/buying-tokens-is-easy-measuring-results-is-hard/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-at-work/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Freimburse-tokens-first%2F)

@@ -70,6 +70,12 @@ What many businesses need is stable, affordable inference to operate a model tha
 
 ---
 
+## Related reading
+
+- [Space Compute 017: Orbital Computing Gets a Storage Product Line](https://doubixie.com/essays/space-compute-017-storage-product-lines/) · [Markdown](https://doubixie.com/essays/space-compute-017-storage-product-lines/index.md)
+- [Space Compute 011: Why Tesla and SpaceX Are Considering a Merger](https://doubixie.com/essays/space-compute-011-tesla-spacex-merger/) · [Markdown](https://doubixie.com/essays/space-compute-011-tesla-spacex-merger/index.md)
+- [Semiconductors First, Software Next](https://doubixie.com/notes/semiconductors-first-software-next/) · [Markdown](https://doubixie.com/notes/semiconductors-first-software-next/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Ffarming-h200-and-the-compute-grid%2F)
 

@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/six-ways-to-start-adopting-ai/) · [English](https://doubixie.com/essays/six-ways-to-start-adopting-ai/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484198&idx=1&sn=88fab66907fecbba9588538fe714dce0)
+· [专题导读](https://doubixie.com/zh/topics/ai-at-work/)
 
 导言：AI转型规划，网上说法五花八门——先建知识库、先搭算力、先推智能体。
 
@@ -209,6 +210,14 @@ AI转型最怕的不是技术不行。是**推力在，定力不在。** 大家�
 *修订版 | 2026-05-26*
 
 ---
+
+## 延伸阅读
+
+- [点火之后——AI时代管理者为什么必须画那张图](https://doubixie.com/zh/essays/after-ignition-draw-the-map/) · [Markdown](https://doubixie.com/zh/essays/after-ignition-draw-the-map/index.md)
+- [人机协同，人是第一位。](https://doubixie.com/zh/notes/managers-need-to-use-ai-themselves/) · [Markdown](https://doubixie.com/zh/notes/managers-need-to-use-ai-themselves/index.md)
+- [依赖还是进化？——AI时代管理者的能力体检](https://doubixie.com/zh/essays/ai-era-management-dependence-or-growth/) · [Markdown](https://doubixie.com/zh/essays/ai-era-management-dependence-or-growth/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-at-work/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fsix-ways-to-start-adopting-ai%2F)

@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-11-27 · en
 
 [Canonical article](https://doubixie.com/notes/one-year-of-openclaw/) · [中文版](https://doubixie.com/zh/notes/one-year-of-openclaw/)
 · [Source](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247486063&idx=1&sn=4584224c211f8f9f07d69cd595bf9e6b)
+· [Topic guide](https://doubixie.com/topics/working-with-agents/)
 
 I bought a Mac mini to run OpenClaw. Much of what I started with it carried over after I moved to Hermes.
 
@@ -42,6 +43,14 @@ I still believe that sometime this year or next, as self-improvement matures, th
 Thank you, lobster.
 
 ---
+
+## Related reading
+
+- [From Tool to Partner: A New Beginning for Human–AI Collaboration](https://doubixie.com/essays/from-tool-to-partner/) · [Markdown](https://doubixie.com/essays/from-tool-to-partner/index.md)
+- [Would You Want Your Agent Online All the Time?](https://doubixie.com/essays/should-your-agent-always-be-online/) · [Markdown](https://doubixie.com/essays/should-your-agent-always-be-online/index.md)
+- [Rethinking Human–AI Collaboration](https://doubixie.com/essays/rethinking-human-ai-collaboration/) · [Markdown](https://doubixie.com/essays/rethinking-human-ai-collaboration/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/working-with-agents/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fone-year-of-openclaw%2F)

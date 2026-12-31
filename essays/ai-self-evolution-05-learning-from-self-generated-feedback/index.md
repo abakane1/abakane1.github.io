@@ -4,6 +4,7 @@ Zuliang Zhao · 2026-09-19 · en
 
 [Canonical article](https://doubixie.com/essays/ai-self-evolution-05-learning-from-self-generated-feedback/) · [中文版](https://doubixie.com/zh/essays/ai-self-evolution-05-learning-from-self-generated-feedback/)
 · [Source](https://mp.weixin.qq.com/s/a0dqI3sd3wqdmlh-DDHh4g)
+· [Topic guide](https://doubixie.com/topics/ai-self-evolution/)
 
 Training on self-generated answers can learn from a reliable majority, but rewards can rise even as actual accuracy falls.
 
@@ -48,6 +49,14 @@ I came away thinking of AI as one worker playing several roles. One part generat
 [^5]: Sheikh Shafayat et al., [“Can Large Reasoning Models Self-Train?”](https://arxiv.org/abs/2505.21444), 2025. Improvement, later deterioration, and fixed answers were reported in particular experiments. The numerical example above is separate.
 
 ---
+
+## Related reading
+
+- [AI Self-Evolution 04: How the Training Data Flywheel Works](https://doubixie.com/essays/ai-self-evolution-04-data-flywheel/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-04-data-flywheel/index.md)
+- [AI Self-Evolution 06: Why Language Is a Key to Improvement](https://doubixie.com/essays/ai-self-evolution-06-language/) · [Markdown](https://doubixie.com/essays/ai-self-evolution-06-language/index.md)
+- [Can AI Generate Its Own Training Data?](https://doubixie.com/notes/ai-self-evolution-04-training-data-note/) · [Markdown](https://doubixie.com/notes/ai-self-evolution-04-training-data-note/index.md)
+
+[Follow this topic · RSS](https://doubixie.com/topics/ai-self-evolution/rss.xml)
 
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Fai-self-evolution-05-learning-from-self-generated-feedback%2F)

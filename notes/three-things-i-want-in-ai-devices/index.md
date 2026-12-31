@@ -25,6 +25,12 @@ I like the idea that a technology is most mature when it becomes difficult to no
 
 ---
 
+## Related reading
+
+- [Why You Still Need to Organize Your Knowledge Base in the AI Era](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/why-organize-your-knowledge-base-in-the-ai-era/index.md)
+- [Protect Your Curiosity in the AI Era](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/) · [Markdown](https://doubixie.com/notes/protect-your-curiosity-in-the-ai-era/index.md)
+- [Standing Up to Work with AI](https://doubixie.com/notes/standing-up-to-work-with-ai/) · [Markdown](https://doubixie.com/notes/standing-up-to-work-with-ai/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fthree-things-i-want-in-ai-devices%2F)
 

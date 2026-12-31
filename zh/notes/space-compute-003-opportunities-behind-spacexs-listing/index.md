@@ -94,6 +94,12 @@ SpaceX 上市把“太空经济”从科幻拉进了投资组合。短期看火�
 
 ---
 
+## 延伸阅读
+
+- [太空算力019：卫星上天，也要做环评？](https://doubixie.com/zh/essays/space-compute-019-satellite-environmental-impact/) · [Markdown](https://doubixie.com/zh/essays/space-compute-019-satellite-environmental-impact/index.md)
+- [太空算力000：是什么以及产业链](https://doubixie.com/zh/essays/space-compute-000-industry-overview/) · [Markdown](https://doubixie.com/zh/essays/space-compute-000-industry-overview/index.md)
+- [太空算力020：卫星为什么要在天上解码一段视频？](https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/) · [Markdown](https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fspace-compute-003-opportunities-behind-spacexs-listing%2F)
 

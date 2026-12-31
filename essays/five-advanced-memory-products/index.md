@@ -60,6 +60,12 @@ Commercial success abroad shows that an approach can work under some conditions.
 
 ---
 
+## Related reading
+
+- [What the Micron Case Tells Us About Becoming the Fourth Memory Power](https://doubixie.com/essays/micron-lawsuits-and-the-fourth-memory-power/) · [Markdown](https://doubixie.com/essays/micron-lawsuits-and-the-fourth-memory-power/index.md)
+- [Why China Gave Advanced Storage Its Own Line in the Five-Year Plan](https://doubixie.com/essays/why-memory-made-the-five-year-plan/) · [Markdown](https://doubixie.com/essays/why-memory-made-the-five-year-plan/index.md)
+- [Samsung Stacks Memory Over the GPU](https://doubixie.com/essays/samsung-stacks-memory-over-the-gpu/) · [Markdown](https://doubixie.com/essays/samsung-stacks-memory-over-the-gpu/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Ffive-advanced-memory-products%2F)
 

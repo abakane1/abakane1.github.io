@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/after-ignition-draw-the-map/) · [English](https://doubixie.com/essays/after-ignition-draw-the-map/)
 · [原始出处](https://mp.weixin.qq.com/s/a76wuAHHc-SyR4aQIKJXHQ)
+· [专题导读](https://doubixie.com/zh/topics/ai-at-work/)
 
 好几个群里小伙伴看了Token先行文章，也把报销政策发了出去。
 
@@ -178,6 +179,14 @@ PPT是给人看的。机制是让人干的。什么叫机制？就是你知道�
 > **下一篇预告**：规划的框架从哪来？不是拍脑袋列方案——先诊断，再开药方。下一篇讲怎么做一个四维诊断，让缺口清单自己浮出来。
 
 ---
+
+## 延伸阅读
+
+- [优势、系统、实践——AI时代管理者该怎么画那张图](https://doubixie.com/zh/essays/six-ways-to-start-adopting-ai/) · [Markdown](https://doubixie.com/zh/essays/six-ways-to-start-adopting-ai/index.md)
+- [依赖还是进化？——AI时代管理者的能力体检](https://doubixie.com/zh/essays/ai-era-management-dependence-or-growth/) · [Markdown](https://doubixie.com/zh/essays/ai-era-management-dependence-or-growth/index.md)
+- [年轻人正在上桌——AI时代管理者必须看见的新规则](https://doubixie.com/zh/essays/younger-colleagues-are-taking-a-seat-at-the-table/) · [Markdown](https://doubixie.com/zh/essays/younger-colleagues-are-taking-a-seat-at-the-table/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-at-work/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fafter-ignition-draw-the-map%2F)

@@ -33,6 +33,12 @@ If you prefer following along without algorithms, subscribe via [RSS](https://do
 
 ---
 
+## Related reading
+
+- [Subtle Threads Running a Thousand Miles](https://doubixie.com/essays/subtle-threads-running-a-thousand-miles/) · [Markdown](https://doubixie.com/essays/subtle-threads-running-a-thousand-miles/index.md)
+- [Why I Write This Newsletter](https://doubixie.com/essays/why-i-write-this-newsletter/) · [Markdown](https://doubixie.com/essays/why-i-write-this-newsletter/index.md)
+- [Will Your Writing Have to Get Past the Reader’s AI?](https://doubixie.com/notes/writing-for-the-readers-ai/) · [Markdown](https://doubixie.com/notes/writing-for-the-readers-ai/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fessays%2Frestarting-doubixie%2F)
 

@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/younger-colleagues-are-taking-a-seat-at-the-table/) · [English](https://doubixie.com/essays/younger-colleagues-are-taking-a-seat-at-the-table/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247483897&idx=1&sn=2c7ec1c555b7f03392ef3e8a89aec0da)
+· [专题导读](https://doubixie.com/zh/topics/ai-at-work/)
 
 但现在AI一上来，实习生用AI跑出来的竞品分析，比干了五年的人手动做的还全。」我说：「你说的这个问题，是他手里的旧标尺，量不了新的人了。
 
@@ -136,6 +137,14 @@ AI是你的研究员、你的分析师、你的文案、你的剪辑师，同时
 - David S. Duncan et al., "AI Is Changing the Structure of Consulting Firms," Harvard Business Review, 2025年9月
 
 ---
+
+## 延伸阅读
+
+- [依赖还是进化？——AI时代管理者的能力体检](https://doubixie.com/zh/essays/ai-era-management-dependence-or-growth/) · [Markdown](https://doubixie.com/zh/essays/ai-era-management-dependence-or-growth/index.md)
+- [点火之后——AI时代管理者为什么必须画那张图](https://doubixie.com/zh/essays/after-ignition-draw-the-map/) · [Markdown](https://doubixie.com/zh/essays/after-ignition-draw-the-map/index.md)
+- [换做你，你怎么选？](https://doubixie.com/zh/notes/what-would-you-do-after-the-founder-leaves/) · [Markdown](https://doubixie.com/zh/notes/what-would-you-do-after-the-founder-leaves/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-at-work/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fyounger-colleagues-are-taking-a-seat-at-the-table%2F)

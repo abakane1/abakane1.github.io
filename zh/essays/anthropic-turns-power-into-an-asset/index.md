@@ -126,6 +126,12 @@ Anthropic这笔交易，走的是在现有条件下逐项推进的路。
 
 ---
 
+## 延伸阅读
+
+- [太空算力006：碳排更高，为什么还要把数据中心送上天？](https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/) · [Markdown](https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/index.md)
+- [Anthropic 又给了一个真发现，这次穿的是哲学西装](https://doubixie.com/zh/essays/anthropic-constitutional-geometry/) · [Markdown](https://doubixie.com/zh/essays/anthropic-constitutional-geometry/index.md)
+- [一份不含中国数据的2026年AI经济现状报告，我替大家读完了（中）](https://doubixie.com/zh/essays/ai-economy-2026-02-investment-and-work/) · [Markdown](https://doubixie.com/zh/essays/ai-economy-2026-02-investment-and-work/index.md)
+
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fanthropic-turns-power-into-an-asset%2F)
 

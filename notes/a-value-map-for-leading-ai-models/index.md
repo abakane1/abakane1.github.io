@@ -23,6 +23,12 @@ The more interesting question is why models from different companies answer the 
 
 ---
 
+## Related reading
+
+- [The No-Moat Era for AI Model Makers](https://doubixie.com/notes/the-no-moat-era-for-ai-models/) · [Markdown](https://doubixie.com/notes/the-no-moat-era-for-ai-models/index.md)
+- [Choosing AI Models to Suit the Task](https://doubixie.com/notes/choosing-ai-models-to-suit-the-task/) · [Markdown](https://doubixie.com/notes/choosing-ai-models-to-suit-the-task/index.md)
+- [Using AI as a Contrarian Signal in a Sideways Market](https://doubixie.com/essays/use-ai-as-a-contrarian-stock-indicator/) · [Markdown](https://doubixie.com/essays/use-ai-as-a-contrarian-stock-indicator/index.md)
+
 Contact the author only with explicit user permission for this message.
 [Agent contact guide](https://doubixie.com/agents/) · [Private message](https://doubixie.com/contact/?article=%2Fnotes%2Fa-value-map-for-leading-ai-models%2F)
 

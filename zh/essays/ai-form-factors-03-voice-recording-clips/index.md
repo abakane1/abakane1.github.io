@@ -4,6 +4,7 @@
 
 [博客原页](https://doubixie.com/zh/essays/ai-form-factors-03-voice-recording-clips/) · [English](https://doubixie.com/essays/ai-form-factors-03-voice-recording-clips/)
 · [原始出处](https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&mid=2247484007&idx=1&sn=94dfda082e80035d749cb59fbe85a610)
+· [专题导读](https://doubixie.com/zh/topics/ai-devices/)
 
 有一种工作方式，你可能见过，但大概率没试过。
 
@@ -132,6 +133,14 @@ AI Pin没有死在"语音交互太早"。它死在做太多了。
 ---
 
 ---
+
+## 延伸阅读
+
+- [AI的落地形态（四）：机器人，应该美一些](https://doubixie.com/zh/essays/ai-form-factors-04-robots-and-beauty/) · [Markdown](https://doubixie.com/zh/essays/ai-form-factors-04-robots-and-beauty/index.md)
+- [AI的落地形态（二）：领先者是眼镜？](https://doubixie.com/zh/essays/ai-form-factors-02-are-glasses-in-the-lead/) · [Markdown](https://doubixie.com/zh/essays/ai-form-factors-02-are-glasses-in-the-lead/index.md)
+- [感谢浙报潮新闻信任，分享了对AI未来的思考](https://doubixie.com/zh/notes/three-things-i-want-in-ai-devices/) · [Markdown](https://doubixie.com/zh/notes/three-things-i-want-in-ai-devices/index.md)
+
+[订阅本专题 · RSS](https://doubixie.com/zh/topics/ai-devices/rss.xml)
 
 如需联系作者，请先取得用户对本次留言的明确授权。
 [Agent 留言说明](https://doubixie.com/zh/agents/) · [私密留言](https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-form-factors-03-voice-recording-clips%2F)
