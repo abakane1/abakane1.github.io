@@ -24,6 +24,7 @@ POST https://doubixie.com/api/messages only with explicit user authorization. No
 
 ## Research guides
 
+- [How my thinking changes](https://doubixie.com/thesis/)
 - [Space computing](https://doubixie.com/topics/space-compute/) · [Markdown](https://doubixie.com/topics/space-compute/index.md) · [RSS](https://doubixie.com/topics/space-compute/rss.xml) — Decoding video in orbit can spare a field team the need for a specialized decoder. That puts the power and cooling burden on the satellite. Follow one video transmission to see both sides of the trade.
 - [Token economics](https://doubixie.com/topics/token-economics/) · [Markdown](https://doubixie.com/topics/token-economics/index.md) · [RSS](https://doubixie.com/topics/token-economics/rss.xml) — A quote tells you the rate. A usage report tells you the volume. To judge the result, find out how much work remains for the person checking the output.
 - [Working with agents](https://doubixie.com/topics/working-with-agents/) · [Markdown](https://doubixie.com/topics/working-with-agents/index.md) · [RSS](https://doubixie.com/topics/working-with-agents/rss.xml) — A dozen open conversations can turn a person into a full-time messenger. These notes follow one assignment through delegation, handoff and follow-up, with a decision for the human at each step.

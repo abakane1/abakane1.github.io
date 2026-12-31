@@ -1,1 +1,495 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>AI 与管理 · 赵祖亮</title><description>团队用上 AI 之后，管理者怎样决定钱花在哪儿、哪些工作值得改、谁来认领判断？这组文章从一张报销单谈起。</description><link>https://doubixie.com/zh/topics/ai-at-work/</link><language>zh-CN</language><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://doubixie.com/zh/topics/ai-at-work/rss.xml"/><item><title>优势、系统、实践——AI时代管理者该怎么画那张图</title><link>https://doubixie.com/zh/essays/six-ways-to-start-adopting-ai/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/six-ways-to-start-adopting-ai/</guid><description>导言：AI转型规划，网上说法五花八门——先建知识库、先搭算力、先推智能体。</description><pubDate>Thu, 28 May 2026 00:00:00 GMT</pubDate></item><item><title>点火之后——AI时代管理者为什么必须画那张图</title><link>https://doubixie.com/zh/essays/after-ignition-draw-the-map/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/after-ignition-draw-the-map/</guid><description>好几个群里小伙伴看了Token先行文章，也把报销政策发了出去。</description><pubDate>Wed, 13 May 2026 00:00:00 GMT</pubDate></item><item><title>依赖还是进化？——AI时代管理者的能力体检</title><link>https://doubixie.com/zh/essays/ai-era-management-dependence-or-growth/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/ai-era-management-dependence-or-growth/</guid><description>上次聊了，AI时代管理者的第一动作是发铲子——给团队报销Token费用。</description><pubDate>Thu, 07 May 2026 00:00:00 GMT</pubDate></item><item><title>年轻人正在上桌——AI时代管理者必须看见的新规则</title><link>https://doubixie.com/zh/essays/younger-colleagues-are-taking-a-seat-at-the-table/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/younger-colleagues-are-taking-a-seat-at-the-table/</guid><description>但现在AI一上来，实习生用AI跑出来的竞品分析，比干了五年的人手动做的还全。」我说：「你说的这个问题，是他手里的旧标尺，量不了新的人了。</description><pubDate>Wed, 06 May 2026 00:00:00 GMT</pubDate></item><item><title>Token先行——AI时代管理者的第一动作</title><link>https://doubixie.com/zh/essays/reimburse-tokens-first/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/reimburse-tokens-first/</guid><description>最近和几个搞企业内部AI赋能的伙伴在群里聊，大家都很关注——&quot;从哪下手。</description><pubDate>Fri, 01 May 2026 00:00:00 GMT</pubDate></item><item><title>当你的老板是一个算法</title><link>https://doubixie.com/zh/essays/when-your-boss-is-an-algorithm/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/when-your-boss-is-an-algorithm/</guid><description>前阵子，再帮一个企业的人事部门，搭一个人事智能数字员工。</description><pubDate>Thu, 30 Apr 2026 00:00:00 GMT</pubDate></item></channel></rss>
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>AI 与管理 · 赵祖亮</title><description>团队用上 AI 之后，管理者怎样决定钱花在哪儿、哪些工作值得改、谁来认领判断？这组文章从一张报销单谈起。</description><link>https://doubixie.com/zh/topics/ai-at-work/</link><language>zh-CN</language><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://doubixie.com/zh/topics/ai-at-work/rss.xml"/><item><title>优势、系统、实践——AI时代管理者该怎么画那张图</title><link>https://doubixie.com/zh/essays/six-ways-to-start-adopting-ai/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/six-ways-to-start-adopting-ai/</guid><description>导言：AI转型规划，网上说法五花八门——先建知识库、先搭算力、先推智能体。</description><pubDate>Thu, 28 May 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<blockquote>
+<p><strong>系列：「AI时代管理者的必修课」第⑤篇</strong></p>
+</blockquote>
+<p><strong>导言</strong>：AI转型规划，网上说法五花八门——先建知识库、先搭算力、先推智能体。都对。但对的那个人不是你。关键不是别人从哪出发，是你手里有什么牌。这篇文章给你六个入口，对号入座就行。</p>
+<hr>
+<p>第四篇发出去之后，有个朋友私信我，说了一段话让我印象很深。</p>
+<p>他说：“你说的五个方向我记住了。但我还是不知道怎么开始，总不能把五个方向抄下来吧？”</p>
+<p>我去搜了一下”AI转型规划怎么做”。某大厂白皮书说：第一步，建设企业级知识库。某咨询公司说：必须先搭算力底座，否则后面全白搭。某自媒体说：智能体是核心，没有智能体等于没转型。还有人说：人才最重要，先培训全员AI素养。某厂商说：买我们的平台，一站式解决。</p>
+<p>我说，每一句话都对。但对的那个人不是你，是他自己。</p>
+<p>这些建议背后有一个共同的假设：<strong>所有人都应该从同一个起点出发。</strong> 你的单位跟华为一样，你的团队跟阿里一样，你的预算跟字节一样。这个假设本身就是最大的问题。</p>
+<p>你的起点在哪？</p>
+<hr>
+<h2>一、优势：六个入口，你的第一刀在哪？</h2>
+<p><a href="https://mp.weixin.qq.com/s/a76wuAHHc-SyR4aQIKJXHQ">上一篇文章</a>我说过这个观点。AI转型能切的角度，跑不出六个维度：</p>
+<p><strong>知识。算力平台。智能体。人。产品。组织保障。</strong></p>
+<p>起点怎么选，关键不是你缺什么——是你已经有什么。</p>
+<h3>1、组织保障：什么都不干，先让一把手进场</h3>
+<p>前五个维度，你可能一个一个看下来，发现都不太对得上。知识管理？没成体系。平台？不多也不强。智能体？还没想过。年轻人？还行但不知道从哪带。产品？我们没有对外输出的产品线。</p>
+<p>那怎么办？你只有一件事要做：<strong>让一把手进场。</strong></p>
+<p>麦肯锡，全球最顶级的咨询公司，他们推AI是从什么开始的？不是从”全员培训”，不是从”搭算力平台”，是从Lilli——一个内部AI知识助手——开始的。</p>
+<p>但Lilli不是IT部门搞出来的，是一个叫QuantumBlack的AI部门做的。这个部门什么配置？直接向全球管理合伙人汇报，预算独立，团队独立。</p>
+<p>一把手亲自站台。</p>
+<p>如果只是IT部门的一个项目——会是什么结果？预算要打报告、人手要跟别的项目抢、推到一半领导换了、项目就搁置了。</p>
+<p>这种故事你听得还少吗？</p>
+<p>AI转型最怕的不是技术不行。是<strong>推力在，定力不在。</strong> 大家热火朝天干了三个月，领导没单独为这事开过一次专题会。时间一长，大家也就散了。</p>
+<p>让一把手知道这件事有多重要——不是发个通知、转发一篇文章那种”知道”。是让他愿意为这件事专门开一次会、专门听一次汇报、每隔一段时间专门问一句”进度怎么样”的那种知道。</p>
+<p>其他五个维度先不动都行。但你得确保当你找到切入点的时候，有人给你撑腰。</p>
+<h3>2、知识：让AI能看懂</h3>
+<p>如果你发现自己单位知识管理其实跑得不错，成果有归档、制度有汇编、案例有收集。那你的起点大概率在这里。</p>
+<p>但你要先明白：<strong>给人看的知识库，和给AI吃的知识库，长得不一样。</strong></p>
+<p>给你举个例子。很多单位的文件为了排版好看——标题用艺术字，正文分栏，图表嵌在文本框里。人看着舒服。AI呢？读到的是乱码。你试过把一份排版精美的PDF丢给AI让它总结吗？它会告诉你”本段内容无法识别”。</p>
+<p>给AI用的知识库要做三件事。</p>
+<p>第一，<strong>切片</strong>。一份200页的报告，AI不是一次读完的。你要把它切成一小块一小块——每块500字左右，让AI能精准定位到”你说的那个数据在哪一段”。</p>
+<p>第二，<strong>去格式化</strong>。把排版扔掉。AI不需要封面、不需要页眉页脚、不需要字体颜色。它只需要纯文本。那些为了好看加的东西，在AI眼里全是噪音。</p>
+<p>第三，<strong>打标签</strong>。切完的每一块，要告诉AI”这段讲的是什么”。不是说”第三章第二节”，是说”这是一个关于xx省数字经济政策的分析段落，时间跨度2019-2023年”。标签打好了，AI才知道在什么场景下调用哪一块。</p>
+<p>这三件事都不需要买新设备、不需要搭新平台。你只是把手头已有的资料，换一把刀切了一下。</p>
+<p>只是之前炒菜，现在要做刺身——刀工变了。<strong>不是缺知识，是知识没切成AI能吃的样子。</strong></p>
+<h3>3、算力平台：别买GPU，买Token和Agent平台</h3>
+<p>算力这个维度，有一个最典型的错误——一说”我们要搞AI”，第一反应是<strong>买GPU。</strong></p>
+<p>“先整几块H100。不行就国产卡。再不行租云GPU。“然后呢？卡到了，不知道拿来干什么。跑两个开源模型试试，发现没人会用。扔在机房里吃灰。</p>
+<p>这不是段子。是真的。</p>
+<p>算力不是自己买GPU。对绝大多数组织来说，算力就是<strong>买API Token。</strong></p>
+<p>你不需要自己跑模型。你不需要调CUDA版本。你不需要担心显存不够。你只需要一个API Key，按量付费。算力变成了一项公共事业——跟水电一样，拧开水龙头就有。</p>
+<p>但光有Token不够。Token是燃料，你还得有一个<strong>引擎</strong>——一个通用的AI Agentic平台。</p>
+<p>什么叫通用Agent？就是一个能理解你现有系统、能在上面干活的AI。市面上很多，龙虾、悟空都可以算进来。Agent和你的系统打通，它读懂了，然后直接帮你干活了。</p>
+<p>这才是算力平台该做的事。不是买一堆显卡跑模型，是<strong>把算力变成能读懂你系统、能帮你操作系统的通用Agent平台。</strong></p>
+<h3>4、智能体：帮一个人解决一个问题</h3>
+<p>如果你们建设了一堆的数字场景，这时候你要做的是<strong>从具体场景里挑一个最痛的，做一个智能体。</strong></p>
+<p>什么叫”最痛”？就是那个事，每天有人在干，干了之后觉得”我为什么要花时间干这个”。客服部门每天回答一样的咨询，研究部门每周要写行业动态综述，行政人员每月要汇总各部门的工作进度。挑一个。</p>
+<p>做一个智能体搞定它。</p>
+<p>为什么从这个角度切入？因为<strong>见效快，阻力小。</strong> 你不跟任何人讲我们要搞AI转型——你只是帮一个部门解决了一个具体问题。那个人用上了，旁边的人看到了，自然会问”能不能帮我们也做一个”。</p>
+<p>一个场景跑通，再切下一个。这不是”统一思想再行动”，是<strong>一个一个人、一个一个场景、一个一个智能体</strong>，滚雪球滚出来的。</p>
+<h3>5、人：给笔预算，让他们先玩起来</h3>
+<p>有一类单位——团队年轻，对新东西接受快。但不知道往哪使劲。</p>
+<p>这种单位，你让它从”知识”切，它没有成体系的知识管理。从”平台”切，系统还不够多。从”智能体”切，连场景都还没摸清楚。</p>
+<p>但它的优势是什么？<strong>人。</strong> 那就从人开始。</p>
+<p>最简单的方式：<strong>给每人一笔Token预算，然后说一句话——“你们部门这个季度用AI干成了一件事，就算数。”</strong></p>
+<p>前面讲太多了。关键就一句：<strong>不是先教会他们怎么用AI，是先让他们有一个理由去试。</strong> 试出来了，自然会有人变成那个”能把业务问题翻译成AI能听懂的”人。</p>
+<h3>6、产品：加一层AI新形态</h3>
+<p>这是一种很特别的情况——但恰恰被很多人忽略了。</p>
+<p><strong>如果你本来就在卖数据、卖报告，你有内容产出，客户在为你的专业输出买单——你的起点在产品。</strong></p>
+<p>怎么做？不是推倒重来做个AI产品公司。是在你已有的产品线上，加一个AI层。</p>
+<p>你卖行业分析报告——加一个AI问答，让客户对着你的报告直接提问。过去三年这个行业的增长率是多少？AI直接定位到报告里的相关段落，甩给他答案。客户不需要翻几十页PDF。</p>
+<p>你卖数据库——让客户用大白话搜数据。“浙江省人口超过500万的区县有哪些？“不用学SQL，直接问就行。</p>
+<p>你不需要变成一家AI公司。你的护城河还是你的专业内容——<strong>AI是放大器，不是替代品。</strong></p>
+<hr>
+<h2>二、系统：时刻记得，还有五刀等着你</h2>
+<p>写到这，你可能觉得找到一个入口就完事了。不对。</p>
+<p>你从人的维度切入，年轻人玩起来了。玩着玩着他们会问你三个问题：Token用完了怎么办？之前的报告能不能喂给AI？我做出来的东西怎么给别人用？</p>
+<p><strong>另外五个维度迟早来找你。</strong></p>
+<p>这就是系统论。你切的是一块板，但你心里必须装着整张图。</p>
+<p>不是说”这个做完做那个”。是说——<strong>你选了一个入口，但你知道另外五个方向迟早要接上去。</strong> 区别只是被拉动的顺序不一样。</p>
+<p>你从人切入，可能是”人→平台→知识→产品→智能体→组织保障”。你从知识切入，可能是”知识→平台→智能体→人→产品→组织保障”。顺序不同，但六个一个都跑不掉。</p>
+<p><strong>它是一张网，不是一条链。从任何一个节点进去，最终都要走到其他五个。</strong></p>
+<hr>
+<h2>三、实践：跑起来，再调</h2>
+<p>最后一个问题你们肯定会问：怎么知道切入之后，下一个该切哪个？</p>
+<p>答案是：别想。跑起来再说。</p>
+<p>三个月前你可能觉得”平台是最大的短板”。你卯足劲搭底座、买算力、上模型。跑了一段时间发现——底座搭好了，没人用。不是底座不行，是没有人知道”这个底座能干什么”。缺少的是那个第一个跑去用的人，一个先锋。</p>
+<p>好，那自然就知道：你得先找几个愿意试的，让他们跑起来。跑出效果了，旁边的人自然跟着来。</p>
+<p>反过来，你从人切入，第一批先行者已经跑起来了。然后他们告诉你：Token不够用了、每次用都要手动复制粘贴太麻烦了、三个平台来回切换效率太低。这时候你自然知道——下一个该接平台。</p>
+<p><strong>不是推翻之前的判断。是跑的过程中，新的缺口自己浮出来了。</strong></p>
+<p>这就是实践论。不是先把六年规划写好、锁进抽屉、以后照着执行。是<strong>跑三个月，重新掀一次盖子。</strong> 看看数据还散不散、平台接了多少算力、人才多了几个、一把手这次开会了没。</p>
+<p>缺口清单会变——你在哪个维度加把劲、哪个维度收一收，答案不在会议上，在跑出来的信号里。</p>
+<hr>
+<h2>四、写在最后：一张表，帮你对号入座</h2>
+<table>
+<thead>
+<tr>
+<th>你有的东西</th>
+<th>你的入口</th>
+<th>第一刀怎么切</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>资料多、有归档</td>
+<td><strong>知识</strong></td>
+<td>切片、去格式化、打标签——把给人看的资料改成给AI吃的</td>
+</tr>
+<tr>
+<td>OA、ERP等系统已上</td>
+<td><strong>Token和Agent平台</strong></td>
+<td>在已有系统上加AI，让AI可以无缝进入</td>
+</tr>
+<tr>
+<td>业务场景多、痛点明确</td>
+<td><strong>智能体</strong></td>
+<td>挑一个最痛的场景，做一个智能体——帮一个人解决一个问题</td>
+</tr>
+<tr>
+<td>年轻人多、接受快</td>
+<td><strong>人</strong></td>
+<td>给Token预算，让他们先玩起来——试出先行者</td>
+</tr>
+<tr>
+<td>有数据/报告产品线</td>
+<td><strong>产品</strong></td>
+<td>在已有产品上加AI层——AI问答、自然语言查询</td>
+</tr>
+<tr>
+<td>以上都不太对得上</td>
+<td><strong>组织保障</strong></td>
+<td>先让一把手进场——专门开一次会、专门听一次汇报</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<p>回过头看一眼自己。你最长的板在哪？</p>
+<p>从那里切。</p>
+<p>切下去之后别停。跑着跑着，另外五个维度自己会来找你。</p>
+<p><strong>规划不是定一条路。是找到自己的入口，然后把剩下的一条一条接上去。</strong></p>
+<p><strong>别人的起点不是你的起点。你的长板才是。</strong></p>
+<p><strong>别想了。掀开盖子，切第一刀。</strong></p>
+<hr>
+<blockquote>
+<p><strong>下一篇预告</strong>：六个维度，从哪个开始讲？从最底下那一个——不管你从哪个入口切入，知识库是所有人都绕不过去的地基。下一篇，筑基工程。</p>
+</blockquote>
+<hr>
+<p><em>修订版 | 2026-05-26</em></p>
+<p><a href="https://doubixie.com/zh/essays/six-ways-to-start-adopting-ai/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fsix-ways-to-start-adopting-ai%2F">私密留言</a></p>]]></content:encoded></item><item><title>点火之后——AI时代管理者为什么必须画那张图</title><link>https://doubixie.com/zh/essays/after-ignition-draw-the-map/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/after-ignition-draw-the-map/</guid><description>好几个群里小伙伴看了Token先行文章，也把报销政策发了出去。</description><pubDate>Wed, 13 May 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<blockquote>
+<p><strong>「AI时代管理者的必修课」系列 第四篇</strong></p>
+</blockquote>
+<hr>
+<p>好几个群里小伙伴看了Token先行文章，也把报销政策发了出去。</p>
+<p>然后有一些有趣的反馈：</p>
+<p>发的时候其实心里没底。不知道多少人会用、会不会变成摆设、财务那边接不接得住。</p>
+<p>结果呢？确实跑起来了。</p>
+<p>报销单据哗哗地进。有人买glm会员写代码，有人充飞书会员做知识库，有人开Kimi做PPT。领导也觉得不错——“这事推起来了。”</p>
+<p><img src="https://doubixie.com/essays/after-ignition-draw-the-map/figure-01.png" alt="配图 1：报销单据哗哗地进"></p>
+<p>群里洋溢着看谁Token烧得多的对话。</p>
+<p>过了几天，领导来问：“咱们AI转型到什么程度了？Token都去哪里了？”</p>
+<p>愣了。然后发现——<strong>答不上来。</strong></p>
+<p>不是不努力。是真没有。</p>
+<p>跑下来，有的是什么？一堆报销单据、各干各的工具清单、几份个人写的AI使用心得。</p>
+<p>唯独没有一张能回答”我们在哪、要往哪去、中间有几个驿站”的图。</p>
+<p>那天下午我在办公室坐了很久，脑子里来回就一句话：</p>
+<p><strong>先干起来是对的，但干着干着发现——没有地图，你连”干到什么程度了”都说不清楚。</strong></p>
+<hr>
+<h2>一、先干起来，确实是唯一的入场券</h2>
+<p>先说前半句：先干起来没毛病。</p>
+<p>群里也有些小伙伴，现在还卡在”等上级发文”——谁牵头、谁出钱、用什么平台，每个问题都能讨论三个月。而这边，三个月的Token报销跑下来，已经能回答三个问题。</p>
+<p><strong>第一，阻力在哪。</strong> 是”大家不愿意用”？看看多少人来报销就知道了。是”财务报销流程卡”？看看报销审批被打回来的次数就知道了。这些东西，和坐在会议室里讨论”推进AI转型的困难”，是完全不同的认知。</p>
+<p><strong>第二，先行者是谁。</strong> 年轻人先上手了。不是上面指定的，是自己摸出来的。这些人是谁、在哪个部门、用AI在干什么——几个月的数据全告诉你。不需要调研，不需要填表。<strong>用量即需求。</strong></p>
+<p><strong>第三，用量是最真实的需求地图。</strong> Token消耗数据摆在那——谁在大量用、用在什么场景、什么时间段用量高峰——这些东西比任何调研问卷都诚实。一个人填问卷说”我很喜欢kimi”，和他一个月烧了500块钱deepseek Token，是两回事。</p>
+<p>所以先干起来，不是口号。是一个冷冰冰的管理事实：</p>
+<p><strong>没跑起来，连”问题清单”都列不出来。</strong></p>
+<p><img src="https://doubixie.com/essays/after-ignition-draw-the-map/figure-02.png" alt="配图 2：第三，用量是最真实的需求地图"></p>
+<p>但问题来了——干了，然后呢？</p>
+<hr>
+<h2>二、撞上三个盲区</h2>
+<p>“只干不想”会撞上什么？三个盲区。</p>
+<p><strong>第一个盲区：方向散了。</strong></p>
+<p>自己买工具、自己建流程。A部门用glm，B部门用qwen，C部门用Kimi。三个月后发现：全院用了七八个平台，数据互不打通，经验传不开。</p>
+<p>你问A部门”好用吗”，他说”挺好”；</p>
+<p>你问B部门”怎么样”，他说”也不错”。</p>
+<p>但你问”那全院统一用哪个”，没人能回答。</p>
+<p>这不是信息孤岛——这是<strong>信息群岛</strong>。每个岛上都有人，但岛和岛之间没有桥。</p>
+<p><strong>第二个盲区：成果看不见。</strong></p>
+<p>个人用AI写了报告、做了分析，但成果留在个人电脑里。组织层面看不到”AI到底帮了什么”。领导问”效果怎么样”，只能回答”大家反馈挺好的”——这句话翻译过来就是”我不知道”。</p>
+<p>不是故意敷衍。是真没数据。三个月的报销单只能告诉你”钱花在哪”，不能告诉你”花了钱产出了什么”。就像你去超市买了菜，小票能告诉你买了什么，但小票不能告诉你做出来的菜好不好吃。</p>
+<p><strong>第三个盲区：资源有没有花对。</strong></p>
+<p>Token报销花了钱，但花在哪、值不值，没有评估标准。有人买会员是为了写周报——一个月两百块，省了半小时；</p>
+<p>有人是为了做深度研究——一个月五百块，产出了一份被领导表扬的报告。成本收益完全不对等。</p>
+<p><img src="https://doubixie.com/essays/after-ignition-draw-the-map/figure-03.png" alt="配图 3：有人是为了做深度研究——一个月五百块，产出了一份被领导表扬的报告"></p>
+<p>但问题是：<strong>没有人能说出一句话——钱花对了没？</strong></p>
+<p>不是不想说。是没有标准。没有标准就没有比较，没有比较就没有判断，没有判断——这些钱就只是一串数字，不是一笔投资。</p>
+<hr>
+<h2>三、盲区背后，是”规划”两个字长错了样子</h2>
+<p>这三个盲区看起来是数据问题、流程问题、评估问题。</p>
+<p>但再深一层，是<strong>认知问题</strong>。不是技术问题，是脑子里”规划”这两个字，长错了样子。</p>
+<p>AI转型的规划长什么样？我觉得得有四个对比：</p>
+<p><strong>第一，规划不是PPT，是一套能跑起来的机制。</strong></p>
+<p>PPT是给人看的。机制是让人干的。什么叫机制？就是你知道这个月要干什么、下个月要交出什么、谁在干、干到哪了、卡在哪里。不需要打开PPT才知道——<strong>进度是活的</strong>，不是死的。</p>
+<p><strong>第二，规划不是定死三年不变，是搭骨架——每季度可以调骨位。</strong></p>
+<p>蓝图思维是画好了不能改的。骨架思维是什么？大框架立住，细节每季度调。比如未来三年要建知识库、搭算力平台、推数字员工、出创新产品、养人才梯队——这五个方向是骨架。但每个季度谁先上、谁收一收、预算往哪倾斜——这些是骨位，可以调。</p>
+<p>不是定死，是<strong>立住</strong>。</p>
+<p><strong>第三，规划不是上面分任务下面执行，是谁行谁上。</strong></p>
+<p>传统的规划逻辑是：上面把任务拆好、分下去、下面照着干。但在AI转型这件事上，上面其实也不知道怎么干。怎么办？<strong>揭榜挂帅。</strong> 把任务挂出来，谁觉得自己能行谁上。不是”你是这个部门的所以你来干”，是”你干过类似的事所以你来干”。</p>
+<p><strong>第四，规划不是年终算总账，是每月晒、每季度评。</strong></p>
+<p>你等到年底再算账，黄花菜都凉了。规划要能跑起来，必须有一个机制让没跑的部门自己脸红——<strong>每个月把进度晒出来</strong>。不是发奖金，是公开透明。谁在跑、谁在走、谁还在原地——大家心里都有数。</p>
+<p>这四个误区破了，AI转型的规划的样子才清晰起来。</p>
+<hr>
+<h2>四、从报销单据到任务清单</h2>
+<p>说回那个下午。</p>
+<p>坐在办公室里，我脑子里来回转的就是这四个对比。然后我做了一件事：把群里面大家反馈的工具清单、零星反馈，全部摊开。<strong>从里面找骨架。</strong></p>
+<p>找出来的骨架是什么？五个方向：</p>
+<ol>
+<li><strong>知识库</strong>——最大的痛点是”AI不知道我们单位有什么”。没有知识库撑着，AI只能当通用工具用，没法干专业活。</li>
+<li><strong>算力平台</strong>——大家各自买会员，钱花了但不成体系。需要一个统一的AI能力平台，让大家”拎包入住”。</li>
+<li><strong>智能体和数字员工</strong>——有人用AI写周报，有人用AI做研究。但没人做出一个”能替大家干活”的东西。从”自己用”到”替组织用”，这个坎要过。</li>
+<li><strong>创新产品</strong>——知识库是往里存的，产品是往外输出的。能不能让AI帮单位产出一批”以前做不到”的东西？</li>
+<li><strong>人才梯队</strong>——技术可以买，人只能养。谁能把业务问题翻译成AI能听懂的？谁来做原型？谁来培训全员？这三层人，缺一层都跑不起来。</li>
+</ol>
+<p><img src="https://doubixie.com/essays/after-ignition-draw-the-map/figure-04.png" alt="配图 4：1. 知识库——最大的痛点是&#x22;AI不知道我们单位有什么&#x22;"></p>
+<p>五个方向。就是一张<strong>任务清单</strong>——每项挂到具体人，每季度看进度，每月晒出来。</p>
+<p>最妙的是什么吗？这五个方向，我们老大其实一开始就点过。但那个时候只觉得”领导站得高”。</p>
+<p>跑了三个月，撞了三个盲区，回头一看——<strong>原来路就在那。</strong> 不是谁发明了这五个方向，是实践把答案逼出来了。</p>
+<hr>
+<h2>五、点火和看路，缺一不可</h2>
+<p>所以回到一开始那个问题：<strong>先干了，为什么还要掉头做规划？</strong></p>
+<p>不是掉头。</p>
+<p>是先点火，再看路。火不能停——停了就凉了。但路不能不看——看了才知道油箱够不够开到下一站。</p>
+<p>三个月的实践证明了”这事值得做”。规划回答的是”这事怎么做才能不烂尾”。</p>
+<p>如果你已经让团队开始用AI了——很好，你已经完成了最难的第一步。但如果你回答不了”三个月后用AI干成了什么”——<strong>该画那张图了。</strong></p>
+<p>那张图不漂亮。不是PPT。是一张能让你在季度会上说清楚”我们到了哪一站、下一站什么时候到、谁在开车、油箱还有多少”的东西。</p>
+<p><img src="https://doubixie.com/essays/after-ignition-draw-the-map/figure-05.png" alt="配图 5：如果你已经让团队开始用AI了——很好，你已经完成了最难的第一步"></p>
+<p>点火和看路，缺一不可。</p>
+<hr>
+<blockquote>
+<p><strong>下一篇预告</strong>：规划的框架从哪来？不是拍脑袋列方案——先诊断，再开药方。下一篇讲怎么做一个四维诊断，让缺口清单自己浮出来。</p>
+</blockquote>
+<p><a href="https://doubixie.com/zh/essays/after-ignition-draw-the-map/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fafter-ignition-draw-the-map%2F">私密留言</a></p>]]></content:encoded></item><item><title>依赖还是进化？——AI时代管理者的能力体检</title><link>https://doubixie.com/zh/essays/ai-era-management-dependence-or-growth/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/ai-era-management-dependence-or-growth/</guid><description>上次聊了，AI时代管理者的第一动作是发铲子——给团队报销Token费用。</description><pubDate>Thu, 07 May 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<blockquote>
+<p><strong>「Token先行」系列 第三篇</strong></p>
+</blockquote>
+<hr>
+<p>上次聊了，AI时代管理者的第一动作是发铲子——给团队报销Token费用。</p>
+<p>铲子发了。然后呢？</p>
+<hr>
+<h2>一、AI依赖？</h2>
+<p>五一放假期间，和一个做电商的朋友吃饭，跟我说了一件事。</p>
+<p>他说：「新来的两个实习生，我让他们用AI先搜一下竞品卖点。搜了半天，出来的东西完全没法用。不是AI搜得不好——是他们根本不知道怎么跟AI提要求，也不知道搜出来的东西里什么有用、什么没用。」</p>
+<p>我说：「这也是，他不懂行业。」</p>
+<p>他接着说了一句让我更意外的话——</p>
+<p>「那些已经会用AI的老员工，要是现在把AI拿走让他们手动搜，未必比实习生强。」</p>
+<p>他说：「我当时心里咯噔一下。我们公司整体的能力，是不是在往下掉？」</p>
+<p>这个问题，我自己也想了很久。以下是这段时间的思考和探索。</p>
+<hr>
+<h2>二、器官还是拐杖？往前看才知道</h2>
+<p>我在《你是在用agent扩展自己，还是在逃避自己》聊过：</p>
+<p>agent不是你的工具，是你的新器官，就是你团队进化之后的样子。</p>
+<p>你不会问「没有搜索引擎能不能做研究」，不会问「没有PPT能不能做汇报」，因为这些工具早就长在工作方式里了。</p>
+<p><strong>真正的检验标准不是往回去看——拿走它，看还剩多少。是往前面看：有了它之后，你做出了什么以前做不出的判断？看到了什么以前看不到的维度？</strong></p>
+<p><strong>所以关键根本不在于是不是天天用AI。在于用AI之后，你的判断力有没有变强。</strong></p>
+<p>对于团队，要去检验。</p>
+<hr>
+<p><img src="https://doubixie.com/essays/ai-era-management-dependence-or-growth/figure-01.png" alt="配图 1：所以关键根本不在于是不是天天用AI"></p>
+<h2>三、一场能力体检怎么做</h2>
+<p>如果你是带团队的人，建议直接落地这三条。</p>
+<p><strong>第一，AI省下来的时间，必须用来做以前做不到的事。</strong></p>
+<p>AI把三小时的活压到十分钟，省下的两小时五十分钟不是让你更快地做下一件事，那会把人卷死。</p>
+<p>是让你去碰那些原来没精力碰的事。</p>
+<p>比如做行业分析，原来只能在一个点上深挖——时间就这么多。有了AI之后，可以从这个点往上下游延伸：上游的供应链逻辑、下游的渠道变化、横向的竞品打法。从「点专家」变成了能在整条链上做判断的人。</p>
+<p>又比如，原来只会做研究，AI+之后成了IP，能讲课，能直播，能写书，还会运营。</p>
+<p>这才是AI真正的放大。</p>
+<p>省下来的时间没有向上分配，就是变相的能力萎缩。</p>
+<p><strong>第二，AI给的答案，必须有一个人说「我认」。</strong></p>
+<p>AI可以给你十个方案、十个角度。但最终必须有一个人站出来说：我判断，就这个方向。</p>
+<p>我见过一个团队，AI出了分析，大家围着讨论。但所有人都在聊「AI是这么说的」「AI推荐这个」。方案推下去了，没有人真正认领这个判断。</p>
+<p>久而久之，团队里没有一个人能独立判断。所有人都变成了AI的中转站。</p>
+<p>这不是审批流程。是逼着至少一个人的判断力在生长。「我认」这两个字，就是管理者的底线。</p>
+<p><strong>第三，每周必须有一块「无AI时间」。</strong></p>
+<p>不管AI用得多熟练，每周至少留个半天。</p>
+<p>关掉所有AI，只用笔和纸，</p>
+<p>选一个题目，大家头脑风暴。</p>
+<p>不是为了复古，是为了激活自己。</p>
+<p>AI再强，有些东西它现在还做不到——</p>
+<p>你摸到一份材料时，那种「这个数字不对」的直觉，</p>
+<p><img src="https://doubixie.com/essays/ai-era-management-dependence-or-growth/figure-02.png" alt="团队成员承担决策责任的插图"></p>
+<p>你看到一条新闻时，那种「背后可能还有别的原因」的嗅觉，</p>
+<p>你和人聊完一场之后，脑子里冒出来的那个联想。</p>
+<p>这些东西没有数据、没有逻辑、没有token，但你身上有。</p>
+<p>每周留半天不用AI，不是为了证明你比AI强。是为了不让自己忘记——你和你的团队身上有一些AI解释不了的东西。</p>
+<hr>
+<p>说到底，AI不会让你的团队变笨。</p>
+<p>让团队变笨的，是你怎么用AI。</p>
+<p>把它当器官，它就长在你身上。把它当拐杖，离了它你就不会走路。</p>
+<p>别往回看。</p>
+<p>往前看。</p>
+<p>你用AI的困惑，欢迎评论区或私信讨论。</p>
+<p><a href="https://doubixie.com/zh/essays/ai-era-management-dependence-or-growth/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fai-era-management-dependence-or-growth%2F">私密留言</a></p>]]></content:encoded></item><item><title>年轻人正在上桌——AI时代管理者必须看见的新规则</title><link>https://doubixie.com/zh/essays/younger-colleagues-are-taking-a-seat-at-the-table/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/younger-colleagues-are-taking-a-seat-at-the-table/</guid><description>但现在AI一上来，实习生用AI跑出来的竞品分析，比干了五年的人手动做的还全。」我说：「你说的这个问题，是他手里的旧标尺，量不了新的人了。</description><pubDate>Wed, 06 May 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>看到群里一个带团队的小伙伴在诉苦。他说：「我现在有点不知道怎么招人了。以前招人看经验——干过几年、做过几个项目。但现在AI一上来，实习生用AI跑出来的竞品分析，比干了五年的人手动做的还全。经验这个标准，是不是废了？」我说：「你说的这个问题，是他手里的旧标尺，量不了新的人了。」</p>
+<hr>
+<h2>一、经验曾经是一堵墙</h2>
+<p>我们很多人心里是有一个成长关键词，是”熬”。熬年头、攒经验、攒到一定量，你才有发言权。谁的行业积累厚，谁说了算。</p>
+<p>这个逻辑不只在咨询行业。在所有知识密集的组织里都一样——你刚进来，前面排着一群干了十年的人。他们手里有案例、有关系、有「见过一百个方案之后那种直觉」。这些是你没有的，也是短期内不可能有的。</p>
+<p>所以你得等。等人教你。等人给你机会。等前面的人升上去、退下去，你才有可能往上走。</p>
+<p>这条路上，经验就是墙。墙里的人坐着位置，墙外的人等着爬。</p>
+<p>但AI做了一件事——它把这堵墙拆了。</p>
+<p>以前初级顾问花两周做的行业分析，AI两小时出初稿。以前跟师傅熬十年才能碰的判断框架，打开豆包直接问。以前靠二十年攒出来的直觉，AI在数据里帮你回测了一百遍。</p>
+<p>经验不再稀缺。经验成了水和电——谁打开都有。</p>
+<p>这件事对谁冲击最大？不是年轻人。是那些靠经验壁垒坐着位置的人。</p>
+<p>你那个干了二十年的优势，和一个会用AI的年轻人调出来的分析，差距在迅速缩小。不是年轻人变强了，是你的护城河被填平了。</p>
+<p>这不是技术问题，是话语权的问题。</p>
+<hr>
+<h2>二、行业已经在拆墙了</h2>
+<p>看几个我所在的咨询行业正在发生的事。</p>
+<p><strong>毕马威（KPMG），四大之一。</strong> 去年11月，Business Insider报道：KPMG在培训初级顾问管理AI智能体团队。不是AI管他们——是他们管AI。以前初级顾问干的搜集资料、建模、画PPT，全是给上面的人当手脚。现在AI把这些全接了，初级顾问直接上战略位——管AI、出判断、扛结果。</p>
+<p>全球AI劳动力负责人的原话：<strong>把年轻人从执行层解放出来，让他们更早站上决策位。</strong></p>
+<p>这句话翻译一下就是：以前你要熬十年才能坐上的位置，现在你可以直接跳上去。</p>
+<p><strong>Strat-Bridge，咨询行业分析机构。</strong> 去年一份报告写得很直白：旧咨询的「金字塔模型」在崩塌。靠大量初级分析师堆效率的底座，AI一刀削掉了。他们担心合伙人培养管道会枯竭。</p>
+<p>但他们真正该担心的不是管道。是那些坐在管道顶端的人——他们的位置，是靠底座撑着才那么高的。底座没了，他们凭什么还在上面？</p>
+<p><strong>LinkedIn上有一条预测，我觉得把底牌掀了。</strong> 一个行业分析师写：「会用提示词的初级分析师，2026年将超过所有不用AI的高级分析师。」</p>
+<p>这句话不是在预言年轻人的逆袭。是在宣告：经验护城河，干了。</p>
+<hr>
+<h2>三、如果你是那个年轻人，现在就这么走</h2>
+<p>前面说的是旧秩序在塌。下面说，怎么在新秩序里走上去。</p>
+<p><img src="https://doubixie.com/essays/younger-colleagues-are-taking-a-seat-at-the-table/figure-01.png" alt="AI 对传统咨询金字塔的影响"></p>
+<p>AI是你面前最好的一条阶梯。但前提是，你知道怎么踩。</p>
+<p><strong>第一层台阶：会用AI，比一般人都要会用。</strong></p>
+<p>把活干明白。AI搜资料、出报告、做分析——基本功要扎实。你不用了解AI最前沿的技术，但是AI工具要了然于胸。这一层不需要天赋，需要手熟。每周问自己一次：这周用AI做了什么以前做不到的事？不是为了交差，是让自己看到自己在变。</p>
+<p>AI已经把经验这条起跑线拉平了。你现在能接触的信息、能调用的框架、能比对的案例，不比干了十年的人少，差的不是知识，是你要会用。</p>
+<p><strong>第二层台阶：敢判断，让你的判断跳出来。</strong></p>
+<p>AI给了十个方案。你敢不敢说「我判断，第三个最对」？</p>
+<p>这一层最难跳。年轻人最常犯的错，不是不会，是「等」。等我再干两年。等我熬到那个位置。等我把这个领域吃透了再发言。</p>
+<p>但正是在这个点，分出人了——大多数人停在第一层当AI的操作工，少数人跳上去，敢在AI的分析之上，加一句自己的方向。</p>
+<p>哪怕初级的、不成熟的、后来被证明是错的——没关系。判断力不是等来的，是一次一次「我的判断是」练出来的。等你练出来了，上面的人会看到的。</p>
+<p><strong>第三层台阶：能带AI团队。</strong></p>
+<p>到了这一层，质变发生了——你不再是一个人在干活。</p>
+<p>AI是你的研究员、你的分析师、你的文案、你的剪辑师，同时开工、同步推进。以前你一个人一天只能干一件事，现在你的AI军团同时在跑五件、十件。以前你累死累活一周出一份报告，现在你设计好分工，军团帮你出三份，你只需要验收、调整、注入你的判断。</p>
+<p>你不是在用AI。你是在管一个团队。</p>
+<p>这个团队不讲情绪、不谈条件、24小时待命。</p>
+<p><strong>第四层台阶：敢输出，站到舞台中央去。</strong></p>
+<p>到了这一层，问题变了。不再是「你会不会」，是「别人知不知道你会」。</p>
+<p>这个世界从来不缺舞台。公众号、小红书、视频号、行业社群——什么形式都有，什么门槛都在降。以前你想发声，要等刊例、等人约稿、等一个「资格」。现在不用等——你打开手机，舞台就在你面前。</p>
+<p>但大多数人不上台。不是因为不会写、不会讲。是因为觉得「还没准备好」。等我把这个领域吃透了再写。等我有足够多的案例再说。</p>
+<p>等的结果，就是永远没人看见你。</p>
+<p>以前你想写一篇行业分析，光搜集资料就要两周。现在AI帮你搜、帮你理、帮你出框架——你只需要往里面注入你的判断。以前你想做一期视频，从文案到剪辑全是体力活。现在AI把体力活全干了，你只需要对着镜头说出你的观点。</p>
+<p>不是AI替你输出。是AI让你输出的成本降到几乎为零。剩下的就是一件事——你敢不敢站上去。</p>
+<p>用AI武装你的输出，用输出放大你的存在。总会有人看见。</p>
+<hr>
+<h2>四、管理者，轮到你做选择了</h2>
+<p>最后说回管理者。</p>
+<p>你面前的年轻人，正在用AI往你身边走。他们走的速度，比你想象的快。</p>
+<p>你可以继续用「经验多少」这把尺子量人。但尺子已经不准了——经验不再稀缺，还在用经验设门槛，门槛后面已经不是精英，是落后。</p>
+<p>你也可以换个眼光。不看资历，看胆量。不看熬了几年，看敢不敢判断。不看排位顺序，看谁已经在用AI往上走了。</p>
+<p>明天是五四青年节。</p>
+<p>一百多年前那场运动，争的是年轻人能不能上桌。</p>
+<p>今天AI把牌桌洗了一遍。赌的是你能不能看见——你面前，有人已经上桌了。</p>
+<hr>
+<p><strong>引用来源</strong></p>
+<ul>
+<li>思考者，「咨询 | AI会把”平均数”顾问挤出市场，而顶级咨询顾问将获得更大的价值；那么顶级顾问长什么样子？」微信公众号，2026年 — <a href="https://mp.weixin.qq.com/s/WkDFbS173Wx4bjZ1CxqMeQ">咨询 | AI会把”平均数”顾问挤出市场，而顶级咨询顾问将获得更大的价值；那么顶级顾问长什么样子？</a></li>
+<li>Polly Thompson, “KPMG wants junior consultants to ditch the grunt work and hand it over to teams of AI agents,” Business Insider, 2025年11月4日 — <a href="https://www.businessinsider.com/kpmg-big-four-junior-consultants-manage-teams-ai-agents-2025-11">https://www.businessinsider.com/kpmg-big-four-junior-consultants-manage-teams-ai-agents-2025-11</a></li>
+<li>Ben Appleton, “AI Isn’t Killing Consulting – But It Is Killing the Old Hiring Model,” Strat-Bridge, 2025年11月10日 — <a href="https://www.strat-bridge.com/insights/ai-isnt-killing-consulting-but-it-is-killing-the-old-hiring-model/">https://www.strat-bridge.com/insights/ai-isnt-killing-consulting-but-it-is-killing-the-old-hiring-model/</a></li>
+<li>LinkedIn行业预测：“Junior Analysts with great prompts will outperform all Senior Analysts not using AI in 2026” — <a href="https://www.linkedin.com/posts/activity-7438328036103720961-mbwj">https://www.linkedin.com/posts/activity-7438328036103720961-mbwj</a></li>
+<li>David S. Duncan et al., “AI Is Changing the Structure of Consulting Firms,” Harvard Business Review, 2025年9月</li>
+</ul>
+<p><a href="https://doubixie.com/zh/essays/younger-colleagues-are-taking-a-seat-at-the-table/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fyounger-colleagues-are-taking-a-seat-at-the-table%2F">私密留言</a></p>]]></content:encoded></item><item><title>Token先行——AI时代管理者的第一动作</title><link>https://doubixie.com/zh/essays/reimburse-tokens-first/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/reimburse-tokens-first/</guid><description>最近和几个搞企业内部AI赋能的伙伴在群里聊，大家都很关注——&quot;从哪下手。</description><pubDate>Fri, 01 May 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<h2>一、从哪下手？</h2>
+<p>最近和几个搞企业内部AI赋能的伙伴在群里聊，大家都很关注——“从哪下手？”</p>
+<p>讨论半天，却发现一个AI应用特别反直觉的规律。</p>
+<p>上面还在讨论，下面会用的小年轻已经起飞了。写材料的在用AI润稿，做表格的在用AI跑数，写代码的Cursor早配好了。每个人都找到了自己的用法。</p>
+<p>他们缺的不是方案。是Token。</p>
+<p>这不是虚话，4月28日，工信部副部长柯吉欣在吹风会上扔了一个数字：到3月底，Token日均调用量突破140万亿，同比增长1000多倍。</p>
+<p>什么概念？全国上下，每天大模型在处理的文字、图片、代码，加起来是140万亿个token。一年前，这个数字还小到可以忽略不计。</p>
+<p>我读到的，还有另外一层意思：政策方向很明确。不是建中台，不是搞信息化项目。</p>
+<p>如果你是一个管理者，想拥抱AI，第一件事情应该做什么？</p>
+<p>我的答案很简单：报销Token，把铲子塞到人家手里。</p>
+<hr>
+<h2>二、铲子理论</h2>
+<p>把铲子塞到人家手里，人家就会去挖金矿。</p>
+<p><img src="https://doubixie.com/essays/reimburse-tokens-first/figure-01.jpg" alt="为员工提供尝试人工智能所需资源的插图"></p>
+<p>注意，不是替人家决定挖哪座矿。是把铲子给他，让他自己去探。</p>
+<p>那管理者为什么容易走弯路？因为眼前确实卡着三件事。</p>
+<p>第一，知识库。要建，但那是长线工程，没半年跑不通。</p>
+<p>第二，算力贵。Token不是不要钱，批量采购怎么算、分给谁——全是账。</p>
+<p>第三，场景。没有知识库和算力撑着，场景方案写得再漂亮也落不下去。</p>
+<p>三层叠在一起，“先把基础设施搭好再推”——听起来特别合理。</p>
+<p>但恰恰是这种合理把人带偏了。你觉得要先搭台，可下面的人不需要等。他们只需要Token。</p>
+<p>说白了：你只需要给Token。剩下的，他们会搞定。</p>
+<hr>
+<h2>三、双休日效应</h2>
+<p>这个道理，其实三十年前就验证过了。</p>
+<p>1995年5月1日，实行双休日。在此之前，一周休一天。那一天要洗衣服、买菜、看老人，基本什么事都干不了。</p>
+<p>改成双休之后呢？</p>
+<p>没有规划消费场景，没有发消费券。就是多给了一天时间。</p>
+<p>然后旅游起来了，餐饮起来了，商场周末人挤人。消费一下就拉上去了。</p>
+<p>有数据：现在实行双休的企业，员工消费额比单休群体高27%；周末经济对社零总额的贡献率突破40%。 社科院跟踪过1995年前后的变化——工人的周工作时间平均减少了4小时，但这4小时没有消失。它变成了消费、变成了休闲、变成了家庭时间。</p>
+<p>这就是人的主观能动性。</p>
+<p>AI时代是一样的逻辑。你建什么场景、收集什么需求，都不如把资源给到位，让人的主观能动性自己跑起来。</p>
+<hr>
+<h2>四、健身卡效应</h2>
+<p>但光给资源还不够。双休日给的是时间——时间人人都会用。</p>
+<p><img src="https://doubixie.com/essays/reimburse-tokens-first/figure-02.png" alt="实行双休后，人们怎样安排多出来的一天"></p>
+<p>AI不一样，你得让员工迈出那第一步。</p>
+<p>这时候，付费这件事，就很有意思了。</p>
+<p>你有没有发现，有些人不会主动健身。让他跑步，没动力；让他游泳，没同伴。</p>
+<p>但他办了健身卡之后呢？</p>
+<p>“钱都花了，不去就亏了。”</p>
+<p>这个心理机制非常强大。花了钱，就会想着去消费掉；消费掉了，就会养成习惯。</p>
+<p>花钱和不花钱，是两个概念。</p>
+<p>Token报销也是这个道理。你报了，员工去买；买了就会用；用了就有感觉。好用的自然留下，不好用的自然淘汰。你不需要替他们判断哪个好用——让他们自己试。</p>
+<p>双休日证明的是”给资源→出效果”。健身卡告诉你的是”付了费→才启动”。两个加在一起，就是Token报销的完整逻辑。</p>
+<hr>
+<h2>五、大厂已经在做了</h2>
+<p>听起来像理论？得，大厂已经在做了。</p>
+<p>小米，刚刚启动MiMo Orbit计划。罗福莉带队，面向全球开发者送出100万亿Token。申请通过的，直接拿16亿Credits的Max档位Token Plan。</p>
+<p>有意思的是，罗福莉前不久还在说”该结束token虚假狂欢了”。转头小米就送Token送到手软。</p>
+<p><img src="https://doubixie.com/essays/reimburse-tokens-first/figure-03.png" alt="配图 3：有意思的是，罗福莉前不久还在说&#x22;该结束token虚假狂欢了&#x22;"></p>
+<p>矛盾吗？我觉得不矛盾。</p>
+<p>她说的虚假狂欢，是token被当营销数字吹、没被真正用起来。小米的做法恰恰是破局之道——让你真正用起来。结束虚假狂欢的最好方式，就是把token塞到你手里。</p>
+<p>腾讯，今年给员工配了人均约22万元/年的Token套餐。每月700刀Cursor、700刀Claude、1000刀CodeBuddy，外加无限量自研模型额度。</p>
+<p>阿里，也在给员工发Token额度，鼓励使用悟空、Qoder等内部AI工具。</p>
+<p>这三家做的事本质上是一模一样的：不是在发福利，是在发铲子。</p>
+<p>当AI成为水电煤一样的基础设施，精通它的人，才有选择权。</p>
+<hr>
+<h2>六、不能一次报销，要一段时间报销一个</h2>
+<p>这里还有个关键策略：不能一次报销，要一段时间报销一个。</p>
+<p><img src="https://doubixie.com/essays/reimburse-tokens-first/figure-04.jpg" alt="小米 MiMo Orbit 活动公告"></p>
+<p>这是因为技术发展的太快了，现在大模型那么多——ChatGPT、Claude、Cursor、DeepSeek、Kimi——让员工自己去试、去选。过三个月你问他们哪个好用，他们会给你答案。</p>
+<p>这比任何需求调研都准。</p>
+<p>竞争就会前进。</p>
+<hr>
+<h2>七、写在最后</h2>
+<p>工信部今天说要发展智能经济新时代。</p>
+<p>最简单的落实办法是什么？就是让大家去买Token、给大模型花钱、去试智能体。</p>
+<p>如果你是个管理者，正在想怎么拥抱AI——</p>
+<p>别先想场景。先想怎么把Token报销了。</p>
+<p>把铲子塞到人家手里。</p>
+<hr>
+<p>（本文不构成任何投资建议。所有数据来源于公开信息和行业报告。）</p>
+<p><strong>参考资料：</strong></p>
+<p>[5]: 百度百科，MiMo Orbit计划。</p>
+<p><a href="https://doubixie.com/zh/essays/reimburse-tokens-first/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Freimburse-tokens-first%2F">私密留言</a></p>]]></content:encoded></item><item><title>当你的老板是一个算法</title><link>https://doubixie.com/zh/essays/when-your-boss-is-an-algorithm/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/when-your-boss-is-an-algorithm/</guid><description>前阵子，再帮一个企业的人事部门，搭一个人事智能数字员工。</description><pubDate>Thu, 30 Apr 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<h2>一、单位来了个「数字同事」</h2>
+<p>前阵子，再帮一个企业的人事部门，搭一个人事智能数字员工。</p>
+<p>初衷特别简单——让它回答制度的问题。「年假怎么算」「探亲假能休几天」。说白了，就是个 FAQ 机器人。</p>
+<p>我一开始也是这么想的，机器人很快就上线了。</p>
+<p>问的人慢慢多起来之后，各种个性化需求就来了，「能不能和用户绑定，问的时候自动就带出来xx数据，xx情况…」</p>
+<p>得，来系统性梳理人事业务流程吧，这时候，发现事情根本不对。</p>
+<p>不是「把现有流程自动化」那么简单。而是——当你有了一个能思考、能判断的东西，整个组织对人的管理方式，都需要重新想一遍。</p>
+<p>这就引出了一个长期被混用的概念：人事，和人力资源，根本不是一回事。</p>
+<h2>二、你以为在做「人事」，其实你需要做「人力」</h2>
+<p>什么是人事？考勤、工资、档案、劳动合同。管住人，别出错。</p>
+<p>什么是人力？绩效、激励、发展、文化。用好人，出成果。</p>
+<p>为什么以前混着说？因为这两件事都由同一拨人干——HR 部门既要算工资又要做人才盘点，左手管档案右手管晋升，久而久之，「人事」和「人力」就成了同一个词。</p>
+<p>AI 来了之后，这个模糊地带被强行切开了。</p>
+<p>AI 擅长做人事——规则明确、重复性高、标准化。算考勤、筛简历、做材料，AI 又快又不出错。</p>
+<p>SHRM（美国人力资源管理协会）2025 Talent Trends 报告指出，米国HR 领域 AI 采用率一年从 26% 跳到 43%。</p>
+<p>原文：</p>
+<blockquote>
+<p>AI is transforming HR faster than ever: 43% of organizations now leverage AI in HR tasks, up from 26% in 2024.</p>
+</blockquote>
+<p>人也应该做人力——需要判断、共情、战略思维。谁能晋升、怎么激励、团队文化怎么建，这些 AI 还够不着。</p>
+<p>但仔细想：AI 其实也能做「人力」的事了。</p>
+<p>绩效评估？数据驱动，实时。激励方案？个性化，一人一策。人才匹配？算法推荐。离职预警？预测模型。</p>
+<p><img src="https://doubixie.com/essays/when-your-boss-is-an-algorithm/figure-01.png" alt="配图 1：个性化，一人一策"></p>
+<p>我们在搭系统的时候，最难的环节不是让 AI 算对考勤——那是人事层面，它一学就会。难的是让 AI 辅助做人才决策——那是人力层面。</p>
+<p>比如，AI 分析出一个员工绩效下滑，你让不让它直接推送警告？</p>
+<p>推送了，员工觉得被机器审判。不推送，管理者说那你搭它干嘛？</p>
+<p>AI 能做的事越来越多，但「让它做到哪一步」，成了新问题。</p>
+<h2>三、当你的老板是一个算法？</h2>
+<p>AI 正在把激励机制从「一刀切」变成「一人一策」。</p>
+<p>对张三，AI 发现他最近加班多 → 推荐弹性工时</p>
+<p>对李四，AI 发现她完成了一个项目 → 推荐即时奖金</p>
+<p>对王五，AI 发现他技能短板 → 推荐培训机会</p>
+<p>听起来很美好。但人准备好了吗？</p>
+<p>算法能算出产出，算不出状态。</p>
+<p><img src="https://doubixie.com/essays/when-your-boss-is-an-algorithm/figure-02.png" alt="用算法评价人员时所涉及的选择"></p>
+<p>你最近效率低是因为家里孩子生病了——AI 看不到。它只看到你做的项目变少了、回复信息慢了、在工位时长短了。</p>
+<p>精确的另一面是冰冷。</p>
+<p>以前老板说「今年大家辛苦了，年终奖多发一个月」——这是在传递温度。</p>
+<p>AI 说「根据你 372个指标数据，你这个月值 1.23 个月」——这是在传递数字。</p>
+<p>同时，还引申一个问题：激励还是监控？</p>
+<p>德勤报告说，54% 的员工和管理者担心人与技术的角色界限不清——担心的不是 AI 不够强，是 AI 越界了。</p>
+<p>这种越界不是假设，是已经发生的事实。</p>
+<p>Amazon 用十年简历数据训练 AI 招聘工具，结果 AI 学会了歧视女性——因为科技行业简历大多是男的，项目最后关了。</p>
+<p>HireVue 的 AI 面试系统能读你的微表情，后来被告了，公司自己承认「这项技术不值得引发的担忧」。</p>
+<h2>四、AI 不是来替代 HR 的，是来把 HR 变回「人」的</h2>
+<p>但我认为，这场变革不一样，智能体不一样。</p>
+<p>过去 HR 70% 的时间在干什么？筛简历、算考勤、填表、做工资。</p>
+<p>IBM 的 HR 部门用 AI 自动化了 280 项事务，18 个月省下 12000 小时。</p>
+<p><img src="https://doubixie.com/essays/when-your-boss-is-an-algorithm/figure-03.png" alt="IBM 与联合利华人员管理案例的配图"></p>
+<p>联合利华用 AI 处理 25 万份简历，省下的 5 万小时面试时间。</p>
+<p>这些事 AI 都能做，而且做得更快、更不出错。</p>
+<p>那 HR 干什么？沟通、文化建设、员工关怀——这些才是「人力资源管理」该有的样子。</p>
+<p>AI 在做「人事」，HR 在做「人力」——各归其位。这不是 AI 抢饭碗，是 AI 把 HR 从机械劳动里解放出来。</p>
+<p>说白了，AI 不是来替代人的判断的，是让人有精力去做更有判断力的事。</p>
+<h2>五、写在最后</h2>
+<p>我之前写 Agent 的时候说过一句话：给 AI 定目标，而不是给 AI 分岗位。这句话在 HR 领域同样成立。</p>
+<p>AI 的目标不是替代人的判断，是让人有精力去做更有判断力的事。部署 AI 人事系统是手段，让组织里的人被真正「看见」——才是目的。</p>
+<p><img src="https://doubixie.com/essays/when-your-boss-is-an-algorithm/figure-04.jpg" alt="配图 4：AI 的目标不是替代人的判断，是让人有精力去做更有判断力的事"></p>
+<p>机器人升级为数字员工，可能这几个月就完成了。</p>
+<p>但我第一次认真想了一件事——</p>
+<p>在一个算法越来越懂人的世界里，人该怎么越来越懂人？</p>
+<hr>
+<p><a href="https://doubixie.com/zh/essays/when-your-boss-is-an-algorithm/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fwhen-your-boss-is-an-algorithm%2F">私密留言</a></p>]]></content:encoded></item></channel></rss>

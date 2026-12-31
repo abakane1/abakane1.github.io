@@ -24,6 +24,7 @@
 
 ## 专题导读
 
+- [观点演化账本](https://doubixie.com/zh/thesis/)
 - [太空算力](https://doubixie.com/zh/topics/space-compute/) · [Markdown](https://doubixie.com/zh/topics/space-compute/index.md) · [RSS](https://doubixie.com/zh/topics/space-compute/rss.xml) — 把一段视频放到卫星上解码，地面就能少带一套设备。代价是卫星要为这次计算供电，还得把产生的热排出去。沿着这段视频，可以把太空算力的用途和代价放在一起看。
 - [词元经济学](https://doubixie.com/zh/topics/token-economics/) · [Markdown](https://doubixie.com/zh/topics/token-economics/index.md) · [RSS](https://doubixie.com/zh/topics/token-economics/rss.xml) — 买模型服务，报价单、用量表和业务结果回答的是三个问题。一份材料交到手里，最容易漏算的往往是人还要花多久去核对。
 - [人机协作](https://doubixie.com/zh/topics/working-with-agents/) · [Markdown](https://doubixie.com/zh/topics/working-with-agents/index.md) · [RSS](https://doubixie.com/zh/topics/working-with-agents/rss.xml) — 同时开十几个对话框，人很容易变成传话筒。这里从分工、交接和回访三个环节，讨论哪些事可以交给智能体，哪些决定要留给自己。

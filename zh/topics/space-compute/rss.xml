@@ -1,1 +1,1836 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>太空算力 · 赵祖亮</title><description>把一段视频放到卫星上解码，地面就能少带一套设备。代价是卫星要为这次计算供电，还得把产生的热排出去。沿着这段视频，可以把太空算力的用途和代价放在一起看。</description><link>https://doubixie.com/zh/topics/space-compute/</link><language>zh-CN</language><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://doubixie.com/zh/topics/space-compute/rss.xml"/><item><title>太空算力020：卫星为什么要在天上解码一段视频？</title><link>https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/</guid><description>国星宇航和中国电信人工智能研究院披露了一次在轨试验：先把弱网现场视频压缩为词元流上传，再让卫星在轨解码回视频下发给地面接收点。</description><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate></item><item><title>太空算力019：卫星上天，也要做环评？</title><link>https://doubixie.com/zh/essays/space-compute-019-satellite-environmental-impact/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-019-satellite-environmental-impact/</guid><description>11月25日，美国联邦通信委员会（FCC）附条件批准了SpaceX的Starmind轨道数据中心申请，数量上限100万颗。</description><pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate></item><item><title>太空算力018：硬件商和数据商之外，太空算力开始出现撮合平台了</title><link>https://doubixie.com/zh/essays/space-compute-018-orbital-compute-marketplaces/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-018-orbital-compute-marketplaces/</guid><description>前面讨论太空算力，我心里一直有一个默认判断：这件事要么是硬件商来做，从芯片、板卡、供电散热一路往上长；要么是手里握着卫星和遥感数据的数据商来做，顺手把计算搬上天。</description><pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate></item><item><title>太空算力017：太空算力开始有自己的存储产品线了</title><link>https://doubixie.com/zh/essays/space-compute-017-storage-product-lines/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-017-storage-product-lines/</guid><description>11月17日，群联电子在芝加哥发布了一系列面向商业航天的固态硬盘，叫 Pascari Space。</description><pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate></item><item><title>太空算力016：亚马逊损失40星，再想太空算力</title><link>https://doubixie.com/zh/essays/space-compute-016-amazon-satellite-loss/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-016-amazon-satellite-loss/</guid><description>当地时间11月14日，SpaceX的星舰上面级从轨道返回，被发射塔的机械臂接住。</description><pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate></item><item><title>太空算力015：上海的中科天算，从星载计算机走向太空计算平台</title><link>https://doubixie.com/zh/essays/space-compute-015-zhongke-tiansuan/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-015-zhongke-tiansuan/</guid><description>11月14日，解放日报报道，中科天算在上海研制出极光5000C太空超算原型机，准备开展后续在轨验证。</description><pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate></item><item><title>太空算力014：算力到底该用什么来量？</title><link>https://doubixie.com/zh/essays/space-compute-014-measuring-compute/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-014-measuring-compute/</guid><description>11月10日，广发海外电子通信一份报告上有一个数据：预计SpaceX到2028年将部署约5GW太空算力，对应约1万柜计算设备。</description><pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate></item><item><title>太空算力013：北京的辰光一号，有能力，才有选择</title><link>https://doubixie.com/zh/essays/space-compute-013-chenguang-1/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-013-chenguang-1/</guid><description>11月10日，北京星辰未来空间技术研究院公布了一条新进展：辰光一号技术试验卫星的在轨测试结果，近期通过第三方专业机构测评。消息提到270伏母线供电、国产加固服务器，以及液冷与石墨烯柔性辐射器配合的散热方案。</description><pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate></item><item><title>太空算力012：太空算力写进国家规划，接下来怎么干？</title><link>https://doubixie.com/zh/essays/space-compute-012-what-chinas-national-plan-changes/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-012-what-chinas-national-plan-changes/</guid><description>太空算力已经陆陆续续写了十一篇，从发射成本写到散热、供电和卫星通信。看到这句话，才想起来，国内相关的政策规划，好像还没有专门放在一起梳理过。</description><pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate></item><item><title>太空算力011：特斯拉和SpaceX，为什么开始考虑合并？</title><link>https://doubixie.com/zh/essays/space-compute-011-tesla-spacex-merger/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-011-tesla-spacex-merger/</guid><description>这几天看到一条新闻：特斯拉和SpaceX正在讨论可能的合并。</description><pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate></item><item><title>太空算力010：让卫星电池用得久，还得算重量和运力</title><link>https://doubixie.com/zh/essays/space-compute-010-satellite-batteries-mass-launch/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-010-satellite-batteries-mass-launch/</guid><description>卫星进入地影时，要靠电池接过负载。多带电池有机会让每轮放电浅一些，却也增加发射重量。比较方案时，要把地影期的任务负载、充放电次数和能送上去的质量一起算。</description><pubDate>Sat, 17 Oct 2026 00:00:00 GMT</pubDate></item><item><title>太空算力009：SpaceX想把通信这门生意做到哪一步？</title><link>https://doubixie.com/zh/essays/space-compute-009-spacex-communications/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-009-spacex-communications/</guid><description>SpaceX除了发射火箭，还有一门重要的生意，叫星链，也就是它的卫星通信服务。</description><pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate></item><item><title>太空算力008：把芯片上的热搬走，只完成了散热的一半</title><link>https://doubixie.com/zh/essays/space-compute-008-rejecting-heat-in-orbit/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-008-rejecting-heat-in-orbit/</guid><description>热管能把热从芯片传到卫星的另一处，热仍在星上。地面机房可以用流动的空气把热带走，卫星外面却是真空，最后要靠辐射板向外辐射能量。判断设备能持续跑多久，要看整条散热路径。</description><pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate></item><item><title>太空算力007：SpaceX的星舰入轨，为什么重要</title><link>https://doubixie.com/zh/essays/space-compute-007-why-starship-reaching-orbit-matters/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-007-why-starship-reaching-orbit-matters/</guid><description>此前公布的9月22日，调整到了最早9月28日。</description><pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate></item><item><title>太空算力006：碳排更高，为什么还要把数据中心送上天？</title><link>https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/</guid><description>前阵子翻到一篇论文，印第安纳大学一个团队算了一笔太空数据中心的碳账。</description><pubDate>Sun, 23 Aug 2026 00:00:00 GMT</pubDate></item><item><title>太空算力002：从2万亿的SpaceX看项目谋划</title><link>https://doubixie.com/zh/essays/space-compute-002-planning-projects/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-002-planning-projects/</guid><description>上市在即，财务分析、技术拆解、投资理财，各大博主和自媒体铺天盖地。</description><pubDate>Mon, 25 May 2026 00:00:00 GMT</pubDate></item><item><title>太空算力001：看懂“一发200美元/公斤算力火箭”的“性价比”与“适度超前”</title><link>https://doubixie.com/zh/essays/space-compute-001-200-dollars-per-kg/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-001-200-dollars-per-kg/</guid><description>SpaceX要上市了，最快6月12日纳斯达克挂牌，代码SPCX。</description><pubDate>Wed, 20 May 2026 00:00:00 GMT</pubDate></item><item><title>太空算力000：是什么以及产业链</title><link>https://doubixie.com/zh/essays/space-compute-000-industry-overview/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-000-industry-overview/</guid><description>初始投资550亿美元，总额可达1190亿美元。两种芯片：一种地面推理用的，一种太空专用的——抗辐射、耐高温，为了少带散热器上天。</description><pubDate>Sat, 09 May 2026 00:00:00 GMT</pubDate></item></channel></rss>
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>太空算力 · 赵祖亮</title><description>把一段视频放到卫星上解码，地面就能少带一套设备。代价是卫星要为这次计算供电，还得把产生的热排出去。沿着这段视频，可以把太空算力的用途和代价放在一起看。</description><link>https://doubixie.com/zh/topics/space-compute/</link><language>zh-CN</language><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://doubixie.com/zh/topics/space-compute/rss.xml"/><item><title>太空算力020：卫星为什么要在天上解码一段视频？</title><link>https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/</guid><description>国星宇航和中国电信人工智能研究院披露了一次在轨试验：先把弱网现场视频压缩为词元流上传，再让卫星在轨解码回视频下发给地面接收点。</description><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>你好，我是赵祖亮。</p>
+<p>想象一下，深山里刚下过一场暴雨。巡山的人走到半路，发现前面一截山路塌了。他掏出手机拍了一段，想发给山外的同事，让他们看看塌成了什么样。</p>
+<p>他在手机上点了发送。进度条半天不动，山里的手机信号太差了。队里带了卫星通信设备，找了块开阔地，连上了卫星。可往天上发东西很慢，几行字还能发，刚拍的那段视频太大，还是传不动。</p>
+<p>光发一句「路塌了」，山外的人也不知道路还能不能走。能不能少传一点东西，最后还能让他们看到画面？</p>
+<p><img src="https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/figure-01.jpg" alt="2026 年 9 月，江西遂川抢险通信现场"></p>
+<p><em>图1｜2026 年 9 月，江西遂川抢险通信现场。中国电信江西分公司供稿，央广网刊发。</em></p>
+<p>12 月 2 日，国星宇航和中国电信人工智能研究院披露了一次在轨试验，试的就是怎么把弱网现场的视频传出去。他们先把视频压小了发上去，再让卫星把画面解出来、传回地面。除了山区，国星宇航还提到了海上、应急救灾和偏远作业现场。这些都是他们看好的应用场景。[1, 2]</p>
+<p>● ● ●</p>
+<p>回到山里。巡山的人把刚拍的视频交给手边的设备。设备用 AI 把视频压成一串数字。拿这种压缩办法来说，可以留下一些关键画面，再用更少的数据记下画面前后怎么变，给后面重建视频用。这串压小了的数字，就叫「词元流」。[3]</p>
+<p>为什么要传这串数字？因为山里往天上发东西慢，同一条链路上，数据少一点，就能早一点发完。国星宇航说，这次试验里，1080P 视频的压缩比约为 40 倍。现场设备先算一遍，往天上只发压小了的那串数字。[1]</p>
+<p><img src="https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/figure-02.png" alt="视频经过编码变成压缩词元，再由模型重建画面"></p>
+<p><em>图2｜视频经过编码变成压缩词元，再由模型重建画面。截取自中国电信人工智能研究院团队论文图 1 下半部分。</em></p>
+<p>● ● ●</p>
+<p>卫星可以把这串数字转发给地面站。指挥中心收到以后，当场就能把画面解出来。人在站里看，这段视频就已经送到了。</p>
+<p><img src="https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/figure-03.jpg" alt="NASA 白沙地面站天线"></p>
+<p><em>图3｜NASA 白沙地面站天线，用于说明固定地面接收设施。摄影来源 NASA。</em></p>
+<p>那这次为什么在卫星上解？公告里有一句话，说他们想把视频发给更多没有这套解码能力的地面接收点。</p>
+<p>比如，另外几处救援点也要看。那些地方接得到卫星信号，设备能放视频，却解不了那串数字。指挥中心看到了，其他几处还是看不到。[1, 2]</p>
+<p>能播放视频，和能把词元流变回视频，是两回事。</p>
+<p>后者要装上配套的 AI 模型，还得有设备能及时跑完它。中国电信团队用同一块显卡处理同一小段高清视频，解码比编码花的时间长得多。临时指挥点未必备有这一套。[3]</p>
+<p>试验里的做法，是让卫星用自己的芯片跑解码模型，先把这串数字变回视频，再用相对宽裕的下行把视频发出去。各处只要有设备能接收和播放视频，就能看着现场做判断。[1]</p>
+<p><img src="https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/figure-04.png" alt="国星宇航披露的星上解码链路"></p>
+<p><em>图4｜国星宇航披露的星上解码链路。港交所中文版公告第 1 页。</em></p>
+<p><img src="https://doubixie.com/essays/space-compute-020-decoding-video-in-orbit/figure-05.png" alt="两条路的解码位置与下行内容对照"></p>
+<p><em>图5｜两条路的解码位置与下行内容。左栏为地面方案示意，右栏根据国星宇航公告绘制。</em></p>
+<p>开头那张照片拍的是江西遂川抢险。抢修人员背着卫星站进村，给前方记者接上网，把现场视频发出去。江苏的远洋执法船也做过测试。船上把机舱和甲板的画面压小，再经卫星链路送到指挥中心。[4, 5]</p>
+<p>突发情况很难预先知道哪里会断网，也很难知道谁会临时需要看现场。有设备的地面站可以解码。要是指挥点临时设在别处，手边只有能接收和播放视频的设备，卫星先把画面解好，就多了一种让那里也看到现场的办法。</p>
+<p>到了最坏的时候，山路断了，地面的通信也断了，天上也许还剩一条路。</p>
+<p>遥感卫星沿着轨道经过不同地方，可以从空中看哪里被淹了、哪条路断了。</p>
+<p>通信卫星能把地面的人拍到的画面传出来。如果卫星上还有算力，能先把这段视频解出来，哪怕只有一处临时指挥点及时看到了现场，也可能让救援来得及。[6]</p>
+<p>太空算力用在这里，我觉得有点返璞归真。</p>
+<p>天上那条还能通的路，可能就是救命的路。</p>
+<h2>资料来源</h2>
+<ol>
+<li>国星宇航，智传网在轨调用太空算力自愿公告，2026 年 12 月 2 日。<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120202176_c.pdf">https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120202176_c.pdf</a></li>
+<li>国星宇航，《國星宇航與中國電信完成智傳網太空算力調用驗證 探索AI通信的下一步》，亚太商讯，2026 年 12 月 3 日。<a href="https://tw.tradingview.com/news/reuters.com,2026-12-03:newsml_ACN112035:0/">https://tw.tradingview.com/news/reuters.com,2026-12-03:newsml_ACN112035:0/</a></li>
+<li>中国电信人工智能研究院团队，Generative Video Compression: Towards 0.01% Compression Rate for Video Transmission，v2，第 2.1 节及表 3。<a href="https://arxiv.org/html/2512.24300v2">https://arxiv.org/html/2512.24300v2</a></li>
+<li>央广网，《中国电信紧急抢通遂川灾区通信“生命线”》，2026 年 9 月 6 日。<a href="https://jx.cnr.cn/dslb/20260906/t20260906_527806179.shtml">https://jx.cnr.cn/dslb/20260906/t20260906_527806179.shtml</a></li>
+<li>新浪科技，《智传网（AI Flow）赋能视联网，破解空天地海弱网场景高清视频传输难题》，2026 年 5 月 8 日。<a href="https://finance.sina.com.cn/tech/roll/2026-05-08/doc-inhxefhp4231873.shtml">https://finance.sina.com.cn/tech/roll/2026-05-08/doc-inhxefhp4231873.shtml</a></li>
+<li>国家航天局，《高分卫星助力陇南泥石流灾害应急救援》。<a href="https://www.cnsa.gov.cn/n6758823/n6758838/c6810077/content.html">https://www.cnsa.gov.cn/n6758823/n6758838/c6810077/content.html</a></li>
+</ol>
+<p><a href="https://doubixie.com/zh/essays/space-compute-020-decoding-video-in-orbit/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-020-decoding-video-in-orbit%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力019：卫星上天，也要做环评？</title><link>https://doubixie.com/zh/essays/space-compute-019-satellite-environmental-impact/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-019-satellite-environmental-impact/</guid><description>11月25日，美国联邦通信委员会（FCC）附条件批准了SpaceX的Starmind轨道数据中心申请，数量上限100万颗。</description><pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>你好，我是赵祖亮。</p>
+<p>11月25日，美国联邦通信委员会（FCC）附条件批准了SpaceX的Starmind轨道数据中心申请，数量上限100万颗。[1]</p>
+<p>看到这条新闻，目光多半落在“100万颗”上。解读很多了。</p>
+<p>我说说我看到的事情。</p>
+<p>这份申请今年1月交上去后，公开征求意见收到了1,500多条公众留言；[2] 美国天文学会、暗夜国际、安全世界基金会等科研和环保组织，以及亚马逊、Viasat这些竞争对手，也纷纷递交了反对意见，要求驳回，或者至少先做一次全面环评。[1]</p>
+<p>所以在11月25日的批复里，FCC花了专门的篇幅，逐条回答他们提出的问题——<strong>卫星上天，到底要不要做环评？</strong>[1]</p>
+<p>地面建工厂、修公路、盖数据中心要做环评，这大家都熟；卫星飞到几百公里外的太空，环评到底在评什么？</p>
+<p>● ● ●</p>
+<p>先说说是什么。</p>
+<p>天文学家和研究大气的人担心的，其实不是外太空本身，而是卫星从起飞、在轨到报废，会反过来影响地球。</p>
+<p>先说发射。</p>
+<p>火箭往上飞，推进剂在高层大气里燃烧会留下尾气。2025年有一项大气模型研究算过，如果到2030年全球每年发射一两千次火箭，固体推进剂释放的氯和多种推进剂产生的黑碳，可能会让中低纬度上空的臭氧总量减少，估算约0.17%到0.29%。[3]</p>
+<p><img src="https://doubixie.com/essays/space-compute-019-satellite-environmental-impact/revell-2025-launch-scenarios.png" alt="配图 1：火箭往上飞，推进剂在高层大气里燃烧会留下尾气"></p>
+<p>截至2024年的全球航天发射次数与2030年两套模拟情景对照。来源：Revell等，npj Climate and Atmospheric Science，2025年6月9日；虚线后为模型情景，非实际发射记录。[3]</p>
+<p>然后是到了轨道上。</p>
+<p>2019年，洛厄尔天文台拍星系时，一串刚升空的星链卫星刚好划过镜头，在长曝光照片上留下一道道亮线。[4] 这干扰的是可见光观测。到了算力卫星这里，美国天文学会在11月25日的声明里又多了一层担心：这么多计算设备在天上一直发热、往外散热，会不会把夜空的红外背景烤亮，影响红外观测？[5]</p>
+<p><img src="https://doubixie.com/essays/space-compute-019-satellite-environmental-impact/lowell-starlink-trails.jpg" alt="配图 2：4 这干扰的是可见光观测"></p>
+<p>2019年5月25日，洛厄尔天文台拍摄NGC 5353/4星系群时记录到的星链卫星过境亮线。摄影：Victoria Girgis / Lowell Observatory；图中为星链卫星，非尚未部署的Starmind。[4]</p>
+<p>还有报废。</p>
+<p>低轨卫星用完后，常见做法是坠回大气层烧掉。一颗250公斤左右、三成重量是铝的卫星，2024年的一项研究估算，它烧蚀完大约会产生30公斤氧化铝纳米颗粒；如果未来真有巨型星座轮流报废，每年可能往高层大气里留超过360吨铝氧化物。[6] 科研飞机也确实在平流层里测到过来自卫星和火箭残骸的金属成分。[7]</p>
+<p>● ● ●</p>
+<p>既然有这么多反对意见，FCC这次为什么没有要求进一步做环评？</p>
+<p>首先，按美国的《国家环境政策法》，联邦机构批重大项目前，本来要先评估环境影响。FCC过去一直把1986年定下的一套分类排除规则套在大型星座上，平时不进详细评估，只有遇到特殊情形才再判断要不要追加审查。[8]</p>
+<p>今年9月底，FCC干脆把这套规则改了。它的意思很直接：卫星飞在地球外面，属于域外活动；FCC只是批个无线电频谱，并不实际管企业后面怎么造、怎么发，所以以后不适用环评法。[9]</p>
+<p>有意思的是，这套新规要到12月17日才正式生效。[9] 11月25日批SpaceX的时候还没到日子，所以FCC在批复里专门补了一句：就算按原来的老规矩，这次也不会要求追加环境审查。[1]</p>
+<p>为什么？因为按老规矩，卫星发照本来就默认免做详细环评，只有出现“特殊情形”才会破例。</p>
+<p>FCC觉得这次不构成破例，给了两条具体理由：第一，商业火箭发射归联邦航空管理局（FAA）另行审批，发射的环境影响一直由FAA负责审查，此前也审查过SpaceX及其他公司的发射；第二，关于卫星报废再入大气层的影响，反对者交上来的材料还不足以证明需要FCC额外追加审查。[1]</p>
+<p>至于其他几项关切，批复也分开划清了界限：光学天文方面，接受了SpaceX与美国国家科学基金会协调的承诺，没有增设光学天文条件；算力废热带来的红外影响，则被划在此次射频审查范围之外。亚马逊、Viasat和美国天文学会提交的拒批请愿，最后都被驳回了。[1]</p>
+<p>顺便看了一眼管发射的FAA。今年7月，FAA也在公开征求意见，打算给商业火箭发射豁免包括环评法在内的多项限制；目前还没有正式落地，现行的发照前环境审查还在走。[10][11]</p>
+<p>● ● ●</p>
+<p>看到这里，我顺手查了一下欧洲和我们。</p>
+<p>欧洲一直在推《欧盟太空法》。去年刚出草案时，步子迈得很大，要求航天公司算清从造星、发射到报废的整个生命周期“环境足迹”，还要交专门的环境声明、挂环保标签。[12]</p>
+<p>但。</p>
+<p>今年讨论的版本里，怕增加企业负担，把单独的环境声明和环保标签删掉了。[13]</p>
+<p>只留了个底线：最新一版草案里，运营商申请认证时，依然要交一份生命周期评估研究，统一算法和上报数据暂时改成自愿。[14] 这部法律目前还在欧洲议会和理事会之间走谈判流程，还没最后定稿。[15][16]</p>
+<p>国内这边，地面和天上分得很清楚。</p>
+<p>地面上的发射场、火箭厂房，照样要按今年8月刚施行的《生态环境法典》走建设项目环评。[17] 看两个公开例子就很具体：今年8月，山东海阳公示了一个固体火箭总装厂房的环评，设计规模年组装10枚，文件里连擦拭箭体产生的废气、厂界噪声、废酒精桶怎么处置都写得清清楚楚。[18] 海南商业航天发射场的特燃特气配套项目，也在2024年7月拿到了海南省生态环境厅的环评批复。[19]</p>
+<p><img src="https://doubixie.com/essays/space-compute-019-satellite-environmental-impact/hainan-commercial-launch-site.jpg" alt="配图 3：地面上的发射场、火箭厂房，照样要按今年8月刚施行的《生态环境法典》走建设项目环评"></p>
+<p>海南商业航天发射场一号、二号发射工位及连接道路航拍。来源：新华社，2024年6月30日拍摄、中国政府网2024年12月3日刊载；用于示意地面发射场工程，非九丰能源特气项目单独特写。</p>
+<p>到了发射和在轨环节，国内的监管重心不在“大气环评”，而在空间碎片和轨道安全。国家航天局在商业航天三年行动计划里，重点推的是国家航天法、空间碎片减缓、发射许可和太空交通管理；[20] 2025年还正式实施了6项空间碎片国家标准，[21] 从发射前的碎片减缓审查到在轨碰撞预警，都在一点点立规矩。[22][23]</p>
+<p>● ● ●</p>
+<p>查完这一圈，再回头看SpaceX这份批复，里面有一条分界线就格外显眼：600公里。</p>
+<p>SpaceX这次获批的轨道高度在500到1,002公里之间，一共6层，其中4层都在600公里以上。[1]</p>
+<p>为什么要单拿600公里来划线？核心在空气阻力。在600公里以下，高层大气虽然稀薄，但还有足够阻力，卫星就算失控坏在天上，几年内也会靠阻力自己掉回大气层，比较容易满足FCC“任务结束后五年内离轨”的现行规定；</p>
+<p>可一旦超过600公里，空气急剧稀薄，卫星要是坏在七八百甚至一千公里的轨道上，靠自然衰减可能要几十年甚至上百年才掉得下来，变成长期漂着的太空垃圾。[24]</p>
+<p>正因为600公里以上“自己掉不下来、主动往下拉又太费燃料”，SpaceX才专门申请了豁免，想把600公里以上的卫星推到更高的处置轨道，或者干脆推离地球。[1] FCC觉得现在交的材料太少、看不出合不合规，就把这项豁免暂时搁置了。[1]</p>
+<p>● ● ●</p>
+<p>以前聊太空算力，大家多半在算星舰运力、芯片、供电和散热。把这份批复和各国的规矩翻一遍，会发现“上天要不要做环评、报废怎么处理”，也已经摆上了审批桌。</p>
+<p>但是，</p>
+<p>人总是习惯用地面上的经验，去给天上设计规矩。<strong>可是在一个本来还没什么人的地方，规矩往往不是先写好再干的——谁先干出来了，谁就是规则。</strong></p>
+<p>我们还有句老话，叫浑水好摸鱼。</p>
+<p>聪明的你，看到这里大概已经猜到我想说什么了。</p>
+<p>资料来源：</p>
+<p>[1] FCC Space Bureau，SpaceX Orbital Data Center System (Starmind) 授权令（DA 26-1273，2026-11-25）</p>
+<p>[2] Quartz，The FCC gave SpaceX approval for up to 1 million AI data centers in space（2026-11-25）</p>
+<p>[3] L. E. Revell 等，Near-future rocket launches could slow ozone recovery，npj Climate and Atmospheric Science（2025-06-09）</p>
+<p>[4] Victoria Girgis / Lowell Observatory，Starlink 卫星经过 NGC 5353/4 视场观测记录（2019-05-25）</p>
+<p>[5] 美国天文学会（AAS），关于 FCC 批准 Starmind 的声明（2026-11-25）</p>
+<p>[6] J. P. Ferreira 等，Geophysical Research Letters（2024）</p>
+<p>[7] D. M. Murphy 等（NOAA），PNAS（PMC10614211）</p>
+<p>[8] 美国政府问责局（GAO），GAO-23-105005（2022-11-02）</p>
+<p>[9] 美国《联邦公报》，91 FR 74024（FCC 26-64，2026-11-17）</p>
+<p>[10] 美国《联邦公报》，91 FR 47997（FAA-2026-8614，2026-07-30）</p>
+<p>[11] 美国联邦法规，14 CFR § 450.47（现行条文）</p>
+<p>[12] 欧盟委员会，《欧盟太空法》提案 COM(2025)335（2025-06-25）</p>
+<p>[13] 欧盟理事会塞浦路斯主席国进展报告 ST-8861-2026-INIT（2026-05-08）</p>
+<p>[14] 欧盟理事会爱尔兰主席国清洁版文本 15118/26（2026-10-29）</p>
+<p>[15] 欧洲议会立法程序档案 2025/0335(COD)（2026-11-25）</p>
+<p>[16] 欧盟理事会进展报告 15547/1/26 REV 1（2026-11-23）</p>
+<p>[17] 《生态环境法典》（生态环境部公开文本，2026-08-15 施行）</p>
+<p>[18] 烟台市生态环境局海阳分局，固体火箭总装总测项目环评拟审批公示（2026-08）</p>
+<p>[19] 九丰能源公告 2024-083（2024-08-31）</p>
+<p>[20] 国家航天局，《推进商业航天高质量安全发展行动计划（2025—2027年）》（2025-11）</p>
+<p>[21] 联合国外空委科技小组委员会第 1039 次会议记录（中国代表发言）</p>
+<p>[22] GB/T 45737-2025《发射前空间碎片减缓审查要求》</p>
+<p>[23] GB/T 45740-2025《空间碎片碰撞预警技术要求》</p>
+<p>[24] Orbital Radar，25-Year Rule: Satellite Deorbit Deadline Explained（2026-10-08）</p>
+<p>封面由AI辅助绘制，为概念插画。</p>
+<p><a href="https://doubixie.com/zh/essays/space-compute-019-satellite-environmental-impact/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-019-satellite-environmental-impact%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力018：硬件商和数据商之外，太空算力开始出现撮合平台了</title><link>https://doubixie.com/zh/essays/space-compute-018-orbital-compute-marketplaces/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-018-orbital-compute-marketplaces/</guid><description>前面讨论太空算力，我心里一直有一个默认判断：这件事要么是硬件商来做，从芯片、板卡、供电散热一路往上长；要么是手里握着卫星和遥感数据的数据商来做，顺手把计算搬上天。</description><pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>你好，我是赵祖亮。</p>
+<p>前面讨论太空算力，我心里一直有一个默认判断：这件事要么是硬件商来做，从芯片、板卡、供电散热一路往上长；要么是手里握着卫星和遥感数据的数据商来做，顺手把计算搬上天。</p>
+<p>最近看了一家叫昆仑元的公司，我觉得多了一个新的玩家。</p>
+<p>11月19日，红网报道了2026世界计算大会上的一处展台。昆仑元摆出了AgentComputer系列本地算力终端，包括27寸一体机、笔记本和4升大小的桌面设备。[1] 同一篇采访里，昆仑元董事长曾婷说了一句话：“人不必离地，任务可以入轨。”[1]</p>
+<p><img src="https://doubixie.com/essays/space-compute-018-orbital-compute-marketplaces/figure-01.jpg" alt="配图 1：11月19日，红网报道了2026世界计算大会上的一处展台"></p>
+<p>2026世界计算大会昆仑元“端侧算力体验”展台，展出本地算力工作站与桌面一体机。来源：红网，2026年11月19日。[1]</p>
+<p>第二天，11月20日，昆仑元在长沙发布了“元境星座计划”。[2]</p>
+<p>一家从地面AI产品和软件起步的公司。它提出了任务托管和异构算力调度服务。[2] 我把这种尝试理解为一种撮合角色：组织卫星资源，承接客户任务。</p>
+<p><strong>这让我想到淘宝所承担的角色：把分散的供给和需求组织起来。太空算力里有人开始尝试做这件事，值得留意；但成不成，还要看可调用的资源和真实需求能不能跟上。</strong></p>
+<p>● ● ●</p>
+<p>在看平台角色之前，再来回顾一个基础问题：地面已经能完成许多计算任务，为什么还要把芯片和计算设备送到卫星上？</p>
+<blockquote>
+<p>先不谈远期的太空大型数据中心。对一些在轨产生数据的任务，难点还在于：数据什么时候能传回地面，要传多少，能不能及时得到结果。</p>
+</blockquote>
+<blockquote>
+<p>以对地成像为例，之江实验室计算星座科研任务总体部技术总师李超在采访中谈到，模型可以判断云层遮挡是否让数据失去用途，再据此调整任务。[3] 卫星需要等待合适的通信窗口，也要使用下行带宽；</p>
+</blockquote>
+<blockquote>
+<p>若能先在星上筛选和识别，再传回任务所需的结果，就有机会减少传输量、缩短响应时间，这需要计算载荷与任务软件一起工作。</p>
+</blockquote>
+<blockquote>
+<p>若要减少对地面即时指令的依赖，卫星还要具备相应的自主规划和异常恢复能力，不能只靠把芯片装上去。</p>
+</blockquote>
+<p>顺着这类需求，国内的硬件商和卫星方已经开始通过分工往天上送硬件。</p>
+<p>2026年7月24日，力箭一号遥十五以一箭五星的方式升空。[4] 同箭入轨的，还有巡天千河参与研制的吉天星A-04（又称“云尖沐曦号”），以及与星火传明相关的西光贰号03星。[4][5]</p>
+<p>云尖沐曦号就是很典型的多方分工：由之江实验室联合沐曦、云尖信息、巡天千河、浙大城市学院等共同研制，搭载基于沐曦GPU的智算载荷，以及星载路由器和激光通信机；沐曦7月25日的稿件将国产GPU在轨可靠性验证列为此次任务的目标。[6] 潮新闻还报道了它搭载的之江实验室具身智能卫星模型。[5]</p>
+<p><img src="https://doubixie.com/essays/space-compute-018-orbital-compute-marketplaces/figure-02.jpg" alt="配图 2：沐曦7月25日的稿件将国产GPU在轨可靠性验证列为此次任务的目标"></p>
+<p>“云尖沐曦号”（吉天星A-04）卫星地面研发现场实物照，由之江实验室联合沐曦、云尖信息、巡天千河、浙大城市学院等共同研制。来源：沐曦官网，2026年7月25日。[6]</p>
+<p>之江实验室将自己定位为“不做卫星、不拥有卫星”的合作组织者。[3] 芯片厂、服务器硬件厂、科研机构和卫星研制方各出所长，把地面算力产业链的能力送进轨道，这已经有了真实的工程样本。</p>
+<p><img src="https://doubixie.com/essays/space-compute-018-orbital-compute-marketplaces/figure-03.jpg" alt="配图 3：之江实验室将自己定位为“不做卫星、不拥有卫星”的合作组织者"></p>
+<p>之江实验室供图：三体计算星座示意，图中标注了星火传明气象卫星（SCS-04-15）与云尖沐曦号智能计算卫星（SCS-04-16），非实拍照片。来源：浙江在线，2026年7月29日。[3]</p>
+<p>这些合作已经涉及不同的资源和技术。</p>
+<p>也就是说</p>
+<p>能接入的供给方在持续增加，替客户组织任务、协调交付的平台角色开始有价值。</p>
+<p>● ● ●</p>
+<p>再回头看昆仑元。</p>
+<p>2024年在湖南起步，2026年6月底宣布完成更名并迁址上海。[7] 在软件与算法层面，它在模型训练、多模态编码和计算资源切分等方向已有授权专利。[8] 11月21日发布的D-PIN白皮书，则提出把分散的算力连接起来，完成计量、调度、验证和结算。[9]</p>
+<p>在地面业务里，它擅长分工协作。六联智能2026年7月的合作披露写得很具体：六联负责整机结构、散热设计和规模量产，昆仑元提供模型、推理加速和智能体技术。[10]</p>
+<p>区域算力项目也是类似路子：据证券时报e公司11月23日报道，吉视传媒与昆仑元在世界计算大会期间正式签约，拟共建东北区域智算节点，首期计划落地100P媒体专用算力。[11]</p>
+<p>元境计划，则把这种资源组织和调度的设想延伸到卫星上。</p>
+<p>按公开的资料，元境提出了三类服务方向：太空任务托管、太空异构算力调度，以及太空实时Token服务。[2] 公司介绍，元境将用星载计算平台承载模型，再通过D-PIN组织不同节点的计算资源。[2]</p>
+<p><img src="https://doubixie.com/essays/space-compute-018-orbital-compute-marketplaces/figure-04.jpg" alt="配图 4：2 公司介绍，元境将用星载计算平台承载模型，再通过D-PIN组织不同节点的计算资源"></p>
+<p>昆仑元“元境”展示界面，呈现五星组网与D-PIN算力调度示意（企业展示画面，非实时在轨运行监控）。来源：红网，2026年11月19日。[1]</p>
+<p>发布会上还有一个挺有意思的细节：首批“船票”。[12] 发布方称，票根计划随L-05任务进入太空，持票人通过授权智能体参与任务，[12] 设想的是由客户提出目标，再由智能体组织在轨任务。发布会宣布与12家伙伴签署合作框架协议，公开报道点名了星火传明、东升宇航和巡天千河。[2][13]</p>
+<p>公司还称，截至2026年10月，已完成三个早期节点的发射和单节点120B模型在轨推理，并计划在2026年12月至2028年底之间通过11次发射累计部署80颗卫星。[2]</p>
+<p>海外也有把云服务接到合作卫星上的尝试。Crusoe在2025年10月公布与Starcloud的合作，计划2026年底在对方卫星专用模块上部署云平台，目标2027年初提供有限的太空GPU容量。[15] 按这份计划，Crusoe承担的是客户使用卫星计算资源的云服务入口。</p>
+<p><img src="https://doubixie.com/essays/space-compute-018-orbital-compute-marketplaces/figure-05.jpg" alt="配图 5：海外也有把云服务接到合作卫星上的尝试"></p>
+<p>Crusoe与Starcloud合作公告配图，计划在合作卫星专用模块上部署云服务平台。来源：Crusoe Newsroom，2025年10月22日。[15]</p>
+<p>● ● ●</p>
+<p>回过头，为什么我对太空算力的“撮合平台”，持有观察的观点？</p>
+<p>主要还是三个问题：可接入的资源方够不够多，任务能不能可靠交付，客户是否愿意持续付费。</p>
+<p>先看履约。把需求和资源联系起来之后，还得有人把任务可靠地交付。</p>
+<p>地面已有的模型打包、资源切片和调度经验可以作为起点，但上了天之后，仍要适配星载芯片、持续散热、辐射异常和断续通信链路。中科院计算所团队提到过，把压缩后的天基大模型装到“东方慧眼高分01星”上，是通过12轮断续上传才完成的。[16]</p>
+<p>**合作方有过上天的经验，是一个起点。但伙伴的卫星能入轨运行，平台方是否统一接单、调度和交付，有待考验。**链路中断、设备异常、任务恢复，软件团队负责到哪一步、卫星伙伴接手哪一步，需要在真实任务进行验证。</p>
+<p>再看资源方：卫星伙伴为什么愿意把资源接进外部平台？</p>
+<p>36氪10月8日刊发的采访中，星火传明自己就提出了太空私有云规划，设想按时间和区域分配卫星计算资源与任务权限。[17] 有的卫星伙伴也在规划自己的客户服务。昆仑元能给它们带来什么，才值得让它接入资源、参与交付？是替伙伴带来原本接触不到的行业客户，还是帮多颗异构卫星降低模型适配成本？</p>
+<p>即便只给某一家卫星公司做好标准软件和工程交付，本身也可以是一门可行的航天软件生意。但如果想做成跨星座的撮合平台，要看它能不能跑通跨多家独立卫星资源方的统一调用、服务质量承诺和账单清分。</p>
+<p>最后看买家账本：客户究竟愿意为哪类任务付钱？</p>
+<p>这两类任务，需要分开算账。一类是前面提到的“天上原生数据就地算”，比如监测地面红外异常，先在星上识别、再把有效结果传下来，就有机会省带宽、抢时间。另一类是把地面普通推理请求送上天生成Token。对于原本就可在地面完成的任务，还要比较上星前后的端到端延迟和全寿命成本。客户最终还要看任务的准确率、成本和交付时间。</p>
+<p>● ● ●</p>
+<p>但是，硬件商和数据商之外，开始有人尝试承担撮合任务的角色。这是一个好事情，至少有一些新的模式出现了。</p>
+<p>新东西刚冒头的时候，从来都不会严丝合缝。多给它一点时间、钱和空间，让不同环节的人在试错里互相碰撞，也许就能催化出一种完全不一样的玩法。</p>
+<p>我一直记得风投里那句话：失败了，最多损失一些钱；但错过了，可能就错过了一个时代。</p>
+<p>太空算力还很早期，有新角色愿意下场试，本身就值得多看一眼。</p>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247486011&amp;#x26;idx=1&amp;#x26;sn=2ba5117772c369a64e9da1294722e2f6&amp;#x26;scene=21#wechat_redirect">太空算力017：太空算力开始有自己的存储产品线了</a></p>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247486003&amp;#x26;idx=1&amp;#x26;sn=250d502b9ba7dc4b4c7a73259c62b447&amp;#x26;scene=21#wechat_redirect">太空算力016：亚马逊损失40星，再想太空算力</a></p>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485995&amp;#x26;idx=1&amp;#x26;sn=9964aac20898093b32fc27825437a6ca&amp;#x26;scene=21#wechat_redirect">太空算力015：上海的中科天算，从星载计算机走向太空计算平台</a></p>
+<p><strong>资料来源</strong></p>
+<p>[1] 红网：计算万物 湘约未来丨多项成果发布 昆仑元携全栈算力亮相世界计算大会，2026-11-19<a href="https://hn.rednet.cn/content/646055/53/16488122.html">https://hn.rednet.cn/content/646055/53/16488122.html</a></p>
+<p>[2] 泰伯网（署名昆仑元）：昆仑元发布元境星座计划太空算力项目，2026-11-23（发布会日期2026-11-20）<a href="https://www.taibo.cn/p/99917">https://www.taibo.cn/p/99917</a></p>
+<p>[3] 浙江在线：活力中国调研行｜把AI送入近地轨道，让算力在星辰间流转，2026-07-29<a href="https://zjnews.zjol.com.cn/yc/qmt/202607/t20260729_31816532.shtml">https://zjnews.zjol.com.cn/yc/qmt/202607/t20260729_31816532.shtml</a></p>
+<p>[4] 第一财经（央广网转载）：力箭一号遥十五“一箭5星”，搭载智算载荷的卫星入轨，2026-07-24<a href="https://tech.cnr.cn/gstj/20260724/t20260724_527726835.shtml">https://tech.cnr.cn/gstj/20260724/t20260724_527726835.shtml</a></p>
+<p>[5] 潮新闻：三体计算星座再添两颗新星！，2026-07-24<a href="https://tidenews.com.cn/news.html?id=3510329">https://tidenews.com.cn/news.html?id=3510329</a></p>
+<p>[6] 沐曦官网：沐曦股份太空算力落子！“云尖沐曦号”卫星成功发射入轨，2026-07-25<a href="https://www.metax-tech.com/ndetail/12630.html">https://www.metax-tech.com/ndetail/12630.html</a></p>
+<p>[7] 上海证券报·中国证券网：昆仑元AI完成更名并迁址上海 启动赴港上市筹备，2026-07-01<a href="https://www.cnstock.com/commonDetail/737006">https://www.cnstock.com/commonDetail/737006</a></p>
+<p>[8] Google Patents（专利文献镜像）：- CN121118038B 异构AI计算虚拟化架构和切片增强方法及系统，2026-02-17授权<a href="https://patents.google.com/patent/CN121118038B/zh-">https://patents.google.com/patent/CN121118038B/zh-</a> CN119940416B 基于可训练残差连接与双尺度卷积Transformer的大语言模型的训练方法、装置、计算机设备及可读存储介质，2025-08-26授权<a href="https://patents.google.com/patent/CN119940416B/zh-">https://patents.google.com/patent/CN119940416B/zh-</a> CN120088346B 一种融合多模态特征的编码器架构优化方法及系统，2025-07-22授权<a href="https://patents.google.com/patent/CN120088346B/zh">https://patents.google.com/patent/CN120088346B/zh</a></p>
+<p>[9] 中国日报网（同花顺财经刊载）：昆仑元正式发布分布式算力D-PIN白皮书，2026-11-23<a href="https://news.10jqka.com.cn/20261123/c682100846.shtml">https://news.10jqka.com.cn/20261123/c682100846.shtml</a></p>
+<p>[10] 六联智能官网：智能伙伴 共创未来｜抢抓Agent PC时代，WAIC 2026六联智能达成三大深度战略合作！，2026-07-21<a href="https://www.sixunited.com/New_detail/413.html">https://www.sixunited.com/New_detail/413.html</a></p>
+<p>[11] 证券时报e公司（经新浪刊载）：吉视传媒正式签约昆仑元 东北广电智算枢纽助推行业智能化转型，2026-11-23<a href="https://cj.sina.com.cn/articles/view/5597884738/14da8f14202002bcg8">https://cj.sina.com.cn/articles/view/5597884738/14da8f14202002bcg8</a></p>
+<p>[12] 大湾区经济网（证券之星转载）：2026世界计算大会｜昆仑元发布元境星座计划太空算力项目，2026-11-22<a href="https://wap.stockstar.com/detail/IG2026112200007962">https://wap.stockstar.com/detail/IG2026112200007962</a></p>
+<p>[13] 泰伯早报：泰伯早报｜11月22日：昆仑元境星座计划发布；重庆发布86项低空产业发展机会清单，总投资约289亿元；千亿巨头官宣：“机器人造手机”！（商业航天第②条），2026-11-22<a href="https://www.taibo.cn/p/99914">https://www.taibo.cn/p/99914</a></p>
+<p>[14] 海南钧达新能源科技股份有限公司：2026年半年度报告（港交所海外监管公告附载，第114、116—117页），2026-08-21<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101073_c.pdf">https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101073_c.pdf</a></p>
+<p>[15] Crusoe Newsroom: Crusoe to become first cloud operator in space through strategic partnership with Starcloud, 2025-10-22<a href="https://www.crusoe.ai/resources/newsroom/crusoe-to-become-first-cloud-operator-in-space-through-partnership-with-starcloud">https://www.crusoe.ai/resources/newsroom/crusoe-to-become-first-cloud-operator-in-space-through-partnership-with-starcloud</a></p>
+<p>[16] 中科院计算所：〖学术科研〗智能机中心研制出天基大模型星载智能计算机（页面路径日期2026-04-22）<a href="https://www.ict.ac.cn/xwgg/jssxw/202604/t20260422_8189878.html">https://www.ict.ac.cn/xwgg/jssxw/202604/t20260422_8189878.html</a></p>
+<p>[17] 36氪：从红外卫星到太空私有云SaaS，星火传明完成新一轮融资，2026-10-08<a href="https://www.36kr.com/p/4016831197613956">https://www.36kr.com/p/4016831197613956</a></p>
+<p><a href="https://doubixie.com/zh/essays/space-compute-018-orbital-compute-marketplaces/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-018-orbital-compute-marketplaces%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力017：太空算力开始有自己的存储产品线了</title><link>https://doubixie.com/zh/essays/space-compute-017-storage-product-lines/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-017-storage-product-lines/</guid><description>11月17日，群联电子在芝加哥发布了一系列面向商业航天的固态硬盘，叫 Pascari Space。</description><pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>你好，我是赵祖亮。</p>
+<p>11月17日，群联电子在芝加哥发布了一系列面向商业航天的固态硬盘，叫 Pascari Space。</p>
+<p>首先这里说一下。</p>
+<p>很多人容易把它跟做 NAS 的群晖弄混，两个名字只差一个字。群联做的是固态硬盘，以及硬盘里负责管理闪存的主控芯片。¹</p>
+<p>同时，把硬盘送上天，群联去年就做过。</p>
+<p>2025年，Lonestar 有过一项月面任务，用的就是群联给它定制的存储设备。¹</p>
+<p>既然去年就上过天了，今年这条新闻，又有什么不一样？</p>
+<p>我觉得，区别就在这里：**去年是一次月面任务定制了群联的硬盘，今年打开它的产品目录，里面已经单独列出一栏，叫“轨道数据中心”。**²</p>
+<p><img src="https://doubixie.com/essays/space-compute-017-storage-product-lines/figure-01.jpg" alt="群联的 Pascari Space 存储产品"></p>
+<p>群联官网的 Pascari Space 产品家族展示图。上排三款均面向轨道数据中心。来源：群联。²</p>
+<p>前面写上海的中科天算<a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485995&amp;#x26;idx=1&amp;#x26;sn=9964aac20898093b32fc27825437a6ca&amp;#x26;scene=21#wechat_redirect">太空算力015：上海的中科天算，从星载计算机走向太空计算平台</a>，是怎么从星载计算机一步步做到太空计算平台。³</p>
+<p>这次我想到说的是。</p>
+<p>算力开始上天，原本装在整机里、不太起眼的存储，也开始有自己的产品线了。</p>
+<p>● ● ●</p>
+<p>群联把这批产品分成了三类。看规格时，有一个细节挺有意思：容量最大的那款，能承受的工作温度范围，反而比容量小的那款窄。</p>
+<p>用在航天器飞行关键部位的 SP-F100，容量最高 1 TB，标称工作温度是零下40℃到105℃。</p>
+<p>给轨道数据中心做的 SP-C200，单盘最高 128 TB，标称工作温度却是 0℃到70℃。</p>
+<p>两者之间，还有面向航天器日常系统和星上计算机的主存储 SP-M100，温度范围和容量都落在中间。²</p>
+<p><img src="https://doubixie.com/essays/space-compute-017-storage-product-lines/figure-02.png" alt="三款 Pascari Space 硬盘的容量和额定工作温度"></p>
+<p>群联三款代表型号的标称工作温度和容量。同为固态盘，适用环境不同。按群联规格页整理。²</p>
+<p>把它们排在一起，就很容易理解。</p>
+<p>航天器上有些部位环境恶劣，容量小一点没关系，盘首先得可靠。</p>
+<p>到了星上计算机，任务跑起来后数据频繁读写，就得在读写性能和寿命之间找平衡。</p>
+<p>再到轨道数据中心，需要留存、供后续任务调用的数据多了，同样一个盘位能装下多少容量，就成了要专门解决的问题。</p>
+<p>过去笼统说一句“航天器需要存储”，这些不同的要求都混在一起。现在，存储厂商已经把它们拆开了，而且愿意按不同用途分别做产品。</p>
+<p>● ● ●</p>
+<p>看到这里，我想起地面上的存储产业。</p>
+<p>一台 AI 服务器里，光说“需要存储”，其实说不清楚要什么。</p>
+<p>GPU 算得快，数据得跟得上，所以加速卡要用高带宽的 HBM；服务器跑程序，还得有 DDR 内存；模型和数据集断电后也得留着，这又是 NAND 固态硬盘的活。看起来都跟存数据有关，落到产业里，其实是几门很不一样的生意。⁴</p>
+<p><img src="https://doubixie.com/essays/space-compute-017-storage-product-lines/figure-03.jpg" alt="配图 3：GPU 算得快，数据得跟得上，所以加速卡要用高带宽的 HBM"></p>
+<p>HBM 和 DDR 主存都是 DRAM；负责长期保存数据的 SSD 用的是 NAND 闪存。按美光数据中心产品目录整理，非服务器布线图。⁴</p>
+<p>这里面有个先后关系。</p>
+<p>不是因为存储厂商先把产品分细了，计算机才有这么多用法。</p>
+<p>而是反过来，是计算设备越铺越多、要干的活越来越不一样，原来笼统的一句“需要存储”，才慢慢拆成了一项项具体需求。</p>
+<p>做高带宽内存的，可以跟着加速芯片一代代往前走；做大容量固态盘的，也有自己的客户，也有下一代产品要做。当一种需求不再只属于某一台机器，而是后面一批机器都会遇到，就值得有厂商专门做它了。</p>
+<p>再看太空，就容易理解群联为什么要推这三类产品。</p>
+<p>过去给某一次月面任务配硬盘，首先关心的是这一次任务要什么。现在不一样了：除了保障航天器自身运行，有人在做星载计算机，有人在搭太空计算平台，也有人准备在轨道上建数据中心。做计算的看重读写能不能跟上，建数据中心的更在意有限空间里能放下多少可用容量。大家找的都是存储厂商，提的要求却已经分开了。¹ ²</p>
+<p>这么看，群联这次的动作就清楚了。<strong>算力上天，最初带上去的只是配套设备；等到做算力的玩家多起来、任务也丰富起来，配套就有机会长成自己的产品线。</strong></p>
+<p>群联今天做的，是先把这几类需求分别接住。以后再有企业来做轨道数据中心，起步时面对的就不再是“谁能帮我从头定制一块太空硬盘”，而是先从现成的产品里挑，再按自己的任务做适配。</p>
+<p>至于这些产品接下来会先用到哪儿，还是那个名字：Lonestar。¹</p>
+<p>● ● ●</p>
+<p>去年和群联合作过月面任务的 Lonestar，这次准备在近地轨道上部署 StarVault-001。按群联公告披露的安排，这是 StarVault 网络规划中的首个商业轨道数据中心节点，预计2027年上半年发射。它计划搭载 488 TB 群联存储，其中约 370 TB 为可用容量，由 Lonestar 集成到自己的系统里。¹</p>
+<p><img src="https://doubixie.com/essays/space-compute-017-storage-product-lines/figure-04.png" alt="群联披露 StarVault-001 计划的存储容量和发射时间"></p>
+<p>群联公告原文节选：StarVault-001 计划搭载的总容量和可用容量，以及预计发射时间。¹</p>
+<p>我个人是很喜欢产业链分工的。</p>
+<p>一个人的力量就那么多，一家公司再有本事，能做好的事情也有限。</p>
+<p>太空算力这么宏伟的一个产业，需要很多很多的人进来。群联擅长做存储，那就认认真真把太空里的存储做好。哪怕不造一颗卫星，它做的也是太空算力里很重要的一环。</p>
+<p>而且，最让人有想象力的地方，是这些各有本事的人开始一起做事。比如，做对地观测的人也许会想：如果连续几次拍到的影像都能留在天上，下一次卫星飞过同一片山区时，能不能直接和前几次比一比，把新出现的滑坡先报回来？做硬盘的人未必会想到这个用法，天天看山的人却可能已经想了很久。</p>
+<p>大家各自把最拿手的那一块做好，接在一起，原来只在一个人脑子里的想法，就有机会成为大家做得出来的事。</p>
+<p>这才是我期待太空算力这个产业长起来的样子。</p>
+<p><strong>资料来源</strong></p>
+<ol>
+<li>
+<p>群联电子，《Phison Launches Purpose-Built Storage Solutions for New Space Economy》，2026年11月17日。含月面任务履历、StarVault-001 计划及 Lonestar 创始人表述。
+<a href="https://www.phison.com/phison-launches-purpose-built-storage-solutions-for-new-space-economy/">https://www.phison.com/phison-launches-purpose-built-storage-solutions-for-new-space-economy/</a></p>
+</li>
+<li>
+<p>群联电子，Pascari Space 官方产品页，含三类产品的适用场景、型号、容量、温度范围及测试服务。
+<a href="https://www.phisonenterprise.com/pascari-space/">https://www.phisonenterprise.com/pascari-space/</a></p>
+</li>
+<li>
+<p>《太空算力015：上海的中科天算，从星载计算机走向太空计算平台》，2026年11月15日。
+<a href="https://mp.weixin.qq.com/s/bmiQym-eKpngbUwLxpHhTw">https://mp.weixin.qq.com/s/bmiQym-eKpngbUwLxpHhTw</a></p>
+</li>
+<li>
+<p>美光科技，AI data center，列有 HBM、服务器内存与数据中心 SSD。
+<a href="https://www.micron.com/markets-industries/ai/ai-data-center">https://www.micron.com/markets-industries/ai/ai-data-center</a></p>
+</li>
+</ol>
+<p><a href="https://doubixie.com/zh/essays/space-compute-017-storage-product-lines/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-017-storage-product-lines%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力016：亚马逊损失40星，再想太空算力</title><link>https://doubixie.com/zh/essays/space-compute-016-amazon-satellite-loss/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-016-amazon-satellite-loss/</guid><description>当地时间11月14日，SpaceX的星舰上面级从轨道返回，被发射塔的机械臂接住。</description><pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>你好，我是赵祖亮。</p>
+<p>当地时间11月14日，SpaceX的星舰上面级从轨道返回，被发射塔的机械臂接住。[1]</p>
+<p>看飞行器落向塔架，再被“筷子”接住，那种震撼已经没办法用语言去表达了。</p>
+<p><img src="https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/figure-01.jpg" alt="配图 1：当地时间11月14日，SpaceX的星舰上面级从轨道返回，被发射塔的机械臂接住"></p>
+<p>星舰上面级接近塔架，2026年11月14日。摄影：Josh Dinner / Space.com。[1]</p>
+<p>但一天之后，另一场发射给出了完全不同的结果。</p>
+<p>11月15日，美国联合发射联盟ULA的火神火箭搭载40颗亚马逊Leo卫星升空，约10分钟后出现异常。40颗卫星没能进入轨道，全部损失。[2][3]</p>
+<p><img src="https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/figure-02.jpg" alt="执行 LV-01 任务的火神运载火箭升空"></p>
+<p>火神火箭执行LV-01任务升空，2026年11月15日。摄影：Michael Cain / Spaceflight Now，经CBS刊载。</p>
+<p>我觉得，两条新闻放在一起，才让人更完整地看到这个行业。</p>
+<p>商业航天已经走了这么远，仍然要承受这样的损失。再想想我们正在讨论的太空算力，前面还有多少关要过？</p>
+<p>我一直期待太空算力往前走。但越看这些具体的事情，越觉得，这是一条九死一生的路。</p>
+<p>热闹之外，它的残酷也需要被认真看见。</p>
+<p>● ● ●</p>
+<h2>一、40颗卫星，已经造好了</h2>
+<p>这次任务叫LV-01，是火神第一次为亚马逊Leo星座发射卫星。[5]</p>
+<p>Leo是亚马逊的卫星宽带网络。亚马逊造卫星、建设网络，ULA负责这次发射。双方签下了38次火神发射合同，LV-01是其中第一次。[2][4]</p>
+<p>发射前，亚马逊公布了一张照片：装着40颗卫星的整流罩，在总装厂房里被吊起来，准备装到火箭顶部。</p>
+<p><img src="https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/figure-03.jpg" alt="配图 3：Leo是亚马逊的卫星宽带网络"></p>
+<p>装有40颗Leo卫星的整流罩在垂直总装设施VIF-A内吊装。来源：Amazon，2026年11月9日。[4]</p>
+<p>这些卫星已经完成制造，经过测试、运输和发射准备。多少人的工作，多少零部件和工序，最后汇集到这枚火箭上。</p>
+<p>但是没能入轨，这批投入就无法形成原定的在轨服务。</p>
+<p>另一方面，执行任务的ULA，也有很长的发射经验。它由波音和洛克希德·马丁于2006年合资成立。Spaceflight Now将这次事故称为ULA成立以来首次彻底任务失败。[3]</p>
+<p><img src="https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/figure-04.jpg" alt="配图 4：这些卫星已经完成制造，经过测试、运输和发射准备"></p>
+<p>带有Amazon和ULA标识的载荷整流罩。来源：Amazon，2026年11月9日。[4]</p>
+<p>亚马逊的投入、ULA积累的经验，都在这里。卫星也已经造好了。一次发射失利，仍然让这一批任务停在了抵达轨道之前。</p>
+<p>产业的残酷，在这里变得很具体。前面做过的工作再多，到了实际交付这一刻，任何一个关键环节出问题，都可能让整批投入失去原定的用途。</p>
+<p>● ● ●</p>
+<h2>二、失败之后，还有没有下一次</h2>
+<p>更让我在意的，是亚马逊发射前披露的后续安排。</p>
+<p>11月9日，亚马逊说，Leo已经有数百颗卫星准备好等待发射；按原计划，LV-01之后数周内，就可以进行第二次火神任务LV-02。38次火神发射，将承担1500余颗第一代Leo卫星的部署。[4]</p>
+<p><img src="https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/figure-05.jpg" alt="亚马逊 Leo 卫星制造现场"></p>
+<p>Amazon Leo制造现场。来源：Amazon官方工厂专题。[7]</p>
+<p>工厂和发射场已经在为连续部署做准备。首发成功，后面的任务就接上来，一批批卫星进入轨道，网络的覆盖和服务能力随之增加。</p>
+<p>现在，第一批出了问题。</p>
+<p>ULA宣布，将调查原因、采取纠正措施，并尽快恢复飞行。[3]</p>
+<p>这需要时间。</p>
+<p>原来按“数周”安排的第二次任务，要面对新的不确定性。卫星迟一些入轨，原本预期增加的覆盖和容量就可能迟一些到来。制造、发射和运营需要配合着走，任何一段受阻，其他环节都得重新协调。</p>
+<p><img src="https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/figure-06.jpg" alt="火神火箭箭体运往亚马逊专用的垂直总装设施"></p>
+<p>火神箭体运往亚马逊专用垂直总装设施。来源：Amazon，2026年11月9日。[4]</p>
+<p>亚马逊同时向ULA、蓝色起源、阿丽亚娜航天和SpaceX采购发射服务，有其他运力可以协调。[4] 但换一枚火箭，也要重新衔接载荷、任务准备和排期。</p>
+<p>对走这条路的企业来说，问题还会继续往下传：等待期间，团队要维持，设备要维护，后续研发还要投入。企业承受损失的能力不同，留给它们继续试验的空间也不同。</p>
+<p>我们常说，失败能积累经验。这句话后面，还有一个条件：得有机会把经验用到下一次实践里。</p>
+<p><strong>查清了问题，还要有资金、有团队、有时间，才能再试一次。</strong></p>
+<p>这也是我觉得“九死一生”沉重的地方。认真做事，需要付出很长时间；能不能等到成果，却没有保证。</p>
+<p>再回头看SpaceX，成功就更显得难得。这次试飞原本希望把助推器和星舰上面级都接回来，最终上面级成功被捕获，Super Heavy助推器的捕获中止，转向海面处置。[1]</p>
+<p><img src="https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/figure-07.jpg" alt="配图 7：这也是我觉得“九死一生”沉重的地方"></p>
+<p>星舰上面级点火减速、接近塔架。来源：SpaceX，经Space.com刊载，2026年11月14日。[1]</p>
+<p>同一次任务里，有重大突破，也有没完成的目标。接住以后，还要检查、整修、再次飞行，才能逐步摸清周转时间和维护成本。[6]</p>
+<p>我们容易记住成功的那一刻。一个动作完成，欢呼声响起，视频被反复播放。但整个行业，还包括那些等待修复、重新筹措资源、设法继续往前走的人。</p>
+<p>看见这些，再谈前景，心里的分量会不一样。</p>
+<p>● ● ●</p>
+<h2>三、看看商业航天，再想想太空算力</h2>
+<p>亚马逊这次发射的是通信卫星。它要做的事很明确：把宽带网络铺到轨道上，为地面用户提供连接。</p>
+<p>连这样的部署，都可能在一次发射中失去40颗卫星。太空算力同样要经过制造、测试、发射和在轨运行这些环节。等设备到了轨道，计算服务还要继续接受检验。</p>
+<p><img src="https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/figure-08.jpg" alt="配图 8：亚马逊这次发射的是通信卫星"></p>
+<p>Amazon Leo通信卫星堆叠载荷的在轨效果图，非实拍。来源：Amazon。[4]</p>
+<p>前几篇文章里，我们讨论过芯片、供电、散热，也讨论过算力究竟该用什么来量。</p>
+<p>把这些问题放回一颗真正的卫星上，就会发现它们彼此牵连。计算设备增加，供电和排热系统要跟上；配套设施变大，又会影响质量、展开方式和发射安排。NASA的航天器热控资料也把功耗、热量传递和向外辐射排热放在同一套系统里讨论。[8]</p>
+<p>如果目标是建设能够长期提供服务的太空计算设施，这些环节都要配合着运行。设备能正常工作以后，还得回答：谁需要这些计算，数据怎样进入和离开，任务能否稳定完成，用户愿意为它付多少钱。</p>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485995&amp;#x26;idx=1&amp;#x26;sn=9964aac20898093b32fc27825437a6ca&amp;#x26;scene=21#wechat_redirect">太空算力015：上海的中科天算，从星载计算机走向太空计算平台</a></p>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485910&amp;#x26;idx=1&amp;#x26;sn=bf9119aceadd8c662d10e3acf599766a&amp;#x26;scene=21#wechat_redirect">太空算力013：北京的辰光一号，有能力，才有选择</a></p>
+<p><img src="https://doubixie.com/essays/space-compute-016-amazon-satellite-loss/figure-09.jpg" alt="配图 9：如果目标是建设能够长期提供服务的太空计算设施，这些环节都要配合着运行"></p>
+<p>供电、计算与散热的关系。沿用014篇的早期方案示意，原图来源：Light Reading；不表示当前在轨配置。[9]</p>
+<p>从一颗卫星完成一次计算，到持续提供可靠的算力服务，中间还有大量工作。性能、能耗、通信、运行维护和成本，要放到真实任务里一起验证。</p>
+<p>只要有一处长期解决不了，前面已经投入的设备和研发，就可能迟迟无法变成可持续的业务。</p>
+<p>所以，看到“多少颗卫星”“多少算力”的计划时，我现在更想往下问一句：这条路准备怎样一步步走通？上一轮试验解决了什么，下一轮要验证什么，遇到挫折时还能支撑多久？</p>
+<p><strong>商业航天已经让我们看见了走这条路的代价。太空算力的前景，也必须放在这些现实条件里理解。</strong></p>
+<p>我更关心的是，每一次是不是前进了一步，下一次又进一步。</p>
+<p>积小胜为大胜，最后让这些能力稳定地用起来。</p>
+<p>● ● ●</p>
+<h2>四、热闹的时候，别忘了初心</h2>
+<p>看见这些，我仍然期待太空算力。</p>
+<p>只是，对一条九死一生的路，期待需要带着清醒。</p>
+<p>有人会走出来，也会有人付出了很多，最后没能等到成果。失败留下的损失，不会因为前景美好就轻一些。</p>
+<p>行业热闹的时候，关注和资源都会多起来。越是这样，越要记得为什么出发，究竟想解决什么问题。</p>
+<p>把技术做扎实，让每一次尝试带来一点真实的进步，最终让太空中的计算能力服务真实的需要。这是我愿意持续关注它的原因。</p>
+<p><strong>热闹的时候，更要守住初心。</strong></p>
+<p><strong><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485833&amp;#x26;idx=1&amp;#x26;sn=d4cff7eec9d6636d9cdd115a88f0a614&amp;#x26;scene=21#wechat_redirect">太空算力012：太空算力写进国家规划，接下来怎么干？</a></strong></p>
+<p><strong><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485819&amp;#x26;idx=1&amp;#x26;sn=1442b3e999599008f93afa705e8c5b18&amp;#x26;scene=21#wechat_redirect">太空算力011：特斯拉和SpaceX，为什么开始考虑合并？</a></strong></p>
+<p><strong><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485704&amp;#x26;idx=1&amp;#x26;sn=29dd1e961ce121b6549e7db5b7aa6270&amp;#x26;scene=21#wechat_redirect">太空算力008：把芯片上的热搬走，只完成了散热的一半</a></strong></p>
+<p>资料来源：</p>
+<p>[1] Space.com：SpaceX首次捕获星舰上面级，2026-11-14。</p>
+<p>[2] 新华社／人民网：美“火神”火箭未能将亚马逊卫星送入预定轨道，2026-11-16。</p>
+<p>[3] Spaceflight Now：ULA首次彻底任务失败，损失40颗Amazon Leo卫星，2026-11-15。</p>
+<p>[4] Amazon：LV-01发射预告，2026-11-09。</p>
+<p>[5] ULA：Vulcan Leo 1任务介绍。</p>
+<p>[6] Space.com：星舰第15次试飞捕获成功后，接下来还有什么，2026-11-15。</p>
+<p>[7] Amazon：Leo卫星制造工厂专题。</p>
+<p>[8] NASA：航天器热控。</p>
+<p>[9]<a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485961&amp;#x26;idx=1&amp;#x26;sn=c877b121b22f91aa838a7901b1cb13a9&amp;#x26;scene=21#wechat_redirect">太空算力014：算力到底该用什么来量？</a>。</p>
+<p>封面由AI辅助绘制，为概念插画。</p>
+<p><a href="https://doubixie.com/zh/essays/space-compute-016-amazon-satellite-loss/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-016-amazon-satellite-loss%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力015：上海的中科天算，从星载计算机走向太空计算平台</title><link>https://doubixie.com/zh/essays/space-compute-015-zhongke-tiansuan/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-015-zhongke-tiansuan/</guid><description>11月14日，解放日报报道，中科天算在上海研制出极光5000C太空超算原型机，准备开展后续在轨验证。</description><pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>你好，我是赵祖亮。</p>
+<p>11月14日，解放日报报道，中科天算在上海研制出极光5000C太空超算原型机，准备开展后续在轨验证。[1]</p>
+<p>看这条新闻时，报道里的这张图让我觉得挺震撼。</p>
+<p><img src="https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/figure-01.jpg" alt="中科天算的太空算力设施概念图"></p>
+<p>“天算计划”未来方案示意图。来源：上观新闻，2026年11月14日[4]。</p>
+<p>计算部分在中间，只占很小的一块。大片蓝色板面向两侧铺开，占去了画面的大部分。</p>
+<p>这些板面主要是太阳能阵列。它们负责发电，支撑中央设备运行。供电之外，还要配上散热、通信和运维系统。</p>
+<p><strong>计算机可以做得很紧凑，让它在太空持续工作，却需要展开一整套设施。</strong></p>
+<p>都看到这里，索性研究一下中科天算。</p>
+<p>先说结论。</p>
+<p>它走的，是一条从星载计算机出发，逐步搭建太空计算平台的路线。</p>
+<p>● ● ●</p>
+<p>先从计算所的研究说起。</p>
+<p>这条路线的技术源头在中科院计算所。</p>
+<p>韩银和、刘垚圻等研究人员长期参与星载智能计算研究，后来逐渐形成了“极光”系列技术与产品。[2]</p>
+<p>当时面对的问题很具体：卫星采到的数据越来越多，传回地面要等通信窗口，也要占用带宽。能不能先在星上完成一部分识别和处理，再把有用的结果传下来？</p>
+<p>这就需要让卫星具备更强的计算能力。</p>
+<p>据团队介绍，相关探索从2019年开始。2022年，搭载国产AI芯片的极光1000星载智能机上天；2023年，极光1000-3又完成了三机在轨协同计算试验。研究从一台设备能不能运行，推进到多台设备怎样一起完成计算。[3]</p>
+<p>2024年，极光1000·慧眼随“东方慧眼高分01星”入轨，后续承载了天基大模型的部署。[3]</p>
+<p><img src="https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/figure-02.jpg" alt="配图 2：据团队介绍，相关探索从2019年开始"></p>
+<p>2023年“互联网之光”博览会上展出的极光1000—慧眼。新华社发，见2024年4月1日报道[10]。</p>
+<p>这件事有一个细节很有意思。计算所团队与智源研究院、武汉大学合作，把模型压缩到适合星载设备运行的规模，再通过12轮断续上传，完成星上安装。图像解析、语义交互、指令生成，也就进入了真实的在轨任务。[2]</p>
+<p>从计算机到模型，中间隔着不少工程工作。模型装不装得下，上传中断了怎么办，设备受到辐射影响后怎样恢复，都要在实际运行中处理。</p>
+<p>极光后来的发展，就建立在这些经验上。</p>
+<p>● ● ●</p>
+<p>研究积累，开始变成一套产品。</p>
+<p>2024年6月，中科天算成立，推动相关技术走向产业化。产品逐渐覆盖星载智能机、模块卡组、极光OS操作系统和算子库。[3]</p>
+<p>硬件之外为什么还要做这么多软件？</p>
+<p>因为计算机送上天以后，要能装应用、运行任务、管理计算资源。不同卫星搭载不同芯片，不同任务又有不同算法，中间需要一套软件把它们接起来。</p>
+<p>这就开始有平台的意思了。</p>
+<p><img src="https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/figure-03.png" alt="配图 3：因为计算机送上天以后，要能装应用、运行任务、管理计算资源"></p>
+<p>依据36氪2025年11月企业采访[3]整理的产品体系示意。</p>
+<p>一颗卫星识别图像，另一颗处理气象数据，应用可以不同，底下的计算设备和部分软件能力却可以共用。</p>
+<p>硬件也在沿着这个方向扩展。上观报道提到，2024年，团队基于极光3000B验证了智能模组可扩展方案；早期的小型一体机，逐步走向可以增加计算模组的系统。[4]</p>
+<p><strong>把星上计算的经验，沉淀为更多卫星和应用能够使用的计算底座。</strong></p>
+<p>● ● ●</p>
+<p>到了上海，这套产品接上了更大的产业体系。</p>
+<p>2025年6月，中科天算落户上海。</p>
+<p>为什么一个技术源头在北京的团队，要把产业化放到上海？</p>
+<p>依据公开资料，我觉主要是如下：</p>
+<p>首先是产业链。</p>
+<p>中科天算擅长计算，但要把计算设备送上天、接到实际业务里，还需要卫星制造、星座运营和配套企业。上海已有的产业，正好能与它形成互补。</p>
+<p>今年8月，刘垚圻谈到松江时，直接点出了垣信卫星：“千帆星座运营都在这里。”松江同时集聚了格思航天等卫星制造企业。对计算载荷公司来说，这意味着整星集成伙伴和潜在应用方就在身边，设备怎样装、接口怎样接、任务需要什么，可以放到一起讨论。[8]</p>
+<p><strong>有一台能用的计算机之后，需要找到能把它装上卫星、接进星座的人。上海提供了这样的产业连接。</strong></p>
+<p><img src="https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/figure-04.png" alt="配图 4：有一台能用的计算机之后，需要找到能把它装上卫星、接进星座的人"></p>
+<p>松江已有的星座运营与卫星制造基础，依据解放日报2026年8月31日报道[8]整理。</p>
+<p>另一项吸引力，是愿意支持早期研发的资本。</p>
+<p>2025年11月，中科天算完成数千万元天使轮融资，上海未来产业基金参与领投。刘垚圻在随后接受采访时专门谈到，一些投资人觉得项目太早、离商业化很远，而上海未来产业基金愿意投早投小。[3][9]</p>
+<p><img src="https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/figure-05.png" alt="配图 5：2025年11月，中科天算完成数千万元天使轮融资，上海未来产业基金参与领投"></p>
+<p>2025年11月披露的天使轮融资，依据36氪融资报道[3]整理。</p>
+<p>太空计算要经历样机研制、环境试验和在轨验证，研发投入与规模收入之间有一段距离。能够在这个阶段进入的资金，让团队有条件把下一轮工程继续做下去。</p>
+<p>这些条件也在转成具体合作。11月的报道提到，中科天算正与垣信卫星开展千帆二代星论证，研究卫星互联网算力增强方案；松江天基计算产业基地也已吸引十余家企业，覆盖卫星研制、热控、空间能源、气象遥感等环节。[1]</p>
+<p><img src="https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/figure-06.jpg" alt="配图 6：这些条件也在转成具体合作"></p>
+<p>位于上海松江的天基计算产业基地。来源：上观新闻[4]。</p>
+<p>还有一条应用线，是气象。</p>
+<p>2026年8月，云遥宇航与中科天算签署战略合作协议，围绕气象数据星上处理、AI模型在轨推理和星地协同计算开展合作，并提出共建气象AI联合实验室。[5]</p>
+<p>气象卫星提供持续的数据，计算系统承担处理任务，应用方关心预报和服务能不能更及时。这样，星上算力就能围绕具体需求发展，产品改进也有了方向。</p>
+<p>到了10月，CCF—中科天算极光基金正式发布，将计算架构、芯片、系统软件和应用等问题开放给高校院所研究，并为符合条件的成果协调在轨验证机会。[6]</p>
+<p>从计算所的技术积累，到公司的产品，再到上海的资金、卫星产业和应用合作，这条路线已经接了起来。</p>
+<p><img src="https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/figure-07.png" alt="CCF 与中科天算极光基金启动"></p>
+<p>CCF—中科天算极光基金启动仪式，2026年10月。来源：中国计算机学会[6]。</p>
+<p><strong>上海承接的是一套计算技术，也在为它组织更大的使用场景和工程协作。</strong></p>
+<p>● ● ●</p>
+<p>现在，走到了极光5000C。</p>
+<p>把前面的积累放在一起，再看这张实物照片，就更有感觉了。</p>
+<p><img src="https://doubixie.com/essays/space-compute-015-zhongke-tiansuan/figure-08.jpg" alt="极光产品，前方是板卡，后方是机柜和管路"></p>
+<p>极光系列产品展台，前方为板卡，后方可见机柜与管路。来源：上观新闻[4]。</p>
+<p>极光5000C已经是一台机柜式的超算原型，数十张计算卡组合在一起，集成CPU、GPU、NPU和FPGA等不同类型的国产芯片。接下来，它将进入发射和在轨验证环节。[1]</p>
+<p>从一台小型星载智能机，到多台设备协同，再到多卡集群，极光一路在扩大能够组织起来的计算规模。</p>
+<p>照片中的管路，也把我们在<a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485704&amp;#x26;idx=1&amp;#x26;sn=29dd1e961ce121b6549e7db5b7aa6270&amp;#x26;scene=21#wechat_redirect">太空算力008：把芯片上的热搬走，只完成了散热的一半</a>讲过的散热过程摆到了眼前：先把芯片产生的热搬走，再通过散热表面向太空辐射。多卡持续运行，供电、排热和容错都得一起跟上。[7]</p>
+<p>所以，5000C是前面这条路线自然推进出来的新一代设备。早期积累的芯片适配、协同计算、软件运行和热控经验，都要在更大的计算系统中继续发挥作用。</p>
+<p>在“天算计划”里，极光5000系列将作为计算节点，与能源舱、通信舱、运维舱共同组成太空超算设施，公开目标是2035年前后实现万卡级在轨部署。[1]</p>
+<p>这些积累，让它有能力继续向更大的太空计算平台推进。</p>
+<p><strong>我觉得，中科天算已经是太空算力领域一个未来潜力不可估量的玩家，值得持续关注。</strong></p>
+<p>资料来源</p>
+<p>[1] 解放日报：业务化太空超算载荷在沪诞生，2026-11-14
+<a href="https://www.jfdaily.com/journal/getMobileArticle.htm?id=545503">https://www.jfdaily.com/journal/getMobileArticle.htm?id=545503</a></p>
+<p>[2] 中科院计算所：智能机中心研制出天基大模型星载智能计算机
+<a href="https://www.ict.ac.cn/xwgg/jssxw/202604/t20260422_8189878.html">https://www.ict.ac.cn/xwgg/jssxw/202604/t20260422_8189878.html</a></p>
+<p>[3] 36氪：中科天算天使轮融资与产品体系，2025-11-25
+<a href="https://eu.36kr.com/zh/p/3567928505433217">https://eu.36kr.com/zh/p/3567928505433217</a></p>
+<p>[4] 上观新闻：极光5000C、产品谱系与原始配图，2026-11-14
+<a href="https://m.sohu.com/a/1101349207_121332532">https://m.sohu.com/a/1101349207_121332532</a></p>
+<p>[5] 天津港保税区：云遥宇航与中科天算签署战略合作协议，2026-08-04
+<a href="https://www.tjftz.gov.cn/contents/6097/382026.html">https://www.tjftz.gov.cn/contents/6097/382026.html</a></p>
+<p>[6] 中国计算机学会：CCF—中科天算极光基金申报启动
+<a href="https://www.ccf.org.cn/Collaboration/Enterprise_Fund/News/zkts/2026-10-22/942240.shtml">https://www.ccf.org.cn/Collaboration/Enterprise_Fund/News/zkts/2026-10-22/942240.shtml</a></p>
+<p>[7] NASA：Thermal Control，航天器热控
+<a href="https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/">https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/</a></p>
+<p>[8] 解放日报：为什么是松江，上海市政府转载，2026-08-31
+<a href="https://www.shanghai.gov.cn/nw4411/20260831/4c1416bd2c934daa85df8d2f84e634da.html">https://www.shanghai.gov.cn/nw4411/20260831/4c1416bd2c934daa85df8d2f84e634da.html</a></p>
+<p>[9] 解放日报：上海产业互补与早期投资，杨浦时报转载，2026-03-03
+<a href="https://yptimes.shyp.gov.cn/html/2026-03/03/content_9404_19333043.htm">https://yptimes.shyp.gov.cn/html/2026-03/03/content_9404_19333043.htm</a></p>
+<p>[10] 新华社：极光1000—慧眼展品照片，2024-04-01
+<a href="https://www.xinhuanet.com/fortune/20240401/36f94c0acd1941d893f6d4d9784ac9c4/c.html">https://www.xinhuanet.com/fortune/20240401/36f94c0acd1941d893f6d4d9784ac9c4/c.html</a></p>
+<p>封面由AI辅助绘制，为概念插画。</p>
+<p><a href="https://doubixie.com/zh/essays/space-compute-015-zhongke-tiansuan/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-015-zhongke-tiansuan%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力014：算力到底该用什么来量？</title><link>https://doubixie.com/zh/essays/space-compute-014-measuring-compute/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-014-measuring-compute/</guid><description>11月10日，广发海外电子通信一份报告上有一个数据：预计SpaceX到2028年将部署约5GW太空算力，对应约1万柜计算设备。</description><pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>11月10日，广发海外电子通信一份报告上有一个数据：预计SpaceX到2028年将部署约5GW太空算力，对应约1万柜计算设备。来源[1]</p>
+<p><img src="https://doubixie.com/essays/space-compute-014-measuring-compute/figure-01.jpg" alt="广发证券关于 SpaceX 的预测节选"></p>
+<p>公开转载页的关键句裁切、分行拼排，原文未重绘。5GW为预测部署规模。来源：韭研公社，2026-11-10。</p>
+<p>而科技日报今年2月报道三体计算星座首发任务时，用的是另一套数字：单星最高744TOPS，整体在轨算力5POPS。来源[2]</p>
+<p><img src="https://doubixie.com/essays/space-compute-014-measuring-compute/figure-02.jpg" alt="配图 2：公开转载页的关键句裁切、分行拼排，原文未重绘"></p>
+<p>同页两处原文局部，省去中间无关段落，保留首发任务与披露日期。来源：科技日报，新华网2026-02-13转载。</p>
+<p>一个是未来预测，一个是当时的在轨披露。</p>
+<p>但先不谈进度，同样在太空算力领域，为什么有人用GW，有人用TOPS？</p>
+<p>或者，5GW又能换成多少POPS？</p>
+<p>这个度量衡问题，把我卡住了。</p>
+<p><img src="https://doubixie.com/essays/space-compute-014-measuring-compute/figure-03.jpg" alt="Starcloud-1 项目网页所用的发射视频画面"></p>
+<p>Starcloud-1项目页面所用的发射视频封面，画面标注Bandwagon-4。来源：Starcloud官网；非算力性能测试图。</p>
+<p>● ● ●</p>
+<p>那首先，肯定是能找到的，报道中出现过的，太空算力的几类口径摆在一起看看。</p>
+<table>
+<thead>
+<tr>
+<th>口径</th>
+<th>常见写法与例子</th>
+<th>实际在量什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>设备数量</td>
+<td>多少颗卫星、多少柜设备、多少块芯片；如三体首发12星、Starcloud-1搭载H100</td>
+<td>部署或计划部署的硬件数量，能力还取决于配置</td>
+</tr>
+<tr>
+<td>功率规模</td>
+<td>kW、MW、GW；如广发预测的约5GW</td>
+<td>供电或用电容量，需要区分系统边界与峰值、持续值</td>
+</tr>
+<tr>
+<td>运算吞吐</td>
+<td>TOPS、POPS、FLOPS；如744TOPS、5POPS</td>
+<td>每秒运算次数，需要说明运算类型、精度与测试条件</td>
+</tr>
+<tr>
+<td>模型规模</td>
+<td>多少亿参数；如三体部署的80亿参数模型</td>
+<td>模型大小，不直接等于运行速度或计算性能</td>
+</tr>
+<tr>
+<td>任务表现</td>
+<td>处理时长、识别准确率等</td>
+<td>在具体任务中算得多快、结果怎样</td>
+</tr>
+</tbody>
+</table>
+<p>三体的模型与任务信息见前述科技日报报道；H100搭载情况见Starcloud官方介绍[3]。这些指标并非都在直接测量算力，都被用来说明项目的规模和能力。</p>
+<p>把它们放在一起，会发现一个有意思的现象：<strong>太空算力这样一种新的基础设施，正在借用各个组成行业的尺子，解释自己。</strong></p>
+<p>在这些报道里，电力行业量功率，计算机行业量运算，航天行业数卫星。每把尺子都能量到一部分，从这些部分到整体，还需要把关系接起来。</p>
+<p>● ● ●</p>
+<p>这些差异，有技术上的原因，也有工程和产业上的考量。</p>
+<p>计算本身就有不同做法。同一块英伟达B200，联想公布的FP16稠密计算性能为2.25PFLOPS，FP4结构化稀疏计算则为18PFLOPS。数字差八倍，硬件没换，精度和计算条件变了。低精度和稀疏计算有实际价值，但不能把这种差异直接理解成所有任务都快八倍。产品规格[4]</p>
+<p><img src="https://doubixie.com/essays/space-compute-014-measuring-compute/figure-04.jpg" alt="配图 4：计算本身就有不同做法"></p>
+<p>B200规格原页。表中斜线前后分别是不启用／启用结构化稀疏的数值，底部脚注保留。来源：Lenovo Press。</p>
+<p>到了工程层面，芯片能算多少次，还得看卫星能否供得起电、排得出热。前面几篇讨论过，算力载荷增加，太阳翼、储能、供配电和散热系统都要跟上。功率因此成为设计和建设的重要入口。</p>
+<p><img src="https://doubixie.com/essays/space-compute-014-measuring-compute/figure-05.jpg" alt="配图 5：到了工程层面，芯片能算多少次，还得看卫星能否供得起电、排得出热"></p>
+<p>SpaceX AI1早期概念图局部，中文说明为本篇添加。用于说明太阳翼、计算载荷和展开式散热器的关系，不作为当前规格或在轨实测。来源：Light Reading，2026-08-25。[7]</p>
+<p>产业参与者又各有自己的账。广发报告从机柜和功耗估算规模，接着讨论PCB、散热、组装和太阳能供应链。对这些环节，GW便于推算配套需求；计算设备供应商更关注性能，服务买方则关心任务完成时间、质量和费用。报告公开转载[1]</p>
+<p><img src="https://doubixie.com/essays/space-compute-014-measuring-compute/figure-06.jpg" alt="配图 6：产业参与者又各有自己的账"></p>
+<p>报告将算力建设映射至PCB、散热、组装和太阳能供应链。图为原页条目左侧局部，右侧后文略；仅展示报告关注点，不代表供应订单已确认。来源：韭研公社公开转载，2026-11-10。</p>
+<p>所以，这些口径并非随意选择。</p>
+<p>它们既反映技术差异，也带着各个行业原有的关注点。</p>
+<p>大家现在看太空算力，往往还是从自己熟悉的那一部分看过去。</p>
+<p>● ● ●</p>
+<p>但我觉得，随着它成为完整的基础设施，最终还是会走向一套共同的度量衡，而且核心会回到运算本身。</p>
+<p>GW刻画的是功率规模，离计算能力还隔着芯片、软件和工作负载。</p>
+<p>Token更贴近模型与应用的输入输出，用它作为整个算力体系的基础尺度，又会受具体模型和任务影响。</p>
+<p>相比之下，运算更接近这种资源本身的含义。</p>
+<p>当然还比较远，这需要把运算类型、精度和测量方法约定清楚，让不同设备提供的同类能力能够相互比较。</p>
+<p>现有TOPS、FLOPS提供了起点，围绕它们还需要形成共同认可的能力、质量和交付标准。</p>
+<p>这让我想到电之于工业。</p>
+<p>发电技术可以不同，工厂设备也各不相同，功率和电量却有共同的计量依据，电表也有相应的检验标准。工厂买电，不必先研究每座电厂的发电机配置，就能核算用量和成本。电力计量说明[5]、IEC电能表标准[6]</p>
+<p><img src="https://doubixie.com/essays/space-compute-014-measuring-compute/figure-07.jpg" alt="配图 7：工厂买电，不必先研究每座电厂的发电机配置，就能核算用量和成本"></p>
+<p>机械式电表。来源：美国能源信息署（EIA）电力计量说明，原页注明为图库图片。</p>
+<p>算力如果也要成为广泛供应的基础资源，使用者就应当能够按需要获得它。无论来自地面还是太空，采用哪种芯片，都能依据共同的标准知道买到了什么。</p>
+<p>然后我还有有个习惯，从远景来看行业还缺什么：</p>
+<p>如果有一天，各种数字服务背后的算力都运行在太空，庞大的计算设施分布在轨道上，地球更多留给居住、生活和消费，会是怎样一种图景？</p>
+<p>人在地面学习、创造、相聚，支撑这些活动的计算从太空送达。我们仰望星空时，那里除了探索的目的地，也有正在为日常生活工作的设施。</p>
+<p>我觉得，这样的未来很美好。地球上的人，像今天用电一样，使用来自太空的算力。</p>
+<p><strong>让不同系统提供的运算有一套公认的计量标准，就是朝这个未来要走的一步。</strong></p>
+<p>封面由AI辅助绘制，为概念插画。</p>
+<p>资料来源</p>
+<p>[1] 广发海外电子通信报告公开转载
+<a href="https://www.jiuyangongshe.com/a/3ftplwyt15f">https://www.jiuyangongshe.com/a/3ftplwyt15f</a></p>
+<p>[2] 科技日报三体计算星座报道（新华网转载）
+<a href="https://www3.xinhuanet.com/tech/20260213/269a5565afda44a48c527c05f9868cfb/c.html">https://www3.xinhuanet.com/tech/20260213/269a5565afda44a48c527c05f9868cfb/c.html</a></p>
+<p>[3] Starcloud-1官方介绍
+<a href="https://www.starcloud.com/starcloud-1">https://www.starcloud.com/starcloud-1</a></p>
+<p>[4] Lenovo Press B200产品规格
+<a href="https://lenovopress.lenovo.com/lp2226-thinksystem-nvidia-b200-180gb-1000w-gpu">https://lenovopress.lenovo.com/lp2226-thinksystem-nvidia-b200-180gb-1000w-gpu</a></p>
+<p>[5] EIA电力计量说明
+<a href="https://www.eia.gov/energyexplained/electricity/measuring-electricity.php">https://www.eia.gov/energyexplained/electricity/measuring-electricity.php</a></p>
+<p>[6] IEC 62053-21电能表标准公开说明
+<a href="https://webstore.iec.ch/en/publication/28660">https://webstore.iec.ch/en/publication/28660</a></p>
+<p>[7] Light Reading：SpaceX AI1早期方案配图
+<a href="https://www.lightreading.com/satellite/with-nvidia-on-board-spacex-orbital-data-centers-to-hit-significant-scale-in-2028">https://www.lightreading.com/satellite/with-nvidia-on-board-spacex-orbital-data-centers-to-hit-significant-scale-in-2028</a></p>
+<p><a href="https://doubixie.com/zh/essays/space-compute-014-measuring-compute/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-014-measuring-compute%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力013：北京的辰光一号，有能力，才有选择</title><link>https://doubixie.com/zh/essays/space-compute-013-chenguang-1/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-013-chenguang-1/</guid><description>11月10日，北京星辰未来空间技术研究院公布了一条新进展：辰光一号技术试验卫星的在轨测试结果，近期通过第三方专业机构测评。消息提到270伏母线供电、国产加固服务器，以及液冷与石墨烯柔性辐射器配合的散热方案。</description><pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>你好，我是赵祖亮</p>
+<p>11月10日，北京星辰未来空间技术研究院公布了一条新进展：辰光一号技术试验卫星的在轨测试结果，近期通过第三方专业机构测评。消息提到270伏母线供电、国产加固服务器，以及液冷与石墨烯柔性辐射器配合的散热方案。[1]</p>
+<p><img src="https://doubixie.com/essays/space-compute-013-chenguang-1/figure-01.png" alt="配图 1：消息提到270伏母线供电、国产加固服务器，以及液冷与石墨烯柔性辐射器配合的散热方案"></p>
+<p>公布的细节不多，我把之前几条消息汇总了一下，还是有点意思的。</p>
+<p>谁在组织，谁做电源，谁做散热，谁把设备集成上天，到了天上又运行什么任务，都能找到对应的主体和阶段成果。</p>
+<p>北京太空算力这条技术路线，有点具体了。</p>
+<p>我把这段进展整理成了一张图。</p>
+<p><img src="https://doubixie.com/essays/space-compute-013-chenguang-1/figure-02.png" alt="辰光一号研制与试验的时间线"></p>
+<p>图为作者依据公开披露整理。浅色框为后续工程方向。</p>
+<p>● ● ●</p>
+<p><strong>先把共同任务组织起来。</strong></p>
+<p>2024年，北京星辰未来空间技术研究院发起成立，随后成立了轨道辰光公司。研究院与公司共同牵头，把科研机构和企业组织到太空数据中心创新联合体中。2025年11月，首批24家单位签署工作机制，当时辰光一号已经完成产品研制、进入总装试验。[2]</p>
+<p>资金也在进入。顺灏股份2025年以1.1亿元参股轨道辰光，后续融资吸引了创投机构和北京相关产业基金。北京则围绕系统需求，继续组织太阳电池、抗辐照器件和航天器控制等课题攻关。[3]</p>
+<p>共同任务、研发主体和资金支持逐渐接上，各家有了一个可以一起完成的工程。</p>
+<p><img src="https://doubixie.com/essays/space-compute-013-chenguang-1/figure-03.jpg" alt="配图 3：共同任务、研发主体和资金支持逐渐接上，各家有了一个可以一起完成的工程"></p>
+<p>2025年11月27日，联合体工作机制签约现场。来源：北京国际科技创新中心。</p>
+<p><strong>再把技术做成能够交付的设备。</strong></p>
+<p>把服务器送上天，供电和散热都要重新适应空间环境。国科环宇承担辰光一号的载荷、综合电子、能源和流体回路散热等核心系统；福州大学团队参与高压电源模块研发，完成样机和环境试验，再交付随星入轨。[4]</p>
+<p>下面这个，就是福大公布的电源模块样机。它把星上的高压电能转换成计算设备需要的低压电能。研究成果到了这里，已经有了明确的工程接口和交付对象。</p>
+<p><img src="https://doubixie.com/essays/space-compute-013-chenguang-1/figure-04.png" alt="配图 4：下面这个，就是福大公布的电源模块样机"></p>
+<p>辰光一号DC-DC电源模块样机。来源：福州大学，2026年10月19日。</p>
+<p>散热也有对应的承担者：国科环宇负责相关系统，石墨烯膜辐射器由北京石墨烯研究院研发。液体循环将服务器的热量带到辐射表面，再向外排出。11月公布的方案可承载6000瓦峰值热耗。[1][5]</p>
+<p><strong>把各家的设备装到一起，送进真实环境。</strong></p>
+<p>辰光一号由研究院与轨道辰光抓总设计，天仪空间负责整星研制，2026年7月24日发射入轨。[6]</p>
+<p>这一步是核心：设备在地面分别做得出来，还要检验装在一起能否配合，经历发射后能否工作，在轨运行时会出现什么新问题。</p>
+<p>真实的飞行，把各家的研发成果放到了同一场试验里。</p>
+<p><img src="https://doubixie.com/essays/space-compute-013-chenguang-1/figure-05.jpg" alt="辰光一号发射"></p>
+<p>2026年7月24日发射现场。来源：天仪空间7月28日发布的新闻原图。</p>
+<p><strong>在天上，也开始有具体任务。</strong></p>
+<p>中科天塔搭载的“华山”健康管理模块，<strong>利用卫星遥测数据，开展星上训练、状态预测和异常识别。</strong></p>
+<p>我一开始以为是做啥健康呢，后来才发现。</p>
+<p>它关注的是卫星自己的运行状况，让一部分分析和判断直接在星上完成。[7]</p>
+<p>需求很好理解：卫星越来越多，地面不可能无限增加人手去逐项检查数据。星上计算要先在这样的实际任务中，证明自己能提高响应效率、减轻通信和运维负担。</p>
+<p><img src="https://doubixie.com/essays/space-compute-013-chenguang-1/figure-06.jpg" alt="配图 6：需求很好理解：卫星越来越多，地面不可能无限增加人手去逐项检查数据"></p>
+<p>“华山”健康管理模块在轨试验报道配图，受访者供图。来源：中新社，中科院网站2026年8月26日转载。</p>
+<p>从部件交付、整星发射，到应用试验，再到11月集中公布在轨测评结果，工程推进的线索已经连了起来。下一段，要看系统能否持续稳定地提供有效计算，怎样与更多卫星协同，再把这些能力变成可以交付的服务。</p>
+<p>● ● ●</p>
+<p>看到这里，我觉得都蛮有意思。</p>
+<p>太空数据中心究竟能发展到多大，哪些任务适合放在天上，需要随着技术和成本变化继续判断。</p>
+<p>但作出判断的前提，是自己有能力把关键环节跑一遍。</p>
+<p>电源、散热、计算和控制，单独看都有各自的研发逻辑。</p>
+<p>一个共同的工程任务，把它们组织起来，让高校面对真实工况，让企业完成系统交付，让工程团队知道问题究竟出在哪里。这些认识，要靠设备造出来、卫星飞上去、任务跑起来才能获得。</p>
+<p>经过一轮工程，产品有没有改进，团队有没有积累，下一次任务能否做得更可靠、更有效率。沿着这些成果往下走，产业能力才会逐渐形成。</p>
+<p>这种积累还有一层价值：未来的选择会更具体。适合先服务航天自身的任务，就先把这一块做深；条件成熟了，再扩大算力规模、承接更多应用。每往前走一步，都有自己的设备、数据和经验作为依据。</p>
+<p><strong>要不要走太空数据中心这条路，得先有能力，才有选择。</strong></p>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485833&amp;#x26;idx=1&amp;#x26;sn=d4cff7eec9d6636d9cdd115a88f0a614&amp;#x26;scene=21#wechat_redirect">太空算力012：太空算力写进国家规划，接下来怎么干？</a></p>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485819&amp;#x26;idx=1&amp;#x26;sn=1442b3e999599008f93afa705e8c5b18&amp;#x26;scene=21#wechat_redirect">太空算力011：特斯拉和SpaceX，为什么开始考虑合并？</a></p>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485723&amp;#x26;idx=1&amp;#x26;sn=51e980cffa9bf458279e93ab40169212&amp;#x26;scene=21#wechat_redirect">太空算力010：让卫星电池用得久，还得算重量和运力</a></p>
+<p><strong>资料来源</strong></p>
+<p>[1] 北京日报：北京太空数据中心关键技术通过在轨验证，2026-11-10
+<a href="https://www.beijing.gov.cn/fuwu/lqfw/gggs/202611/t20261110_4940708.html">https://www.beijing.gov.cn/fuwu/lqfw/gggs/202611/t20261110_4940708.html</a></p>
+<p>[2] 北京国际科技创新中心：太空数据中心推进会及联合体机制，2025-11-28
+<a href="https://www.ncsti.gov.cn/kjdt/xwjj/202511/t20251128_230415.html">https://www.ncsti.gov.cn/kjdt/xwjj/202511/t20251128_230415.html</a></p>
+<p>[3] 顺灏股份投资公告；北京课题征集；上证报融资报道
+<a href="https://static.cninfo.com.cn/finalpage/2026-01-14/1224931698.PDF">https://static.cninfo.com.cn/finalpage/2026-01-14/1224931698.PDF</a></p>
+<p>[4] 国科环宇核心系统研制披露，2026-07-25；福大电源模块交付，2026-10-19
+<a href="https://www.ucas.com.cn/news/97">https://www.ucas.com.cn/news/97</a></p>
+<p>[5] 北京石墨烯研究院：辰光一号石墨烯辐射器随星应用，2026-07-24
+<a href="https://www.bgi-graphene.com/article/644.html">https://www.bgi-graphene.com/article/644.html</a></p>
+<p>[6] 天仪空间：辰光一号卫星成功发射，2026-07-28
+<a href="https://cn.spacety.com/news/detail/63">https://cn.spacety.com/news/detail/63</a></p>
+<p>[7] 中科院网站转载中新社：华山健康管理模块在轨实测，2026-08-26
+<a href="https://www.cas.cn/cm/202608/t20260826_5119058.shtml">https://www.cas.cn/cm/202608/t20260826_5119058.shtml</a></p>
+<p>[3]补充：北京市科委课题征集
+<a href="https://kw.beijing.gov.cn/zwgk/zcwj/202606/t20260611_4695801.html%EF%BC%9B%E4%B8%8A%E8%AF%81%E6%8A%A5%E8%9E%8D%E8%B5%84%E6%8A%A5%E9%81%93">https://kw.beijing.gov.cn/zwgk/zcwj/202606/t20260611_4695801.html；上证报融资报道</a>
+<a href="https://finance.eastmoney.com/a/202611103927594380.html%E3%80%82">https://finance.eastmoney.com/a/202611103927594380.html。</a></p>
+<p>[4]补充：福州大学电源模块研发与交付
+<a href="https://news.fzu.edu.cn/info/1011/126532.htm%E3%80%82">https://news.fzu.edu.cn/info/1011/126532.htm。</a></p>
+<p><a href="https://doubixie.com/zh/essays/space-compute-013-chenguang-1/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-013-chenguang-1%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力012：太空算力写进国家规划，接下来怎么干？</title><link>https://doubixie.com/zh/essays/space-compute-012-what-chinas-national-plan-changes/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-012-what-chinas-national-plan-changes/</guid><description>太空算力已经陆陆续续写了十一篇，从发射成本写到散热、供电和卫星通信。看到这句话，才想起来，国内相关的政策规划，好像还没有专门放在一起梳理过。</description><pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>最近看到《国家信息化”十五五”规划》</p>
+<p>图：《国家信息化”十五五”规划》发布页。中国网信网，2026年10月23日。[1]</p>
+<p>里面有这么一句话：</p>
+<blockquote>
+<p>探索太空算力前瞻研究和技术布局。</p>
+</blockquote>
+<p>太空算力已经陆陆续续写了十一篇，从发射成本写到散热、供电和卫星通信。看到这句话，才想起来，国内相关的政策规划，好像还没有专门放在一起梳理过。</p>
+<p>做规划研究的职业习惯又上来了。我就把国家和地方的相关规划找出来，看看这个领域到底已经安排了哪些事情，哪些又已经做起来了。</p>
+<p>这一查，发现能接上的东西还不少。</p>
+<p>● ● ●</p>
+<p>先看国家层面。</p>
+<p>我找到了三份直接涉及太空算力或太空计算的”十五五”规划。</p>
+<p>9月公开的《信息通信行业发展”十五五”规划》，写的是”探索太空算力技术前瞻研究及生态培育”。</p>
+<p>同样在9月公开的《电子信息制造业发展”十五五”规划》，提出”加快太空计算全链条布局”。</p>
+<p>10月23日公开的《国家信息化”十五五”规划》，则是开头那句”探索太空算力前瞻研究和技术布局”。信息通信规划、电子信息制造业规划、国家信息化规划</p>
+<p>图：《信息通信行业发展”十五五”规划》。原PDF第4页，“探索”与”生态培育”所在段落。[2]</p>
+<p>图：《电子信息制造业发展”十五五”规划》。原文印刷页码第8页，“加快太空计算全链条布局”所在条款。[3]</p>
+<p>图：《国家信息化”十五五”规划》。原PDF第3页，保留相关段落上下文。[4]</p>
+<p>超大规模智算集群：当一个新名词进入政策文件，先看它的动词</p>
+<p>之前写过，看规划，先看动词</p>
+<p>“探索""培育""加快布局”，我的理解是，几份规划回答的问题不同。</p>
+<p>国家信息化规划把这个方向放进未来信息基础设施的考虑范围；信息通信行业规划除了技术，还提到生态培育，需要有人研究、有人试验，也要逐渐形成协作关系；制造业规划则更关心供给端，做这件事需要什么芯片、设备和系统，产业链要怎样准备。</p>
+<p>它提醒我们，太空算力需要同时解决的问题很多，国家层面要把这些环节统筹考虑进去。</p>
+<p>再往前查，还有一份更具体的文件。</p>
+<p>7月，工信部等七部门发布创新任务揭榜挂帅通知。通信方向的”算力高质量发展技术”专题，前八项就是太空算力任务，涉及试验系统、遥感智算、热控、激光通信和计算载荷。通知及附件</p>
+<p>图：创新任务揭榜挂帅通信方向指南。原PDF第7页，第一项太空算力任务及预期目标。[5]</p>
+<p>这里面，三项专门围绕热问题展开。前面文章里反复算过的散热难题，在指南里已经被拆成结构、辐射器和热控系统等具体任务。有些要求先建地面验证系统，有些要求完成在轨试验。</p>
+<p>到这里，“前瞻研究”就有了具体的样子。哪些东西需要研发，哪些性能要测出来，已经能列成任务。</p>
+<p>当然，任务目标还要靠后续攻关实现。</p>
+<p>现阶段，我还没有核到能把八项任务逐一对应到承接单位的正式名单。</p>
+<p>但有一点可以看清楚：国家对这个方向的安排，已经同时包含长期规划和具体技术攻关。</p>
+<p>● ● ●</p>
+<p>地方层面就更丰富了。</p>
+<p>目前至少能找到浙江、北京、上海、江苏、山东、湖北、四川、广东八个省级地区的直接相关条款。</p>
+<p>这些文件有五年规划，也有行动方案和政策措施，不能统统叫”太空算力专项规划”。</p>
+<p>我先按省级政策布局的系统性，粗分两个梯队来看。</p>
+<p>这个划分只限于目前查到的材料，截止到 10 月底。</p>
+<p>第一梯队，可以来看浙江、北京和上海：已经形成比较连续的规划部署，并向具体任务和项目延伸。</p>
+<p>浙江从省级”十五五”纲要中的前瞻布局，到数字浙江、数字经济和数字基础设施等规划中的建设安排，多份文件都谈到太空算力。</p>
+<p>之江实验室和三体计算星座，也提供了对应的研究实践。</p>
+<p>可以看到，太空计算已经进入较为系统的谋划。</p>
+<p>图：《浙江省国民经济和社会发展第十五个五年规划纲要》。[6]</p>
+<p>图：《“十五五”数字浙江建设规划》。[7]</p>
+<p>图：《浙江省”十五五”数字经济和数字基础设施规划》。[8]</p>
+<p>北京也是多条线同时展开。</p>
+<p>产业体系、数字经济、基础设施等规划都有相关安排，中关村规划还写到了晨昏轨道算力星座项目。再结合辰光一号等试验进展，可以看到规划与工程之间已有可追查的联系。</p>
+<p>图：《北京市”十五五”时期现代化产业体系发展规划》。“前瞻引领”未来产业方阵。[9]</p>
+<p>图：《北京市”十五五”时期数字经济发展规划》。“布局太空计算”所在段落。[10]</p>
+<p>图：《北京市”十五五”时期基础设施发展规划》。“探索建设太空算力基础设施”所在段落。[11]</p>
+<p>图：《“十五五”时期中关村世界领先科技园区建设规划》。北京市科委、中关村管委会官网截图，海淀园重点任务。[12]</p>
+<p>上海的特点，是把计算与通信、感知、组网放在一起考虑。</p>
+<p>新型工业化规划有天基通感算的安排，卫星互联网行动方案又进一步涉及技术指标和测试验证平台。它呈现的是一个需要相互配合的系统。</p>
+<p>图：《上海市加快推进新型工业化构建现代化产业体系”十五五”规划》。上海市政府官网截图，天基通感算相关段落。[13]</p>
+<p>图：《上海市卫星互联网产业创新发展行动方案（2027—2030年）》。上海市经信委官方发布页截图，2026年10月26日。[14]</p>
+<p>第二梯队，是已经在专项行动或政策中找到明确入口的地方。江苏、山东、湖北、四川、广东，都可以放到这一组继续观察。</p>
+<p>江苏把太空计算纳入商业航天行动计划；山东的政策更具体地提到星上计算研发应用，并与济南、泰安等地的产业布局联系起来。</p>
+<p>图：《江苏省商业航天高质量发展三年行动计划（2026—2028年）》。江苏省工信厅官网截图，“四、太空计算”完整条款。[15]</p>
+<p>图：《山东省加快推动商业航天产业高质量发展的若干措施》。淄博改革网政府转载页面截图，第9、10项措施。[16]</p>
+<p>湖北和四川，是从已有算力基础设施体系向空天方向延伸，提出天基算力网、太空算力中心和边缘计算服务。广东则在新赛道规划中，把太空算力中心列为鼓励探索的方向。</p>
+<p>图：《湖北省加快算网存用协同发展的若干措施》。湖北省经信厅官网截图，“优化全省算力布局”条款。[17]</p>
+<p>图：《四川省算力基础设施高质量发展行动方案（2024—2027年）》。上海市经信委数字化转型中心转载页面截图，智能算力相关条款。[18]</p>
+<p>图：《广东省加快培育发展新赛道引领现代化产业体系建设行动规划（2026—2035年）》。[19]</p>
+<p>● ● ●</p>
+<p>这么看，我们走的并不慢。</p>
+<p>但是，越是看到很多地方开始布局，越要提醒自己：不能一拥而上，真的不能一拥而上。</p>
+<p>国家规划里写了”全链条”，地方不必都去复制一条完整产业链；看到别人提出星座，也不必马上给自己定一个更大的卫星数量。</p>
+<p>太空算力000：是什么以及产业链</p>
+<p>太空算力001：看懂”一发200美元/公斤算力火箭”的”性价比”与”适度超前”</p>
+<p>太空算力是个系统工程。发射解决怎么运上去，供电和散热决定能不能持续工作，通信决定数据怎么进出，芯片、软件和模型决定最后能完成什么任务。</p>
+<p>每一环，都值得很深入地做。</p>
+<p>如果一家企业已有热控技术，眼前最有价值的工作，可能是把可靠性、重量和成本做扎实，进入一个真实的试验任务。</p>
+<p>有软件和算法积累的团队，可以在有限的星载资源下，把某一类计算任务做好。具备系统组织能力的机构，再去承担更复杂的协同验证。</p>
+<p>这些工作所处的阶段也不一样。还在研究材料和原理的，需要允许试错；进入工程验证的，要把性能和可靠性测清楚；准备提供服务的，就要逐步回答谁来使用、解决什么问题，以及成本是否能够承受。</p>
+<p>适合自己的事情，要从这些条件里找。</p>
+<p>先在链条上占住一个位置，做出别人愿意采用的技术或产品，有了真实的合作，再逐步向前后延伸。下一步做什么，最好能从上一阶段的积累里长出来。</p>
+<p>如果把时间放到十年左右，这样的路径就比较容易理解了。</p>
+<p>这里的十年，是我认为应当准备投入的时间尺度，不是对产业成熟日期的预测。技术要试，系统要磨合，应用也要慢慢找到。每一轮试验、每一次交付，都会让后面的工作更有依据。</p>
+<p>● ● ●</p>
+<p>说了那么多，忍不住说点私货。</p>
+<p>我对太空算力的总体判断是积极的。</p>
+<p>对我们国家来说，这是一条值得追寻的道路，也是一件值得认真去做的事情。空天数据怎样得到更好的处理，人工智能怎样在空间环境中工作，未来的信息基础设施还可能有哪些形态，都值得持续研究和试验。</p>
+<p>但也正因为值得做，才更需要按它自身的规律去做。</p>
+<p>探索需要研究，培育需要协作，各个环节的布局，也需要有人把具体问题一个个解决。</p>
+<p>规划给出了方向，能走多远，还取决于后面这些持续而扎实的工作。</p>
+<p>找准自己的阶段，在链条上做深一环，再一步步向前后延伸。我觉得，这才像是在认真做一项十年左右的工程。</p>
+<h2>图文来源</h2>
+<p>[1] 《国家信息化”十五五”规划》发布页
+<a href="https://www.cac.gov.cn/2026-10/23/c_1794509044378569.htm">https://www.cac.gov.cn/2026-10/23/c_1794509044378569.htm</a></p>
+<p>[2] 《信息通信行业发展”十五五”规划》
+<a href="https://www.gov.cn/zhengce/zhengceku/202609/P020260907785145440077.pdf">https://www.gov.cn/zhengce/zhengceku/202609/P020260907785145440077.pdf</a></p>
+<p>[3] 《电子信息制造业发展”十五五”规划》
+<a href="https://www.gov.cn/zhengce/zhengceku/202609/P020260915591218170456.pdf">https://www.gov.cn/zhengce/zhengceku/202609/P020260915591218170456.pdf</a></p>
+<p>[4] 《国家信息化”十五五”规划》
+<a href="https://www.cac.gov.cn/rootimages/uploadimg/1794509046730333/1794509046730333.pdf">https://www.cac.gov.cn/rootimages/uploadimg/1794509046730333/1794509046730333.pdf</a></p>
+<p>[5] 创新任务揭榜挂帅通信方向指南
+<a href="https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20267/a73d591d46f5463b95fb3e9cf4cc2eb4.pdf">https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20267/a73d591d46f5463b95fb3e9cf4cc2eb4.pdf</a></p>
+<p>[6] 《浙江省国民经济和社会发展第十五个五年规划纲要》
+<a href="https://www.nbufe.edu.cn/dhyoldcms/upimg/soft/260409/103-26040ZR553.pdf">https://www.nbufe.edu.cn/dhyoldcms/upimg/soft/260409/103-26040ZR553.pdf</a></p>
+<p>[7] 《“十五五”数字浙江建设规划》
+<a href="https://www.echinagov.com/policy/380543.htm">https://www.echinagov.com/policy/380543.htm</a></p>
+<p>[8] 《浙江省”十五五”数字经济和数字基础设施规划》
+<a href="https://m.mysteel.com/a/26092415/9C7DE10FF1AEC87C_abc.html">https://m.mysteel.com/a/26092415/9C7DE10FF1AEC87C_abc.html</a></p>
+<p>[9] 《北京市”十五五”时期现代化产业体系发展规划》
+<a href="https://www.beijing.gov.cn/zhengce/zhengcefagui/202607/W020260730686198545226.pdf">https://www.beijing.gov.cn/zhengce/zhengcefagui/202607/W020260730686198545226.pdf</a></p>
+<p>[10] 《北京市”十五五”时期数字经济发展规划》
+<a href="https://www.beijing.gov.cn/zhengce/zhengcefagui/202609/W020260909551985155523.pdf">https://www.beijing.gov.cn/zhengce/zhengcefagui/202609/W020260909551985155523.pdf</a></p>
+<p>[11] 《北京市”十五五”时期基础设施发展规划》
+<a href="https://www.beijing.gov.cn/zhengce/zhengcefagui/202610/W020261008578019441610.pdf">https://www.beijing.gov.cn/zhengce/zhengcefagui/202610/W020261008578019441610.pdf</a></p>
+<p>[12] 《“十五五”时期中关村世界领先科技园区建设规划》
+<a href="https://kw.beijing.gov.cn/zwgk/zcwj/202609/t20260916_4865792.html">https://kw.beijing.gov.cn/zwgk/zcwj/202609/t20260916_4865792.html</a></p>
+<p>[13] 《上海市加快推进新型工业化构建现代化产业体系”十五五”规划》
+<a href="https://www.shanghai.gov.cn/gwk/search/content/0c052ef0042c4a09bcae2adfe2babe62">https://www.shanghai.gov.cn/gwk/search/content/0c052ef0042c4a09bcae2adfe2babe62</a></p>
+<p>[14] 《上海市卫星互联网产业创新发展行动方案（2027—2030年）》
+<a href="https://sheitc.sh.gov.cn/cyfz/20261026/96dc7fe4e44e4dcf90b6fcc411bef863.html">https://sheitc.sh.gov.cn/cyfz/20261026/96dc7fe4e44e4dcf90b6fcc411bef863.html</a></p>
+<p>[15] 《江苏省商业航天高质量发展三年行动计划（2026—2028年）》
+<a href="https://gxt.jiangsu.gov.cn/art/2026/8/13/art_80179_11815892.html">https://gxt.jiangsu.gov.cn/art/2026/8/13/art_80179_11815892.html</a></p>
+<p>[16] 《山东省加快推动商业航天产业高质量发展的若干措施》
+<a href="https://gaige.zibo.gov.cn/art/2025/10/31/art_19877_2968386.html">https://gaige.zibo.gov.cn/art/2025/10/31/art_19877_2968386.html</a></p>
+<p>[17] 《湖北省加快算网存用协同发展的若干措施》
+<a href="https://jxt.hubei.gov.cn/fbjd/zc/gfxwj/202509/t20250926_5780859.shtml">https://jxt.hubei.gov.cn/fbjd/zc/gfxwj/202509/t20250926_5780859.shtml</a></p>
+<p>[18] 《四川省算力基础设施高质量发展行动方案（2024—2027年）》
+<a href="https://dt.sheitc.sh.gov.cn/cms/qtssqtcs/2992.jhtml">https://dt.sheitc.sh.gov.cn/cms/qtssqtcs/2992.jhtml</a></p>
+<p>[19] 《广东省加快培育发展新赛道引领现代化产业体系建设行动规划（2026—2035年）》
+<a href="https://new.tzxm.gov.cn/zckd/cyzc/202603/W020260311659677319010.pdf">https://new.tzxm.gov.cn/zckd/cyzc/202603/W020260311659677319010.pdf</a></p>
+<p>封面：AI辅助绘制。</p>
+<p><a href="https://doubixie.com/zh/essays/space-compute-012-what-chinas-national-plan-changes/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-012-what-chinas-national-plan-changes%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力011：特斯拉和SpaceX，为什么开始考虑合并？</title><link>https://doubixie.com/zh/essays/space-compute-011-tesla-spacex-merger/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-011-tesla-spacex-merger/</guid><description>这几天看到一条新闻：特斯拉和SpaceX正在讨论可能的合并。</description><pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>你好，我是赵祖亮。</p>
+<p>这几天看到一条新闻：特斯拉和SpaceX正在讨论可能的合并。[1]</p>
+<p>图1｜Axios，2026年10月20日。标题大意：马斯克称，SpaceX与特斯拉正在探讨合并。原网页标题、日期和作者截图。[1]</p>
+<p>我的第一反应：**不都是马斯克的公司吗？同一个老板，为什么还要合并？**如果要一起做事，商量好不就行了？</p>
+<p>而且看两家公司的业务，它们也确实早就在合作。</p>
+<p>特斯拉的三季度报告里，有一笔很具体的生意：向SpaceX销售Megapack大型储能设备，当季确认收入2.21亿美元。[2]</p>
+<p>图2｜特斯拉2026年三季报关联交易附注。第三季度2.21亿美元，前九个月累计6.26亿美元，均为来自SpaceX采购Megapack的收入。[2]</p>
+<p>芯片方面，特斯拉在一季度就披露了与SpaceX合作建设芯片工厂的计划。[3]</p>
+<p>10月20日，马斯克在SpaceX财报电话会上确认，两家公司都成立了独立董事特别委员会，研究潜在合并。当时，双方尚未就交易条款达成一致。[4]</p>
+<p>图3｜SpaceX官方逐字稿第11页，双方成立特别委员会讨论合并，当时尚未谈成交易条款。[4]</p>
+<p>储能能买，芯片能一起研发。已经能做这些事，为什么还要考虑合并？**先说结论，****这个事情，要用发展的角度来看，是到了阶段，做了这个事情。**● ● ●</p>
+<h2>一、首先是活下去，然后再长到一起</h2>
+<p>特斯拉先要把车造出来、卖出去。</p>
+<p>SpaceX先要把火箭送上天、接到订单。</p>
+<p>在各自的领域里站住脚，是后来一切合作的基础。</p>
+<p>这个阶段，各自集中资源解决自己的问题，有实际的好处。技术能不能做成、产品有没有客户，都还要一件件过关，没必要提前把彼此的风险和管理摊子绑在一起。</p>
+<p>后来，车、储能设备、火箭和卫星逐渐做出来，原来各自积累的能力，才有了更多相互用上的机会。开头那笔Megapack交易，就是一个具体的连接。</p>
+<p>图4｜特斯拉德州储能工厂生产现场。来源：特斯拉2026年三季度更新第20页；并非SpaceX收货现场。[5]</p>
+<p>SpaceX需要储能，特斯拉能够供货，合同就可以把两边接起来。双方还约定了产能预留和里程碑结算，未来供货也能提前安排。[2]</p>
+<p>往后走，合作的内容又变了：双方开始共同建设芯片工厂。</p>
+<hr>
+<h2>二、合作越做越深，要一起决定的事情也变了</h2>
+<p>Terafab的出现，让这个变化具体起来。</p>
+<p>原来，特斯拉把做好的设备卖给SpaceX；现在，两家公司想把各自积累的能力放到一起，建设一个服务地面和太空产品的芯片制造平台。</p>
+<p>合作从买卖产品，走到了共同开发新的能力。</p>
+<p>按项目官网的规划，它要把逻辑芯片、存储和先进封装放在一起，既服务特斯拉的地面产品，也制造面向太空的芯片。[6]</p>
+<p>图5｜Terafab官方规划效果图。共同建设的制造能力，计划服务地面与太空产品；图中展示的是规划愿景。[6]</p>
+<p>特斯拉三季度更新说，奥斯汀研发厂计划2027年开始设备调试；</p>
+<p>SpaceX在电话会上把Gibbons Creek主厂的量产目标放在2028年下半年。研发厂先试，主厂再放大生产，是这条路线的重要部分。</p>
+<p>图6｜奥斯汀芯片研发厂施工现场。来源：特斯拉2026年三季度更新第22页；与上图的Terafab主厂规划不是同一设施。[5]</p>
+<p>SpaceX在6月招股书中还提到，Terafab拟利用双方共享的工程资源、知识产权和基础设施。[7]</p>
+<p>但是如果目标并不一致呢？</p>
+<p>太空算力008：把芯片上的热搬走，只完成了散热的一半</p>
+<p>太空算力010：让卫星电池用得久，还得算重量和运力</p>
+<p>某项设计对卫星更有利，却未必能让汽车或机器人同样受益。</p>
+<p>新的选择往往要做到一半才看得见：原来约定的路线不合适了，下一笔钱还投不投？设备改不改？谁愿意让自己的计划往后排？</p>
+<p>假如一方已经投入专用设备，下一步关键改进却要等另一方同意，它在最初投入时就会更谨慎。技术可以按合同许可，未来几年不断投入的工程力量，却很难一次约定清楚。**合作走深以后，需要解决的，就不只是已有成果怎样分，还包括新情况出现时，谁能决定下一步怎么走。**● ● ●</p>
+<h2>三、当项目开始要求两家母公司一起调整</h2>
+<p>工厂外面还有两套产品和业务计划。</p>
+<p>举个例子：</p>
+<p>SpaceX在三季度电话会上说，计划2027年开始发射Starmind卫星，比Terafab的目标量产时间更早。</p>
+<p>这也提醒我们，这些项目有各自的推进节奏，后续才需要不断衔接。[4]</p>
+<p>沿着这个安排往下想：如果太空专用芯片进度变化，SpaceX可能要继续外购芯片、调整卫星设计，或者改变后续部署节奏。</p>
+<p>反过来，如果轨道部署比预期慢，共建工厂还按原来的规模投入吗？一部分资源能不能先用在地面产品上？</p>
+<p>这些调整已经涉及母公司的业务。把工厂管好，并不能替两边作出决定。</p>
+<p>更难的一层是：**对共同项目有利的调整，未必对每家母公司都同样划算。**比如，特斯拉为了配合共同项目，推迟一项本来能赚钱的产品。损失由特斯拉承担，新增收益如果留在合资公司，特斯拉只能按持股比例分享。双方就需要再谈补偿，或者调整投入和权益。</p>
+<p>但如果这样的取舍频繁发生，而且每次都牵动项目之外的业务，就会不断回到两家公司之间重新谈判。</p>
+<p>整体合并可能改变的，正是这一层关系。</p>
+<p>在法律、既有合同和治理规则允许的范围内，合并后的共同治理可以决定相关业务的先后顺序，股东共同承担整体损益。某项业务少赚一些，换来另一项业务更大的收益，就有条件按整体回报作决定，不必每次先谈成一笔两家公司都接受的补偿交易。**整体合并多解决的，是跨业务取舍由谁来决定，以及作出让步的人能不能分享另一边的收益。**这也解释了，为什么不能只看两家公司都由马斯克管理。</p>
+<p>管理者相同，股东并不相同。</p>
+<p>让特斯拉多投入，主要收益留在SpaceX，特斯拉股东就有理由问：这对我们有什么好处？反过来也一样。</p>
+<p>合并需要先把这层关系重新安排：股份怎样换，合并后谁有多少权益，谁来决定资金用途。马斯克在电话会上也明确提到自己的利益冲突，并表示不能参与特别委员会的讨论。[4]</p>
+<hr>
+<h2>四、做到哪一步，用哪一种安排</h2>
+<p>把这几种安排放在一起，就能看清它们各自适合解决什么问题。**还在摸索产品和市场，先各自发展。**优点是目标集中、风险分开，能根据客户和技术反馈快速调整。代价是各自投入，有些能力可能重复建设。对早期的特斯拉和SpaceX来说，先把本业做成，才谈得上后面的连接。**产品能够明确交付，用合同合作。**采购、长期供货、技术许可，都可以在保留独立经营的同时连接双方能力，投入和责任也容易划清。局限是遇到合同外的新情况，需要重新谈。Megapack供货已经证明，这种方式可以支持相当深入的合作。**需要共同研发、共同建厂，而且投入主要集中在一个项目里，考虑合资。**双方把资金、资产和相应技术权利放进去，共担风险、分享成果，项目内部可以统一安排。代价是要处理出资、控制权和退出条件；项目之外的团队与业务，仍要分别争取母公司的支持。Terafab这样的共建制造平台，就值得先看这一层能解决多少问题。**项目反复牵动双方其他业务，再考虑部分业务整合或整体合并。**好处是能在更大范围内决定资源和产品的先后顺序，让作出让步的一方分享整体收益。代价也更大：换股和控制权要重新谈，管理范围扩大，股东要一起承担原来分属两边的风险。</p>
+<p>图7｜合作、合资和整体合并，能够统一决定的范围不同。作者机制概括，AI辅助绘制；三者是可选择的安排，不是必经步骤，也不表示两家公司已合并。</p>
+<p>这些安排可以同时存在。要看的是，下一步最难的事情，究竟卡在哪一层。</p>
+<p>还有些边界，合并也消除不了。路透社指出，特斯拉在中国的业务与SpaceX的美国国防业务，可能面临数据、技术和运营隔离要求。能共同使用的资源有多少，要把这些限制算进去。[8]</p>
+<hr>
+<h2>写在最后</h2>
+<p>这件事让我想到一个自己一直有的疑惑：**一个产品做到一定程度之后，接下来该干什么？******继续完善，继续扩大，当然都可以，但再往前呢？</p>
+<p>看马斯克这些事情，最让我感兴趣的，是他的想象力。</p>
+<p>车、储能、火箭、卫星，每一件事单独看，都有自己的问题，也都值得做下去。</p>
+<p>做着做着，原来相隔很远的事情，开始有了连接。</p>
+<p>我更愿意这样理解这个过程：先被一件有趣的事情吸引，去做，把它做出来。</p>
+<p>过程中积累了技术、团队和能力，也碰到了新的问题。</p>
+<p>等手里有了更多东西，忽然发现，这几块居然可以搭在一起，还能做出一个以前没想到的东西。</p>
+<p>我们现在回头看，很容易把它们连成一张完整的蓝图，好像每一步都早已安排好了。</p>
+<p>我觉得不是，是做到这里，才看见原来还可以这样做，于是调整一下，再往前走。</p>
+<p>这也提醒我：已经做出来的东西，除了继续完善，还能和什么连起来？解决这个问题时积累的能力，能不能用来做另一件有趣的事？**那些投入，会慢慢成为手里的积木。积木多了，能想象、能尝试的事情，也就不一样了。******也许有一天，忽然发现自己想做的那件大事，需要的几块积木，已经在这些年的实践里做出来了。</p>
+<p><img src="https://doubixie.com/essays/space-compute-011-tesla-spacex-merger/figure-07.png" alt="配图 1：这也提醒我：已经做出来的东西，除了继续完善，还能和什么连起来"></p>
+<p>那个可能性原来一直在那里，只是走到这里，才看得见。</p>
+<hr>
+<p>参考来源（公开资料截至2026年10月25日，资料由AI协助整理）：</p>
+<p>[1] Axios：Space X and Tesla exploring merger, CEO Elon Musk says，2026年10月20日。新闻标题截图。</p>
+<p><a href="https://www.axios.com/2026/10/20/spacex-tesla-merger-talks">https://www.axios.com/2026/10/20/spacex-tesla-merger-talks</a></p>
+<p>[2] Tesla：2026年三季度10-Q，Note 13关联交易。2.21亿美元为第三季度Megapack收入；6.26亿美元为前九个月累计收入，产能预留与里程碑结算亦见此处。</p>
+<p><a href="https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm">https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm</a></p>
+<p>[3] Tesla：2026年一季度更新，芯片制造合作计划。</p>
+<p><a href="https://ir.tesla.com/_flysystem/s3/sec/000162828026026551/tsla-20260422-gen.pdf">https://ir.tesla.com/_flysystem/s3/sec/000162828026026551/tsla-20260422-gen.pdf</a></p>
+<p>[4] SpaceX：2026年三季度财报电话会逐字稿，2026年10月20日，第4、9、11页。发射与量产时间为公司目标；委员会成立及交易条款未达成锚定电话会当时。</p>
+<p><a href="https://s21.q4cdn.com/184289198/files/content_files/SpaceX-Third-Quarter-2026-Webcast-Transcript.pdf">https://s21.q4cdn.com/184289198/files/content_files/SpaceX-Third-Quarter-2026-Webcast-Transcript.pdf</a></p>
+<p>[5] Tesla：2026年三季度更新，第7、20、22页。研发厂计划及两张现场原图。</p>
+<p><a href="https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf">https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf</a></p>
+<p>[6] Terafab官网：地面与太空芯片、集成制造规划及官方效果图。规划不等于已建成。</p>
+<p><a href="https://terafab.ai/">https://terafab.ai/</a></p>
+<p>[7] SpaceX：欧盟招股书，2026年6月5日，正文第86页。共享工程资源、知识产权与基础设施的计划，保留披露时点。</p>
+<p><a href="https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf">https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf</a></p>
+<p>[8] 路透社：How a merged SpaceX-Tesla might navigate its China problem，2026年10月22日，MarketScreener转载。业务隔离为报道分析。</p>
+<p><a href="https://www.marketscreener.com/news/how-a-merged-spacex-tesla-might-navigate-its-china-problem-ce785cd9de8ef22d">https://www.marketscreener.com/news/how-a-merged-spacex-tesla-might-navigate-its-china-problem-ce785cd9de8ef22d</a></p>
+<p><a href="https://doubixie.com/zh/essays/space-compute-011-tesla-spacex-merger/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-011-tesla-spacex-merger%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力010：让卫星电池用得久，还得算重量和运力</title><link>https://doubixie.com/zh/essays/space-compute-010-satellite-batteries-mass-launch/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-010-satellite-batteries-mass-launch/</guid><description>卫星进入地影时，要靠电池接过负载。多带电池有机会让每轮放电浅一些，却也增加发射重量。比较方案时，要把地影期的任务负载、充放电次数和能送上去的质量一起算。</description><pubDate>Sat, 17 Oct 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>你好，我是赵祖亮。</p>
+<p>太空算力008：把芯片上的热搬走，只完成了散热的一半讲散热，有位读者留下了三个问题：</p>
+<blockquote>
+<p>我就想知道，卫星处在阴影的话，要不要靠电池供电？一吨重电池发射成本贵吗？近地轨道90分钟一圈，电池充放电次数能坚持几年？</p>
+</blockquote>
+<p>本来想直接在留言里回答。</p>
+<p>随着查到的资料越来越多，发现一两句话还真说不清楚，索性单独开一篇。</p>
+<p>不过，具体任务的电池参数和长期运行记录，公开得还比较有限。</p>
+<p>这次先做一个初步研究，试着回答这三个问题。</p>
+<p>● ● ●</p>
+<p>一、进了地球阴影，卫星仍然需要电池</p>
+<p>这个看图就能明白。</p>
+<p>卫星绕着地球走，太阳照着它，太阳能板就能发电。绕到某些位置，阳光被地球挡住，太阳能板失去了这份发电条件。</p>
+<p>地球挡住阳光形成的阴影区域，就叫“地影”。</p>
+<p>如果卫星还要继续工作，通常就得由电池接班。有阳光时，太阳能板既要给设备供电，也要给电池充电；进了地影，电池把存下来的电提供给设备。[1]</p>
+<p><img src="https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/figure-01.jpg" alt="配图 1：如果卫星还要继续工作，通常就得由电池接班"></p>
+<p>图1｜同一颗卫星在有阳光和进入地影时的供电路径。AI辅助绘制，未按比例；不是所有轨道每圈都会进入地影。</p>
+<p>计算设备可以少运行一会儿，降低用电。但负责控制卫星朝向、监测状态等基础设备，仍要维持工作，也得留出通信所需的电，不能把整颗卫星一起关掉。</p>
+<p>然后，卫星绕地球走的路径，就是轨道。轨道怎么选，会影响是否进入地影、一次停留多久，季节变化也会带来差别。</p>
+<p>这里先沿着留言的假设往下看：如果每90分钟一圈，而且每圈都要靠电池接一次班，会怎样？</p>
+<p>● ● ●</p>
+<p>二、一圈充放一次，电池也能用很多年</p>
+<p>90分钟一圈，一天就是16圈。按一年365天算，一年5840次，五年29200次。</p>
+<p>但是电池怎么充放，就有优化空间了。</p>
+<p>拿手机来举个例子，这个思路我们其实已经接触过。iPhone的“优化电池充电”，会在预测到长时间连接充电器时，暂缓充到80%以上，再在接近平常拔线的时间充满，减少电池长时间保持满电的情况。</p>
+<p>支持的机型还可以设置充电上限，比如80%。苹果给出的目的，也是帮助减少电池损耗。[2]</p>
+<p>这说明，电池用多久，和它怎样被充电、怎样被使用有关系。</p>
+<p>卫星上的电池，也可以安排每次使用多少容量。比如，每次只用掉五分之一，再把这一部分补回来。</p>
+<p>每次放出的电，占容量的多少，就叫“放电深度”。20%就是约五分之一。</p>
+<p>手机充到80%，说的是充电上限；卫星每次放出20%，说的是这次用了多少。两个百分比不能直接画等号。</p>
+<p><img src="https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/figure-02.jpg" alt="配图 2：手机充到80%，说的是充电上限"></p>
+<p>图2｜两种假设使用方式，说明每次取出的电量不同。AI辅助绘制；不是星链实际电量区间，也不表示长寿命电池都要充到100%。</p>
+<p>充放电会让电池内部材料反复变化，也会产生一些不可逆的损耗。每次变化的幅度、充电电压和温度，都会影响老化。浅一些的充放电，加上合适的使用条件，可以帮助延长寿命。[3]</p>
+<p>看一个实际试验。</p>
+<p>电芯是组成电池的基本单元。Saft是一家制造航天电池的厂商，它对一款叫VES16的电芯做了地面循环试验。</p>
+<p>在每次放出20%容量、温度20℃、充电电压上限4.05伏的条件下，完成27000次循环后，容量损失低于10%。[3]</p>
+<p><img src="https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/figure-03.jpg" alt="配图 3：电芯是组成电池的基本单元"></p>
+<p>图3｜27000次循环后的容量保持情况。依据Saft 2016年报告，AI辅助示意；不是原始试验曲线，适用条件见图中。</p>
+<p>国际空间站也有实际飞行记录：美国航天局（NASA）在2019年的报告中，记录了一批锂电池经过约16000次低轨循环，仍表现良好。[4]</p>
+<p><img src="https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/figure-04.jpg" alt="配图 4：图3｜27000次循环后的容量保持情况"></p>
+<p>图4｜截至2019年10月9日，空间站1A、3A供电通道电池的在轨记录。依据NASA报告，AI辅助示意；“运行良好”不是容量剩余百分比，也不是星链电池的寿命数据。</p>
+<p>数万次循环数年还运行良好，是可行的。</p>
+<p>再看SpaceX的星链。它是已经在运行的卫星通信网络，电池当然也得跟着卫星一起工作。</p>
+<p>SpaceX在2026年1月公开的星链电池报告，第七页就展示了电池实物：许多圆柱形电芯装在一起，组成电池包。报告列出的设计指标是每公斤230瓦时，也就是每公斤能存约0.23度电；还列出当时在轨电池总容量超过10万度电。[5]</p>
+<p><img src="https://doubixie.com/essays/space-compute-010-satellite-batteries-mass-launch/figure-05.jpg" alt="配图 5：报告列出的设计指标是每公斤230瓦时，也就是每公斤能存约0.23度电"></p>
+<p>图5｜SpaceX报告第七页原图。左侧为电池包实物与230Wh/kg设计指标，中间为批量卫星，右侧注明报告发布时在轨电池总容量超过100MWh，即10万度电。图源：SpaceX，报告日期2026年1月21日，由NASA公开收录。</p>
+<p>这说明，星链已经把电池做进了实际运行的卫星系统，而且是在批量使用。</p>
+<p>第八页又讲到，可以调整电池运行的电量区间，减少老化。电量区间，就是安排电池在怎样的剩余电量范围内工作。前面讲的使用管理，在这里有了实际做法。[5]</p>
+<p>可惜，这份报告没有公布每一代电池完整的循环寿命数据。但已经能看出：星链把电池设计、运行管理和卫星业务接在了一起。</p>
+<p>电池用久了，能不能换？也有实际案例。</p>
+<p>2017年，国际空间站用货运飞船送来新电池，地面人员控制机械手拆下旧电池、装上新电池，再由航天员出舱安装转接板等部件，把这套升级接起来。[9]</p>
+<p>所以，卫星电池不必理解成“充放几千次就一定报废”。合适的电池和使用方式，可以把寿命做长；有维护条件的平台，还能安排更换。</p>
+<p>再看下一笔账：重量。</p>
+<p>● ● ●</p>
+<p>三、为了多用几年，往往要带更大的电池</p>
+<p>要在每次少用一些容量的同时，仍然交出同样多的电，就需要更大的电池。</p>
+<p>算一个简单的例子。</p>
+<p>假设一次地影期间，需要从电池中取出10度电，暂不考虑损耗、老化和备用。</p>
+<p>如果每次允许用掉总容量的40%，电池至少要能存25度电；如果只允许用20%，就至少要能存50度电。</p>
+<p>为了方便计算，这里另设一组参数：电池包每公斤能存0.1度电。25度电对应约250公斤，50度电对应约500公斤。</p>
+<p>交给设备的电一样多，后一种设计却得多带约250公斤电池包。</p>
+<p>这只是解释关系的假设算例，不是某颗卫星的配置。实际还得留出老化后的容量、供电损耗和故障备用，并核算安装、供配电等部件的重量。</p>
+<p>同一型号、其他条件相同时，让每块电池少承担一点，往往就要多带一些电池。</p>
+<p>为了让电池多用几年，每次少用一些容量，可能就得多带一些电池。寿命和重量，要放在一起选。</p>
+<p>● ● ●</p>
+<p>四、SpaceX有运力送上去，但发射仍然很贵</p>
+<p>之前讲过，散热板、热管和支撑结构都有重量。现在又加上电池、太阳能板、计算设备，这些东西都要一起送上去。</p>
+<p>太空算力007：SpaceX的星舰入轨，为什么重要火箭一次能送多少东西进入轨道，就是入轨运力。</p>
+<p>对SpaceX来说，运输一吨载荷，已经在它现有火箭的能力范围内。批量发射星链的猎鹰9号，公开资料列出的最大低轨载荷约22.8吨，这对应不回收火箭的配置；具体任务能带多少，还要看轨道、回收方式和安装条件。[11]</p>
+<p>所以，一吨电池不是它在运力上跨不过去的门槛。真正要算的是：连同其他设备一起运，怎样安排，花多少钱，值不值得。</p>
+<p>这也让它继续研制星舰更容易理解了。星舰面向更大运输能力，公司把下一代星链和AI计算卫星列为用途。运力和可装载的空间扩大，设备设计就有更多余地，也有条件一次部署更多卫星。[6]</p>
+<p>我觉得，很多大型系统，确实要运输条件往前走，才有条件做得起来。电池重量，是理解这种需求的一个切口。</p>
+<p>再看留言里那一吨电池，要花多少钱。</p>
+<p>可以先拿小卫星“拼车”的商业价格作参照。拼车，就是多个载荷分享一趟火箭。</p>
+<p>SpaceX官方订票器在2026付款口径下，50公斤显示35万美元，100公斤显示70万美元。按每公斤7000美元机械折算，一吨对应约700万美元。[7]</p>
+<p>这确实是一笔大费用。不过，一吨已经超出这个估算器的标准接口范围，需要另行询价。轨道、体积、安装接口和附加服务，也会影响价格。</p>
+<p>所以，可以说，现阶段还是百万美金量级。</p>
+<p>太空算力001：看懂“一发200美元/公斤算力火箭”的“性价比”与“适度超前”</p>
+<p>这篇分析过，这个价格会逐年，甚至逐次下降。</p>
+<p>这里也有其他优化，例如轨道选择也能参与解决问题，让卫星少进入阴影，可以减少电池接班的负担。</p>
+<p>● ● ●</p>
+<p>写在最后</p>
+<p>研究到这里，我对系统工程有了更深一点的认识。它不是一个直线结构，它像一个环，里面的事情都连着。</p>
+<p>每个环节都可能起到决定性作用：电池寿命很好，运不上去也不行；算得动，热排不出去，也不能一直算。</p>
+<p>每个环节当然都可以继续做大做强。但放进整个系统里看，它也可以先做到一个与其他环节适配的阶段，让这件事先跑起来。</p>
+<p>比如，先让计算设备分段运行，摸清散热怎么做；电池先在合适的电量区间里用，把寿命、重量和任务需要配在一起。随着运输和维护能力往前走，再逐步扩大设备规模。</p>
+<p>这样看，一项系统工程虽然庞大，好像都是问题，仍然可以从一个能运行的版本开始。跑起来以后，哪里限制了整体、哪里有条件改进，会看得更清楚。能优化的点，就先去优化。</p>
+<p>这也和老马讲的快速迭代切合上了。他在谈星舰研制时，强调通过快速试验和失败推进设计。[10]</p>
+<p>先造出来，哪怕第一版还有一堆“垃圾”，再在运行和试验中慢慢改。</p>
+<p>折腾，永远有希望。</p>
+<p>● ● ●</p>
+<p>参考来源与事实边界（公开信息截至2026年10月13日，资料由AI协助整理）：</p>
+<p>[1] NASA电源综述（<a href="https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/%EF%BC%89%EF%BC%8C%E7%AC%AC3.1%E2%80%943.4%E8%8A%82%E3%80%82%E5%A4%AA%E9%98%B3%E9%98%B5%E5%88%97%E3%80%81%E5%82%A8%E8%83%BD%E4%B8%8E%E4%BE%9B%E9%85%8D%E7%94%B5%E9%A1%BB%E6%8C%89%E4%BB%BB%E5%8A%A1%E5%85%B1%E5%90%8C%E8%AE%BE%E8%AE%A1%EF%BC%9B%E6%96%87%E4%B8%AD90%E5%88%86%E9%92%9F%E3%80%81%E6%AF%8F%E5%9C%88%E4%B8%80%E6%AC%A1%E5%9C%B0%E5%BD%B1%E6%98%AF%E6%9D%A1%E4%BB%B6%E5%8C%96%E5%81%87%E8%AE%BE%E3%80%82">https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/），第3.1—3.4节。太阳阵列、储能与供配电须按任务共同设计；文中90分钟、每圈一次地影是条件化假设。</a></p>
+<p>[2] 苹果：关于iPhone的充电上限和优化电池充电（<a href="https://support.apple.com/zh-cn/108055%EF%BC%89%E3%80%82%E4%BC%98%E5%8C%96%E5%85%85%E7%94%B5%E5%87%8F%E5%B0%91%E6%BB%A1%E7%94%B5%E5%81%9C%E7%95%99%E6%97%B6%E9%97%B4%EF%BC%9BiPhone">https://support.apple.com/zh-cn/108055）。优化充电减少满电停留时间；iPhone</a> 15及后续机型可设置充电上限。与卫星类比的是使用管理思路，不是寿命、型号或运行条件。</p>
+<p>[3] Saft VES16寿命试验报告，2016（<a href="https://www.nasa.gov/wp-content/uploads/2024/01/saft-ves16-cell-life-test-performance-update.pdf%EF%BC%89%EF%BC%8C%E7%AC%AC9%E2%80%9410%E3%80%8116%E2%80%9419%E9%A1%B5%E3%80%8227000%E6%AC%A1%E4%B8%BA20%25%E6%94%BE%E7%94%B5%E6%B7%B1%E5%BA%A6%E7%9A%84%E5%9C%B0%E9%9D%A2%E5%AE%9E%E6%97%B6%E5%BE%AA%E7%8E%AF%E7%BB%93%E6%9E%9C%EF%BC%8C%E6%B8%A9%E5%BA%A620%E2%84%83%E3%80%81%E5%85%85%E7%94%B5%E7%BB%88%E6%AD%A2%E7%94%B5%E5%8E%8B4.05V%EF%BC%9B60000%E6%AC%A1%E9%83%A8%E5%88%86%E7%BB%93%E6%9E%9C%E4%B8%BA%E5%A4%96%E6%8E%A8%EF%BC%8C%E6%9C%AC%E6%96%87%E4%B8%8D%E5%BD%93%E4%BD%9C%E5%AE%8C%E6%88%90%E5%AE%9E%E6%B5%8B%E3%80%82%E6%9C%BA%E7%90%86%E5%8F%82%E8%80%83GS">https://www.nasa.gov/wp-content/uploads/2024/01/saft-ves16-cell-life-test-performance-update.pdf），第9—10、16—19页。27000次为20%放电深度的地面实时循环结果，温度20℃、充电终止电压4.05V；60000次部分结果为外推，本文不当作完成实测。机理参考GS</a> Yuasa技术报告，2019（<a href="https://gsyuasa-lp.com/Technical%20Resources/Performance%20Reivew%20of%20GS%20Yuasa%20Gen%203%20Space%20Cells%20and%20Gen%204%20Introduction%20%28SPW2019%29.pdf%EF%BC%89%E5%8F%8A%E7%94%B5%E6%B1%A0%E6%B5%8B%E8%AF%95%E8%B5%84%E6%96%99%E3%80%82">https://gsyuasa-lp.com/Technical%20Resources/Performance%20Reivew%20of%20GS%20Yuasa%20Gen%203%20Space%20Cells%20and%20Gen%204%20Introduction%20%28SPW2019%29.pdf）及电池测试资料。</a></p>
+<p>[4] NASA国际空间站锂电池报告，2019（<a href="https://ntrs.nasa.gov/api/citations/20200000004/downloads/20200000004.pdf%EF%BC%89%EF%BC%8C%E7%AC%AC8%E3%80%8112%E9%A1%B5%E3%80%82%E7%BA%A616000%E6%AC%A1%E4%B8%BA%E6%88%AA%E8%87%B32019%E5%B9%B410%E6%9C%88%E7%9A%84%E5%9C%A8%E8%BD%A8%E8%AE%B0%E5%BD%95%EF%BC%8C%E4%B8%8D%E5%BB%B6%E4%BC%B8%E6%88%902026%E5%AF%BF%E5%91%BD%E6%95%B0%E6%8D%AE%EF%BC%8C%E4%B8%8D%E7%A7%BB%E6%A4%8D%E4%B8%BA%E6%98%9F%E9%93%BE%E7%94%B5%E6%B1%A0%E6%88%90%E7%BB%A9%E3%80%82">https://ntrs.nasa.gov/api/citations/20200000004/downloads/20200000004.pdf），第8、12页。约16000次为截至2019年10月的在轨记录，不延伸成2026寿命数据，不移植为星链电池成绩。</a></p>
+<p>[5] SpaceX星链电池可靠性会议报告（<a href="https://www.nasa.gov/wp-content/uploads/2024/01/starlink-batteries-reliability-lessons-from-10000-leo-satellites-abw-2025.pdf%EF%BC%89%EF%BC%8C%E5%B0%81%E9%9D%A2%E6%97%A5%E6%9C%9F2026%E5%B9%B41%E6%9C%8821%E6%97%A5%EF%BC%8C%E7%AC%AC7%E2%80%948%E9%A1%B5%E3%80%82230Wh/kg%E4%B8%BA%E6%8A%A5%E5%91%8A%E7%BB%99%E5%87%BA%E7%9A%84%E7%94%B5%E6%B1%A0%E5%8C%85%E8%AE%BE%E8%AE%A1%E6%8C%87%E6%A0%87%EF%BC%8C%E4%B8%8D%E8%A7%86%E4%B8%BA%E6%89%80%E6%9C%89%E5%8E%86%E4%BB%A3%E6%98%9F%E9%93%BE%E7%BB%9F%E4%B8%80%E5%8F%82%E6%95%B0%EF%BC%9B100MWh=100000kWh%EF%BC%8C%E5%8D%B310%E4%B8%87%E5%BA%A6%EF%BC%8C%E6%8A%A5%E5%91%8A%E7%BB%99%E5%87%BA%E7%9A%84%E6%98%AF%E5%9C%A8%E8%BD%A8%E6%80%BB%E5%AE%B9%E9%87%8F%EF%BC%8C%E4%B8%8D%E6%98%AF%E5%8D%95%E9%A2%97%E5%8D%AB%E6%98%9F%E5%AE%B9%E9%87%8F%E3%80%82%E5%AE%9E%E7%89%A9%E4%B8%8E%E5%9C%A8%E8%BD%A8%E6%80%BB%E9%87%8F%E6%94%AF%E6%8C%81%E6%89%B9%E9%87%8F%E5%BA%94%E7%94%A8%E7%9A%84%E7%BB%93%E8%AE%BA%EF%BC%8C%E4%B8%8D%E8%AF%81%E6%98%8E%E6%AF%8F%E9%A2%97%E7%94%B5%E6%B1%A0%E5%B7%B2%E5%AE%8C%E6%88%90%E5%87%A0%E4%B8%87%E6%AC%A1%E5%BE%AA%E7%8E%AF%EF%BC%9B%E5%8F%AF%E8%B0%83%E7%94%B5%E9%87%8F%E7%AA%97%E5%8F%A3%E8%A7%81%E7%AC%AC8%E9%A1%B5%E3%80%82%E5%B7%A5%E7%A8%8B%E4%BC%9A%E8%AE%AE%E6%8A%A5%E5%91%8A%EF%BC%8CNASA%E6%94%B6%E5%BD%95%E4%B8%8D%E6%98%AF%E7%8B%AC%E7%AB%8B%E5%AF%BF%E5%91%BD%E8%AE%A4%E8%AF%81%E3%80%82">https://www.nasa.gov/wp-content/uploads/2024/01/starlink-batteries-reliability-lessons-from-10000-leo-satellites-abw-2025.pdf），封面日期2026年1月21日，第7—8页。230Wh/kg为报告给出的电池包设计指标，不视为所有历代星链统一参数；100MWh=100000kWh，即10万度，报告给出的是在轨总容量，不是单颗卫星容量。实物与在轨总量支持批量应用的结论，不证明每颗电池已完成几万次循环；可调电量窗口见第8页。工程会议报告，NASA收录不是独立寿命认证。</a></p>
+<p>[6] SpaceX 2026路演材料（<a href="https://content.spacex.com/cms-assets/assets/SpaceX%20IPO%20Roadshow.pdf%EF%BC%89%EF%BC%8C%E7%AC%AC18%E3%80%8125%E3%80%8127%E9%A1%B5%E3%80%82%E6%98%9F%E8%88%B0%E7%94%A8%E9%80%94%E4%B8%8E%E6%9B%B4%E5%A4%A7%E8%BF%90%E5%8A%9B%E7%9A%84%E8%AE%BA%E8%BF%B0%E6%8D%AE%E6%AD%A4%EF%BC%9B%E5%85%AC%E5%8F%B8%E8%BF%90%E5%8A%9B%E6%8C%87%E6%A0%87%E4%B8%BA%E7%89%B9%E5%AE%9A%E6%9D%A1%E4%BB%B6%E4%B8%8B%E7%9A%84%E9%A2%84%E6%9C%9F%E6%88%96%E6%A8%A1%E6%8B%9F%E8%83%BD%E5%8A%9B%EF%BC%8C%E4%B8%8D%E4%BD%9C%E4%B8%BA%E5%B7%B2%E7%BB%8F%E5%95%86%E4%B8%9A%E4%BA%A4%E4%BB%98%E7%9A%84%E5%AE%B9%E9%87%8F%E3%80%82">https://content.spacex.com/cms-assets/assets/SpaceX%20IPO%20Roadshow.pdf），第18、25、27页。星舰用途与更大运力的论述据此；公司运力指标为特定条件下的预期或模拟能力，不作为已经商业交付的容量。</a></p>
+<p>[7] SpaceX官方订票器（<a href="https://rideshare.spacex.com/search%EF%BC%89%E3%80%8250%E3%80%81100%E5%85%AC%E6%96%A4%E4%BB%B7%E6%A0%BC%E5%BD%93%E6%97%A5%E5%9B%9E%E8%AF%BB%E6%A0%B8%E5%AF%B9%EF%BC%9B%E4%B8%80%E5%90%A8%E4%B8%BA7000%E7%BE%8E%E5%85%83/%E5%85%AC%E6%96%A4%E7%9A%84%E7%BA%BF%E6%80%A7%E5%8F%82%E7%85%A7%E3%80%82%E4%BC%B0%E7%AE%97%E5%99%A8%E8%B6%85%E9%99%90%E8%BE%93%E5%85%A5%E7%9A%84%E6%88%AA%E7%AE%97%E4%BB%B7%E6%A0%BC%E4%B8%8D%E4%BD%9C%E4%B8%BA%E6%9C%89%E6%95%88%E6%8A%A5%E4%BB%B7%E3%80%82%E7%AC%AC%E4%B8%89%E8%8A%8210%E5%BA%A6%E7%94%B5%E3%80%8120%25/40%25%E3%80%810.1%E5%BA%A6%E7%94%B5/%E5%85%AC%E6%96%A4%E5%9D%87%E4%B8%BA%E6%95%99%E5%AD%A6%E5%81%87%E8%AE%BE%EF%BC%8C%E5%BF%BD%E7%95%A5%E6%8D%9F%E8%80%97%E3%80%81%E8%A1%B0%E5%87%8F%E5%92%8C%E5%A4%87%E7%94%A8%EF%BC%9B1%E5%BA%A6%E7%94%B5=1kWh%EF%BC%8C0.1%E5%BA%A6%E7%94%B5/%E5%85%AC%E6%96%A4=100Wh/kg%E3%80%82">https://rideshare.spacex.com/search）。50、100公斤价格当日回读核对；一吨为7000美元/公斤的线性参照。估算器超限输入的截算价格不作为有效报价。第三节10度电、20%/40%、0.1度电/公斤均为教学假设，忽略损耗、衰减和备用；1度电=1kWh，0.1度电/公斤=100Wh/kg。</a></p>
+<p>[8] NPR记者对Suncatcher团队的采访，2026年10月1日（<a href="https://www.nprillinois.org/2026-10-01/google-launches-project-suncatcher-a-step-towards-ai-data-centers-in-space%EF%BC%89%EF%BC%9A%E6%AF%8F%E6%AC%A1%E7%BA%A615%E5%88%86%E9%92%9F%E4%B8%BA%E8%AE%A1%E5%88%92%E8%AE%A1%E7%AE%97%E7%AA%97%E5%8F%A3%EF%BC%8C%E5%8E%9F%E6%96%87%E5%BD%92%E5%9B%A0%E4%B8%BAheat">https://www.nprillinois.org/2026-10-01/google-launches-project-suncatcher-a-step-towards-ai-data-centers-in-space）：每次约15分钟为计划计算窗口，原文归因为heat</a> management constraints，不是已完成连续运行成绩，不给出暂停时长；Google官方技术说明（<a href="https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/%EF%BC%89%E7%9A%84Cooling">https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/）的Cooling</a> in space节支持热管、散热板和冷却试验背景，没有将15分钟安排归因于电池。</p>
+<p>[9] NASA：空间站机械手开始电源升级，2017年1月3日（<a href="https://www.nasa.gov/blogs/spacestation/2017/01/03/robotics-work-starts-station-power-upgrade-before-spacewalks/%EF%BC%89%E3%80%82Dextre%E5%B7%B2%E6%8B%86%E8%A3%85%E9%83%A8%E5%88%86%E7%94%B5%E6%B1%A0%EF%BC%8C%E8%88%AA%E5%A4%A9%E5%91%98%E9%9A%8F%E5%90%8E%E5%AE%89%E8%A3%85%E8%BD%AC%E6%8E%A5%E6%9D%BF%E7%AD%89%EF%BC%9B%E9%83%A8%E5%88%86%E6%97%A7%E7%94%B5%E6%B1%A0%E7%95%99%E5%9C%A8%E7%A9%BA%E9%97%B4%E7%AB%99%E5%81%9C%E7%94%A8%E3%80%81%E9%83%A8%E5%88%86%E9%9A%8F%E8%B4%A7%E8%88%B9%E9%94%80%E6%AF%81%EF%BC%8C%E4%B8%8D%E8%83%BD%E5%86%99%E6%88%90%E5%85%A8%E9%83%A8%E6%97%A7%E7%94%B5%E6%B1%A0%E8%BF%90%E5%9B%9E%E5%9C%B0%E7%90%83%E3%80%82%E6%9B%B4%E5%A4%9A%E7%BB%B4%E4%BF%AE%E6%A1%88%E4%BE%8B%E5%8F%A6%E5%AD%98%E7%A0%94%E7%A9%B6%E6%9D%90%E6%96%99%E3%80%82">https://www.nasa.gov/blogs/spacestation/2017/01/03/robotics-work-starts-station-power-upgrade-before-spacewalks/）。Dextre已拆装部分电池，航天员随后安装转接板等；部分旧电池留在空间站停用、部分随货船销毁，不能写成全部旧电池运回地球。更多维修案例另存研究材料。</a></p>
+<p>[10] Everyday Astronaut：2021年星基地马斯克访谈及采访者记录（<a href="https://everydayastronaut.com/starbase-tour-and-interview-with-elon-musk/%EF%BC%89%EF%BC%8CStarship">https://everydayastronaut.com/starbase-tour-and-interview-with-elon-musk/），Starship</a> Design Philosophy节。支持星舰研发快速迭代与试验失败的论述；“先造出一堆垃圾再改”是作者自己的理解，不作为马斯克逐字引语，不扩展为载人任务放弃安全要求。</p>
+<p>[11] SpaceX公开披露的火箭能力说明，SEC存档（<a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026041365/eu_interviewtranscript06.htm%EF%BC%89%EF%BC%8COur">https://www.sec.gov/Archives/edgar/data/1181412/000162828026041365/eu_interviewtranscript06.htm），Our</a> Space Business / Fleet of Launch Vehicles、Falcon 9段及载荷表。最大低轨载荷22800kg约22.8吨为完全消耗式配置，不当作回收任务的固定载荷；有吨级运力不代表任意轨道、接口、电池配置都已完成任务验收。</p>
+<p><a href="https://doubixie.com/zh/essays/space-compute-010-satellite-batteries-mass-launch/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-010-satellite-batteries-mass-launch%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力009：SpaceX想把通信这门生意做到哪一步？</title><link>https://doubixie.com/zh/essays/space-compute-009-spacex-communications/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-009-spacex-communications/</guid><description>SpaceX除了发射火箭，还有一门重要的生意，叫星链，也就是它的卫星通信服务。</description><pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>你好，我是赵祖亮。</p>
+<p>SpaceX除了发射火箭，还有一门重要的生意，叫星链，也就是它的卫星通信服务。</p>
+<p>公司2026年第二季度的财报显示，星链所在的通信业务，是三个业务板块中唯一实现营业盈利的一块。[1]</p>
+<p>这也很好理解：把卫星送上天，组成网络，再向用户提供通信服务。用户用它上网，公司收取费用。</p>
+<p>星链已经在不少地方用起来了。俄乌战争期间，乌克兰的军方、企业和民众都在借助星链的专用设备维持通信。[2]</p>
+<p>不过，这里有个容易混在一起的事情。</p>
+<p><strong>通过星链上网，和普通手机直接连接星链卫星，是两种不同的连接方式。</strong></p>
+<p>● ● ●</p>
+<h2>一、手机能上网，靠的是什么？</h2>
+<p>先看通常的星链上网服务，也就是它的卫星宽带。</p>
+<p>用户要有一套专用设备。最显眼的是放在室外、朝向天空的平板天线，也就是星链终端。它和卫星收发信号，再通过路由器，把网络提供给手机、电脑。路由器就是家里提供Wi-Fi的那类设备。[3]</p>
+<p><img src="https://doubixie.com/essays/space-compute-009-spacex-communications/figure-01.jpg" alt="星链Standard套装官方设备图"></p>
+<p>图1｜星链的一款标准设备套装（Standard）。平板天线连接卫星，路由器给手机、电脑提供网络。不同产品的配置会有差别。图源：Starlink（星链）产品规格页。</p>
+<p>连上这个网络以后，手机就可以像平常连Wi-Fi一样，使用微信、浏览网页、看视频。</p>
+<p>但此时，手机连接的是身边的路由器。真正与天上的卫星通信的，是外面那块专用终端。</p>
+<p>它有专门的天线、电源和通信部件。</p>
+<p>很麻烦。</p>
+<p>那能不能再往前走一步：不另外带一套星链终端，直接拿普通手机连接卫星？</p>
+<p>这就是星链后来推进的手机直连业务。</p>
+<p><img src="https://doubixie.com/essays/space-compute-009-spacex-communications/figure-02.jpg" alt="手机用上星链的两种连接方式"></p>
+<p>图2｜两种用户端连接方式。AI辅助绘制，路径示意；其他通信环节省略。手机直连需要相应卫星、兼容设备和当地已开通的服务，不代表与专用终端宽带具有相同速度和功能。</p>
+<p>● ● ●</p>
+<h2>二、原来，这件事是和运营商一起做的</h2>
+<p>2022年8月，SpaceX和T-Mobile宣布合作。T-Mobile是一家美国手机运营商，做的就是我们向中国移动、中国电信买手机套餐时接触的那类生意：给用户提供手机通信服务。</p>
+<p>双方合作的目标：当地面手机网络没有信号时，让口袋里的手机也能通过卫星联系外界。[4]</p>
+<p>平常接收手机信号的，是地面的通信设备，也就是基站。到了偏远地区，附近没有基站，手机就可能连不上。</p>
+<p>星链给一些卫星装上了能够与手机通信的设备，相当于把接收手机信号的基站搬到了天上。手机直连有专门的技术要求，并非原来提供宽带的卫星都能直接接手机。[5]</p>
+<p>不过，卫星能接手机，还需要运营商参与。</p>
+<p>手机里的声音、文字和图片，要变成无线信号传出去。无线信号有不同的频率，就像收音机调到不同的频率，可以收听不同电台。</p>
+<p>手机通信也会使用特定的频率。这里说的“频谱”，可以先理解为通信所使用的一段段频率；其中的一段，就叫“频段”。</p>
+<p>如果大家不协调，各自在同一个地方随意使用，就容易相互干扰。所以要规定谁能在哪里使用哪些频段，运营商需要取得相应的许可。</p>
+<p>在这项合作里，SpaceX提供卫星连接，T-Mobile提供获准使用的频段，并把卫星服务接进自己的移动通信体系。用户在地面网络覆盖不到的地方，多了一种连接方式。</p>
+<p><img src="https://doubixie.com/essays/space-compute-009-spacex-communications/figure-03.jpg" alt="SpaceX与T-Mobile的合作分工示意"></p>
+<p>图3｜早期手机直连合作的简化分工。AI辅助绘制，非完整系统结构；双方仍需完成网络集成、终端支持和许可协调。依据T-Mobile合作公告及Starlink技术说明。</p>
+<p>2025年7月，T-Mobile正式向公众推出这项服务，起步主要是短信和相关通信功能，随后再扩展应用。它已经是一条实际运行的合作路线。[6]</p>
+<p>看到这里，我以为星链手机业务的路径已经清楚了：和运营商合作，把卫星连接接进现有服务。</p>
+<p>然后最近，却又看到了两笔频谱收购协议。</p>
+<p>● ● ●</p>
+<h2>三、为什么还要自己买？</h2>
+<p>按前面的合作方式，SpaceX提供卫星连接，手机通信使用的是T-Mobile获准使用的频段。</p>
+<p>如果要继续扩大这门生意，除了与运营商合作，它也可以取得更多频段的使用权，把更多通信资源掌握在自己手里。</p>
+<p>这两笔收购，买的就是在规定地区使用相应频段的权利。交易里出现的EchoStar和Grain，是卖方的名字。</p>
+<p>先看EchoStar。<strong>它是一家美国通信公司，自己也曾投入建设地面的手机网络，手里有获准使用的通信频段。</strong></p>
+<p>后来，它调整了这条业务路线，转向出售部分频谱。出售所得可以用来偿债、维持经营和发展其他业务。[8][13]</p>
+<p>SpaceX正好想为下一代手机直连取得更多频谱，于是双方签了收购协议。2025年9月签约，之后又追加一部分，约定交易金额扩大到约196亿美元。[7]</p>
+<p><img src="https://doubixie.com/essays/space-compute-009-spacex-communications/figure-04.jpg" alt="EchoStar的身份、出售背景与SpaceX用途"></p>
+<p>图4｜EchoStar调整业务，向SpaceX出售部分频谱。AI辅助绘制，买卖关系示意；买的是频谱使用权。交易已获批准，最终转让尚未完成。</p>
+<p>这对SpaceX有什么用？</p>
+<p>同一片地方，如果有许多人同时发消息、上网，网络得有能力接住这些使用。这就是“容量”。增加可用频谱，可以为服务更多人创造条件；具体能提供多少服务，还要看卫星和整套网络的设计。</p>
+<p>自己取得这些权利，也让SpaceX能在许可条件内安排更多通信资源，不必全靠合作方提供频谱。</p>
+<p>再看Grain。<strong>它是一家投资机构，专门投资通信相关的资产，频谱就是其中一类。</strong></p>
+<p>买入、持有，等到合适的机会再出售，本来就是这类机构进行投资的方式。</p>
+<p>这批频谱原来在T-Mobile手里。2026年8月，Grain完成接手；到了10月，又与SpaceX签下出售协议。[14][9]</p>
+<p>所以，这次SpaceX要买的是投资机构手里的频谱使用权。双方已经签了协议，但还要获准并办完转让手续。这个最后落实交易的过程，叫“交割”。</p>
+<p><img src="https://doubixie.com/essays/space-compute-009-spacex-communications/figure-05.jpg" alt="Grain的身份与频谱转让路径"></p>
+<p>图5｜这批频谱从T-Mobile转到Grain，再拟转售给SpaceX。AI辅助绘制；实线表示已完成，虚线表示签了协议、仍待批准和交割。</p>
+<p>Grain这批频谱有个特点：频率较低。公告里写的800MHz，就是这批频段所在的频率范围。</p>
+<p>为什么这一点有用？</p>
+<p>想想平时用手机：走进家里、办公室，手机还得能连上网络。</p>
+<p>较低频率的无线信号，通常更善于传播、穿过建筑物。</p>
+<p>SpaceX计划把这批频谱用于卫星和地面配合的网络，补充日常和室内覆盖。要做到这一点，还得在地面部署相应的通信设备。[10]</p>
+<p>两笔交易看下来，事情就更清楚了；</p>
+<p>它想做的，已经不止是原来的那项合作。</p>
+<p>● ● ●</p>
+<h2>四、它想做的，就像我们熟悉的手机运营商</h2>
+<p>SpaceX在2026年10月8日的公告里说得很明确：要让星链的移动通信业务成为美国主要的手机运营商。这项业务的名字，就是Starlink Mobile。[10]</p>
+<p><strong>说白了，就是想在美国做一家像中国电信、中国移动那样，向普通手机用户提供日常通信服务的运营商。</strong></p>
+<p>所以，把卫星和地面网络结合起来。</p>
+<p>这里的地面网络，就是前面讲过的那类手机通信设备及其连接。卫星从天上扩大覆盖范围，地面的基站和天线则帮助手机在室内、在日常使用中保持连接。公司提交的申请方案，已经写到要在塔顶、屋顶等地方部署无线设备和天线。[11]</p>
+<p><img src="https://doubixie.com/essays/space-compute-009-spacex-communications/figure-06.jpg" alt="Starlink计划中的卫星与地面网络方案"></p>
+<p>图6｜公司提出的卫星与地面网络组合。AI辅助绘制，只画两种互补的连接场景，不表示固定的地域分工、实测覆盖范围或已建成网络。</p>
+<p>这也接上了我之前梳理的太空算力：计算设备放到天上以后，还得把数据传出去、传回来。这一段负责传数据的环节，就是我说的“传输层”。</p>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247484041&amp;#x26;idx=1&amp;#x26;sn=c6f25dbdd75d7d4f362c2febfec62b31&amp;#x26;scene=21#wechat_redirect">太空算力001：看懂“一发200美元/公斤算力火箭”的“性价比”与“适度超前”</a></p>
+<p>发射、卫星网络、通信频段和用户服务，需要配合起来，通信这门生意才能做成。</p>
+<p>当然，签下收购协议与把服务做出来之间，还有工作要做。EchoStar这笔交易已获批准，最终完成向SpaceX的转让仍以2027年11月为目标；Grain这笔还需要批准，新增网络也要继续建设。[12]</p>
+<p>把关键环节掌握得更多，也不等于所有事情都要自己干。EchoStar旗下还有一个面向手机用户的品牌，叫Boost Mobile。它卖频谱的同时，还签了合作协议，让这个品牌的用户将来能够接入下一代星链手机直连服务。[13]</p>
+<p>卖方，也可以继续是合作伙伴。</p>
+<p>● ● ●</p>
+<h2>写在最后</h2>
+<p>这也是我觉得SpaceX蛮有意思的。</p>
+<p>星链已经是一门赚钱的生意，它仍然愿意为下一步投入。同样一批频谱，有人卖出来，它愿意买下来继续干。</p>
+<p>卖出当然不一定意味着不看好。一批资产能做成什么，也与谁来组织、手里已经有什么能力有关。</p>
+<p>SpaceX已有发射、造星和运营网络的能力。这些频谱与已有能力配合，可能让它进一步把服务送到普通手机上。</p>
+<p>这让我想到我理解的“第一性原理”：回到要解决的问题原点。</p>
+<p>已有的、合适的东西，就拿来用。能合作的，就合作；</p>
+<p>需要买的，就买；还没有合适方案的，再去研发。</p>
+<p>发现有地方妨碍事情往前走，就想办法把它改好。</p>
+<p>从专用终端上网，到普通手机连接，再到一张面向日常生活的移动网络，这些变化都得一件件做出来。</p>
+<p>从原点开始，积小胜为大胜。</p>
+<p>● ● ●</p>
+<p>参考来源与事实边界（公开信息截至2026年10月12日，资料由AI协助整理）：</p>
+<p>[1] SpaceX 2026年第二季度10-Q（<a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm%EF%BC%89%EF%BC%8CNote">https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm），Note</a> 15分部披露及MD&#x26;A。营业盈利指连接板块口径，不能单独归因于手机直连或卫星通话，也不等于公司整体净盈利。</p>
+<p>[2] 乌克兰国防部，2026年2月2日，Starlink终端授权说明（<a href="https://mod.gov.ua/en/news/countering-russian-drones-how-to-complete-starlink-verification-to-operate-terminals-in-ukraine%EF%BC%89%E3%80%82%E4%BB%85%E6%8D%AE%E6%AD%A4%E8%AF%B4%E6%98%8E%E5%86%9B%E6%96%B9%E3%80%81%E4%BC%81%E4%B8%9A%E4%B8%8E%E6%B0%91%E4%BC%97%E7%9A%84%E5%AE%9E%E9%99%85%E7%BB%88%E7%AB%AF%E4%BD%BF%E7%94%A8%EF%BC%8C%E4%B8%8D%E8%AF%84%E4%BB%B7%E6%88%98%E4%BA%89%E6%95%88%E6%9E%9C%E3%80%82">https://mod.gov.ua/en/news/countering-russian-drones-how-to-complete-starlink-verification-to-operate-terminals-in-ukraine）。仅据此说明军方、企业与民众的实际终端使用，不评价战争效果。</a></p>
+<p>[3] Starlink，Standard产品规格与套装（<a href="https://starlink.com/gb/specifications/4%EF%BC%89%E3%80%82%E5%9B%BE1%E5%8F%96%E8%87%AA%E5%85%B6%E5%A5%97%E8%A3%85%E5%8E%9F%E5%9B%BE%EF%BC%9B%E4%BC%A0%E7%BB%9F%E5%8D%AB%E6%98%9F%E5%AE%BD%E5%B8%A6%E7%94%A8%E6%88%B7%E7%AB%AF%E9%9C%80%E7%9B%B8%E5%BA%94%E4%B8%93%E7%94%A8%E7%BB%88%E7%AB%AF%EF%BC%8C%E4%BA%A7%E5%93%81%E9%85%8D%E7%BD%AE%E5%AD%98%E5%9C%A8%E5%B7%AE%E5%88%AB%E3%80%82">https://starlink.com/gb/specifications/4）。图1取自其套装原图；传统卫星宽带用户端需相应专用终端，产品配置存在差别。</a></p>
+<p>[4] T-Mobile，2022年8月25日，Coverage Above and Beyond合作公告（<a href="https://www.t-mobile.com/news/un-carrier/t-mobile-takes-coverage-above-and-beyond-with-spacex%EF%BC%89%E3%80%82%E5%8D%AB%E6%98%9F%E8%BF%9E%E6%8E%A5%E3%80%81%E4%BC%99%E4%BC%B4%E9%A2%91%E8%B0%B1%E4%B8%8E%E7%8E%B0%E6%9C%89%E6%89%8B%E6%9C%BA%E8%B7%AF%E7%BA%BF%E6%8D%AE%E6%AD%A4%E3%80%82">https://www.t-mobile.com/news/un-carrier/t-mobile-takes-coverage-above-and-beyond-with-spacex）。卫星连接、伙伴频谱与现有手机路线据此。</a></p>
+<p>[5] Starlink，2025年2月，Direct to Cell技术说明（<a href="https://starlink.com/public-files/DIRECT%5C_TO%5C_CELL%5C_SERVICE%5C_FEB%5C_25.pdf%EF%BC%89%E3%80%82%E5%8D%AB%E6%98%9F%E4%B8%8A%E7%9A%84%E7%A7%BB%E5%8A%A8%E9%80%9A%E4%BF%A1%E8%AE%BE%E5%A4%87%E3%80%81%E4%BC%99%E4%BC%B4%E9%A2%91%E8%B0%B1%E5%8F%8A%E7%BD%91%E7%BB%9C%E9%9B%86%E6%88%90%E6%8D%AE%E6%AD%A4%EF%BC%9B%E6%89%8B%E6%9C%BA%E7%9B%B4%E8%BF%9E%E8%83%BD%E5%8A%9B%E4%B8%8D%E9%80%82%E7%94%A8%E4%BA%8E%E6%89%80%E6%9C%89%E6%98%9F%E9%93%BE%E5%8D%AB%E6%98%9F%E6%88%96%E6%89%80%E6%9C%89%E6%89%8B%E6%9C%BA%E3%80%82">https://starlink.com/public-files/DIRECT\_TO\_CELL\_SERVICE\_FEB\_25.pdf）。卫星上的移动通信设备、伙伴频谱及网络集成据此；手机直连能力不适用于所有星链卫星或所有手机。</a></p>
+<p>[6] T-Mobile，2025年7月23日，公众服务上线公告（<a href="https://www.t-mobile.com/news/network/t-satellite-now-available%EF%BC%89%E3%80%82%E5%BD%93%E6%97%B6%E5%8A%9F%E8%83%BD%E5%92%8C%E5%90%8E%E7%BB%AD%E5%BA%94%E7%94%A8%E8%AE%A1%E5%88%92%E4%B8%8D%E8%83%BD%E5%BD%93%E4%BD%9C%E6%89%80%E6%9C%89%E5%9C%B0%E5%8C%BA%E3%80%81%E6%89%80%E6%9C%89%E7%BB%88%E7%AB%AF%E7%9A%84%E5%BD%93%E5%89%8D%E8%83%BD%E5%8A%9B%E3%80%82">https://www.t-mobile.com/news/network/t-satellite-now-available）。当时功能和后续应用计划不能当作所有地区、所有终端的当前能力。</a></p>
+<p>[7] EchoStar，2025年11月6日8-K（<a href="https://www.sec.gov/Archives/edgar/data/1415404/000141540425000049/tmb-20251106x8k.htm%EF%BC%89%E3%80%82%E8%BF%BD%E5%8A%A0%E9%A2%91%E8%B0%B1%E4%B8%8E%E7%BA%A6196%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%BB%E5%AF%B9%E4%BB%B7%EF%BC%9B%E4%B8%8D%E5%8C%85%E5%90%AB%E5%85%A8%E9%83%A8%E8%BF%87%E6%B8%A1%E6%9C%9F%E4%BB%98%E6%81%AF%E7%AD%89%E6%88%90%E6%9C%AC%E3%80%82">https://www.sec.gov/Archives/edgar/data/1415404/000141540425000049/tmb-20251106x8k.htm）。追加频谱与约196亿美元主对价；不包含全部过渡期付息等成本。</a></p>
+<p>[8] FCC DA 26-471，2026年5月12日（<a href="https://docs.fcc.gov/public/attachments/DA-26-471A1.pdf%EF%BC%89%EF%BC%8CGN">https://docs.fcc.gov/public/attachments/DA-26-471A1.pdf），GN</a> Docket 25-302。转让许可、两步交易及下一代服务用途；可用频谱不直接换算为用户数或实测速率。</p>
+<p>[9] Grain，2026年10月8日，出售800MHz组合的确定性协议公告（<a href="https://graingp.com/grain-management-announces-definitive-agreement-to-sell-nationwide-800-mhz-spectrum-portfolio-to-spacex/%EF%BC%89%E3%80%82%E4%BB%8D%E9%9C%80FCC%E6%89%B9%E5%87%86%E5%8F%8A%E6%83%AF%E5%B8%B8%E4%BA%A4%E5%89%B2%E6%9D%A1%E4%BB%B6%EF%BC%8C%E5%8F%8C%E6%96%B9%E6%9C%AA%E5%85%AC%E5%BC%80%E4%BB%B7%E6%A0%BC%E3%80%82">https://graingp.com/grain-management-announces-definitive-agreement-to-sell-nationwide-800-mhz-spectrum-portfolio-to-spacex/）。仍需FCC批准及惯常交割条件，双方未公开价格。</a></p>
+<p>[10] SpaceX，2026年10月8日，Building the World’s Most Advanced Mobile Network（<a href="https://www.spacex.com/updates%EF%BC%89%E3%80%82%E4%BD%8E%E9%A2%91%E8%A6%86%E7%9B%96%E5%B1%82%E3%80%81%E6%B7%B7%E5%90%88%E6%9E%B6%E6%9E%84%E4%B8%8E%E4%B8%BB%E8%A6%81%E7%A7%BB%E5%8A%A8%E8%BF%90%E8%90%A5%E5%95%86%E7%9B%AE%E6%A0%87%E6%98%AF%E5%85%AC%E5%8F%B8%E8%AE%A1%E5%88%92%EF%BC%8C%E4%B8%8D%E6%98%AF%E5%AE%A4%E5%86%85%E8%A6%86%E7%9B%96%E5%AE%9E%E6%B5%8B%E7%BB%93%E6%9E%9C%E3%80%82">https://www.spacex.com/updates）。低频覆盖层、混合架构与主要移动运营商目标是公司计划，不是室内覆盖实测结果。</a></p>
+<p>[11] SpaceX，2026年10月8日，交易与公共利益申请说明（<a href="https://sxcontent9668.azureedge.us/cms-assets/assets/FCC%5C_Narrative%5C_10%5C_8%5C_26%5C_f63e78e026.pdf%EF%BC%89%EF%BC%8C%E6%AD%A3%E6%96%87%E7%AC%AC9%E2%80%9410%E9%A1%B5%E3%80%82%E5%9C%B0%E9%9D%A2%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%AE%BE%E5%A4%87%E5%BD%A2%E6%80%81%E6%8D%AE%E6%AD%A4%EF%BC%9B%E5%B1%9E%E4%BA%8E%E7%94%B3%E8%AF%B7%E6%96%B9%E6%96%B9%E6%A1%88%EF%BC%8C%E4%B8%8D%E6%98%AF%E6%89%B9%E5%87%86%E6%96%87%E4%BB%B6%E3%80%82">https://sxcontent9668.azureedge.us/cms-assets/assets/FCC\_Narrative\_10\_8\_26\_f63e78e026.pdf），正文第9—10页。地面部署与设备形态据此；属于申请方方案，不是批准文件。</a></p>
+<p>[12] EchoStar，2026年5月22日8-K（<a href="https://www.sec.gov/Archives/edgar/data/1415404/000141540426000013/sats-20260522x8k.htm%EF%BC%89%E3%80%82%E4%BF%A1%E6%89%98%E8%BD%AC%E8%AE%A9%E5%AE%8C%E6%88%90%EF%BC%8C%E7%BB%88%E5%B1%80%E4%BA%A4%E5%89%B2%E4%BB%A52027%E5%B9%B411%E6%9C%8830%E6%97%A5%E4%B8%BA%E7%9B%AE%E6%A0%87%E4%B8%94%E9%99%84%E6%9D%A1%E4%BB%B6%EF%BC%8C%E5%8F%AF%E6%8F%90%E5%89%8D%E3%80%82">https://www.sec.gov/Archives/edgar/data/1415404/000141540426000013/sats-20260522x8k.htm）。信托转让完成，终局交割以2027年11月30日为目标且附条件，可提前。</a></p>
+<p>[13] EchoStar，2025年9月8日，Spectrum Sale and Commercial Agreement with SpaceX（<a href="https://ir.echostar.com/news-releases/news-release-details/echostar-announces-spectrum-sale-and-commercial-agreement-spacex%EF%BC%89%E3%80%82%E5%81%BF%E5%80%BA%E3%80%81%E8%BF%90%E8%90%A5%E4%B8%8E%E5%8F%91%E5%B1%95%E7%94%A8%E9%80%94%E3%80%81Boost">https://ir.echostar.com/news-releases/news-release-details/echostar-announces-spectrum-sale-and-commercial-agreement-spacex）。偿债、运营与发展用途、Boost</a> Mobile合作，以及当事方对频谱和发射/卫星能力组合的论述。结尾对做事方式的评价为作者个人判断。</p>
+<p>[14] Grain，2026年8月11日，完成收购T-Mobile全国800MHz频谱组合（<a href="https://graingp.com/grain-management-completes-acquisition-of-nationwide-800-mhz-spectrum-portfolio/%EF%BC%89%E3%80%82%E5%8E%9F%E6%8C%81%E6%9C%89%E8%80%85%E3%80%81%E6%8E%A5%E6%89%8B%E5%AE%8C%E6%88%90%E6%97%B6%E9%97%B4%E4%B8%8E%E6%8A%95%E8%B5%84%E6%9C%BA%E6%9E%84%E8%BA%AB%E4%BB%BD%E6%8D%AE%E6%AD%A4%E3%80%82%E6%AD%A4%E5%A4%84%E4%B8%8D%E8%AE%A1%E7%AE%97%E4%B9%B0%E5%8D%96%E5%88%A9%E6%B6%A6%EF%BC%8C%E4%B9%9F%E4%B8%8D%E6%8A%8ASpaceX%E5%BE%85%E4%BA%A4%E5%89%B2%E4%BA%A4%E6%98%93%E5%86%99%E6%88%90%E5%B7%B2%E5%AE%8C%E6%88%90%E3%80%82">https://graingp.com/grain-management-completes-acquisition-of-nationwide-800-mhz-spectrum-portfolio/）。原持有者、接手完成时间与投资机构身份据此。此处不计算买卖利润，也不把SpaceX待交割交易写成已完成。</a></p>
+<p><a href="https://doubixie.com/zh/essays/space-compute-009-spacex-communications/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-009-spacex-communications%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力008：把芯片上的热搬走，只完成了散热的一半</title><link>https://doubixie.com/zh/essays/space-compute-008-rejecting-heat-in-orbit/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-008-rejecting-heat-in-orbit/</guid><description>热管能把热从芯片传到卫星的另一处，热仍在星上。地面机房可以用流动的空气把热带走，卫星外面却是真空，最后要靠辐射板向外辐射能量。判断设备能持续跑多久，要看整条散热路径。</description><pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>你好，我是赵祖亮。</p>
+<p>在太空算力领域，散热是个麻烦事。但具体麻烦在哪里，还真没有具体研究过。</p>
+<p>Google这次把TPU送上太空，刚好给了我观察的小切口。</p>
+<p>10月1日，Google与Planet合作的原型星随SpaceX的Transporter-18任务入轨。Google确认，已经与卫星建立联系，卫星运行符合预期。[1]</p>
+<p>图1｜Suncatcher原型星在Planet实验室中的实物照片，非在轨拍摄。图源：Planet Labs PBC，经NPR报道提供。</p>
+<p><img src="https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/figure-01.jpg" alt="配图 1：图1｜Suncatcher原型星在Planet实验室中的实物照片，非在轨拍摄"></p>
+<p>NPR的报道提到，星上带了四颗TPU，计划用Gemma模型回答简单问题，<strong>每次运行约15分钟，受到热管理限制。</strong>[2]</p>
+<p>这个细节引起了我的注意：为什么还要停下来，而且是热管理限制？</p>
+<p>● ● ●</p>
+<h2>一、从最简单的说起，热怎么散？</h2>
+<p>先从电脑说起。</p>
+<p>芯片工作时会发热，导热材料把热传出去，经过热管和散热器，再由风扇把热带进周围空气。</p>
+<p>数据中心也是如此：热空气、冷却水、空调和室外换热设备接力，把热排到机房外部环境。</p>
+<p>所以，散热这件事有两个环节：把热从芯片上搬走，再把热排出整个系统。</p>
+<p><strong>热离开芯片，只完成了前面的搬运。</strong></p>
+<p>图2｜地面与太空散热路径的简化对照。AI辅助绘制，原理示意；实际设备的中间环节会有差别。</p>
+<p>题目里的”一半”，说的就是这两个环节，不是热量或难度各占50%。</p>
+<p><img src="https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/figure-02.png" alt="配图 2：图2｜地面与太空散热路径的简化对照"></p>
+<p>聪明的你，肯定就意识到了。</p>
+<p>在地面上，最后总有周围的环境接手。</p>
+<p>到了太空，问题就出在这里，真空怎么办。</p>
+<p>● ● ●</p>
+<h2>二、三种传热方式，到了太空还能用哪种？</h2>
+<p>热从一个地方传到另一个地方，基本有三种方式：导热、对流和辐射。</p>
+<p><strong>第一种，导热：热沿着接触的材料传过去。</strong></p>
+<p>金属勺放进热汤里，过一会儿，露在外面的勺柄也会变热。热沿着金属，从较热的一端传到了较冷的一端。</p>
+<p>芯片的热通过导热材料传到金属底板，也是这个道理。</p>
+<p>图3｜导热示意。AI辅助绘制；箭头表示热量传递，不表示材料流动。</p>
+<p><img src="https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/figure-03.png" alt="热量经接触面传递，箭头标出热流方向"></p>
+<p>到了太空，导热仍然能用。只要材料相连，热就能从芯片传到卫星的其他部件。但卫星外面是真空，没有一条相连的材料，替它把热导到外部环境。</p>
+<p><strong>第二种，对流：空气或液体流动，把热带走。</strong></p>
+<p>电脑风扇吹动空气，空气流过散热器，接走热量，再流向周围。冷却水流经发热设备，把热带到别处，也是在利用流体搬热。</p>
+<p>图4｜以风扇散热为例说明对流。AI辅助绘制；卫星内部若有空气或液体，仍可利用流动搬热。</p>
+<p>问题在最后一棒：卫星外面没有空气，也没有周围的水。因此，不能靠一台风扇，把热吹进外部真空。</p>
+<p><strong>第三种，辐射：以电磁波的形式，把能量发出去。</strong></p>
+<p><img src="https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/figure-04.png" alt="配图 4：问题在最后一棒：卫星外面没有空气，也没有周围的水"></p>
+<p>太阳的能量能够穿过真空到达地球，就是通过辐射。卫星上的辐射板则向外发出红外光，把热排出去。</p>
+<p>图5｜辐射示意。AI辅助绘制；红外光不可见，波线仅用于说明传能方向。</p>
+<p>这条路不需要空气，也不需要接触外界物体，能够穿过真空。</p>
+<p>所以，卫星内部仍然可以用导热、液体循环等办法搬热；最后向太空持续排热，主要靠辐射。[4]</p>
+<p>Google公开介绍的方案，就包括热管和辐射器的组合。[3]</p>
+<p>热管是密封的，里面装着少量液体。靠近热源的一端，液体受热蒸发；蒸气到了较冷的一端，凝结成液体，把热释放出来。液体再沿管内的毛细结构回到热端，继续循环。[4]</p>
+<p><img src="https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/figure-05.png" alt="配图 5：热管是密封的，里面装着少量液体"></p>
+<p>它把材料导热、液体蒸发和凝结等过程接在一起，将热送到辐射板。里面的液体是循环使用的，并不向太空排出去。</p>
+<p>图6｜FlexCool微型热管实物。它帮助理解热管的形态，不代表Google原型星采用这一产品。图源：Redwire Space，NASA热控资料图7.9。</p>
+<p>图7｜Q-Rad可展开辐射器技术示例，非Google原型星部件。左图英文依次标出辐射板、柔性铰链与安装结构。图源：Redwire Space，NASA热控资料图7.7。</p>
+<p>真空里没有冷空气贴着设备，把热带走。卫星还会吸收太阳光，以及来自地球的反光和红外辐射。它得靠自己的表面，把内部产生的热排出去。[4]</p>
+<p><strong>热管负责把热送到出口，辐射板负责把热排出去。</strong></p>
+<p>● ● ●</p>
+<h2>三、为什么散热板很大？</h2>
+<p>热到了辐射板上，还没有离开卫星。它得通过板子的表面，一点点向外辐射出去。</p>
+<p>能排多快，和这块表面有多大有关。</p>
+<p>在相同温度、材料和外部条件下，面积增加一倍，向外排热的能力也大约增加一倍。想排掉更多的热，就需要更大的表面。</p>
+<p>算一个简单的例子。</p>
+<p>假设一块辐射面温度约27℃，很善于向外辐射，充分面向冷空间，也暂不考虑太阳和地球带来的吸热。按热辐射定律计算，一平方米向外排热的功率约为413瓦。[5]</p>
+<p>如果要持续排掉1000瓦废热，单面排热就需要约2.4平方米。</p>
+<p>大致是一张长2米、宽1.2米的桌面。</p>
+<p>图8｜室温附近的理想面积算例，非Google原型星参数。AI辅助绘制。图中面积指单面有效辐射面积；芯片未按比例绘制。</p>
+<p>这里的差别就很直观了：芯片可以在很小的地方，集中产生大量热；要把这些热排到太空，却得摊到大得多的表面上。</p>
+<p>当然，板子热一点，排热会更快。但在热管这样的被动热路里，热要从较热的芯片流向较冷的辐射板。板子的温度不能随便往上加，还得顾着芯片允许的工作温度。</p>
+<p>那就把板子做大一些。</p>
+<p>可是板子本身有重量，把热送到各处的热管有重量，支撑、固定它们的结构也有重量。需要折叠着发射、到了太空再展开的，还得有相应的机构。</p>
+<p>图9｜面积背后的硬件。AI辅助绘制，分层仅为解释，真实部件通常紧密集成；非Google原型星结构图。</p>
+<p>这些东西，都要一起运上去。</p>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485650&amp;#x26;idx=1&amp;#x26;sn=e5e4bfa7f5b61c004f246c172d895f07&amp;#x26;scene=21#wechat_redirect">太空算力007：SpaceX的星舰入轨，为什么重要</a>，在这里又接上了。给卫星增加计算能力时，也得安排新增的热量怎样排出去。散热器会占据空间、增加重量，影响整颗卫星的设计。</p>
+<p><img src="https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/figure-08.png" alt="配图 6：给卫星增加计算能力时，也得安排新增的热量怎样排出去"></p>
+<p>太阳能板需要面向阳光，辐射面又要尽量少吸热。它们怎么摆，也得一起考虑。[4]</p>
+<p>所以，太空数据中心要运上去的，远不止芯片。</p>
+<p>● ● ●</p>
+<h2>四、再看那15分钟</h2>
+<p>现在回头看Google的试验安排，就好理解一些了。</p>
+<p>可以借浴缸打个比方：芯片产生热，就像不断往浴缸里加水；辐射板向外排热，就像从排水口放水。</p>
+<p><img src="https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/figure-09.png" alt="配图 7：可以借浴缸打个比方：芯片产生热，就像不断往浴缸里加水"></p>
+<p>进水比排水快，水位就会上升。同样，如果产生的热比排出去的多，多出的部分就会积存，设备逐渐升温。暂停计算，减少新增热量，辐射板还在继续排热，温度才有机会降下来。</p>
+<p>这个比喻解释的是运行和冷却为什么需要配合。Google原型星的具体温度变化和冷却时间，仍要看在轨数据。</p>
+<p>NPR报道的”15分钟”，是受到热管理限制的试验运行安排，还不能当作已经公布的在轨实测极限。[2]</p>
+<p>Google说，冷却系统已在模拟太空热环境和真空条件的舱内测试过。接下来要看它到了太空究竟怎样工作，再根据结果改进设计。[3]</p>
+<p>图10｜原型星的热真空测试照片。图源：Google，经NPR报道提供。</p>
+<p>把芯片送上去，是开始。它能在怎样的负载下运行、温度如何变化、能持续多久，才会逐步告诉我们，这套散热设计能支撑多少计算。</p>
+<p>● ● ●</p>
+<h2>写在最后</h2>
+<p>一颗原型星，让一个遥远的设想，变成了可以在轨道上继续观察、验证和改进的设备。</p>
+<p>这只是太空算力向前走的一小步。但是至少，已经又往前面走了一步。</p>
+<p>从一颗芯片，到一根热管，再到一块辐射板，每个环节都得想清楚、做出来，还要接在一起接受真实环境的检验。</p>
+<p>这些技术，真的让人赞叹。</p>
+<p>● ● ●</p>
+<p>参考来源与事实边界（公开信息截至2026年10月8日，资料由AI协助整理）：</p>
+<p>[1] Google，2026年10月1日，Our Project Suncatcher prototype satellite is in orbit（<a href="https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype/">https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype/</a> ）。确认原型星入轨、建立联系、卫星运行符合预期；这一表述不等于公开确认TPU持续计算性能。</p>
+<p><img src="https://doubixie.com/essays/space-compute-008-rejecting-heat-in-orbit/figure-10.jpg" alt="配图 8：确认原型星入轨、建立联系、卫星运行符合预期"></p>
+<p>[2] NPR，John Ruwitch、Geoff Brumfiel，2026年10月1日，Google launches Project Suncatcher, a step towards AI data centers in space（<a href="https://www.nprillinois.org/2026-10-01/google-launches-project-suncatcher-a-step-towards-ai-data-centers-in-space">https://www.nprillinois.org/2026-10-01/google-launches-project-suncatcher-a-step-towards-ai-data-centers-in-space</a> ）。四颗TPU、Gemma与约15分钟运行安排来自该报道，不是公开遥测结果。10月2日勘误指出，当前原型星使用电池，先前关于太阳同步轨道及无需电池的描述有误；近乎持续日照的方案属于未来卫星设计。</p>
+<p>[3] Google，2026年9月24日，Behind Project Suncatcher, our moonshot to put AI in space（<a href="https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/">https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/</a> ）。热管与辐射器、热真空测试及后续在轨验证据此；本文不把一般热控示意图视为Google原型星已披露的完整结构。</p>
+<p>[4] NASA，State-of-the-Art of Small Spacecraft Technology — 7.0 Thermal Control（<a href="https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/">https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/</a> ），第7.1、7.2.1、7.2.7、7.2.8节。真空中的传热、热平衡、辐射器、传统热管原理和图片据此。图6、图7由NASA收录，图片署名Redwire Space；两图是技术示例。</p>
+<p>[5] 本文物理算例采用斯特凡—玻尔兹曼定律：发射率0.9、温度300 K、单面有效辐射、忽略外界吸热，排热功率约413.37 W/m²；1000÷413.37≈2.42 m²。2米×1.2米是取整后的尺寸参照，不是Google设备尺寸，也不代表实际设计所需面积。</p>
+<p><a href="https://doubixie.com/zh/essays/space-compute-008-rejecting-heat-in-orbit/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-008-rejecting-heat-in-orbit%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力007：SpaceX的星舰入轨，为什么重要</title><link>https://doubixie.com/zh/essays/space-compute-007-why-starship-reaching-orbit-matters/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-007-why-starship-reaching-orbit-matters/</guid><description>此前公布的9月22日，调整到了最早9月28日。</description><pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<blockquote>
+<p>本篇仅为个人观察，内容引用公开数据和文献，不当之处请批评指正。
+你好，我是赵祖亮。</p>
+</blockquote>
+<p>星舰第14次试飞，又推迟了。</p>
+<p>此前公布的9月22日，调整到了最早9月28日。</p>
+<p>写的时候，SpaceX官网已经更新，仍待监管批准。[1]</p>
+<p>我觉得，多次调整，反而是证明，这一飞很重要。</p>
+<p>人类早就能把卫星送进轨道了，为什么星舰这一次，值得格外关注？</p>
+<p>要看明白这一点，还是得从上一次飞行结束的地方说起。</p>
+<p>星舰上一次试飞，飞船最后漂在印度洋上。</p>
+<p>第13飞后的飞船。SpaceX在7月29日发布这张照片时，它仍漂在印度洋上。图源：SpaceX官方原帖。</p>
+<p><img src="https://doubixie.com/essays/space-compute-007-why-starship-reaching-orbit-matters/figure-01.jpg" alt="第13飞后漂浮在印度洋上的星舰飞船"></p>
+<p>下一次，它仍然准备在海面溅落。</p>
+<p>但是，中间会多出一段：进入地球轨道，部署卫星，完成任务后再主动点火返回。[1]</p>
+<p>同样是飞上去再回来，这两次飞行的意义很不一样。</p>
+<p>到过太空和进入轨道，是两件事。</p>
+<p>而且，我觉得这一飞可能是很多事情的起点。</p>
+<p>● ● ●</p>
+<h2>一、入轨不难，但是一定要回得来</h2>
+<p>飞船还得横着飞得足够快。引力一直把它往下拉，但它向前飞的同时，脚下的地球也在弯下去。于是它一直在下落，却不会撞上地面。</p>
+<p>这就是绕轨飞行。[2]</p>
+<p>把炮弹横着打出去，速度足够快时，它就能不断下落而绕过地面。SpaceX官方原理动画转为动图，忽略空气阻力，未按比例绘制。来源：轨道飞行说明。</p>
+<p><img src="https://doubixie.com/essays/space-compute-007-why-starship-reaching-orbit-matters/figure-02.gif" alt="水平速度增加，飞行轨迹由落回地面变为绕地球运行的官方动画"></p>
+<p>入轨以后，才有条件继续验证在轨停留、交会对接和飞船之间加注这些操作。</p>
+<p>星舰试飞采用的是：即使飞船失去控制，也会沿着预先设计的轨迹重新进入大气层，落向指定海域。这叫“被动安全”。[2]</p>
+<p>这一次，星舰仍先走这条安全路线。飞上去以后，地面团队检查飞船状态，确认后续离轨所需的关键硬件有足够冗余，才让它再次点火进入轨道。条件不够，就按原路线返回。[1]</p>
+<p>这个安排很能说明问题，星舰的飞船不能失控后在大气层里烧得干干净净。要让这么大的飞船绕着地球飞，就得先把怎样安全回来想清楚。[2]</p>
+<p>这是和之前火箭完全不同的考虑。</p>
+<p>在我看来，关键就两个字：成本</p>
+<p>● ● ●</p>
+<h2>二、再看这次准备送上去的卫星</h2>
+<p>这里先补一个背景：星链已经是SpaceX最赚钱的业务。</p>
+<p>按最新公布的2026年二季报，以星链为主的连接业务，单季营收42.91亿美元，营业利润16.56亿美元，营业利润在公司三大业务板块中最高。[5]</p>
+<p>所以，新一代星链卫星背后，是一门已经在赚钱、还要继续扩容的生意。下一代卫星能不能成批送上去，关系到这门生意接下来怎么长。</p>
+<p>第14飞计划部署26颗第三代星链卫星。</p>
+<p>第三代星链卫星整体效果图。两侧展开的是太阳能阵列。图源：Starlink官方介绍，非在轨实拍。</p>
+<p><img src="https://doubixie.com/essays/space-compute-007-why-starship-reaching-orbit-matters/figure-03.webp" alt="第三代星链卫星及展开的太阳能阵列官方效果图"></p>
+<p>按SpaceX公布的目标，每颗新增1 Tbps通信容量，合计26 Tbps，约相当于猎鹰9一次发射V2 Mini卫星所增加容量的十倍。</p>
+<p>注意，这里比的是通信容量，不是火箭运力。</p>
+<p>卫星还要升轨、完成检查，才会开始服务用户。[1]</p>
+<p>第三代卫星也不只是把原来的卫星多装几颗。官方介绍，它的太阳能阵列发电能力约为上一代的两倍。通信容量往上走，能源和硬件也要跟着变。[3]</p>
+<p>第三代星链的太阳能阵列。官方称，其发电能力约为V2阵列的两倍；这里比的是发电能力。图源：Starlink官方介绍。</p>
+<p><img src="https://doubixie.com/essays/space-compute-007-why-starship-reaching-orbit-matters/figure-04.webp" alt="第三代星链卫星太阳能阵列官方展示图"></p>
+<p>这是需求。</p>
+<p>星舰入轨以后，先用来运送的，是自己星座要用的新一代卫星。它承担的任务，开始从验证飞船本身，延伸到交付有实际用途的载荷。</p>
+<p>而星链的部署不会在这26颗结束。</p>
+<p>我觉得，这一点比一船能装多少更值得看。</p>
+<p>持续的发射需求，意味着星舰有机会一批接一批地送货，问题在飞行中暴露，修改进入下一艘，下一次再验证。</p>
+<p>一枚推迟的朱雀三号，让我想起了浙江发射母港我关心的也是这件事：有需求下，发射频率，就很重要。</p>
+<h2>三、再算一笔运输账</h2>
+<p>星舰设想的是助推器和飞船都能重复使用。一次任务结束，把硬件收回来，检查、维修，再执行下一次任务。大运力加上这样的周转，才有希望把长期运输的成本降下来。[2]</p>
+<p>这个差别，放到数字里会更直观。</p>
+<p>SpaceX招股书引用NASA的数据：2010年首版猎鹰9的单位发射成本约为每公斤2700美元。星舰的远期目标，是比每公斤18500美元的历史平均水平降低99%以上，折算下来，就是每公斤185美元以下。[6]</p>
+<p>拿100吨设备算一笔账。按每公斤2700美元，是2.7亿美元；如果降到185美元，就是1850万美元。同样重量，运输费用降到前者的7%以内，差了2.5亿多美元。</p>
+<p>这是把历史基准与远期目标放在一起做的情景测算，不能当成本次试飞的报价。真正能降到多少，还得看实际装载量、硬件能飞几次，以及每次回来要修多久。</p>
+<p>但这个差距足以说明为什么值得等。运一小批实验设备时，还可以接受很高的运输费用；真要大批量铺设卫星、运送算力设备，运费就会直接影响整个项目能不能算得过账。</p>
+<p>马斯克7月说过，如果任务数据复盘没有发现问题，下一飞就尝试用塔架接住飞船。这里说的是上面的飞船，不是下面的助推器。[4]</p>
+<p>不过，按目前公布的第14飞方案，飞船仍将在海上溅落。接住、检查、再次飞行，还要留待后续验证。[1]</p>
+<p>所以这一飞的重要性，放在这条路上看，就更加重要：它开始验证在轨交付，后面还要接上回收、复飞和稳定的发射频次。</p>
+<p>● ● ●</p>
+<h2>四、one more thing ：太空算力</h2>
+<p>基础设施之所以是基础，是因为想象空间巨大，比如算力。</p>
+<p>太空数据中心需要运上去的，远不止芯片。</p>
+<p>太阳能板、散热器、通信设备和支撑结构，都要一起上去。规模扩大后，硬件还要持续补充和更新。</p>
+<p>这些都需要长期、稳定地运输基础设施，星舰只是一个开始。</p>
+<p>大运力，运得起、排得到，能持续。</p>
+<p>如果这套运输方式逐步成立，设计轨道算力系统时，可选择的设备规模和部署节奏才可能跟着变。</p>
+<p>太空算力006：碳排更高，为什么还要把数据中心送上天？，我关心的是：当地面的电网、土地和水资源变紧以后，新增算力还能放在哪里。</p>
+<p>当然，入轨成功，只能让这个问题往前走一步。</p>
+<p>散热、供电、通信和维护仍要分别验证。</p>
+<p>但是这一步也很了不起。还记得</p>
+<p>你信过那个从口袋里掏出 iPhone 的男人。现在，还有两个。</p>
+<p>一步一步，就成了。</p>
+<p>● ● ●</p>
+<h2>写在最后</h2>
+<p>回到海上那艘飞船。</p>
+<p>这次如果顺利，飞船回来时，送出去的卫星会继续留在轨道上工作。</p>
+<p>下一步，再验证飞船本身能不能收回来、再次出发。</p>
+<p>我相信做成事情是惯性的，一个环节做通了，下一个环节做通的概率就会改变，而且是逐渐变大。</p>
+<p>积小胜为大胜。</p>
+<p>眼下先看9月28日。官网给出的发射窗口是北京时间20:15—21:30，仍待监管批准，时间也可能继续调整。[1]</p>
+<p>这一飞，希望成功。</p>
+<p>太空算力000：是什么以及产业链</p>
+<p>太空算力001：看懂“一发200美元/公斤算力火箭”的“性价比”与“适度超前”</p>
+<p>太空算力002：从2万亿的SpaceX看项目谋划</p>
+<p>参考来源与事实边界（公开信息截至2026年9月19日，资料由AI协助整理）：</p>
+<p>[1] SpaceX，Starship Flight 14：官方任务页
+<a href="https://www.spacex.com/launches/starship-flight-14">https://www.spacex.com/launches/starship-flight-14</a>。第13飞后飞船漂在印度洋、此次入轨与离轨条件、26颗V3及容量对比、卫星升轨检查和服务安排，均据公司说明；此次任务及性能数据为计划与目标，尚非飞行结果。官网当前目标为最早2026年9月28日，北京时间20:15—21:30发射窗口，仍待监管批准；开窗时间不等于起飞或入轨时间。 延期记录参见Space.com 9月17日更新报道：<a href="https://www.space.com/space-exploration/launches-spacecraft/spacex-next-starship-launch-now-on-sept-28-for-1st-orbital-flight">https://www.space.com/space-exploration/launches-spacecraft/spacex-next-starship-launch-now-on-sept-28-for-1st-orbital-flight</a> 。原窗口为9月22日，当前时间以SpaceX官网为准；不据延期自行推断具体技术原因。</p>
+<p>[2] SpaceX，Updates：轨道飞行说明
+<a href="https://www.spacex.com/updates#orbital-starship">https://www.spacex.com/updates#orbital-starship</a>，及同页关于星舰完全、快速复用和在轨推进剂转移的技术说明。本文据此解释任务设计和后续能力关系；高频运输、成本下降及对算力部署的影响属于附带条件的分析，不代表已经实现。</p>
+<p>[3] Starlink，Starlink Version 3 Satellites：第三代星链卫星官方介绍
+<a href="https://starlink.com/updates/starlink-version-3-satellites">https://starlink.com/updates/starlink-version-3-satellites</a>。太阳能阵列约两倍发电能力为公司设计口径。该页还给出未来每次星舰发射约为猎鹰9单次新增容量20倍的总体目标，本文采用第14飞任务页针对本次26颗载荷给出的约10倍口径，二者不混用。</p>
+<p>[4] Elon Musk，2026年7月25日X原帖
+<a href="https://x.com/elonmusk/status/2080876967839031712">https://x.com/elonmusk/status/2080876967839031712</a>，回复Scott Manley关于下一次是否接住飞船的提问。原帖说的是“除非任务数据复盘发现问题”，下一飞尝试用塔架接住ship；这是当时的附条件计划。截至本文核对日期，第14飞官方任务页仍列飞船海上溅落，不能把7月的“下一飞”直接当作当前任务承诺。</p>
+<p>[5] SpaceX，2026年第二季度业绩公告，2026年8月4日。<a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026052515/earningsreleaseq22608042.htm">https://www.sec.gov/Archives/edgar/data/1181412/000162828026052515/earningsreleaseq22608042.htm</a> 。数据单位由百万美元换算为亿美元；Connectivity连接业务包含星链及相关企业、政府业务，不等于单独披露的星链净利润。本文以营业利润比较三大分部，不与调整后EBITDA混用。</p>
+<p>[6] SpaceX，2026年6月5日欧洲招股书，第58页（PDF第71页）。<a href="https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf">https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf</a> 。文件引用NASA的历史发射成本基准：首版猎鹰9约2700美元/公斤、历史平均18500美元/公斤，并提出星舰降低99%以上的目标。18500×1%=185美元/公斤；100吨=100000公斤，两档测算分别为2.7亿美元、1850万美元，后者为前者约6.85%。这里只比较同一质量的情景金额，不代表当前猎鹰9报价、星舰实测成本或一次任务的实际运量，也不表示客户一定能获得同等降价。</p>
+<p><a href="https://doubixie.com/zh/essays/space-compute-007-why-starship-reaching-orbit-matters/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-007-why-starship-reaching-orbit-matters%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力006：碳排更高，为什么还要把数据中心送上天？</title><link>https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/</guid><description>前阵子翻到一篇论文，印第安纳大学一个团队算了一笔太空数据中心的碳账。</description><pubDate>Sun, 23 Aug 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<blockquote>
+<p><a href="https://mp.weixin.qq.com/s/UiPXYtm6qmn03y5L0ikigg">公众号发布版</a> · 2026-08-21 07:10</p>
+</blockquote>
+<blockquote>
+<p>本篇仅为个人观察，内容引用公开数据和文献，不当之处请批评指正。</p>
+</blockquote>
+<p>前阵子翻到一篇论文，印第安纳大学一个团队算了一笔太空数据中心的碳账。<sup><a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fn-1">1</a></sup></p>
+<p>结果不太好看。</p>
+<p>按论文的模型，同样用一度电，地面基线背34克碳，送上太空以后要背162到266克。高了大约5到8倍。</p>
+<p>我第一反应是，这个方向要挨重锤了。</p>
+<p>太空数据中心这两年太热，几乎所有人都在讲一件事：天上太阳能接近全天候在线，不占地，不用跟地面电网抢电，天然更清洁。</p>
+<p>但这篇论文说，太阳能是免费的，上天不是。</p>
+<p>火箭要烧燃料，芯片、太阳能板和电池要从地面运上去，五年以后还要算再入。把全生命周期摊回每一度电，太空算力眼下就是碳排更高。</p>
+<p>这个结论有没有问题？</p>
+<p>有口径问题，但方向没错。</p>
+<p>论文里的34克，不是现实中所有地面数据中心的平均碳排。它比较的是同一套离网太阳能加电池系统：地面版本不用发射，太空版本要发射。论文自己也承认，这个地面基线没有接入电网，不能代表所有真实数据中心。<sup><a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fn-1">1</a></sup></p>
+<p>所以准确的说法不是”太空数据中心的碳排一定比地面高5到8倍”，而是：<strong>在这篇论文设定的硬件和能源系统里，发射与再入足以把太空方案的全生命周期碳强度抬高数倍。</strong></p>
+<p>冷水是真的。</p>
+<p>但我把论文里的总量拿出来，又算了一遍。发现它还漏讲了另一半。</p>
+<p>● ● ●</p>
+<h2>一、论文算的是强度，但我想看的是量级</h2>
+<p>论文选了两台机器。</p>
+<p>一台是130.45公斤、满功率10.2千瓦的DGX H100；另一台是0.87公斤、60瓦的Jetson AGX Orin。<sup><a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fn-1">1</a></sup></p>
+<p>我先用大的。</p>
+<p>按论文里最重的Falcon 9情景，一台DGX H100五年全生命周期排放约13.36万公斤CO₂e。</p>
+<p>不改论文的模型，直接机械外推：</p>
+<blockquote>
+<p>1吉瓦 ÷ 10.2千瓦 ≈ 9.8万台DGX H100</p>
+<p>9.8万台 × 13.36万公斤 ÷ 5年 ≈ 262万吨CO₂e/年</p>
+</blockquote>
+<p>也就是说，如果在轨稳定运行1吉瓦算力，并按五年一轮更新，年均排放大约262万吨。</p>
+<p>然后把规模往上放。</p>
+<p>马斯克公开讲过一张很激进的时间表：先做到每年1吉瓦太空AI算力，再按数量级往上扩，目标指向10吉瓦、100吉瓦，远期还谈到太瓦级。<sup><a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fn-2">2</a></sup></p>
+<p>注意，他讲的是年度新增能力，不等于在轨存量。为了只看数量级，我把1、10、100吉瓦和1太瓦分别当成”稳定运行规模”做压力测试，不把它当预测。</p>
+<table>
+<thead>
+<tr>
+<th>假设的在轨算力规模</th>
+<th>按论文总量折算的年均排放</th>
+<th>占2024年全球温室气体排放</th>
+<th>相当于全球航空年排放</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 GW</td>
+<td>262万吨</td>
+<td>0.005%</td>
+<td>约0.3%</td>
+</tr>
+<tr>
+<td>10 GW</td>
+<td>2620万吨</td>
+<td>0.05%</td>
+<td>约2.6%</td>
+</tr>
+<tr>
+<td>100 GW</td>
+<td>2.62亿吨</td>
+<td>0.45%</td>
+<td>约四分之一</td>
+</tr>
+<tr>
+<td>1 TW</td>
+<td>26.2亿吨</td>
+<td>4.5%</td>
+<td>约2.6倍</td>
+</tr>
+</tbody>
+</table>
+<p>联合国环境署估算，2024年全球温室气体排放约577亿吨CO₂e；全球航空一年直接CO₂排放接近10亿吨。论文用的是CO₂e，航空统计用的是CO₂，两者只作大数参照，不是严格同口径比较。<sup><a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fn-3">3</a></sup><sup><a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fn-4">4</a></sup></p>
+<p>这张表跟我最初想的不完全一样。</p>
+<p>做到1吉瓦、10吉瓦，确实还只是全球碳账里的小数点。即使做到100吉瓦，跟全球总排放仍差大约220倍，差着两个数量级。</p>
+<p>但如果真走到1太瓦，就不能再说”无足轻重”了。26亿吨，已经是全球温室气体排放的4.5%左右，比整个航空业的直接CO₂排放还大。</p>
+<p>所以准确的结论应该分两段：</p>
+<p><strong>100吉瓦以前，太空算力碳强度很高，但总量还不是全球碳排的主要矛盾。到了太瓦级，碳账会重新回到主表。</strong></p>
+<p>这也说明，只拿”高5到8倍”，不能直接推出这条路线不该做；只拿”天上太阳能免费”吹它，也吹不起来。</p>
+<p>强度账没有错，总量账也不能少。</p>
+<p>还有一个必要说明：我复核了作者公开代码，论文表里的”每度电排放”和”五年总排放”不能完全互相反算；模型本身也同时存在重复计入和遗漏项目。<sup><a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fn-5">5</a></sup></p>
+<p>几个误差方向相反。因此上面这张表只能看数量级，不能当工程预测。</p>
+<p>但看到这里，我真正关心的问题已经不是小数点后面差多少了。</p>
+<p>● ● ●</p>
+<h2>二、这笔碳账，决定不了要不要做</h2>
+<p>丁仲礼院士说过一句话：排放权的实质，就是发展权。<sup><a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fn-6">6</a></sup></p>
+<p>这句话讨论的是全球减排责任怎么公平分配。发达国家先排、先发展，发展中国家后上车，不能到了后发国家要工业化的时候，突然把车门锁死。</p>
+<p>这背后有一笔真实的物理账。</p>
+<p>按全球碳项目2025年的测算，若要以50%的概率把长期升温限制在1.5°C，2026年初剩余碳预算约1700亿吨CO₂。按当前排放速度，大约四年就会用完。<sup><a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fn-7">7</a></sup></p>
+<p>但碳预算不是一本已经分到各国、谁省下来就自动归别人的配额账。它首先是一个全球物理上限：人类还能向大气里增加多少二氧化碳，取决于我们愿意承受多大升温风险。<sup><a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fn-8">8</a></sup></p>
+<p>所以”发展权”不能简单理解成谁还能多排一点碳。</p>
+<p>我更愿意把它说得具体一点：</p>
+<blockquote>
+<p><strong>发展权，是当能源、土地、水和环境容量都开始变紧时，你还有没有能力继续增加算力。</strong></p>
+</blockquote>
+<p>地面数据中心现在碰到的，已经不只是电费。</p>
+<p>电网接入要排队，土地有边界，冷却要水，输电要建线，居民会反对。算力每增加一个吉瓦，都要在已有的城市、能源和环境系统里找位置。</p>
+<p>太空数据中心真正打开的新思路，是把”算力放在哪里”也变成一个可以选择的变量。</p>
+<p>不是今天上天就零碳。</p>
+<p>今天的芯片在地球造，火箭在地球发，燃料在大气层里烧。服务器只是换了个地址，碳排并没有跟着消失。</p>
+<p>但如果往后走：</p>
+<p>第一步，能源在轨获取，先少跟地面电网、土地和水资源抢增量。</p>
+<p>第二步，燃料和部分材料从月球等地获取，减少从地球深重力井往外搬东西。</p>
+<p>第三步，制造和维护也逐步搬到轨道或月面，才有可能真正把新增工业活动的一部分移出生物圈。</p>
+<p>每往外走一步，地球上的约束就少一层。</p>
+<p>贝索斯长期讲的也是这件事：去太空获取资源，把污染最重的工业逐步搬出地球，地球留给居住和相对轻的产业。<sup><a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fn-9">9</a></sup></p>
+<p>今天看，这当然很远。</p>
+<p>但它指向的不是一笔”上天以后更便宜”的小账，而是一种选择权：当地球放不下下一吉瓦算力时，你有没有第二个地方可放。</p>
+<p>这才是我理解的”争取发展权”。</p>
+<p>不是逃出碳账，是打开资源边界。</p>
+<p>● ● ●</p>
+<h2>三、中国要争的，是这张入场券</h2>
+<p>落到中国，这个逻辑就更清楚了。</p>
+<p>可回收火箭、卫星星座、探月和空间站，当然不是专门为了太空数据中心建的，不能倒过来硬套。</p>
+<p>但它们共用一组底层能力：低成本进出空间、长期在轨运行、空间能源、在轨组装，以及对地外资源的获取能力。</p>
+<p>这些能力今天服务通信、遥感和科研，明天也可能服务算力。</p>
+<p>所以双碳不只是一张做减法的义务清单。地面提能效、换能源、降碳排，争取的是时间；向外建立能源和工业能力，争取的是下一块增量空间。</p>
+<p>这个系列第一篇讲过四个逻辑：抢轨道、拉需求、留冗余、占规则。</p>
+<p>这篇补上第五条：<strong>开增量。</strong></p>
+<p>前四条，是在已有的盘子里争位置。</p>
+<p>第五条，是给未来多准备一个盘子。</p>
+<p>● ● ●</p>
+<h2>结语</h2>
+<p>回到那篇论文。</p>
+<p>它没有白写。它把一个经常被宣传材料略过去的事实算了出来：太空太阳能不等于太空算力零碳，至少在今天，发射和硬件的全生命周期代价很重。</p>
+<p>我补的这笔总量账，也没有推翻它。</p>
+<p>它只是把结论放回量级里：在1到100吉瓦阶段，碳排是问题，但还不是决定这条路线能不能走的主要矛盾；真到太瓦级，碳账又会变成绕不过去的大问题。</p>
+<p>所以太空算力值得做，不是因为它今天更清洁。</p>
+<p>而是因为它让人第一次认真设想：未来新增的算力，不一定全部挤在地球这一个盘子里。</p>
+<p>眼下争的不是”零碳”这个标签。</p>
+<p>争的是当地球的电网、土地、水和环境容量都变紧以后，我们手里还有没有另一张入场券。</p>
+<hr>
+<p><em>参考来源与核算说明：</em></p>
+<h2>Footnotes</h2>
+<ol>
+<li>
+<p>Sarwar, Jiang &#x26; Chen, “Orbital AI Computing: Carbon Tradeoffs Across Satellite Scale”, GLSVLSI 2026 / arXiv:2608.14557：<a href="https://arxiv.org/abs/2608.14557">https://arxiv.org/abs/2608.14557</a> <a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fnref-1">↩</a> <a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fnref-1-2">↩<sup>2</sup></a> <a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fnref-1-3">↩<sup>3</sup></a></p>
+</li>
+<li>
+<p>马斯克2026年6月公开访谈所述目标：2027年底达到年产1 GW太空AI算力，之后争取按数量级扩张，指向10 GW、100 GW；这是愿景目标，不是已实现产能。转引及参数汇总：<a href="https://www.tomshardware.com/tech-industry/big-tech/spacex-unveils-11-million-square-foot-gigasat-factory-a-new-manufacturing-facility-for-space-based-data-centers-aims-for-1-gw-year-of-space-ai-compute-by-late-2027-from-its-satellites">https://www.tomshardware.com/tech-industry/big-tech/spacex-unveils-11-million-square-foot-gigasat-factory-a-new-manufacturing-facility-for-space-based-data-centers-aims-for-1-gw-year-of-space-ai-compute-by-late-2027-from-its-satellites</a> <a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fnref-2">↩</a></p>
+</li>
+<li>
+<p>联合国环境署，<em>Emissions Gap Report 2025</em>：2024年全球温室气体排放约57.7 GtCO₂e：<a href="https://www.unep.org/resources/emissions-gap-report-2025">https://www.unep.org/resources/emissions-gap-report-2025</a> <a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fnref-3">↩</a></p>
+</li>
+<li>
+<p>国际能源署（IEA），全球航空CO₂年排放接近10亿吨：<a href="https://www.iea.org/energy-system/transport/aviation">https://www.iea.org/energy-system/transport/aviation</a> <a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fnref-4">↩</a></p>
+</li>
+<li>
+<p>作者公开复现代码：<a href="https://github.com/nishasarwar/orbital-ai-computing-carbon">https://github.com/nishasarwar/orbital-ai-computing-carbon</a> 。本文使用论文表3的DGX H100 / Falcon 9五年总量133,558.4 kgCO₂e，按10.2 kW满功率、五年更新周期机械外推。论文表3的总量与能耗强度无法按10.2 kW × 8,760小时 × 5年直接互相复算；公开脚本在汇总总量时，将已包含于CPU强度项的硬件发射/再入排放再次相加。论文同时声明未计入封装、机箱、供电和组装等系统级部件，可能少计20%—30%，并假设硬件满载。故本文只把结果用于量级比较。 <a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fnref-5">↩</a></p>
+</li>
+<li>
+<p>中国科学院转引丁仲礼：“排放权的实质，就是发展权，就是基本人权。“<a href="https://www.cas.cn/gdlm/2019lm/xw/zjsd/201002/t20100210_2772591.shtml">https://www.cas.cn/gdlm/2019lm/xw/zjsd/201002/t20100210_2772591.shtml</a> <a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fnref-6">↩</a></p>
+</li>
+<li>
+<p>Global Carbon Project, <em>Global Carbon Budget 2025</em>：2026年初1.5°C剩余碳预算约170 GtCO₂：<a href="https://globalcarbonbudget.org/gcb-2025/">https://globalcarbonbudget.org/gcb-2025/</a> <a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fnref-7">↩</a></p>
+</li>
+<li>
+<p>IPCC AR6对剩余碳预算的定义：<a href="https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-5/">https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-5/</a> <a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fnref-8">↩</a></p>
+</li>
+<li>
+<p>Blue Origin关于”去太空获取资源、把污染最重的工业搬出地球”的长期愿景：<a href="https://www.blueorigin.com/for-the-benefit-of-earth-day">https://www.blueorigin.com/for-the-benefit-of-earth-day</a> <a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/#user-content-fnref-9">↩</a></p>
+</li>
+</ol>
+<p><a href="https://doubixie.com/zh/essays/space-compute-006-orbital-data-centers-carbon/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-006-orbital-data-centers-carbon%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力002：从2万亿的SpaceX看项目谋划</title><link>https://doubixie.com/zh/essays/space-compute-002-planning-projects/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-002-planning-projects/</guid><description>上市在即，财务分析、技术拆解、投资理财，各大博主和自媒体铺天盖地。</description><pubDate>Mon, 25 May 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<blockquote>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247484164&amp;#x26;idx=1&amp;#x26;sn=4f6c49a45f75c1f2685c9e1ab2431d8c">公众号发布版</a> · 2026-05-23</p>
+</blockquote>
+<p>原创作者：AI从业者小z</p>
+<hr>
+<p>讲太空算力，绕不过SpaceX。这个概念就是马斯克提出来的。</p>
+<p>怎么讲？上市在即，财务分析、技术拆解、投资理财，各大博主和自媒体铺天盖地。我不想重复。</p>
+<p>我想换个角度——<strong>从重大项目谋划的角度来理解SpaceX。</strong> 希望窥探到一些未来：一个大项目，可以怎么长起来。</p>
+<p>先抛结论，个人观点：</p>
+<blockquote>
+<p><strong>第一步</strong>：集中力量谋划一个大的未来，也就是要有规划。
+<strong>第二步</strong>：把未来拆成可落地的最小项目单元，以只能考满分的决心，同时推进，各自进化。
+<strong>第三步</strong>：在市场中大浪淘沙，允许失败。重要的是失败之后要整理出有价值的东西，拼接到成功的上面去。
+<strong>第四步</strong>：拼的图块足够多的时候，拼出一个大项目。</p>
+</blockquote>
+<p>从这个角度，再来看看SpaceX。</p>
+<hr>
+<h2>一、产业链：不是画PPT，是都在拼</h2>
+<p>未来不多表了，马斯克多个场合阐述过，解读的也太多了。</p>
+<p>直接进入第二步。</p>
+<p><a href="https://mp.weixin.qq.com/s/a50GBMIpQJJicADWygFwrA">000</a>拆过太空算力的五层产业链，我们来看看SpaceX在每一层做到哪了。</p>
+<p><strong>L1 发射层：没有人能绕开它。</strong></p>
+<p>Falcon 9累计652次发射，成功率99%以上。Starship V3，设计载荷100公吨以上，目标成本100-500美元/公斤。作为对比：航天飞机是54,500美元/公斤<sup><a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fn-1">1</a></sup>。FAA已批Starbase每年25次Starship发射。</p>
+<p><strong>L2 载荷层：芯片自己造。</strong></p>
+<p>Terafab项目：年产1太瓦算力硬件，80%用于太空<sup><a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fn-2">2</a></sup>。不是买英伟达GPU装上去——是自己设计抗辐射芯片。轨道环境和地面不一样：宇宙射线、温度极差、真空散热。从第一性原理重新做。</p>
+<p><strong>L3 平台层：卫星当流水线产品造。</strong></p>
+<p>Redmond工厂每周70颗Starlink卫星，已产超10,000颗，单颗成本100-150万美元。SpaceX把卫星变成了流水线。有足够多的卫星——多到坏一颗不影响整体服务。</p>
+<p><strong>L4 传输层：星间激光链路已经跑了几年。</strong></p>
+<p>Starlink的9600颗在轨卫星之间，激光链路是标配。大规模星座的星间通信调度——这套工程地球上没有人跑过，SpaceX用Starlink跑通了。</p>
+<p><strong>L5 应用层：轨道数据中心就是这一层。</strong></p>
+<p>S-1说”可能永远无法实现商业可行性”<sup><a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fn-3">3</a></sup>。但FCC申请了100万颗卫星轨位，Terafab 80%的芯片预留给太空，Starship的目标成本远低于Starcloud CEO预测的盈亏平衡点（1000美元/公斤）<sup><a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fn-4">4</a></sup>。</p>
+<p>看看竞争对手：</p>
+<p>Blue Origin的Project Sunrise，5.16万颗卫星规划。但New Glenn至今没有稳定发射能力——L1没跑通<sup><a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fn-5">5</a></sup>。</p>
+<p>Starcloud，YC最快独角兽（17个月11亿）。已发射搭载H100的测试卫星。但CEO原话：“在Starship频繁飞行之前，我们在能源成本上不具备竞争力。”<sup><a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fn-4">4</a></sup></p>
+<p>Google的Project Suncatcher，自研TPU、Planet Labs合作。但没有发射能力——L1靠别人<sup><a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fn-6">6</a></sup>。</p>
+<p><strong>SpaceX不需要等任何人，而且做了就是在碾压。</strong></p>
+<hr>
+<h2>二、大浪淘沙和执行力</h2>
+<p>xAI是最好的例子。</p>
+<p>2023年7月，11位联合创始人组建”梦之队”。Colossus超级计算中心不惜代价上规模。Grok连续迭代，对标OpenAI。这是<strong>要考100分的架势</strong>——不是试试，是all in。</p>
+<p>两年后，2026年3月底，11位联合创始人全部离职。超80人离开。预训练负责人庄钧堂5月宣布离职<sup><a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fn-7">7</a></sup>。</p>
+<p>换任何一家公司，这是重大失败。</p>
+<p>SpaceX的反应：2026年2月全股票收购xAI，合并估值1.25万亿<sup><a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fn-8">8</a></sup>。Grok这条线没跑通？没关系。Colossus算力基础设施还在——立刻转为通用算力出租。切换在几个月内完成。</p>
+<p><strong>没有人能永远做对，是做错了立刻调整。</strong></p>
+<p>调整也不是乱调整，而是<strong>给做对的领域，进行创造性的拼图。</strong></p>
+<p>xAI的11位创始人全走了，但Colossus的GPU集群、冷却系统、运维团队——已经变成了轨道数据中心的算力底座。Terafab的芯片、Starship的运力、Starlink的运维——跟Colossus一拼，太空算力这条线就能开卷了。</p>
+<p>S-1说收入为零。FCC申请了100万颗卫星。Terafab在造芯片。</p>
+<p>三个动作同时发生。不是”先论证再执行”，是<strong>先做了再说，方向不对立刻调。</strong></p>
+<hr>
+<h2>三、排列组合</h2>
+<p>Starcloud估值11亿。SpaceX估值2万亿。差1820倍。</p>
+<p>为什么？SpaceX做的是<strong>把五层产业链上已有的东西不断重新排列组合，然后基于想象力去开新的线。</strong></p>
+<p>SpaceX在FCC申请的100万颗卫星，是占轨位、占频率、占星座的物理空间。后来的玩家，不管技术多好，都得在SpaceX画好的格子里找位置。</p>
+<p>但前提是**已经有什么。**已有的拼图块够多，排列组合的可能性够大。</p>
+<p>马斯克不是第一次这么玩。</p>
+<p>2002年PayPal套现1.8亿美元。SpaceX砸1亿，Tesla砸7000万，SolarCity砸1000万<sup><a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fn-9">9</a></sup>。不是”聚焦一个项目做到极致”，是”全开了，让跑出来的那条定义方向”。</p>
+<p>七条线到今天：</p>
+<ul>
+<li><strong>跑通的</strong>：SpaceX（估值2万亿）、Tesla（市值8000亿+）</li>
+<li><strong>整合的</strong>：SolarCity（被Tesla吸收）、xAI/Grok（并入SpaceX，Colossus转通用算力）</li>
+<li><strong>挣扎的</strong>：Neuralink（90亿估值，21人试验）、Boring Company（2.7公里隧道）</li>
+</ul>
+<p>用数量对抗概率，让跑通的那条线拉其他线。跑崩的线，零件拆下来还能拼进下一条——xAI的Colossus→轨道数据中心，SolarCity→Tesla能源。</p>
+<p>不是从零开始，是<strong>已有的拼图块够多，排列组合的可能性够大。</strong></p>
+<hr>
+<h2>四、结语</h2>
+<p>我想斗胆再聊一聊”耐心资本”。</p>
+<p>耐心的真正含义，不仅仅是”愿意等十年”——还要<strong>学会嫁接整合。</strong></p>
+<p>同时养十条线，允许七条死掉。不是死了就没了，是把死去的资源拆开、整理、拼到还活着的那三条上去。最后站着的，不是运气最好的那一个，是所有死去的都垫在它脚下的那一个。</p>
+<p><strong>不但可以错，更要让对的，对得无限大。</strong></p>
+<hr>
+<p><em>参考来源：</em></p>
+<hr>
+<h2>Footnotes</h2>
+<ol>
+<li>
+<p>Starship V3载荷及成本数据：SpaceX官网 <a href="https://www.spacex.com/vehicles/starship%EF%BC%9B%E8%88%AA%E5%A4%A9%E9%A3%9E%E6%9C%BA%E6%88%90%E6%9C%AC%E4%B8%BA%E8%A1%8C%E4%B8%9A%E9%80%9A%E7%94%A8%E5%AF%B9%E6%AF%94%E6%95%B0%E6%8D%AE%EF%BC%9BFAA%E6%89%B9%E5%87%86Starbase">https://www.spacex.com/vehicles/starship；航天飞机成本为行业通用对比数据；FAA批准Starbase</a> 25次/年发射，来源：Teslarati <a href="https://www.teslarati.com/spacex-faa-approval-25-starship-launches/">https://www.teslarati.com/spacex-faa-approval-25-starship-launches/</a> <a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fnref-1">↩</a></p>
+</li>
+<li>
+<p>Terafab项目：财联社 <a href="https://www.cls.cn/detail/2320459">https://www.cls.cn/detail/2320459</a> ，2026-03-22 <a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fnref-2">↩</a></p>
+</li>
+<li>
+<p>SpaceX S-1风险披露，来源：The Next Web <a href="https://thenextweb.com/news/spacex-orbital-data-centres-ipo-risk-disclosure">https://thenextweb.com/news/spacex-orbital-data-centres-ipo-risk-disclosure</a> ，2026-04-22 <a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fnref-3">↩</a></p>
+</li>
+<li>
+<p>Starcloud CEO采访：TechCrunch <a href="https://techcrunch.com/2026/03/30/starcloud-raises-170-million-series-a/">https://techcrunch.com/2026/03/30/starcloud-raises-170-million-series-a/</a> ；Observer <a href="https://observer.com/2026/03/starcloud-ceo-philip-johnston-nvidia-space-data-center/">https://observer.com/2026/03/starcloud-ceo-philip-johnston-nvidia-space-data-center/</a> ，2026-03-30 <a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fnref-4">↩</a> <a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fnref-4-2">↩<sup>2</sup></a></p>
+</li>
+<li>
+<p>Blue Origin Project Sunrise：澎湃新闻 <a href="https://m.thepaper.cn/newsDetail_forward_32849133">https://m.thepaper.cn/newsDetail_forward_32849133</a> ，2026-03-29 <a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fnref-5">↩</a></p>
+</li>
+<li>
+<p>Google Project Suncatcher：OFweek <a href="https://m.ofweek.com/ai/2025-11/ART-201714-8130-30673752.html">https://m.ofweek.com/ai/2025-11/ART-201714-8130-30673752.html</a> ，2025-11-14 <a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fnref-6">↩</a></p>
+</li>
+<li>
+<p>xAI团队出走：智源社区 <a href="https://hub.baai.ac.cn/view/53510">https://hub.baai.ac.cn/view/53510</a> ；钛媒体 <a href="https://www.tmtpost.com/agent/ai-article?id=15960">https://www.tmtpost.com/agent/ai-article?id=15960</a> ，2026-05-10 <a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fnref-7">↩</a></p>
+</li>
+<li>
+<p>SpaceX收购xAI：2026年2月全股票交易，综合多篇财经报道 <a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fnref-8">↩</a></p>
+</li>
+<li>
+<p>马斯克PayPal套现及分配：Wikipedia “Business career of Elon Musk” 及多篇中文报道交叉验证 <a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/#user-content-fnref-9">↩</a></p>
+</li>
+</ol>
+<p><a href="https://doubixie.com/zh/essays/space-compute-002-planning-projects/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-002-planning-projects%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力001：看懂“一发200美元/公斤算力火箭”的“性价比”与“适度超前”</title><link>https://doubixie.com/zh/essays/space-compute-001-200-dollars-per-kg/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-001-200-dollars-per-kg/</guid><description>SpaceX要上市了，最快6月12日纳斯达克挂牌，代码SPCX。</description><pubDate>Wed, 20 May 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<blockquote>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247484041&amp;#x26;idx=1&amp;#x26;sn=c6f25dbdd75d7d4f362c2febfec62b31">公众号发布版</a> · 2026-05-18</p>
+</blockquote>
+<p>原创作者：AI从业者小z</p>
+<hr>
+<p>SpaceX要上市了，最快6月12日纳斯达克挂牌，代码SPCX。</p>
+<p>人类历史上最大的IPO。</p>
+<p>我好奇的是一件小事：现在往太空送一公斤东西，到底要多少钱？</p>
+<p>查了一下，有个数字链很有意思：</p>
+<blockquote>
+<p>$10-100/kg（Starship愿景目标）→ $200/kg（行业共识门槛）→ $630/kg（猎鹰9内部成本）→ $3,250/kg（猎鹰9客户报价）→ $7,000/kg（拼车报价）</p>
+</blockquote>
+<p>从右往左，每往左跳一格，成本砍掉一半以上。</p>
+<p>它是SpaceX认为”发射不再构成成本瓶颈”的那条线。</p>
+<p>但是200美元/公斤，拿到算力领域，真有性价比吗？</p>
+<p>换成中国的账，又该怎么算？</p>
+<p>我试着从头捋一遍Google那篇Suncatcher论文，以下数据仅供参考：</p>
+<hr>
+<h2>一、200美元/公斤，到底怎么来的？</h2>
+<p>那SpaceX这200美元又是哪来的？</p>
+<p>从太空太阳能发电”借”来的。</p>
+<p>太空太阳能领域有个老共识：要把电从太空发回地面，发射成本得降到500美元/公斤（到GTO，地球同步转移轨道）。Falcon Heavy的GTO运力大约是LEO的40%，所以：</p>
+<blockquote>
+<p>$500/kg → GTO ≈ $200/kg → LEO</p>
+</blockquote>
+<p>200美元就是这么换算出来的，它是一个行业共识性的方向标。不是经过严格财务模型跑出来的精确数字。</p>
+<p>然后Google做了一件很聪明的事。它假设2035年发射成本真的到了200美元/公斤，然后把太空数据中心和地面数据中心的成本比了一下。</p>
+<p>比的方式很巧妙——不比”一公斤多少钱”，比”每千瓦算力每年花多少钱”：</p>
+<ul>
+<li>太空（星座模式下）：约$810/kW/y</li>
+<li>美国地面数据中心电费：$570-3,000/kW/y</li>
+</ul>
+<p>结论就四个字：“差不多”。</p>
+<p>那Google凭什么认为2035年能到200美元？</p>
+<p>靠SpaceX的历史降价曲线。过去二十年，SpaceX每翻一番累计发射量，单公斤成本就降20%。</p>
+<p>按照这个趋势往下推，Starship一年飞180次，2035年就能到200美元以下。</p>
+<p>但这个预测有一个致命的前提：降价速度不能断。SpaceX得一直保持垄断、一直砸钱、技术路线不能翻车。</p>
+<hr>
+<h2>二、如果换成我们，这笔账怎么重算？</h2>
+<p>首先看看电费。</p>
+<p>以数据中心集中的西部地区为例，大工业用电可以低到0.26-0.36元/度（约$0.04/kWh）。而美国数据中心电费是$0.04-0.15/kWh。</p>
+<p>按Google的$/kW/y逻辑：中国地面对标成本可能只有$300-500/kW/y。</p>
+<p>这意味着什么？中国太空算力要跟地面打价格战，发射成本得比200美元更低。</p>
+<p>再看看发射成本。</p>
+<p>当前中国商业火箭的真实报价：</p>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>价格</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>固体小火箭</td>
+<td>6-15万元/kg</td>
+</tr>
+<tr>
+<td>长征系列（一次性）</td>
+<td>2.8-7万元/kg</td>
+</tr>
+<tr>
+<td>商业液体火箭（一次性）</td>
+<td>5-10万元/kg</td>
+</tr>
+<tr>
+<td>朱雀三号（目标，复用20次）</td>
+<td>2万元/kg以下</td>
+</tr>
+</tbody>
+</table>
+<p>2万元/kg，约合$2,800/kg。离200美元，差14倍。</p>
+<p>而且朱雀三号的2万元/kg是终极目标。</p>
+<p>其实，我们算账的底层逻辑是不一样。</p>
+<p>美国做太空算力的逻辑是：地面太贵 → 上太空省钱 → 等发射成本降下来。</p>
+<p>中国不是，我们不缺电、不缺地、不缺基建能力。</p>
+<p>而是轨道不等人。</p>
+<p>低轨轨道资源和频谱分配，在国际电信联盟（ITU）的规则下是”先占先得”。</p>
+<p>SpaceX的Starlink已经占了4万多个轨位。你不占，别人占。</p>
+<p>轨道不是无限的。550公里高度的低轨区域，能塞的卫星数量有物理上限。</p>
+<p>现在不动手，十年后想动也没位置了。</p>
+<p>这是第一个逻辑：不是为了今天用，是为了十年后有得用。</p>
+<p>中国商业火箭的成本为什么降不下来？因为没有量。</p>
+<p>一年几十发的发射量，火箭只能”手搓”——小批量、定制化、每发都是工程样机。SpaceX一年发射160多次，才有条件把猎鹰9号做成流水线产品。</p>
+<p>朱雀三号的目标是复用20次、每公斤2万元。但如果没有足够的发射需求——没有几百发、上千发的订单——复用就是空话。造出来了也养不起。</p>
+<p>而太空算力——GW星座1.3万颗、千帆星座1.5万颗——就是那个需求。</p>
+<p>建星座 → 需要发射 → 发射量上去 → 复用跑通 → 成本下来 → 更多东西值得发上去。</p>
+<p>这不是”等成本降了再做事”，是先做事把成本砸下来。</p>
+<p>这是第二个逻辑：用需求拉动供给。太空算力是商业航天的燃料，不是商业航天的终点。</p>
+<p>还有一个很少被讨论的维度：冗余。</p>
+<p>海底光缆看着快，一场地震断三根。地面数据中心看着稳，一次洪水泡一片。</p>
+<p>太空星座提供了一个天然的异地冗余。星间激光链路不需要经过任何地面节点——信息从天上来，不依赖任何一国的电网、光纤和基站。</p>
+<p>这不是”便宜”，是不把所有鸡蛋放在一个篮子里。</p>
+<p>这是第三个逻辑：冗余。太空算力是多出来的那套备胎，但有时候备胎就是救命的东西。</p>
+<p>总结一下：</p>
+<ol>
+<li>抢占轨道</li>
+<li>需求拉低成本</li>
+<li>冗余即安全</li>
+</ol>
+<p>这三条加起来，跟”地面太贵所以上太空”是两种完全不同的算法。它不是财务模型，是战略推演。</p>
+<hr>
+<h2>三、还缺什么？是维护成本</h2>
+<p>看看Google论文的免责声明：</p>
+<blockquote>
+<p>“The below does not constitute a full economic analysis, but gives proof points”</p>
+</blockquote>
+<p>翻译：这不是完整的经济分析，只是”概念验证”。</p>
+<p>那张成本对比表里，完全没有维修/更换成本。</p>
+<p>现实是：哈勃望远镜一次机器人维修任务，NASA预算了20亿美元。OSAM-1在轨服务项目，全生命周期成本17.8亿美元。</p>
+<p>地面数据中心风扇坏了，运维拎个新的换上。太空数据中心一个电容出问题——要么花几千万美元派机器人上去修，要么整颗卫星报废。</p>
+<p>地面数据中心几年换一代硬件。H100才出了不到两年，B300已经在铺货了。</p>
+<p>太空卫星5-15年寿命，硬件”一上天就落后”。</p>
+<p>SpaceX的Starlink卫星设计寿命只有5年——不是技术做不到更久，是算力芯片迭代太快，5年后该换了。</p>
+<p>其他还有，篇幅有限，暂不表。</p>
+<hr>
+<h2>四、看懂这些，才理解什么是”适度超前”</h2>
+<p>写到这里，我想回到最初的问题：200美元/公斤发射有性价比吗？</p>
+<p>来看看”十五五”规划纲要：</p>
+<blockquote>
+<p>“适度超前建设新型基础设施”是中国”十五五”规划提出的战略部署，旨在通过前瞻布局信息通信、算力、卫星互联网等新型基础设施，为产业升级和数字经济发展提供坚实支撑。</p>
+</blockquote>
+<p>太空算力之于商业航天，就是高铁之于电商。它是基础设施，不是终端产品。</p>
+<p>商业航天的终点不是200美元，是那个自己能转起来的循环。</p>
+<hr>
+<p><em>参考来源：</em></p>
+<p>[1]: Google Research, “Towards a future space-based, highly scalable AI infrastructure system design”, arXiv:2511.19468, 2025年11月: <a href="https://arxiv.org/abs/2511.19468">https://arxiv.org/abs/2511.19468</a></p>
+<p>[2]: 太空太阳能发电经济性阈值 $500/kg→GTO，来自国际宇航科学院(IAA)空间太阳能评估报告及NASA相关研究，被Google论文引用为$200/kg→LEO的换算依据</p>
+<p>[3]: Google论文第4.2节学习曲线分析：20%学习率，基于SpaceX历史发射数据（Falcon 1 → Falcon 9 → Falcon Heavy）</p>
+<p>[4]: NextBigFuture, “SpaceX Falcon 9 True Cost to Launch is About $300 per Pound”, 2026年2月: <a href="https://www.nextbigfuture.com/2026/02/spacex-falcon-9-true-cost-to-launch-is-about-300-per-pound-which-is-25-of-selling-price-to-customers.html">https://www.nextbigfuture.com/2026/02/spacex-falcon-9-true-cost-to-launch-is-about-300-per-pound-which-is-25-of-selling-price-to-customers.html</a></p>
+<p>[5]: 国家发改委价格监测中心CEIC数据，2026年3月工业用电35kV+价格：北京0.80元/kWh，呼和浩特0.45元/kWh，贵阳0.56元/kWh；内蒙古和林格尔绿电直供数据中心到户电价0.36元/kWh（新华网2026年4月报道: <a href="http://www.news.cn/liangzi/20260413/4df92d13d0ec41f293bc05b599bf06d9/c.html%EF%BC%89">http://www.news.cn/liangzi/20260413/4df92d13d0ec41f293bc05b599bf06d9/c.html）</a></p>
+<p>[6]: 科创板日报，“朱雀三号等即将发射，商业航天新一轮行情启动？“，2025年12月: <a href="https://www.cls.cn/detail/2223830%EF%BC%9B21%E4%B8%96%E7%BA%AA%E7%BB%8F%E6%B5%8E%E6%8A%A5%E9%81%93%EF%BC%8C%22%E5%95%86%E4%B8%9A%E8%88%AA%E5%A4%A9%E8%BF%9B%E5%85%A5%E9%87%8F%E4%BA%A7%E5%85%83%E5%B9%B4%22%EF%BC%8C2026%E5%B9%B44%E6%9C%88">https://www.cls.cn/detail/2223830；21世纪经济报道，“商业航天进入量产元年”，2026年4月</a>: <a href="https://www.21jingji.com/article/20260424/herald/10a7490dad37e4c8ed3e8e66cdeaa9e7.html">https://www.21jingji.com/article/20260424/herald/10a7490dad37e4c8ed3e8e66cdeaa9e7.html</a></p>
+<p>[7]: 科技日报，“深瞳丨适者生存，中国商业火箭产业涉入’深水区’“，2026年1月，中国向ITU申请新增20.3万颗卫星频率与轨道资源: <a href="https://www.stdaily.com/web/gdxw/2026-01/14/content_461638.html">https://www.stdaily.com/web/gdxw/2026-01/14/content_461638.html</a></p>
+<p>[8]: NASA OIG, “NASA’s Efforts to Demonstrate Robotic Servicing of On-Orbit Satellites”, IG-24-002, OSAM-1项目全生命周期成本$17.8亿: <a href="https://oig.nasa.gov/wp-content/uploads/2023/10/ig-24-002.pdf%EF%BC%9B%E7%BA%BD%E7%BA%A6%E6%97%B6%E6%8A%A5%EF%BC%8C%22Repair">https://oig.nasa.gov/wp-content/uploads/2023/10/ig-24-002.pdf；纽约时报，“Repair</a> Costs for Hubble Are Vexing to Scientists”，2005年2月: <a href="https://www.nytimes.com/2005/02/03/science/space/repair-costs-for-hubble-are-vexing-to-scientists.html">https://www.nytimes.com/2005/02/03/science/space/repair-costs-for-hubble-are-vexing-to-scientists.html</a></p>
+<p><a href="https://doubixie.com/zh/essays/space-compute-001-200-dollars-per-kg/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-001-200-dollars-per-kg%2F">私密留言</a></p>]]></content:encoded></item><item><title>太空算力000：是什么以及产业链</title><link>https://doubixie.com/zh/essays/space-compute-000-industry-overview/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/space-compute-000-industry-overview/</guid><description>初始投资550亿美元，总额可达1190亿美元。两种芯片：一种地面推理用的，一种太空专用的——抗辐射、耐高温，为了少带散热器上天。</description><pubDate>Sat, 09 May 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<blockquote>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247483934&amp;#x26;idx=1&amp;#x26;sn=1718c1be5ebce9fcdfdab64c73795b48">公众号发布版</a> · 2026-05-07<br>
+本地保留发布前最终稿 v3，含更完整的研究注释与来源，作为成果底稿。</p>
+</blockquote>
+<p>2026年5月6日，SpaceX向德州Grimes County提交了一份申请。</p>
+<p>不是申请发射许可。不是申请频谱。是申请<strong>财产税减免协议</strong>——为了建一座芯片厂。</p>
+<p>名字叫Terafab。初始投资550亿美元，总额可达1190亿美元。年产1太瓦算力芯片。两种芯片：一种地面推理用的，一种太空专用的——抗辐射、耐高温，为了少带散热器上天。这笔投资是什么概念？3月份马斯克首次公布时，媒体引用的一个参照是：1太瓦相当于全球当前最先进AI芯片年产能的50倍以上。</p>
+<p><img src="https://doubixie.com/essays/space-compute-000-industry-overview/figure-01.jpg" alt="配图 1：初始投资550亿美元，总额可达1190亿美元"></p>
+<p>同一份规划里，SpaceX已向FCC提交申请，计划发射多达100万颗数据中心卫星（申请上限，非已获批数量）。马斯克展示了渲染图：单颗100千瓦，未来可能到兆瓦级。此外他还曾提出在月球建电磁发射器的远景构想——从月球往轨道弹材料，进一步降低发射成本。</p>
+<p>我翻了一下时间线：3月21日马斯克在奥斯汀第一次提到这个项目，当时媒体报的数字是”约250亿美元”。两个月不到，5月6日Grimes County的官方文件已经把初始投资翻了一倍到550亿。</p>
+<p>等一下。6月3日，Grimes County还要开听证会——这个项目，连选址审批都还没过。</p>
+<p>这不是画饼。但饼也还没进烤箱。</p>
+<p>就在我写这篇文章的当天，5月7日，又一条新闻弹出来：<strong>xAI与Anthropic签署算力合作协议。</strong> Anthropic不仅将使用SpaceX的Colossus 1地面算力集群，更明确表示”有兴趣合作开发<strong>数吉瓦级的轨道AI算力</strong>”——数吉瓦。不是兆瓦。这是全球头部AI公司第一次在正式协议里把”轨道算力”写进合作愿景。</p>
+<p>需求端的第一个信号，亮了。</p>
+<hr>
+<h2>你说的”太空算力”，到底是哪一种？</h2>
+<p>太空算力不是一件事，是三个不同驱动力的叠加。先说清楚这个，后面才不会乱。</p>
+<p><strong>第一种：能源驱动型。</strong> 核心逻辑是”太空有取之不尽的太阳能”。太空光伏24小时不间断，同样面积的太阳能板，在太空接收的能量是地面的6到10倍。这个方向的终极形态是空间太阳能电站——在天上发电，微波传回地面。中国有”逐日工程”（西安电子科技大学，2022年地面验证完成，2028年计划发射试验卫星），日本JAXA搞了40年，欧洲有ESA SOLARIS计划。但这个方向时间线最长，2050年代才有商业化可能。（注意：这是<strong>太空发电→地面用电</strong>的路线，和你后文讨论的”在轨算力”是两件不同的事——前者卖的是电，后者卖的是算力。“太空算力”这个总称下，能源驱动更像远亲。）</p>
+<p><strong>第二种：延迟驱动型。</strong> 核心逻辑是”数据不用传回地面，在天上直接处理”。遥感卫星拍一张照片，传统做法是传回地面站→地面AI处理→出结果，延迟从天级到小时级。如果在轨道上直接跑AI推理，延迟降到秒级。这个方向目前最活跃，而且是三个方向里<strong>最早能商业化的</strong>。</p>
+<p><strong>第三种：规模驱动型。</strong> 核心逻辑是”地面数据中心太耗电太热”。单座AI数据中心100兆瓦起步，电网追不上需求，水冷空调成本越来越高。物理上，太空真空环境可以通过辐射散热，理论上不需要水冷和空调——但实际工程中，辐射散热的效率远低于地面液冷和风扇，散热器面积和重量成本高昂。Terafab+100万颗数据中心卫星就是这个方向的代表。这是<strong>最宏大、但时间线也最长的方向</strong>。</p>
+<p>三种驱动，三条路径，对应产业链的不同层。能源驱动主要影响L2（光伏电池）和L3（空间电站平台），延迟驱动指向L4（传输）和L5（应用），规模驱动则要求L1（低成本发射）和L2（芯片）先就位。</p>
+<p>但在讲产业链之前，还有一个问题得先回答。</p>
+<hr>
+<h2>谁会为此买单？</h2>
+<p>物理上可行，不等于商业上成立。太空算力的需求，目前可以分成三类——三类的确定性完全不同。</p>
+<p><strong>第一类：刚需（军方，不计成本）。</strong> 美国参议员已经在公开场合讨论轨道数据中心的军事价值。天基侦察、战场实时情报处理——这些场景不在乎价格。但军方需求是”存在即合理”，不是”规模能做大”的逻辑。它是一个压舱石，不是增长引擎。</p>
+<p><strong>第二类：高价值场景（遥感推理，省时间就是省钱）。</strong> 卫星拍完照片传回地面再处理，延迟是天级。在轨直接跑AI推理，延迟降到秒级。对于灾害预警、军事侦察、金融卫星影像分析，这个时间差值真金白银。2025年11月，美国创业公司Starcloud发射了Starcloud-1——首颗搭载英伟达H100芯片的卫星，12月在轨完成了全球首次LLM训练。它已经开始提供商业卫星影像推理服务。之江实验室的”三体计算星座”也在做同样的事。这是目前<strong>唯一能看到商业收入的太空算力场景</strong>。</p>
+<p><strong>第三类：通用云计算（目前没有经济性）。</strong> “把AWS搬到天上去”——听起来宏大，但你得先回答一个问题：同样的AI推理任务，天上做比地面贵5倍的话，客户为什么选你？低轨卫星在长距离传输上的延迟确实有优势（Starlink实测18-19ms，北京到纽约光纤至少100ms），但大部分AI推理不需要跨洋。本地部署够快够便宜。地面替代方案也在进步——液冷和浸没式冷却已经在把PUE压到1.05以下，核电小型化（SMR）和沙漠光伏在解决电力问题。太空算力想替代地面，不是一个技术问题，是一个<strong>单位经济模型</strong>问题。这个答案，目前谁也没有。</p>
+<p>等一下。就在今天，5月7日，<strong>Anthropic</strong>——Claude的母公司——在与xAI的算力合作协议中明确写入了”有兴趣合作开发数吉瓦级的轨道AI算力”。这是全球头部AI公司第一次把”轨道算力”写进正式合作文件。注意措辞：不是”关注”，不是”探索”，是”有兴趣合作开发”。</p>
+<p>理解了这三类需求的梯度，你就会发现一个事实：<strong>当前太空算力的叙事，供给端讲得太多了，需求端几乎没人认真算账。</strong> 供应链在超前布局（Terafab、可回收火箭、星载芯片），但到底谁会付钱、付多少钱——答案还悬在半空。</p>
+<p>带着这个前提，我们来看产业链。</p>
+<hr>
+<h2>产业链：谁在做，做到哪了？</h2>
+<p>把”太空算力”拆开，是五层。每一层都有人在干活，区别只是进度条拉到哪了。</p>
+<h3>L1 发射层：谁能把东西送上去</h3>
+<p><strong>国际</strong>：SpaceX的Starship。单次运力100-150吨到低轨，发射成本目标是每公斤100美元以下。</p>
+<p><strong>中国</strong>：六家民营火箭公司，除东方空间外均已启动IPO流程——蓝箭航天（已过审）、天兵科技（辅导中）、星河动力（辅导中）、星际荣耀（辅导中）、中科宇航（已受理）。其中<strong>蓝箭航天</strong>是唯一实现液氧甲烷火箭入轨的民营企业，朱雀三号2025年12月首飞。制造基地全在浙江：湖州做发动机、嘉兴做火箭总装，年产200台发动机、10枚火箭。杭州钱塘区还有<strong>箭元科技</strong>的回收复用基地在建。</p>
+<p>还有一个角色值得关注：<strong>大航跃迁</strong>。2026年4月完成5亿元融资，国内第一家落地”筷子夹”塔架回收技术。200公里轨道运力18吨，首飞定2027年。</p>
+<p>2026年被多家券商称为中国商业火箭的”可回收元年”——十余款新型号同台竞速。但现状要诚实：<strong>中国商业火箭运载成本远高于SpaceX，可回收技术是降本的核心路径。</strong> 可回收技术刚起步，降本还需要3到5年。（注：天兵科技天龙三号2026年4月3日首飞失利，或影响其科创板上市节奏。）</p>
+<p><strong>进度条</strong>：🟡 中国→验证期；SpaceX→商业化运行。</p>
+<hr>
+<h3>L2 载荷层：卫星上到底装什么</h3>
+<p><strong>① 算力芯片</strong></p>
+<p>2025年5月，浙江<strong>之江实验室</strong>主导的”三体计算星座”首批12颗卫星入轨。每颗星搭载星载智能计算机，算力744TOPS，整体星座5POPS。这是全球第一个以”计算”（不是通信）为目的的卫星星座——它在杭州。</p>
+<p>2025年11月，美国<strong>Starcloud</strong>发射Starcloud-1——首颗搭载英伟达H100芯片的卫星，12月在轨完成全球首次LLM训练，已开展商业卫星影像推理服务。Starcloud-2计划2026年10月发射，升级为多块H100+Blackwell平台，功率7千瓦。</p>
+<p><img src="https://doubixie.com/essays/space-compute-000-industry-overview/figure-02.jpg" alt="配图 2：2025年5月，浙江之江实验室主导的&#x22;三体计算星座&#x22;首批12颗卫星入轨"></p>
+<p>2026年3月，<strong>英伟达</strong>发布Space-1 Vera Rubin模块——航天级AI计算硬件，太空推理算力是H100的25倍。（注：Space-1的具体芯片配置和发射时间，英伟达尚未公布；“72颗Rubin GPU+36颗Vera CPU”是地面版NVL72机架的规格，非太空模块数据。）</p>
+<p><strong>SpaceX的Terafab</strong>（SpaceX+Tesla+xAI联合项目）是这个层级的最大变量。但注意：6月3日Grimes County听证会还没开，项目连选址审批都没过。从审批到量产，芯片厂通常3-5年。而且伯恩斯坦分析指出，建成Terafab可能需要万亿级美元资本，1190亿只是第一阶段。SpaceX从未做过芯片制造——良品率爬坡是最大的不确定性。🔴 <strong>仍在审批阶段。</strong></p>
+<p><strong>② 光伏电池</strong></p>
+<p>航天器上的太阳能板不是屋顶那种硅基板。太空辐射下硅的效率衰减很快，主流是砷化镓（GaAs）电池，航天级效率约30%。国内乾照光电（300102）有航天级GaAs业务，但占比不到10%，主体还是LED芯片。</p>
+<p><strong>③ 散热系统</strong></p>
+<p>太空不需要风扇，但需要高效辐射散热器。目前主要是航天体制内单位在做。</p>
+<p><strong>进度条</strong>：🟡 算力芯片→在轨验证阶段（之江2025、Starcloud-1 2025已验证；Starcloud-2 2026.10计划；英伟达Space-1时间未定），都还不是量产。</p>
+<hr>
+<h3>L3 平台层：谁在铺天上的网</h3>
+<p><strong>美国</strong>：Starlink约7000颗在轨，SpaceX已提交多达100万颗数据中心卫星的FCC申请（上限，非已获批）。但注意——ARPU从99美元掉到81美元，两年缩水18%。卫星互联网能上天，不代表能赚大钱。</p>
+<p><strong>中国</strong>：两大星座跑马圈地。</p>
+<ul>
+<li><strong>GW星座（中国星网）</strong>：央企，规划1.3万颗。截至2026年3月底累计发射163颗（来源：你好太空/腾讯新闻行业统计），2026年计划发射300-500颗。</li>
+<li><strong>千帆星座G60（垣信卫星）</strong>：上海松江区政府+民营资本，A轮融资67亿元创中国卫星行业纪录。远期规划约1.5万颗（一期1296+后续13904）。截至2026年4月已发射126颗组网星。</li>
+</ul>
+<p>此外还有两个在浙江：吉利旗下的<strong>时空道宇</strong>（杭州，一期72颗，获浙江新能源汽车产业基金20亿元投资）；之江实验室的<strong>三体计算星座</strong>（千星规模）。<strong>地卫二</strong>（杭州云栖小镇）做AI原生遥感卫星，单颗效能是传统卫星的100倍——这些都在同一个省份。</p>
+<p><strong>进度条</strong>：🟡 组网初期。从”试验”往”规模化”过渡，离商业运营还有几年。</p>
+<hr>
+<h3>L4 传输层：数据怎么回地面</h3>
+<p>这一层，实话实说——是整个产业链最薄弱的环节。</p>
+<p><strong>激光星间链路</strong>：让卫星之间用激光传数据。技术成熟度不足，体制内研究所和创业公司在研发，没有进入工程化。</p>
+<p><strong>相控阵天线+地面站</strong>：更成熟的方案，TR芯片国产化在推进，但民企参与度有限。</p>
+<p>天基数据的软件层，A股有中科星图（688568）做数字地球平台，但主要是政府/军方项目，商业化程度低。</p>
+<p><strong>进度条</strong>：🔴 传输层是中国产业链最明显的短板。无论天上算力多强，数据回不来就是瓶颈。</p>
+<hr>
+<h3>L5 应用层：太空算力能卖给谁？</h3>
+<p>回顾前面的需求分析，四类买家正在浮现：</p>
+<p><strong>① 军方</strong>（刚需，不计成本）。美国参议员已在公开讨论轨道数据中心的军事价值。</p>
+<p><strong>② 在轨遥感推理</strong>（高价值场景，已有商业收入）。Starcloud-1已开展商业服务，之江实验室的天基AI模型在轨运行。这是目前<strong>唯一产生商业收入的细分场景</strong>。</p>
+<p><strong>③ 地面实时应用</strong>。气象/灾害预警等低延迟需求场景。三体计算星座已覆盖。</p>
+<p><strong>④ 通用太空云计算</strong>（目前无经济性）。英伟达Space-1+Crusoe云平台计划未来让客户部署AI工作负载到轨道——但发射时间未定，单位经济模型尚未验证。</p>
+<p><img src="https://doubixie.com/essays/space-compute-000-industry-overview/figure-03.jpg" alt="配图 3：④ 通用太空云计算（目前无经济性）"></p>
+<p><strong>进度条</strong>：🟡 军方和遥感推理是已确认的付费场景；通用云计算距离商业可行性还很远。</p>
+<hr>
+<h2>时间线：别问哪一年，看什么信号</h2>
+<p>不预测年份。这个领域最大的陷阱就是时间线画得太激进。用”信号”来思考：</p>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>时间感</th>
+<th>你在等什么信号</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>验证期</strong></td>
+<td>2026→2030</td>
+<td>三体首批12星在轨✅；Starcloud-1在轨训练LLM✅；可回收火箭批量首飞（2026）；Starcloud-2 H100集群（2026.10）；英伟达Space-1在轨验证（时间未定）；Terafab通过审批+首片芯片下线（2028-2029+）；中国可回收火箭成本显著下降（2029-2031）</td>
+</tr>
+<tr>
+<td><strong>商用探索期</strong></td>
+<td>2030→2035</td>
+<td>Starcloud/之江的AI推理服务出现持续付费客户（非POC）；GW/G60千星级组网→天基数据管道可用；Terafab量产；<strong>出现单位经济模型为正的案例</strong></td>
+</tr>
+<tr>
+<td><strong>规模期</strong></td>
+<td>2035→</td>
+<td>太空数据中心千星级组网；天基主算在特定场景（实时遥感、低延迟推理）部分替代地面</td>
+</tr>
+</tbody>
+</table>
+<p>核心逻辑：不赌年份。等三个信号——<strong>发射成本降下来、芯片能量产、星座规模拉起来。</strong> 三个条件不凑齐，太空算力就还是远期故事。</p>
+<hr>
+<h2>现在还缺什么——以及历史怎么说</h2>
+<p><strong>1. 发射成本还太高。</strong> 中国商业火箭运载成本远高于SpaceX。可回收技术刚起步，降本还需要3-5年。</p>
+<p><strong>2. 天基芯片没有量产。</strong> 之江744TOPS是验证级，Starcloud-1是单颗H100验证，英伟达Space-1尚未公布在轨验证时间。Terafab还在审批阶段，从审批→量产至少3-5年，良品率爬坡是最大未知数。</p>
+<p><strong>3. 没有纯正A股标的。</strong> 乾照光电是LED周期，中国卫星是军工订单，中科星图是政府项目。太空业务在它们的收入占比普遍不到30%。最近进入视野的顺灏股份（002565，持有轨道辰光23.8%股份，部署晨昏轨道算力卫星）和浩瀚深度（与一苇宇航合作星载计算），同样处于极早期——业务关联度低、收入贡献为零。买这些股票，买到的不是太空算力，买到的是一张远期的彩票。</p>
+<p><img src="https://doubixie.com/essays/space-compute-000-industry-overview/figure-04.jpg" alt="配图 4：3. 没有纯正A股标的"></p>
+<p><strong>4. 历史反复证明：太空商业化最容易死在单位经济模型上。</strong></p>
+<ul>
+<li><strong>铱星计划（1990年代）</strong>：66颗卫星全球覆盖，技术奇迹。每分钟7美元话费，没几个人愿付。1999年破产，摩托罗拉50亿美元打水漂。</li>
+<li><strong>OneWeb（2020年）</strong>：同样搞低轨卫星互联网，烧光34亿美元申请破产保护。后来被英国政府和印度Bharti救回来，但商业模式至今没跑通。</li>
+<li><strong>Starlink ARPU两年缩水18%</strong>：当代铱星——技术上能做到全球覆盖，但用户愿付的钱有限。太空算力面临完全一样的拷问：客户愿意为”天基延迟优势”付多少溢价？</li>
+</ul>
+<p><strong>5. 非线性风险不只是技术问题。</strong></p>
+<ul>
+<li><strong>太空碎片/Kessler综合征</strong>：100万颗卫星的轨道管理是前所未有的挑战。一次碰撞可能引发连锁反应，让整个轨道层报废。</li>
+<li><strong>数据主权</strong>：太空数据中心的管辖权归谁？数据经过哪个国家的领空？这个问题法律上几乎没有先例。</li>
+<li><strong>FCC审批态度</strong>：100万颗卫星的申请，FCC会不会批、什么条件下批、批多少——全是未知数。</li>
+</ul>
+<p><strong>6. 激光星间通信、大规模在轨组装。</strong> 还没到工程化阶段。</p>
+<hr>
+<p>这些东西摊开来，有一个判断：<strong>太空算力不是科幻，但也不是明天。它处于一个非常特殊的阶段——供应链开始铺了（Terafab、可回收火箭、星载芯片），需求端出现了第一个大客户的签字（Anthropic），但终端需求还没有验证（ARPU在掉、商业化案例只有一个Starcloud、铱星和OneWeb的幽灵还在天上飘着）。</strong></p>
+<p>这个阶段的特点是什么？<strong>供应端在超前布局，需求端还悬在半空。</strong> 谁先回答”客户愿付多少钱”，谁才能把这条产业链从远期故事拉到近期现实。</p>
+<hr>
+<h2>写在最后</h2>
+<p>这篇文章没有推荐任何股票，没有预测任何年份。</p>
+<p>它只想做一件事：当你下次听到”太空算力”这四个字的时候，脑子里不是一张模糊的科幻海报，而是一条五层的产业链——每一层有人在干活，每一层有它的进度条，每一层有它还没解决的问题。而且你知道它分三种驱动力、三类需求，知道谁在买单、谁还没想清楚怎么买单。</p>
+<p>作为浙江人，我还想多聊一句——这条产业链在中国有没有一个”微缩样本”？有。从湖州的火箭发动机（蓝箭），到杭州的天基AI芯片（之江实验室744TOPS），到嘉兴的微纳卫星（星众空间），到吉利的卫星通信星座（时空道宇），一条省域产业链的雏形已经浮现。那个，我们下篇专门讲。</p>
+<hr>
+<h2>引用来源</h2>
+<p><strong>✅ 一级来源</strong></p>
+<ol>
+<li>
+<p>SpaceX提交Grimes County Terafab半导体工厂申请，初始投资550亿美元，总额1190亿美元。腾讯新闻，2026年5月6日。<a href="https://news.qq.com/rain/a/20260507A000FK00">https://news.qq.com/rain/a/20260507A000FK00</a></p>
+</li>
+<li>
+<p>Starlink ARPU跌破80美元，两年缩水18%。新浪科技/财联社，2026年4月30日。<a href="https://finance.sina.com.cn/tech/roll/2026-04-30/doc-inhwfyep1336505.shtml">https://finance.sina.com.cn/tech/roll/2026-04-30/doc-inhwfyep1336505.shtml</a></p>
+</li>
+<li>
+<p>大航跃迁完成5亿元融资，国内首家落地”筷子夹”塔架回收技术。36氪/新浪财经，2026年4月30日。<a href="http://finance.sina.com.cn/jjxw/2026-04-30/doc-inhwhenm1354275.shtml">http://finance.sina.com.cn/jjxw/2026-04-30/doc-inhwhenm1354275.shtml</a></p>
+</li>
+<li>
+<p>英伟达GTC 2026发布Space-1 Vera Rubin模组，太空推理算力达H100的25倍。新浪科技，2026年3月17日。<a href="https://k.sina.cn/article_7857201856_1d45362c001903b4r2.html">https://k.sina.cn/article_7857201856_1d45362c001903b4r2.html</a></p>
+</li>
+<li>
+<p>2025年中国商业航天融资186亿元，蓝箭/天兵/星河动力等启动IPO。新浪财经，2026年2月。<a href="https://k.sina.com.cn/article_7857201856_1d45362c00190374zw.html">https://k.sina.com.cn/article_7857201856_1d45362c00190374zw.html</a></p>
+</li>
+<li>
+<p>GW星座截至2026年3月底累计发射163颗。腾讯新闻/你好太空，2026年4月。<a href="https://view.inews.qq.com/k/20260407A071RO00">https://view.inews.qq.com/k/20260407A071RO00</a></p>
+</li>
+<li>
+<p>xAI与Anthropic签署算力合作协议，Anthropic表示”有兴趣合作开发数吉瓦级的轨道AI算力”。财联社/新浪财经，2026年5月7日。<a href="https://finance.sina.com.cn/roll/2026-05-07/doc-inhwzmmt5341150.shtml">https://finance.sina.com.cn/roll/2026-05-07/doc-inhwzmmt5341150.shtml</a></p>
+</li>
+</ol>
+<p><strong>🟡 二级来源</strong></p>
+<ol>
+<li>
+<p>千帆星座（G60）由垣信卫星运营，A轮融资67亿元。远期规划约1.5万颗，截至2026年4月已发射126颗。C114/行业综合报道。<a href="https://m.c114.com.cn/w3543-1270269.html">https://m.c114.com.cn/w3543-1270269.html</a></p>
+</li>
+<li>
+<p>马斯克官宣Terafab，1太瓦≈全球当前最先进AI芯片年产能的50倍以上。新浪财经/36氪，2026年3月。<a href="http://finance.sina.com.cn/roll/2026-03-23/doc-inhrxrmv5438843.shtml">http://finance.sina.com.cn/roll/2026-03-23/doc-inhrxrmv5438843.shtml</a></p>
+</li>
+<li>
+<p>Starcloud-1首颗搭载H100卫星2025年11月发射，12月在轨训练LLM。Starcloud官方/虎嗅，2025年12月。<a href="https://www.starcloud.com/starcloud-1">https://www.starcloud.com/starcloud-1</a></p>
+</li>
+<li>
+<p>Starcloud-2计划2026年10月发射多GPU集群。IntroL，2026年2月。<a href="https://introl.com/blog/orbital-data-centers-space-computing-race-2026">https://introl.com/blog/orbital-data-centers-space-computing-race-2026</a></p>
+</li>
+</ol>
+<p><strong>⚠️ 三级来源（已交叉验证）</strong></p>
+<ol>
+<li>
+<p>三体计算星座，之江实验室主导，首批12颗卫星2025年5月入轨，单星算力744TOPS。百度百科（已交叉验证）。<a href="https://baike.baidu.com/item/%E4%B8%89%E4%BD%93%E8%AE%A1%E7%AE%97%E6%98%9F%E5%BA%A7/65688779">https://baike.baidu.com/item/三体计算星座/65688779</a></p>
+</li>
+<li>
+<p>中国商业火箭运载成本与SpaceX差距——雪球用户整理的专家交流纪要，2024年8月。⚠️ 个人投资者二次整理，文中已改为定性表述。<a href="https://xueqiu.com/3055965015/300146247">https://xueqiu.com/3055965015/300146247</a></p>
+</li>
+</ol>
+<p><strong>历史案例参考</strong></p>
+<ol>
+<li>
+<p>Iridium bankruptcy (1999). 铱星公司因用户不足于1999年申请破产保护，摩托罗拉累计投入约50亿美元。</p>
+</li>
+<li>
+<p>OneWeb Chapter 11 filing (2020). OneWeb在发射74颗卫星后因融资失败申请破产保护，累计融资约34亿美元。</p>
+</li>
+</ol>
+<p><a href="https://doubixie.com/zh/essays/space-compute-000-industry-overview/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fspace-compute-000-industry-overview%2F">私密留言</a></p>]]></content:encoded></item></channel></rss>

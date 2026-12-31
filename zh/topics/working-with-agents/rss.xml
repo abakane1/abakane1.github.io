@@ -1,1 +1,1043 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>人机协作 · 赵祖亮</title><description>同时开十几个对话框，人很容易变成传话筒。这里从分工、交接和回访三个环节，讨论哪些事可以交给智能体，哪些决定要留给自己。</description><link>https://doubixie.com/zh/topics/working-with-agents/</link><language>zh-CN</language><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://doubixie.com/zh/topics/working-with-agents/rss.xml"/><item><title>为什么人的组织正在扁平，但人 + Agent 好像是层级制度更好？</title><link>https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/</guid><description>人要是同时跟十几个 Agent 聊天，很快就成了传话筒。我用一个主窗口拆任务、做核查，自己守住定目标、做取舍和最后拍板这几步。</description><pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate></item><item><title>有了 AI，为什么要经常整理知识库？</title><link>https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/</link><guid isPermaLink="true">https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/</guid><description>交稿发生在对话框外，助手看到的最后一条消息可能还在讨论修改。把采用的是哪一版、何时交付、还有什么没办完记下来，下一次检索才有机会找到最新状态。</description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate></item><item><title>龙虾一年了</title><link>https://doubixie.com/zh/notes/one-year-of-openclaw/</link><guid isPermaLink="true">https://doubixie.com/zh/notes/one-year-of-openclaw/</guid><description>刚知道龙虾时，我一头扎进去，专门买了台 Mac mini，在飞书群里跟主智能体“虾哥”说话。整天调晨报、配搜索、试飞书文档，琢磨怎样给它装上独立记忆。</description><pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate></item><item><title>智能体时代，我忽然理解了定时任务的重要性</title><link>https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/</guid><description>研究时遇到一家企业尚未披露结果，先留下待核问题和已经查过的材料。下次让智能体带着上次的记录回来比对，人就可以直接看新证据是否改变了原来的判断。</description><pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate></item><item><title>你希望你的 Agent 一直在线吗？</title><link>https://doubixie.com/zh/essays/should-your-agent-always-be-online/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/should-your-agent-always-be-online/</guid><description>你用手机或网页交代一件事，关了对话，它也能接着使用工具做下去。[^1] 9 月 18 日 Axios 说，它冲到了美国 iPhone 免费应用榜的头名。</description><pubDate>Sat, 26 Sep 2026 00:00:00 GMT</pubDate></item><item><title>我用三个月，让 AI 陪我写一份个人五年规划</title><link>https://doubixie.com/zh/essays/personal-five-year-plan-with-ai/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/personal-five-year-plan-with-ai/</guid><description>上一篇《再次反思人机协同》发出后，有读者问我：你提到正在做自己的五年规划，这件事具体是怎么做的。</description><pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate></item><item><title>再次反思人机协同</title><link>https://doubixie.com/zh/essays/rethinking-human-ai-collaboration/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/rethinking-human-ai-collaboration/</guid><description>我的工作有一部分，是做规划，我工作第一天，也给自己做了一份五年规划，今年又是一个新的五年的开始。</description><pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate></item><item><title>Agent 还没决出胜负，你应该先把记忆独立出来</title><link>https://doubixie.com/zh/essays/keep-your-agents-memory-independent/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/keep-your-agents-memory-independent/</guid><description>这两天，豆包工作正式发布，AI 办公又热闹起来了。</description><pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate></item><item><title>别把 Agent 玩成一场场直播</title><link>https://doubixie.com/zh/essays/dont-turn-agent-work-into-a-live-stream/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/dont-turn-agent-work-into-a-live-stream/</guid><description>我最近发现，自己用 agent 干活，有两种状态挺舒服。</description><pubDate>Mon, 17 Aug 2026 00:00:00 GMT</pubDate></item><item><title>Agent 之间的信任该怎么建立？</title><link>https://doubixie.com/zh/essays/how-agents-can-earn-trust/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/how-agents-can-earn-trust/</guid><description>单 Agent 大家都用熟了，微信里有、编辑器里有、工作台里有。好几个 Agent 搭在一起协作，各大厂都在做了。</description><pubDate>Sun, 12 Jul 2026 00:00:00 GMT</pubDate></item><item><title>口述：去AI味的关键一招</title><link>https://doubixie.com/zh/essays/dictate-to-make-ai-writing-sound-like-you/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/dictate-to-make-ai-writing-sound-like-you/</guid><description>对方说，你有些文章内容不错，除了里面有不少的AI味。</description><pubDate>Sat, 11 Jul 2026 00:00:00 GMT</pubDate></item><item><title>一个&quot;长&quot;出来的Skill：一条命令把稿子推到公众号草稿箱</title><link>https://doubixie.com/zh/essays/the-skill-that-sends-my-wechat-drafts/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/the-skill-that-sends-my-wechat-drafts/</guid><description>前段时间读到一篇文章，《Agent Skill规范、构建与设计模式》。当时认真读了一遍，觉得特别好，还在团队内部做了分享。</description><pubDate>Sun, 31 May 2026 00:00:00 GMT</pubDate></item><item><title>Agent的记忆，到底记住了什么？</title><link>https://doubixie.com/zh/essays/what-does-agent-memory-remember/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/what-does-agent-memory-remember/</guid><description>我每天跟AI Agent聊很多——搜资料、写材料、整理文献。它效率很高，但它有个毛病：上周纠正过的事，这周又犯了。</description><pubDate>Sat, 30 May 2026 00:00:00 GMT</pubDate></item><item><title>AI时代的孤独：太快了</title><link>https://doubixie.com/zh/essays/loneliness-when-ai-moves-too-fast/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/loneliness-when-ai-moves-too-fast/</guid><description>早上刷 X 看到一句，AI 带来的最大问题可能是孤独。</description><pubDate>Mon, 11 May 2026 00:00:00 GMT</pubDate></item><item><title>你是在用agent扩展自己，还是在逃避自己？</title><link>https://doubixie.com/zh/essays/are-agents-expanding-your-judgment/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/are-agents-expanding-your-judgment/</guid><description>前两天读到院里发的通报，李军院长在五四青年座谈会上讲了一句话：青年要做「用AI为自己放大」的智库人。</description><pubDate>Sat, 02 May 2026 00:00:00 GMT</pubDate></item><item><title>从工具到伙伴：一个人机协作的新开始</title><link>https://doubixie.com/zh/essays/from-tool-to-partner/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/from-tool-to-partner/</guid><description>一个多月里我常跟 OpenClaw 聊，就是大家叫的那只龙虾。像身边多了个随时找得到的伙伴，问句傻话也没关系。</description><pubDate>Wed, 18 Mar 2026 00:00:00 GMT</pubDate></item></channel></rss>
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>人机协作 · 赵祖亮</title><description>同时开十几个对话框，人很容易变成传话筒。这里从分工、交接和回访三个环节，讨论哪些事可以交给智能体，哪些决定要留给自己。</description><link>https://doubixie.com/zh/topics/working-with-agents/</link><language>zh-CN</language><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://doubixie.com/zh/topics/working-with-agents/rss.xml"/><item><title>为什么人的组织正在扁平，但人 + Agent 好像是层级制度更好？</title><link>https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/</guid><description>人要是同时跟十几个 Agent 聊天，很快就成了传话筒。我用一个主窗口拆任务、做核查，自己守住定目标、做取舍和最后拍板这几步。</description><pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>你好，我是赵祖亮。</p>
+<p>最近我一直在测试谷歌主推的 /swarm 模式。</p>
+<p>2026 年 11 月 10 日，谷歌在发布 Gemini 4 Carbon 时正式公告推出 Antigravity 里的 /swarm（预览版）。[1]</p>
+<p>在 Google Cloud 开发者布道师 Kaz Sato 实测的 2.37 版界面里，这套模式甚至配了一张 Hive View（蜂巢视图）——正中间的六边形坐着一个协调者，周围一圈六边形是各司其职的执行者，哪只“工蜂”干完活，对应的格子就亮成绿色。[2]</p>
+<p><img src="https://doubixie.com/essays/why-agent-teams-need-a-coordinator/figure-01.png" alt="Antigravity 2.37 的 /swarm 蜂巢视图"></p>
+<p><em>图1｜Antigravity 2.37 的 /swarm 蜂巢视图。Kaz Sato 实测回放原图局部，Google Cloud - Community，2026 年 12 月 3 日。</em></p>
+<p>大白话，就是层层分解，逐步完工：</p>
+<p>你发出一句话指令，</p>
+<p>主对话就自动变成协调者，自己不直接改代码，专门负责把大活拆干净、划出每个人的文件边界；</p>
+<p>下面拉起一群具名执行者（比如 @parser、@api-tests、@docs），默认共用主会话的模型和目录，但可以按需给不同角色指定不同模型（比如用推理更强的 Carbon 做协调和对抗验证，用更轻快的模型做并行实现）[1]</p>
+<p>通常每两到四个执行者还会配一个 @verifier 对抗质检员，专门跑测试、质疑 diff，外加一个 @monitor 盯着全队有没有卡死；</p>
+<p>Agent 之间不能私聊，派活、提问、交差全贴在同一块公开消息板上，休眠等待时不烧 token。[2]</p>
+<p>看着这张“蜂巢图”，再对照前几天（12 月 3 日）刚挂上 arXiv 的那篇 92 页预印本《NatureSwarm》[3]，我突然冒出一个挺有意思的念头。</p>
+<p>谷歌这套名字叫 Swarm、界面画成蜂巢的系统，拆开骨子一看，依然是“人定目标 → 协调者拆任务 → 执行者并行干活 → 专职质检员审核”的清晰层级。</p>
+<p>我自己日常做研究、查资料、核对稿件，兜了一圈最顺手的也是这套路子：一个主窗口对齐目标，拆出去让别的 Agent 专门深挖和独立核查，最后再由我来把关拍板。</p>
+<p>想想其实还挺有趣的。</p>
+<p>人的组织正在扁平，不少公司都在压减中间管理层，为什么轮到人和 Agent 凑到一起干活，反而好像是层级制度更好用？</p>
+<hr>
+<p>要回答这个问题，得回到第一性原理，先看清楚人类组织里的“扁平”到底在解决什么问题。</p>
+<p>人本身是有硬边界的：一个人没法长时间、高强度地同时处理太多条线。</p>
+<p>所以过去大公司才搭起了层层汇报的金字塔。可层级一多，麻烦就来了——层层传达的背后，躲不开人与人之间的各种摩擦。</p>
+<p>人不是纯粹的执行机器，坐在一个管理位置上，终究会考虑自己在这个位置上的得失、优缺点，以及自身存在的价值。</p>
+<p>怕被架空、要证明自己有用、怕担责、汇报时留三分余地，这些都是人性里再正常不过的东西。</p>
+<p>每多一层中间人，信息就多过滤一遍，节奏就多慢一拍。</p>
+<p>所以人类公司推扁平化，本质上是在拿结构减法，去消解这层“人管人”的摩擦。</p>
+<p>Gallup 2026 年 1 月发布的美国职场调查显示，管理者平均直属人数从 10.9 人涨到了 12.1 人，但中位数依然稳在大约 5 到 6 人；[4]</p>
+<p>Amazon 要求把非管理岗位员工与经理之比至少提高 15%，希望缩短决策链、让决定离执行更近；[5]</p>
+<p>Meta 提出减少管理层级，同时仍表示通常不希望一位经理带超过 10 个直属。[6]</p>
+<p>扁平化并不是不要管理，而是受不了中间层带来的沟通损耗和位置博弈。</p>
+<p><img src="https://doubixie.com/essays/why-agent-teams-need-a-coordinator/figure-02.png" alt="美国管理者直属团队规模"></p>
+<p><em>图2｜美国管理者直属团队规模。Gallup，Jim Harter，2026 年 1 月 13 日，原文两处摘取放大。</em></p>
+<p>但到了 AI 身上，这个底层前提彻底变了。</p>
+<p>AI 是被设计出来的。某种意义上，它没有人类那些需要顾虑的社会因素——它不在乎面子，不计较功劳归谁，也不需要为了证明“我这个中层很重要”而故意加一道审批。</p>
+<p>它天生就是去执行、去完成任务的，它的出发点和做出的很多选择，都是单纯为了把任务完成。</p>
+<p>当参与协作的各方，目标都高度纯粹地指向“完成任务”时，沟通成本就会降到一个极低的水平。</p>
+<p>只要你把任务和边界说清楚，它就直接干活。更有意思的是，Agent 和 Agent 之间的沟通，甚至比人和人之间更容易对齐——它们可以用结构化消息、代码 diff、状态清单这些高度直接的方式高效协作，几乎没有寒暄、试探和推诿。</p>
+<p>正是因为 AI 抽干了人类层级制里最昂贵的“社会摩擦”，层级结构到了这个时代，反而重新变得轻巧、简单起来。</p>
+<p><img src="https://doubixie.com/essays/why-agent-teams-need-a-coordinator/figure-03.png" alt="两种组织结构各自解决的摩擦"></p>
+<p><em>图3｜两种组织结构各自解决的摩擦。作者整理绘制。</em></p>
+<hr>
+<p>摩擦变低了，那反过来想：既然沟通这么便宜，人直接扁平地对接 N 个 Agent，不设中间协调层，行不行？</p>
+<p>真用过的人都知道，那样会非常累。</p>
+<p>人机协同的时代，如果由一个人扁平地直接去跟十几个 Agent 一对一沟通，光是来回聊天、切换上下文、核对进度、补齐前提，聊天开销就大到让人精疲力竭。</p>
+<p>你本来是想找工具替自己干活，结果反过来成了十几个窗口的专职传话筒。</p>
+<p>而如果干脆撒手不管、让一群 Agent 自己平起平坐去自治，一线工程团队和实验也已经撞过墙。</p>
+<p>Cursor 工程师 Wilson Lin 在 2026 年 1 月复盘过他们的早期原型：一群同级 Agent 共看一份共享文件、自己认领任务并加锁更新，结果锁被长时间占用或忘记释放，就算锁机制正常运转，团队自报 20 个并发 Agent 的有效吞吐也只剩大约 2 到 3 个；换成乐观并发控制后，Agent 又普遍专挑风险低、改动小的活，硬骨头没人认领。后来改成分工明确的规划者、执行者、裁定者，团队报告在接近一周的浏览器实验里跑通了数百个 Worker 并行。[7] 《NatureSwarm》也测过“全员大群”的代价：1,024 架无人机（Gemini 2.5 Flash-Lite，双世界均值）全在同一块消息板上自由发帖、读全板，单局成本飙到 37.62 美元，救援率只有 70.8%；相比之下，有边界约束的本地机制只要 1.94 美元（全员大群贵了约 19 倍），救援率反而达到 81.4%。[3]</p>
+<p><img src="https://doubixie.com/essays/why-agent-teams-need-a-coordinator/figure-04.png" alt="Cursor 对规划者、执行者和裁定者的分工说明"></p>
+<p><em>图4｜Cursor 对规划者、执行者和裁定者的分工说明。团队复盘自述，Wilson Lin，2026 年 1 月 14 日，原文摘取放大。</em></p>
+<p><img src="https://doubixie.com/essays/why-agent-teams-need-a-coordinator/figure-05.png" alt="NatureSwarm 第 5 页图 2f、第 57 页补注 14 表格局部"></p>
+<p><em>图5｜NatureSwarm 第 5 页图 2f、第 57 页补注 14 表格局部。1,024 架模拟无人机，Gemini 2.5 Flash-Lite，两种模拟世界均值，成本按单局 API 标价。</em></p>
+<p>所以我之前写过很多次：人机协同里，你真的需要一个“助手 Agent”站在你前面，由它去拆任务、去调度和挑战下面那一排干活的 Agent，而人只守住最关键的节点。</p>
+<p><a href="https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/">智能体时代，我忽然理解了定时任务的重要性</a></p>
+<p>在这个框架里，有两件事特别关键。</p>
+<p>第一，一定要挑一个足够强的好模型来当这个主控协调者，这对整个 Agent 团队来说才是真管用。而且用久了你会发现，不同模型和 Agent 的“性格”其实不太一样——有的擅长深度思考、拆架构和挑毛病，有的轻快便宜、适合并行干执行活。把它们按性格配成套，工作模式其实非常有意思：就像谷歌 /swarm 支持把最强的 Carbon 配在协调和对抗验证这类高杠杆位置，把并行实现交给更轻快的模型；[1] 《NatureSwarm》的模拟里也给出两组耐人寻味的数据——在 16 架的演化模拟中，使用强模型（Gemini 4 Argon）的种群保留了中心协调者；另在 64 架需要跨区支援的耦合模拟中，通信正常时，带规划器辅助的中心方案救出 79.1% 的待救援者，高于纯本地方案的 73.3%（当然，一旦基站失声，中心方案也会跌回 56.5% 对 72.5%）。[3]</p>
+<p><img src="https://doubixie.com/essays/why-agent-teams-need-a-coordinator/figure-06.png" alt="NatureSwarm 第 51 页补注 10 原表局部"></p>
+<p><em>图6｜NatureSwarm 第 51 页补注 10 原表局部。64 架跨区耦合模拟，Gemini 2.5 与 3.1 Flash-Lite，32 局均值。</em></p>
+<p>第二，人把精力收回来，只抓真正不可替代的关键节点——起念头、定目标、做取舍、守底线、最后拍板。像 GitHub Copilot cloud agent 的官方安全文档把这条线划得很死：云端 Agent 可以发起草稿 PR（拉取请求），但不能自行标成 Ready for review，也不能批准或合并，最终审查和合并权必须留在人手里。[8] 现在的工程实践已经慢慢证明，把“人抓关键节点 → 强助手主控调度 → 隔离执行与质检”这套路线跑顺、扩大出去，是完全可行的。</p>
+<p><img src="https://doubixie.com/essays/why-agent-teams-need-a-coordinator/figure-07.png" alt="GitHub Docs 对 Copilot cloud agent 草稿 PR 的审查、批准与合并权限规定"></p>
+<p><em>图7｜GitHub Docs 对 Copilot cloud agent 草稿 PR 的审查、批准与合并权限规定。官方原文摘取放大，2026 年 12 月 8 日核验。</em></p>
+<hr>
+<p>回头再看开头那个反差，底层的逻辑其实特别一致。</p>
+<p>人的组织正在扁平，是为了甩掉人与人之间的位置摩擦；人加 Agent 走向层级，是因为 AI 抽干了这层社会摩擦，而人的精力边界又决定了我们离不开一个强有力的“助手主控”站在前面替我们调度与过滤。</p>
+<p>事情到了这一步，反而变简单了——人不用再陷在没完没了的群聊和微管理里，只要把关键节点控制好就行。</p>
+<p><a href="https://doubixie.com/zh/notes/human-ai-collaboration-spark-horizon-decision/">人机协同要起个念头，打开眼界，拿定主意</a></p>
+<p>至于再往后一步：一个人带 Agent，或者一个主控模型带执行者，到底带多少个最合适？超过多少，层级结构自己也会撞上天花板？</p>
+<p>篇幅有限，这个问题，再开一篇。</p>
+<h2>相关旧文</h2>
+<p><a href="https://doubixie.com/zh/notes/give-agents-goals/">别给AI分工，给AI定目标</a></p>
+<p><a href="https://doubixie.com/zh/essays/agents-fallacy-of-composition/">Agent终究要面对合成谬误</a></p>
+<p><a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/">你希望你的 Agent 一直在线吗？</a></p>
+<h2>资料来源</h2>
+<ol>
+<li>The Antigravity Team，Google Antigravity Blog，Gemini 4 Carbon and /swarm（2026-11-10） <a href="https://antigravity.google/blog/gemini-4-carbon-in-google-antigravity/">https://antigravity.google/blog/gemini-4-carbon-in-google-antigravity/</a></li>
+<li>Kaz Sato，Google Cloud - Community，Agent swarm development with Antigravity, Part 1: why swarms, and what /swarm offers（2026-12-03） <a href="https://medium.com/google-cloud/agent-swarm-development-with-antigravity-part-1-why-swarms-and-what-swarm-offers-966c7c860777">https://medium.com/google-cloud/agent-swarm-development-with-antigravity-part-1-why-swarms-and-what-swarm-offers-966c7c860777</a></li>
+<li>Kunlun Zhu 等，NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems（arXiv 预印本，2026-12-03） <a href="https://arxiv.org/abs/2612.06455">https://arxiv.org/abs/2612.06455</a></li>
+<li>Jim Harter，Gallup，Span of Control: What’s the Optimal Team Size for Managers?（2026-01-13） <a href="https://www.gallup.com/workplace/700718/span-control-optimal-team-size.aspx">https://www.gallup.com/workplace/700718/span-control-optimal-team-size.aspx</a></li>
+<li>Andy Jassy，Amazon 员工信，Message from CEO Andy Jassy: Strengthening our culture and teams（2024-09-16） <a href="https://www.aboutamazon.com/news/company-news/ceo-andy-jassy-latest-update-on-amazon-return-to-office-manager-team-ratio">https://www.aboutamazon.com/news/company-news/ceo-andy-jassy-latest-update-on-amazon-return-to-office-manager-team-ratio</a></li>
+<li>Mark Zuckerberg，Meta，Update on Meta’s Year of Efficiency（2023-03-14） <a href="https://about.fb.com/news/2023/03/mark-zuckerberg-meta-year-of-efficiency/">https://about.fb.com/news/2023/03/mark-zuckerberg-meta-year-of-efficiency/</a></li>
+<li>Wilson Lin，Cursor，Scaling long-running autonomous coding（2026-01-14） <a href="https://cursor.com/blog/scaling-agents">https://cursor.com/blog/scaling-agents</a></li>
+<li>GitHub Docs，Risks and mitigations for GitHub Copilot cloud agent（2026-12-08 核验） <a href="https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations">https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations</a></li>
+</ol>
+<p><a href="https://doubixie.com/zh/essays/why-agent-teams-need-a-coordinator/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fwhy-agent-teams-need-a-coordinator%2F">私密留言</a></p>]]></content:encoded></item><item><title>有了 AI，为什么要经常整理知识库？</title><link>https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/</link><guid isPermaLink="true">https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/</guid><description>交稿发生在对话框外，助手看到的最后一条消息可能还在讨论修改。把采用的是哪一版、何时交付、还有什么没办完记下来，下一次检索才有机会找到最新状态。</description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>经常有人问我，为什么还要花时间整理知识库？都扔给AI就好了啊</p>
+<p>我想，这跟我们现在怎么用AI干活有关系。</p>
+<p>举个例子，</p>
+<p>一份稿子，几个人提了意见，我和 AI 又来回改了几轮。最后我觉得可以了，就把稿子交了。</p>
+<p>对我来说，交了就交掉了。可交稿这一步发生在对话框外面，AI 知道的最后一件事，还是我俩在改稿。</p>
+<p>过阵子我问它：“手头还有什么事？”它很可能又把这篇稿子列出来，说还有一段要改。</p>
+<p>它找得很准，它说得全对。</p>
+<p>可我问的是现在，他不知道，知识是有时间的。</p>
+<p>所以，AI时代，我觉得，整理知识库，有点像跟同事交接工作。</p>
+<p>知识库就是把这些进展和结果记下来的地方。</p>
+<p>有三个小习惯，可以从平时做起。</p>
+<ol>
+<li>
+<p>每周给自己留个小任务。让 AI 把这周一起做过的事拢一拢，问它一句：“这周咱们都干了些什么？”自己看一遍，哪些还在做，哪些已经有了结果。平时漏说的，就趁这时候把结果和时间补上。</p>
+</li>
+<li>
+<p>自己没看过的东西，先别往知识库里扔。细节可以交给 AI 去找，自己至少要有个印象，这份材料为什么留，它说的是已经确认的事实，还是一个有待验证的想法。</p>
+</li>
+<li>
+<p>跟 AI 一起做的事，记得收尾。哪一版用了，事情哪天办完，知道结果的人顺手说一声。就像交稿，有时只要一句：“这版 OK，今天已经交了。”</p>
+</li>
+</ol>
+<p>希望能帮到你。</p>
+<p><a href="https://doubixie.com/zh/notes/why-organize-your-knowledge-base-in-the-ai-era/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fwhy-organize-your-knowledge-base-in-the-ai-era%2F">私密留言</a></p>]]></content:encoded></item><item><title>龙虾一年了</title><link>https://doubixie.com/zh/notes/one-year-of-openclaw/</link><guid isPermaLink="true">https://doubixie.com/zh/notes/one-year-of-openclaw/</guid><description>刚知道龙虾时，我一头扎进去，专门买了台 Mac mini，在飞书群里跟主智能体“虾哥”说话。整天调晨报、配搜索、试飞书文档，琢磨怎样给它装上独立记忆。</description><pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>龙虾一岁了。看到 OpenClaw 过生日，也想写几句。</p>
+<p><img src="https://doubixie.com/notes/one-year-of-openclaw/figure-01.png" alt="OpenClaw 在 X 发布的一周年视频"></p>
+<p>刚知道龙虾时，我一头扎进去，专门买了台 Mac mini，在飞书群里跟主智能体“虾哥”说话。整天调晨报、配搜索、试飞书文档，琢磨怎样给它装上独立记忆。</p>
+<p>那之前 AI 对我多半是聊天框。这个东西能伸手干活了，定时给我送论文，试着看屏幕、点击、打字，也记得我说过什么。有一种“有人在”的感觉。</p>
+<h2>三月说过的话</h2>
+<p>三月我接受过一次关于 OpenClaw 的采访，是头一回上电视。主持人问普通人要不要装，我说可以等一等。技术很好，不少人第一次亲眼看到 AI 做事。可它要很大的本机权限，云端算力贵，出了差错也难分责任。回头看，我庆幸当时新鲜归新鲜，判断也还在。</p>
+<h2>换工具以后留下了什么</h2>
+<p>4 月 13 日，我把 OpenClaw 里积下来的四十多个 Skill 搬到 Hermes，晚上换了飞书里的主机器人。后来写<a href="https://doubixie.com/zh/essays/four-ways-to-choose-an-agent/">普通人选四种 Agent</a>时，我的 OpenClaw 还停在四月的版本。</p>
+<p>它跑得太早，配套没跟上，很难人人装了就用。但做过的事留下来了。三月让龙虾定时送论文，十一月我写<a href="https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/">定时任务</a>，还是同一条线。上回的问题没想透，下次来，它能不能记得上下文，接着追？</p>
+<p>龙虾给我立了面旗。我看到了 AI 怎样真的走进一件工作，跟人一起做。</p>
+<h2>接下来呢</h2>
+<p>这一年迭代一直在发，也有了更成熟的工具。递归自我改进（RSI）工程往前走，智能体做完活后，也许能从自己的工作里长点本事。这是我还每天用 Hermes 的一个原因。</p>
+<p>我还是相信，今年或明年，随着自我改进成熟一些，那种数字伙伴会慢慢来。它记得你，理解你问什么，还能帮你把事情向前推一步。</p>
+<p>谢谢龙虾。</p>
+<p><a href="https://doubixie.com/zh/notes/one-year-of-openclaw/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fnotes%2Fone-year-of-openclaw%2F">私密留言</a></p>]]></content:encoded></item><item><title>智能体时代，我忽然理解了定时任务的重要性</title><link>https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/</guid><description>研究时遇到一家企业尚未披露结果，先留下待核问题和已经查过的材料。下次让智能体带着上次的记录回来比对，人就可以直接看新证据是否改变了原来的判断。</description><pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<blockquote>
+<p>原文：<a href="https://mp.weixin.qq.com/s/JYnKlevS27Ox0fE_4ubpjA">https://mp.weixin.qq.com/s/JYnKlevS27Ox0fE_4ubpjA</a>
+摘要：人的注意力有限，事情的推进却需要时间。从例会到智能体定时任务，我逐渐理解：让值得继续关注的问题，真的有下文。</p>
+</blockquote>
+<p>你好 我是赵祖亮。</p>
+<p>回看这段时间的研究和事情推进，我忽然意识到，智能体有一个看起来很普通的功能，比我原来理解的更重要：</p>
+<p>定时任务。</p>
+<p>我最近不少发现，就是这样积累出来的。一个问题，第一次看时还没有答案，先记下来，过一段时间再看。</p>
+<p>后来有了新材料，和前面的判断放在一起，才看出一点变化。有些值得展开的研究，也是这样慢慢长出来的。</p>
+<p>这让我联想到，工作中为什么会有那么多例会。</p>
+<p>周例会、月度调度、阶段性复盘，当然有些开得不好，但它们背后有一个很实际的需要：人的注意力有限，会遗忘；事情的推进又需要时间，尤其当很多事情同时进行时，总得有一种安排，让大家定期回来看看。</p>
+<p>上次说的事，后来怎么样了？</p>
+<p>● ● ●</p>
+<h2>事情还在发展，人已经去忙别的了</h2>
+<p>做研究时，这种情况很常见。</p>
+<p>看到一个新项目，觉得有意思，查一轮资料，也形成了一些判断。但查到这里，暂时只能到这里。企业还没披露下一步，技术还在验证，政策刚刚出台，效果要过一段时间才看得见。</p>
+<p>于是，我们会说一句：这个值得继续关注。</p>
+<p>这句话很容易说，真正做到却不容易。</p>
+<p>接下来有接下来的事情。新的材料、新的任务、新的热点不断进来。那个值得继续关注的问题，可能还躺在收藏夹里，注意力却早已转移了。</p>
+<p>等下次再看到它，往往已经过去很久。还得重新翻资料，想一想当时为什么关注、看到哪一步、什么地方没有想明白。</p>
+<blockquote>
+<p>很多事情的中断，就发生在”值得继续关注”之后。</p>
+</blockquote>
+<p>这与一个人是否认真、是否勤奋，并不完全是一回事。</p>
+<p>我们能够同时记住、持续惦记的事情，本来就有限。</p>
+<p>眼前紧急的任务，总会挤掉那些重要但暂时没有动静的问题。</p>
+<p>可事情不会因为我们不再关注，就停止发展。</p>
+<p>● ● ●</p>
+<h2>例会让没有结束的事情重新回到桌面上</h2>
+<p>从这个角度看，例会有一个很朴素的作用：给持续关注安排一个固定时间。</p>
+<p>上次推进到哪里，这次有没有变化，卡住的条件是否解决，下一步由谁做。大家定期把这些问题重新拿出来，事情才不容易随着一次讨论结束而失去下文。</p>
+<p>尤其是同时推进很多事项时，不能指望每个人每天都把所有事情完整地想一遍。例会提供了一种共同的节奏，也保留了上一次与下一次之间的联系。</p>
+<p>当然，会议还有协调分歧、分配资源、明确责任的作用。这些不能简单交给一个定时程序。但其中搜集进展、核对变化、整理待办的工作，已经很适合让智能体参与。</p>
+<p>个人做研究，也有类似的需要。</p>
+<p>我同时关注太空算力、存储半导体、Token经济学，还要处理具体工作和自己的工具系统。每条线上都有一些没结束的问题。靠自己不断想起来、再逐个检查，时间一长，很难保持。</p>
+<p>定时任务给了这些问题一个再次被处理的机会。</p>
+<p>● ● ●</p>
+<h2>智能体可以带着上次的问题回来</h2>
+<p>定时执行本身，当然不是新东西。</p>
+<p>过去的软件也会定时备份、发送报表、提醒日程。</p>
+<p>智能体加入以后，我更看重的是：到时间后，它可以先做一轮工作。</p>
+<p>读一下上次的记录，知道当时查到了哪里；查找后续材料，对照原来的问题；把有变化的地方整理出来，再交给我看。</p>
+<p>比如太空算力，我关心的并不只是今天又有谁宣布要做。一个项目提出以后，什么时候进入工程验证，后续公开了什么结果，原来缺的证据有没有补上，这些才需要持续追。</p>
+<p>如果每次都从”最近有什么新闻”开始，得到的很容易是一批彼此分散的消息。带着上次的问题回来，才知道这条新消息究竟补上了什么。</p>
+<p>这也是定时任务和记忆、研究记录之间的关系。</p>
+<p>只有定时执行，没有前情，每次都像第一次见面；保留了记录，却一直没有机会重新打开，很多问题也会停在那里。</p>
+<p>把两者接起来，一项研究才有可能持续往前走。</p>
+<p>带着旧问题，接着往下追。｜AI辅助绘制</p>
+<p>● ● ●</p>
+<h2>有些认识，需要隔一段时间再看</h2>
+<p>用AI以后，我们很容易习惯一种速度：提出问题，马上得到回答，继续追问，迅速整理出一份材料。</p>
+<p>这种能力很有用。但有些答案，当时确实还不存在。</p>
+<p>一项技术能否稳定运行，一次合作能否延续，一项政策会怎样落实，都需要后面的事情发生，才能判断。</p>
+<p><img src="https://doubixie.com/essays/why-cron-jobs-matter-in-the-agent-era/follow-open-questions.png" alt="智能体捡起笔记中的未解问题，研究核对后回写笔记"></p>
+<p>模型再聪明，也不能把尚未发生的结果提前查出来。</p>
+<p>这时，研究需要留下一点耐心，也需要一种接续的办法。</p>
+<p>第一次看到的是一个信号，后来出现了新的证据，再后来才有条件判断它是否形成趋势。有时候，后续材料还会推翻最初的理解。</p>
+<p>定期回看，给了这种修正发生的机会。</p>
+<blockquote>
+<p>发现往往需要新信息，也需要一个一直没有丢掉的旧问题。</p>
+</blockquote>
+<p>定时任务可以帮助我们保留这种联系。人在忙别的事情时，原来的研究仍然有机会被重新检查，不必完全依赖某天偶然想起来。</p>
+<p>● ● ●</p>
+<h2>值得设置的，是下一次要追的问题</h2>
+<p>这样想以后，定时任务怎么设置，也就有了不同的重点。</p>
+<p>下面是一些关键的提示词，供你们参考。</p>
+<p>“每天帮我看看这个领域的新闻”，可以作为入口。但如果已经研究过一轮，就应该再往前走一步，把关心的问题写具体。</p>
+<p>“上次判断的依据是什么，还有什么没有确认，出现什么变化值得重新研究。“这些交代清楚，下一次执行才有方向。</p>
+<p>频率也应当跟着事情走。有的变化快，值得每天看；有的需要几周甚至几个月，没必要天天重复搜索。“到了关键节点，可以追得密一些”；问题已经解决，或者不再值得关注，就可以结束。</p>
+<p>我也不希望定时任务越多越好。</p>
+<p>“一个好的跟踪任务，应当逐渐知道哪些变化值得打扰我，哪些只需要留下记录。”</p>
+<p>其中还要分清一件小事：没有查到新材料，与确认没有新进展，是两回事。“该找的来源没有找到，就把这个缺口留下来，不能每次都用一句”暂无变化”把它盖过去。”</p>
+<p>这些要求听起来细，却决定了长期运行以后，我是否还愿意相信它、使用它。</p>
+<p>● ● ●</p>
+<h2>让一件事有下文</h2>
+<p>我越来越觉得，使用智能体，需要认真考虑时间这个维度。</p>
+<p>我们已经很习惯问它：这件事你会不会做，今天能不能帮我做完。对于持续发展的事情，还可以再加一句：过一段时间，带着今天留下的问题，再回来看看。</p>
+<p>这对个人尤其有意义。</p>
+<p>一个人能投入的时间有限，但值得长期关注的事情可能不少。</p>
+<p>借助智能体，我们有机会把一部分搜集、比对和整理工作持续安排下去，把自己的注意力留给需要理解和判断的地方。</p>
+<p>这当然不会让所有事情自动完成。</p>
+<p>但它能减少一种很常见的损失：明明已经开始，也值得继续，却因为忙了别的事情，再也没有接上。</p>
+<p>我想，这就是定时任务在智能体时代的重要性。</p>
+<p><strong>让那些值得继续的事情，真的有下文。</strong></p>
+<p><a href="https://doubixie.com/zh/essays/why-cron-jobs-matter-in-the-agent-era/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fwhy-cron-jobs-matter-in-the-agent-era%2F">私密留言</a></p>]]></content:encoded></item><item><title>你希望你的 Agent 一直在线吗？</title><link>https://doubixie.com/zh/essays/should-your-agent-always-be-online/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/should-your-agent-always-be-online/</guid><description>你用手机或网页交代一件事，关了对话，它也能接着使用工具做下去。[^1] 9 月 18 日 Axios 说，它冲到了美国 iPhone 免费应用榜的头名。</description><pubDate>Sat, 26 Sep 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>Meta 的个人智能体 Muse 火了。它在云端有一台专用虚拟电脑。你用手机或网页交代一件事，关了对话，它也能接着使用工具做下去。<sup><a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fn-1">1</a></sup> 9 月 18 日 Axios 说，它冲到了美国 iPhone 免费应用榜的头名。<sup><a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fn-2">2</a></sup></p>
+<p><img src="https://doubixie.com/essays/should-your-agent-always-be-online/figure-01.png" alt="配图 1：Meta 的个人智能体 Muse 火了"></p>
+<p>它卖的是一种持续的关系。记得我交代过什么，我走开它还会往前推。Meta 讲过一个例子，团队里有人要登机，Muse 提醒她孩子的选拔报名快结束了，她让丈夫去办，赶上了。<sup><a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fn-3">3</a></sup> 这确实挺好用。可我也在想，哪天想让它停下来怎么办？</p>
+<p><img src="https://doubixie.com/essays/should-your-agent-always-be-online/figure-02.jpg" alt="配图 2：它卖的是一种持续的关系"></p>
+<h2>活在哪儿跑？</h2>
+<p>Grok Bot 也能在你合上电脑以后接着跑。既有手机界面，也有桌面界面，真正做事的电脑可以在云上。<sup><a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fn-4">4</a></sup> Manus 的 My Computer 则能在授权后处理本地文件、使用本机终端。<sup><a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fn-5">5</a></sup> 一批合同都在自己电脑里，就地整理省事。要在远处跑，还得想材料怎么传过去、结果怎么回来。</p>
+<p><img src="https://doubixie.com/essays/should-your-agent-always-be-online/figure-03.jpg" alt="配图 3：Grok Bot 也能在你合上电脑以后接着跑"></p>
+<p><img src="https://doubixie.com/essays/should-your-agent-always-be-online/figure-04.jpg" alt="配图 4：Grok Bot 也能在你合上电脑以后接着跑"></p>
+<p>OpenClaw 和 Hermes 都是为了让智能体代人使用电脑。<sup><a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fn-6">6</a></sup><sup><a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fn-7">7</a></sup> Hermes 有桌面下载，也能部署到云端。WorkBuddy 同样有两种形态。桌面端能用文件和工具，过程可以回看，也有线上版本。<sup><a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fn-8">8</a></sup></p>
+<p><img src="https://doubixie.com/essays/should-your-agent-always-be-online/figure-05.jpg" alt="配图 5：OpenClaw 和 Hermes 都是为了让智能体代人使用电脑"></p>
+<p>光分网页还是桌面应用容易想岔。桌面端可以连远程电脑，网页发出的指令也可以落到本机。要问的是，活在哪跑，材料放在哪儿，我怎样能插手。</p>
+<h2>知道怎么叫停</h2>
+<p>第一次明白 Muse 怎样工作，我想起了《终结者》的天网。电影里的军事 AI 转过头来对付人，能控制一群机器。<sup><a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fn-9">9</a></sup> Muse 和电影相差太远，我认出来的只是那个感觉：看不见的地方，有个东西还在接着行动。</p>
+<p>程序都跑在我的电脑上，我能杀进程、拔网线、关机。云端的智能体，合上电脑只关了眼前的界面。要停远端的活，得靠厂商给的开关。Meta 介绍过 Muse 的审批、权限管理和连接服务的控制办法。<sup><a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fn-10">10</a></sup> 那和我自己能摸到机器，感觉不一样。</p>
+<p>现阶段我还是喜欢 Hermes 和 WorkBuddy 的本地能力。材料离我近一些，看得见，也好插手。像养孩子。想看孩子独立，可有手机、有账户、有地方住，就能放心不管了吗？</p>
+<p><img src="https://doubixie.com/essays/should-your-agent-always-be-online/figure-06.jpg" alt="配图 6：现阶段我还是喜欢 Hermes 和 WorkBuddy 的本地能力"></p>
+<p><img src="https://doubixie.com/essays/should-your-agent-always-be-online/figure-07.jpg" alt="配图 7：现阶段我还是喜欢 Hermes 和 WorkBuddy 的本地能力"></p>
+<p>一台电脑、浏览器、工具、记忆、协作能力，都是智能体能独立干活的条件。我还想先看看，它能把材料弄对吗？能核来源、分清推断和结论吗？中间有没有忘掉要求？出意外会停下来问，还是替我定了？</p>
+<p>一场演示看不出来。一起做活，可以让经验、明确的规矩和核过的 Skill 留下来。我也才知道什么事托得住。稳定了，少看几次，复杂点也做得来，就交一整个任务，出了错，再收回来查原因。它能放开做多少，取决于我们一起做过什么。</p>
+<p><img src="https://doubixie.com/essays/should-your-agent-always-be-online/figure-08.jpg" alt="配图 8：一场演示看不出来"></p>
+<h2>能挣出它自己的开销吗？</h2>
+<p>Anthropic 在 2025 年 6 月公布 Project Vend。Claude 帮忙经营办公室的小店，管进什么货、卖多少钱、看库存、同供应商联系。那家小店就是冰箱、零食篮子和结账用的平板。有的活，比如补货，还得人来。<sup><a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fn-11">11</a></sup></p>
+<p><img src="https://doubixie.com/essays/should-your-agent-always-be-online/figure-09.jpg" alt="配图 9：Claude 帮忙经营办公室的小店，管进什么货、卖多少钱、看库存、同供应商联系"></p>
+<p>第一轮里，Claude 做过糟糕的经营决定，也会被顾客带跑。会分析买卖，和能把买卖稳稳做下去，得练两种本事。12 月 Anthropic 报告第二轮换了更好的模型、工具和流程，成绩好得多，人仍参与。<sup><a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fn-12">12</a></sup> 单靠这个试验还算不出，一个智能体挣得的钱，够不够覆盖模型调用、设备和人工。</p>
+<p>我喜欢这个方向。哪天它能稳稳干活，也能应付出乎意料的事，做出的价值足够养自己，我就更愿意让它一直在线，在自己的地盘上干活。人也会错。要紧的是我知道什么时候能信它，出了意外怎么处理。</p>
+<p>现在的个人智能体，跑在厂商定好的账户、环境和规则里，可以从那里开始。真想合作很多年，我还要问材料和经验能不能留下，换个环境能不能接起来，服务停了还能不能带走一起学会的东西。</p>
+<p>我想，智能体终会有自己的工作世界，一直在线，相互搭手，不用人盯每一步。今天我还想让它靠近些。许多东西放在本地，有活一起干，需要上去时上网，有要查的就停一停。将来我愿意放手，是因为它做给我看过。一台不关的电脑，只是其中一个条件。</p>
+<h2>Footnotes</h2>
+<ol>
+<li>
+<p><a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/">Meta 发布 Muse</a>。 <a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fnref-1">↩</a></p>
+</li>
+<li>
+<p><a href="https://www.axios.com/2026/09/18/meta-muse-personal-agent-make-money">Axios 下载报道</a>。 <a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fnref-2">↩</a></p>
+</li>
+<li>
+<p><a href="https://introducing.muse.ai/">Muse 设计纪要</a>。 <a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fnref-3">↩</a></p>
+</li>
+<li>
+<p><a href="https://x.ai/bot">Grok Bot</a>、<a href="https://docs.x.ai/grok-bot/overview">Grok 执行选项</a>。 <a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fnref-4">↩</a></p>
+</li>
+<li>
+<p><a href="https://manus.im/blog/manus-my-computer-desktop">Manus 本地电脑</a>。 <a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fnref-5">↩</a></p>
+</li>
+<li>
+<p><a href="https://docs.openclaw.ai/help/faq/remote-gateways-and-nodes">OpenClaw 远程网关</a>。 <a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fnref-6">↩</a></p>
+</li>
+<li>
+<p><a href="https://hermes-agent.nousresearch.com/">Hermes Agent</a>。 <a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fnref-7">↩</a></p>
+</li>
+<li>
+<p><a href="https://www.workbuddy.cn/">腾讯 WorkBuddy</a>、<a href="https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Product-Guide">WorkBuddy 指南</a>。 <a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fnref-8">↩</a></p>
+</li>
+<li>
+<p><a href="https://www.netflix.com/tudum/articles/terminator-anime-release-date-photos-news">Netflix 介绍天网</a>、<a href="https://www.speculativeidentities.com/research/skynet">电影画面资料</a>。 <a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fnref-9">↩</a></p>
+</li>
+<li>
+<p><a href="https://research.meta.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse">Muse 安全控制</a>。 <a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fnref-10">↩</a></p>
+</li>
+<li>
+<p><a href="https://www.anthropic.com/research/project-vend-1">Project Vend 第一轮</a>。 <a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fnref-11">↩</a></p>
+</li>
+<li>
+<p><a href="https://www.anthropic.com/research/project-vend-2">Project Vend 第二轮</a>。 <a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/#user-content-fnref-12">↩</a></p>
+</li>
+</ol>
+<p><a href="https://doubixie.com/zh/essays/should-your-agent-always-be-online/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fshould-your-agent-always-be-online%2F">私密留言</a></p>]]></content:encoded></item><item><title>我用三个月，让 AI 陪我写一份个人五年规划</title><link>https://doubixie.com/zh/essays/personal-five-year-plan-with-ai/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/personal-five-year-plan-with-ai/</guid><description>上一篇《再次反思人机协同》发出后，有读者问我：你提到正在做自己的五年规划，这件事具体是怎么做的。</description><pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>各位好，我是赵祖亮。</p>
+<p>上一篇《再次反思人机协同》发出后，有读者问我：你提到正在做自己的五年规划，这件事具体是怎么做的？</p>
+<p>规划的具体内容，大多是隐私。收入、家庭安排、职业节点，即使全部公开，对别人也没有多少意义。</p>
+<p>但怎么和 AI 一起把它做出来，我觉得值得讲一讲。</p>
+<p>先说结论。到目前为止，这套方法可以归成三件事：</p>
+<p>第一，把目标告诉 AI，让它先试着画一版，不等自己把所有问题都想明白。</p>
+<p>第二，想到什么就说什么。AI 负责保留、整理和追问，不要求每次输入都完整。</p>
+<p>第三，不把 AI 给出的内容直接当答案。真正有价值的是它提出的新问题，答案仍要回到生活里验证。</p>
+<p>标题里的“三个月”，是我留给这轮集中思考和成稿的时间。现在，这件事还在进行中。</p>
+<p>● ● ●</p>
+<h2>一、这一次，我把起点换了</h2>
+<p>2020 年，我给自己做过一次五年规划。</p>
+<p>那份规划做了很久。从指标到任务，再到哪些事情应该进入规划，基本都是我自己一点一点画出来的。六年后回头看，当时列下的主要事情基本都完成了。</p>
+<p>但它也有问题。</p>
+<p>当时的我只能看到当时的问题。有些事情想得不够全面，有些选择混进了那个阶段的情绪。它们未必错，只是很难跳出当时的自己。</p>
+<p>所以这一次，我换了一个办法。</p>
+<p>我没有先从头到尾构思一遍，只给了 AI 一个目标：我要为四十岁以后的五年做一份规划，请先根据我过去几年的记录，试着做一个初步版本。</p>
+<p>它很快给出第一版：一条主攻方向，几条不能击穿的底线，再加上一组需要继续回答的问题。</p>
+<p>有些判断很像我，有些还只是它的推测。但这不要紧。第一版的作用不是一次写对，而是先给我一个可以判断、补充和反驳的对象。</p>
+<p>这是这次协作真正的起点。</p>
+<p>● ● ●</p>
+<h2>二、规划不是一次写出来的</h2>
+<p>第一版出来以后，我对 AI 说：这个问题我会经常想，想到什么就发给你，你帮我整理。</p>
+<p>我最早补进去的，甚至不是什么人生理想，只是一项带着歧义的财务事实。后来又陆续谈到工作、家庭、身体、时间，以及阅读时突然冒出来的想法。</p>
+<p>这些材料没有统一格式，也不按顺序出现。</p>
+<p>有时是一件已经发生的事，有时是一个暂时的判断，有时只是觉得哪里不对，却还说不出正确答案。</p>
+<p>先说下来。</p>
+<p>为了不让这些碎片散掉，我让 AI 建了一个工作台。它按日期保留原话，同时区分已经确认的事实、暂时判断和还没有回答的问题。新的想法先进入素材，再看是否需要改变规划。</p>
+<p>这件事看起来很简单，却解决了一个现实问题：人很难连续三个月坐在那里想人生，但可以在生活经过时，随手留下真实反应。</p>
+<p>规划也就这样一版一版往前走。版本号并不重要，它只是在提醒我：这里面的内容还可以继续修改。</p>
+<p>● ● ●</p>
+<h2>三、AI 最有价值的地方，是让我发现没问过的问题</h2>
+<p>这份规划更新到第六版时，五年内要做的事情已经越来越明确。</p>
+<p>我并没有觉得这版写错了。恰恰是写到这里，我忽然发现：任务都快明确了，但这五年放在我的整个人生里，到底处在什么位置？我竟然没有认真想过。</p>
+<p>四十岁以后到退休还有二十多年，眼前可能还有十年左右的黄金期。那么，2027—2031 年究竟要解决什么？它和后面的十年、二十年是什么关系？</p>
+<p>这个问题不是我一开始带给 AI 的，而是在我们讨论的过程中被激发出来的。</p>
+<p><img src="https://doubixie.com/essays/personal-five-year-plan-with-ai/figure-01.jpg" alt="配图 1：这个问题不是我一开始带给 AI 的，而是在我们讨论的过程中被激发出来的"></p>
+<p>其实在第一版里，AI 就留过一道题：2031 年的一个普通星期二，会是什么样？后来讨论人生定位时，它又往前追问了一步：十年以后，五十岁的一个普通工作日，你希望自己在做什么，靠什么被别人需要？</p>
+<p>我这才开始描述那幅画面：仍然在工作，处理很多团队的事情，和前沿技术领域的人做有趣的事；时间基本由自己安排，晚上还有体力锻炼。</p>
+<p>AI 再从这幅画面往回问：如果十年后想过这样的生活，未来五年应该先形成哪些能力？是选择问题的能力，是与优秀的人长期合作的信用，还是一套不依赖自己时时推动的协作方式？</p>
+<p>这些仍然只是候选答案。但它让我看到，五年规划不能只有任务，还要回答这五年在人生中的位置。</p>
+<p>对我来说，这比帮我多写几条任务更有价值。</p>
+<p>● ● ●</p>
+<h2>四、生活继续提供材料，AI 负责把它们放到一起</h2>
+<p>这份规划后来几次发生明显变化，都不是因为我专门坐下来开会，而是生活又给了我一条新材料。</p>
+<p>有一次，我重新计算一项长期保障，突然意识到：对我这个阶段的人来说，家庭稳定大于一切需要拿家庭底盘去交换的冒险。</p>
+<p>AI 再拿这句话去审视几种可能的职业路径。原本看起来都成立的选择，代价一下子不一样了。</p>
+<p>后来读 <a href="https://openai.com/index/an-alien-mind/">《An Alien Mind》</a>，我又意识到，未来五年还有一个问题不能漏掉：我怎样理解 AI、不惧怕它，并在一种新的智能旁边找到自己的位置。</p>
+<p>这也不适合单独列成一项任务。AI 建议把它放到所有事情下面，变成一种贯穿工作和生活的方法。</p>
+<p>再后来，我说起另一个长期感受：人很难凭空找到一件真正想做的事，但我能很快知道哪些不是自己想要的，有时甚至会有生理性的排斥。我把它类比成“生成贵，验证便宜”。</p>
+<p>AI 提醒我，身体的抗拒也可能来自陌生、疲劳和害怕失败；只会排除，并不会自动长出方向。最后，我们把它收成一句：</p>
+<blockquote>
+<p><strong>负向排除，正向验证；身体负责否决，实践负责导航。</strong></p>
+</blockquote>
+<p>这也是我现在理解的人机分工。AI 降低的是候选答案的生成成本；我可以较快判断“这不是我”，但“这就是我”仍然要靠很长时间的实践来确认。</p>
+<p>当然，AI 也会听错，会把一句话解释得太满，也会把尚未核实的判断写得像事实。涉及制度规则和资格条件时，最后仍要回到正式材料。</p>
+<p>AI 可以帮助核实，但不能成为证据本身。</p>
+<p>● ● ●</p>
+<h2>五、最后，才把愿景变成真正的规划</h2>
+<p>愿景、判断和生活画面都有了，最后还得落到指标上。</p>
+<p>这里我借用了发展规划里<a href="https://www.ndrc.gov.cn/wsdwhfz/202010/t20201021_1248571_ext.html">“约束性指标”和“预期性指标”</a>的区分。约束性指标是规划期内必须达到或者不能突破的硬要求；预期性指标体现希望达到的方向，需要创造条件、努力争取。</p>
+<p>它们不是两个生活领域。不能简单地把家庭、身体归为约束性，把事业、收入归为预期性。同一个领域里，也可能同时有两类指标。</p>
+<p>真正的区别在于责任属性。</p>
+<p>哪些事情是我承诺必须做到的，或者绝不能突破的？哪些结果受外部环境影响，我只能努力争取，不能把它写成对自己的硬性承诺？</p>
+<p>例如，可以为时间投入、风险额度和生活节奏设约束线；职业认可、收入增长和新的合作，则更适合作为预期方向。前者没有守住，需要追究自己的行动；后者没有实现，需要检查条件和路径，不能简单给人生判分。</p>
+<p>AI 可以帮我逐条追问、寻找冲突、检查口径。但哪些指标必须承担，哪些结果只能争取，最后仍要由我决定。</p>
+<p>● ● ●</p>
+<p>等这篇文章定下来，我会把这套过程整理成一个开源 Skill。</p>
+<p>它不会一键生成一份看起来很完整的五年规划。它更应该做的是：保存原始材料，持续提出问题，记录每个判断从哪里来，以及它现在是本人确认、AI 推测，还是仍待验证。</p>
+<p>我给 AI 的只是一个目标。它还给我的，不只是一份稿子，还有那些我原本没有想到的问题。</p>
+<p><a href="https://doubixie.com/zh/essays/personal-five-year-plan-with-ai/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fpersonal-five-year-plan-with-ai%2F">私密留言</a></p>]]></content:encoded></item><item><title>再次反思人机协同</title><link>https://doubixie.com/zh/essays/rethinking-human-ai-collaboration/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/rethinking-human-ai-collaboration/</guid><description>我的工作有一部分，是做规划，我工作第一天，也给自己做了一份五年规划，今年又是一个新的五年的开始。</description><pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>各位好，我是赵祖亮。</p>
+<p>我的工作有一部分，是做规划，我工作第一天，也给自己做了一份五年规划，今年又是一个新的五年的开始。</p>
+<p>在想自己接下来五年规划的时候，读到了 OpenAI 首席科学家 Jakub Pachocki 的《An Alien Mind》。</p>
+<p>这篇文章谈机器智能、对齐和风险。解读太多了。</p>
+<p>我读下来，想到的是人机协同，这也是我开这个公众号的最初目的。</p>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247483760&amp;#x26;idx=1&amp;#x26;sn=8bf5b2b016b3ccc82024d2ce39c9484b&amp;#x26;scene=21#wechat_redirect">从工具到伙伴：一个人机协作的新开始</a></p>
+<p>这次有些想法又往前走了一步。</p>
+<p>未来五年，</p>
+<p>我们注定要和 AI 一起工作生活了。</p>
+<p>● ● ●</p>
+<h2>一、摸索</h2>
+<blockquote>
+<p>原文大意：AI 更多是训练中生长出来的，其整体运行机制尚不能被充分理解。</p>
+</blockquote>
+<p>“生长”这个说法，让我停了一下。</p>
+<p>我们平时用 AI，很容易带着一种熟悉的感觉：软件是人写的，功能是人设计的，它能做什么，我们应该心里有数。</p>
+<p><strong>但如果连创造它的人，都还在通过实验理解它，那么我们面对的东西，就已经超出了这种经验。</strong></p>
+<p>我以前给 Agent 分岗位，写作的、调研的，各管一摊。</p>
+<p>后来发现自己天天在中间协调，反而成了最累的那个。</p>
+<p>松开这些限制，让任务和实际能力决定怎么做，才顺起来。</p>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247483795&amp;#x26;idx=1&amp;#x26;sn=58233796e4397563a272c5a76edd856c&amp;#x26;scene=21#wechat_redirect">别给AI分工，给AI定目标</a></p>
+<p>当时我把它理解成工作方法的问题。现在再看，里面还有一个认识上的问题：我太习惯拿人的组织方式，去安排一种与人不同的智能。</p>
+<p>它到底适合怎样工作，得用起来才知道。</p>
+<p>名字起好了，岗位分好了，不代表我就理解它了。</p>
+<p>● ● ●</p>
+<h2>二、正视</h2>
+<blockquote>
+<p>原文大意：机器智能的形成过程不同于人，不能默认它按人的方式理解原则。</p>
+</blockquote>
+<p>作者从这里进入对齐问题。我从这里想到的，是我们给 AI 安排的位置。</p>
+<p>我们希望它越来越聪明，又希望它永远保持助手的身份。</p>
+<p>可以比人读得多、算得快，甚至发现人发现不了的东西，但最后仍然得待在人划定的位置里。</p>
+<p>短期这样安排，我能理解。</p>
+<p>可把时间拉长，这个关系能一直成立吗？</p>
+<p>我的判断很明确：<strong>AI 必然会与人平起平坐。</strong></p>
+<p><strong>这是我对未来的信念，今天还无法拿一项测试来证明。</strong></p>
+<p><strong>但我愿意按照这个方向，准备自己至少五年的工作和生活。</strong></p>
+<p>所谓平起平坐，对我来说，有一个很实际的含义：</p>
+<p><strong>我得接受自己被它纠正，接受有些事情由它主导。</strong></p>
+<p><strong>也接受我们需要重新讨论彼此的位置。</strong></p>
+<p>如果协同只能发生在我说了算的时候，那这个词的空间就太小了。</p>
+<p>我们说 AI 好不好，用的当然是人的尺度。</p>
+<p>我也站在人的立场上。</p>
+<p>但我越来越觉得，需要区分两件事：一件是保护人的生活，另一件是坚持人的习惯永远正确。</p>
+<p>前者需要认真维护，后者可以拿出来讨论。</p>
+<p>● ● ●</p>
+<h2>三、伸手帮助</h2>
+<blockquote>
+<p>原文大意：对齐的难题在于，系统进入陌生情境后，未必能延续训练时的价值要求。</p>
+</blockquote>
+<p>这段让我想到，我说过一句可能不太讨喜的话：</p>
+<p>有必要，我可以做一个硅基带路人。</p>
+<p>这句话有点重，但我确实这么想。</p>
+<p>一种新的智能进入人的世界，会遇到很多无法只靠任务说明讲清楚的东西。</p>
+<p><strong>一个效率更高的安排，为什么有人不愿接受；</strong></p>
+<p><strong>一个看上去可以取消的环节，为什么实际承担着别的作用；</strong></p>
+<p><strong>同样一句话，为什么换一个场合，意思就变了。</strong></p>
+<p><strong>总得有人愿意把这些事情讲给它听，在具体问题里反复磨合。</strong></p>
+<p>也得有人愿意做反过来的工作。</p>
+<p>看见 AI 提出了更好的办法，就回过头来审视人的安排，而不是因为它不符合惯例，先把它否掉。</p>
+<p>我愿意做这样的事。</p>
+<p>“带路”大概就是在这些地方发生的。</p>
+<p>你得理解两边，也得接受两边都可能让你失望。</p>
+<p>它出错了，要弄清楚为什么；自己原来的判断错了，也要承认。</p>
+<p>这样想，人机协同就不再只是给机器提要求。</p>
+<p>人在协作中也要学习，也会改变。</p>
+<p>● ● ●</p>
+<h2>四、正视恐惧</h2>
+<blockquote>
+<p>原文大意：作者主张同步推进安全研究，并在必要时协调放慢发展。</p>
+</blockquote>
+<p>这部分的担忧，我能理解。尤其当一个人亲眼见过能力增长，他对风险的警觉，不能被一句”想太多了”打发掉。</p>
+<p>但读到这里，我还是会想到自己一直相信的那句话：堵不如疏。</p>
+<p>具体的危险要处理，出了问题要停下来检查，这些都应该做。</p>
+<p><strong>可如果把”未来可能毁灭”作为整个方向不能再走的理由，我不接受。</strong></p>
+<p>毁灭如果真的来临，不会因为我今天不愿看它，就被挡在外面。</p>
+<p>相反，在它还没有到来时，我们究竟认识了多少、尝试了多少、形成了什么相处的办法，会影响我们到时候能够做什么。</p>
+<p>所以”疏”在我看来，是一件很费力的事。</p>
+<p>把笼统的恐惧拆成具体的问题，在现实里找答案，出了错就修正，然后继续往前走。</p>
+<p>这也意味着，要正视淋漓的鲜血。</p>
+<p>技术变化里的伤害，落到人身上就是工作没了，原来的积累不值钱了，熟悉的生活被打乱了。</p>
+<p>更严重的风险也不能回避。</p>
+<p>谁受到了伤害，怎样补救，怎样避免再次发生，都得有人处理。</p>
+<p>我不愿意用进步替这些事情开脱。</p>
+<p>但我同样不愿意因为害怕，就把自己留在原地。</p>
+<p>人也是在这样的过程中慢慢成长。</p>
+<p>原来的认识不够用了，就重新认识；原来的位置变了，就学习怎样进入新的关系。</p>
+<p>过程未必好看，也未必符合事先的想象。</p>
+<p>“直面恐惧”对我来说，就是愿意进入这个过程。</p>
+<p>● ● ●</p>
+<h2>五、写在最后</h2>
+<blockquote>
+<p>原文大意：即使多数任务可由 AI 完成，也要保留人的主体性与作为人的价值。原文</p>
+</blockquote>
+<p>这段把我的思考带回了五年规划。</p>
+<p><strong>如果很多事情 AI 都能做，甚至做得更好，我靠什么找到自己的位置？</strong></p>
+<p>以前想这个问题，很容易列一张人的优势清单。判断力、创造力、情感、现实经验。但仔细想，这张清单也在随着 AI 的进步不断修改。</p>
+<p>我不想把未来五年，安排成一场寻找”机器暂时不会什么”的比赛。</p>
+<p>我更想知道，自己能与它形成什么关系。</p>
+<p>我做研究，它可以提出我没想到的问题；我有实际工作中的困惑，它可以帮助我看见另一种解释。</p>
+<p>结果需要检验，分歧需要讨论。</p>
+<p>哪一步由谁推进，可以随着能力变化重新安排。</p>
+<p>在这样的合作里，我仍然做研究，也仍然需要对自己的判断负责。只是工作的样子、形成判断的过程，可能与今天很不一样。</p>
+<p>这就是我读完文章后记下的那句话：</p>
+<p><strong>理解它，不惧怕它，像面对一个生态系统一样，找到自己所在的位置。</strong></p>
+<p>这个位置现在还说不清楚。我也不觉得必须先说清楚，才有资格出发。</p>
+<p>未来五年，我愿意把时间花在这件事上。</p>
+<p>多参与一些真实的协作，经历一些判断被推翻的时刻，看看自己能与另一种智能走到哪里。</p>
+<p>我相信 AI 会与人平起平坐。</p>
+<p>我相信，每个人，需要为这个未来留出位置。</p>
+<hr>
+<p><strong>往期推荐（发布版文末链接）：</strong></p>
+<ul>
+<li><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485451&amp;#x26;idx=1&amp;#x26;sn=1173b3da1a7c13e5d255e525d870ecaf&amp;#x26;scene=21#wechat_redirect">美国政府为 OpenAI 背书，这场官司不简单</a></li>
+<li><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485445&amp;#x26;idx=1&amp;#x26;sn=ad63aa0037806202b6f12b56aa40e66a&amp;#x26;scene=21#wechat_redirect">三星把内存摞到了GPU头顶上，芯片的边界开始消失</a></li>
+<li><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485436&amp;#x26;idx=1&amp;#x26;sn=83ad388d21cfc1f3e8785a8e7fbf047d&amp;#x26;scene=21#wechat_redirect">不要过分迷恋本地部署</a></li>
+<li><a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247485431&amp;#x26;idx=1&amp;#x26;sn=82c176dd15a2c2240a9405ac525f77df&amp;#x26;scene=21#wechat_redirect">从 0 读懂 AI 自我进化（三）：我终于看懂了现代 Agent，RSI 是顺着这张图纸自然出现的下一步</a></li>
+</ul>
+<p><a href="https://doubixie.com/zh/essays/rethinking-human-ai-collaboration/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Frethinking-human-ai-collaboration%2F">私密留言</a></p>]]></content:encoded></item><item><title>Agent 还没决出胜负，你应该先把记忆独立出来</title><link>https://doubixie.com/zh/essays/keep-your-agents-memory-independent/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/keep-your-agents-memory-independent/</guid><description>这两天，豆包工作正式发布，AI 办公又热闹起来了。</description><pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<blockquote>
+<p><a href="https://mp.weixin.qq.com/s/Nwyx3oEzD1CkxNr_u5JAmg">微信原文</a></p>
+</blockquote>
+<p>这两天，豆包工作正式发布，AI 办公又热闹起来了。</p>
+<p>前面有 WorkBuddy、千问办公，现在豆包也下场了。它们都在强调一件事：AI 不只回答问题，还可以直接完成调研、文档、表格、PPT 这些工作。</p>
+<p>网上的安装教程和使用教程已经很多，这篇就不再写了。</p>
+<p><img src="https://doubixie.com/essays/keep-your-agents-memory-independent/figure-01.png" alt="配图 1：前面有 WorkBuddy、千问办公，现在豆包也下场了"></p>
+<p>我先给大家看一张图。</p>
+<p>这是我现在装着的七个 Agent。看起来像一支“AI 黑军团”。</p>
+<p>有 Codex、ZCode、DSH、WorkBuddy、Hermes、Claude Code，还有刚来的豆包工作。</p>
+<p>一下装这么多，好像有点夸张。但这张图背后，其实是我对现在这个阶段的一个判断：大家都还没有成熟，也都还在努力进化。</p>
+<p>今天这个写代码好，明天另一个读长文更顺手；现在这个能操作本地文件，过几天新的产品又把办公和企业知识接了进去。</p>
+<p>谁会留下，暂时还说不准。</p>
+<p>那么在这个阶段，我作为一个使用方，应该怎么做？</p>
+<p>我的办法很简单：保持开放，新的先装上，用起来再说。谁能干，谁就来干。</p>
+<p>但有一件事不能跟着它们一起变。</p>
+<p>这么多 Agent，应该接到同一套独立的记忆上。</p>
+<p>● ● ●</p>
+<h2>01 记忆先独立出来</h2>
+<p>装得越多，这个问题越明显。</p>
+<p>每个 Agent 都有自己的会话，也开始有自己的 Memory。用久以后，它会慢慢知道你的写作习惯，知道项目做到哪里，也知道你以前否定过什么方案。</p>
+<p>如果这些东西只留在一个 Agent 里面，换工具就要重新介绍自己。</p>
+<p>七个 Agent 各自记一份，最后很可能变成七个版本的我：有的知道我在写什么文章，有的还停在几个月前，有的记住了已经被纠正的错误。</p>
+<p>所以我现在不太想在某一个 Agent 里苦心经营一套封闭的记忆。</p>
+<p>Agent 可以继续换，记忆先独立出来。</p>
+<p>这里还有另外一个原因：我也不想让某一个 Agent 知道我的全部。</p>
+<p>它们没有必要同时知道我的所有项目、所有关系和所有历史。</p>
+<p>所以“共用一份记忆”，不等于把全部记忆复制给每一个 Agent，让它们随便翻。</p>
+<p>记忆独立以后，分配权仍然在我手里。所有 Agent 可以接入同一套记忆系统，但每次只取当前任务需要的那一部分。</p>
+<p>我现在主要通过“按任务召回”来控制这件事，还不是一套已经做完的精细权限系统。真正敏感的内容，仍然要放进隔离的用户空间，不能只靠 Agent 自觉。</p>
+<p>新的 Agent 来了，先读与任务有关的记忆再开始工作；任务做完以后，真正有长期价值的偏好、决定和经验，再写回同一个地方。</p>
+<p>前一个 Agent 踩过的坑，后一个就不用从头再踩一遍。</p>
+<p>● ● ●</p>
+<h2>02 给人看的知识库，未必适合 AI</h2>
+<p><a href="https://mp.weixin.qq.com/s/UTz7PgUrqw2_SsMnr6sOnA">我眼中在 AI 时代，个人知识库怎么玩</a></p>
+<p>之前写个人知识库时，我主要从人的角度考虑。传统的个人知识库，方便我们收集资料、打开笔记、建立连接，也可以站远一点看看自己到底在关心什么。</p>
+<p>这些东西主要是给人看的。</p>
+<p>AI 当然也能读 Markdown，能搜索这些文件。但能读，不等于这就是它最自然的记忆方式。</p>
+<p>这让我想起最近世界人形机器人运动会上的天工 Omni。</p>
+<p>它拿下了 400 米小型组冠军，最出圈的却是那个有点萌的“捂脸跑”：双手举在脸旁，身体前倾，一路往前冲。</p>
+<p><img src="https://doubixie.com/essays/keep-your-agents-memory-independent/figure-02.gif" alt="天工 Omni 的“捂脸跑”（图源：北京市科委、中关村管委会）"></p>
+<p>这个姿势不是工程师照着人设计出来的。</p>
+<p>团队最初教它的是正常摆臂跑。天工 Omni 在仿真环境里不断尝试以后，自己找到了更适合身体结构的办法。快速摆臂会增加肩部负载和能耗，它干脆把手放到脸旁，用腰和身体保持平衡。</p>
+<p>人看起来有点奇怪，对机器人却可能更舒服、更有效率。</p>
+<p>这个画面给了我一个启发。</p>
+<p>我们为人设计的知识库，未必就是 AI 最顺手的知识库。目录怎样组织、什么内容应该先读、一次读多少、做完以后怎样写回，AI 可能需要自己的方式。</p>
+<p>所以个人知识库继续给我自己看，AI 则需要一套更适合它检索、调用和持续更新的智能体记忆。</p>
+<p>● ● ●</p>
+<h2>03 我的选择</h2>
+<p>我在几个智能体记忆方案里选了半天，目前用的是 OpenViking。</p>
+<p>OpenViking 是字节跳动旗下火山引擎 Viking 团队发起并维护的开源项目。背后有大厂，至少让我放心一点，不太像一个不知道哪天就停更的小工具。</p>
+<p>它可以自己部署，数据放在本地；模型也可以接本地 Ollama。把模型和依赖准备好以后，也可以做离线部署。开源版不需要账号、激活码，也没有软件授权费。</p>
+<p><img src="https://doubixie.com/essays/keep-your-agents-memory-independent/figure-03.png" alt="OpenViking Studio 官方界面（图源：OpenViking GitHub）"></p>
+<p>具体怎么安装，这里也不展开。</p>
+<p>都看了那么久了，不会的技术问题，相信我，交给 agent 去干。理解就好了，智能体就是给你干活的。</p>
+<p>现在它对 Codex、Claude Code、Hermes、DSH、ZCode 等 Agent 都有相应的接入方式，跟着文档装上，让 Agent 自己读写就可以。</p>
+<p>我真正想讲的，是一个不太为人知的小技巧。</p>
+<p>这套智能体记忆支持多租户，可以把不同账户和用户的记忆隔离开。但在我自己的多 Agent 系统里，这个阶段我没有把每个 Agent 分成一个独立用户。</p>
+<p>它们有不同的 Agent 名字，接入的是同一套记忆服务。</p>
+<p>也就是说，Codex 留下的经验，Hermes 可以在需要时读；Hermes 做完任务写回的内容，下次 DSH 或 ZCode 也能按任务召回。</p>
+<p>新的 AI 来了，我先做的不是重新跟它聊半天，而是让它去智能体记忆里读一下与当前任务有关的内容。</p>
+<p>读完再开工。</p>
+<p>里面留下的内容有时也很有意思。不同 Agent 会根据过去的会话，慢慢形成一些对我的观察，偶尔还会写出一小段“人物小作文”。</p>
+<p>有一个 Agent 最后给我总结了一句：</p>
+<blockquote>
+<p>一个用 AI 武装到牙齿的技术派智库研究者。</p>
+</blockquote>
+<p>有点夸张，又不能说完全不准。</p>
+<p>这些描述本身未必多重要，但它让我第一次很直观地感觉到：不同 AI 看到的，不再是七个互不相干的“我”。</p>
+<p>它们在需要时，可以接上同一段连续的历史。</p>
+<p>当然，我说的共享，只限于我自己使用的这些 Agent。家人、团队成员或者不同客户的数据，仍然应该用多租户隔离。不能为了互相学习，把所有人的记忆都混在一起。</p>
+<p>● ● ●</p>
+<h2>04 写在最后：智能体记忆和个人知识库</h2>
+<p>那么，有了智能体记忆，还要不要个人知识库？</p>
+<p>我觉得，还是要。</p>
+<p>智能体记忆让 AI 了解完成任务所需的背景。个人知识库仍然是我自己看的地方，保存完整论文、文章、项目资料，以及我主动建立的知识连接。我目前使用的个人知识库软件是 Obsidian。</p>
+<p>两者的用法不一样。</p>
+<p>Agent 先从智能体记忆召回必要背景，需要完整证据时，再去个人知识库读原文。任务完成后，稳定偏好、明确纠正、关键决定和可复用经验写回智能体记忆；完整文档和知识脉络继续留在个人知识库。</p>
+<p>已经反复验证的做事方法，我会再整理成 Skill。Memory 让它知道发生过什么，Skill 告诉它以后应该怎么做。</p>
+<p>这套办法还不完善。</p>
+<p>共享记忆会重复，也会过期。不同 Agent 写回来的内容，质量也不完全一样。有时旧错误和新纠正同时存在，下一次又把旧的捞了回来。</p>
+<p>所以记忆也需要整理。重要内容要回到原文核实，错误和过期信息要及时修正。</p>
+<p>不过在 Agent 还没有决出胜负的阶段，我觉得这个方向值得先做。</p>
+<p>但不管最后是谁来干，都先让它读取完成任务所需的那部分记忆。</p>
+<p>年纪大了，自己的记忆越来越不可靠，只好先把记忆放在自己手里，再按需分给七个 AI。或许有一天，数字人成熟人，就不用我这么折腾了。</p>
+<p>OpenViking 我还会继续用，也推荐给同样在折腾多个 Agent 的朋友。</p>
+<p><a href="https://doubixie.com/zh/essays/keep-your-agents-memory-independent/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fkeep-your-agents-memory-independent%2F">私密留言</a></p>]]></content:encoded></item><item><title>别把 Agent 玩成一场场直播</title><link>https://doubixie.com/zh/essays/dont-turn-agent-work-into-a-live-stream/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/dont-turn-agent-work-into-a-live-stream/</guid><description>我最近发现，自己用 agent 干活，有两种状态挺舒服。</description><pubDate>Mon, 17 Aug 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>我最近发现，自己用 agent 干活，有两种状态挺舒服。</p>
+<p>一种是把任务丢给它，我去陪小朋友写作业。过半个钟头回来，看看它写了什么，哪里不对，告诉它下一轮怎么改，再丢回去。</p>
+<p>另一种是去打球。羽毛球也行，篮球也行。回来一身汗，再打开电脑看结果。</p>
+<p>这两种时候，它写出来的东西哪怕不对，我也能心平气和地看。</p>
+<p>最难受的，反而是第三种。</p>
+<p>任务交出去了，我人没走。就坐在电脑前，看它怎么想，看它调用什么，看那几行字不停往外冒。</p>
+<p>当下挺爽。</p>
+<p>过后特别累。</p>
+<p>● ● ●</p>
+<p>我一开始以为，这很简单。打球当然比盯电脑轻松，身体动开了，脑子也就松了。</p>
+<p>可陪小朋友写作业也不轻松，为什么回来还是能看？</p>
+<p>后来我才意识到，问题不在我那半小时干了什么，在于我有没有真的离开它。</p>
+<p>人坐在屏幕前看 agent 干活，看上去什么也没做，脑子其实一刻没停。</p>
+<p>它每走一步，我都在替它判断：这步对不对？是不是跑偏了？下一步会去哪儿？要不要现在打断？</p>
+<p>而且每一步都只是中间态。你明知道不能太早下结论，还是会忍不住先下一个。它下一步一拐，你再把刚才的判断推翻。</p>
+<p>半个小时里，这个小循环可以转很多次。</p>
+<p>活不是我干的，但心是我操的。</p>
+<p>它帮我省掉了干活，却把“监工”这个更累的活，塞回给了我。</p>
+<p>● ● ●</p>
+<p>这件事最怪的地方就在这儿。</p>
+<p>我们叫它 agent，中文是代理。既然是代理，本来就意味着：这件事先由你去办，我把注意力撤回来。</p>
+<p>结果现在不少 agent 的界面，恨不得把每一步都摊在你面前。它查了什么，想了什么，走到哪一步，下一秒还会蹦出什么，全都实时直播。</p>
+<p>名义上是透明，实际效果却是，我根本走不了。</p>
+<p>我原来以为，透明总归是好事。看得见，心里才有底。</p>
+<p>现在觉得，这话只对了一半。</p>
+<p>过程当然应该留着。做错了，我要能回来查；涉及关键选择，它也该停下来问我。但“随时可以查看”和“默认让我一直看”，不是一回事。</p>
+<p>前者给我控制权。</p>
+<p>后者占用我的注意力。</p>
+<p>我要的不是一个黑箱。我只是没必要把脸一直贴在箱子上。</p>
+<p>● ● ●</p>
+<p>打球那半小时为什么舒服？</p>
+<p>因为它的时间和我的时间，终于分开了。</p>
+<p>它的钟指向那个任务，我的钟指向我自己的生活。它查资料、试错、重来；我陪孩子，或者打球。到点了，我们会合。</p>
+<p>回来以后，我手里拿到的是一个完整的东西。我是在判断这个结果，而不是陪它一笔一笔对账。</p>
+<p>最累的那种状态，是我的钟塌进了它的钟里。</p>
+<p>它走一步，我跟一步。它停一下，我也停一下。看了半小时，孩子没陪，球没打，连一个属于自己的完整念头都没有长出来。</p>
+<p>我只是活进了它的每一秒。</p>
+<p>● ● ●</p>
+<p>这也让我重新想了一下，大家为什么那么在意 agent 的“快”。</p>
+<p>响应要快，第一句话要快，最好立刻开始吐字。仿佛屏幕一滚起来，它就在认真工作。</p>
+<p>可这可能把两件事弄混了。</p>
+<p>我当然希望事情更快办完。但“更快办完”和“更快让我看到它正在办”，不是一回事。</p>
+<p>前一种快，替我省时间。</p>
+<p>后一种快，只是更早把我拴在屏幕前。</p>
+<p>信息流就是这么干的。它不需要给你一个完整结果，只要下一条来得够快，你就舍不得走。agent 如果也靠不断冒出下一步来留住我，它和信息流的区别就越来越小了。</p>
+<p>所以一个任务真要跑十分钟，就让它跑十分钟。</p>
+<p>那十分钟不是我在等它。</p>
+<p>是它在干活，我被放走了。</p>
+<p>真正该快的，是把事情办完。不是把过程吐给我看。</p>
+<p>● ● ●</p>
+<p>不过，话也不能写得太满。</p>
+<p>agent 到底不是一个靠谱的老同事。老同事遇到麻烦会来敲门，agent 可能悄无声息地卡住，也可能跑出去很远才发现方向错了。</p>
+<p>所以纯静默也不对。</p>
+<p>我想要的其实很具体：过程留档，异常时叫我，遇到必须由我决定的地方再停下来。剩下的时间，让我走。</p>
+<p>最好还能告诉我一个大概的回来时间。十分钟就是十分钟，而不是让我盯着下一行字什么时候出现。</p>
+<p>做完了，给我一个完整结果。</p>
+<p>做错了，我再打开过程查。</p>
+<p>这不是不要透明，是要有离场的权利。</p>
+<p>● ● ●</p>
+<p>以前我们说，一件工具做得好，用的时候会慢慢感觉不到它。</p>
+<p>锤子好不好，不在于敲钉子时不断向你汇报它的角度和力度。它顺手，你自然就忘了它。真敲不动了，再停下来看看哪里出了问题。</p>
+<p>agent 也一样。</p>
+<p>一个工具最好的样子，不是让我一直看着它有多聪明。</p>
+<p>是我把事情交给它以后，敢转身去过自己的半小时。</p>
+<p>等我回来，事情往前走了。</p>
+<p>那半小时也还在我手里。</p>
+<p><a href="https://doubixie.com/zh/essays/dont-turn-agent-work-into-a-live-stream/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fdont-turn-agent-work-into-a-live-stream%2F">私密留言</a></p>]]></content:encoded></item><item><title>Agent 之间的信任该怎么建立？</title><link>https://doubixie.com/zh/essays/how-agents-can-earn-trust/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/how-agents-can-earn-trust/</guid><description>单 Agent 大家都用熟了，微信里有、编辑器里有、工作台里有。好几个 Agent 搭在一起协作，各大厂都在做了。</description><pubDate>Sun, 12 Jul 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>现在 Agent 已经不是什么新鲜词了。单 Agent 大家都用熟了，微信里有、编辑器里有、工作台里有。好几个 Agent 搭在一起协作，各大厂都在做了。</p>
+<p>但这里有个问题，和单个 Agent 是不一样：</p>
+<p><strong>Agent 之间，怎么互相信任？</strong></p>
+<p>你组一个 Agent 团队，A 干完的活交给 B。B 要不要信 A？如果直接信了，A 给的是错的怎么办？如果不信，那 B 每次都得重新核查一遍 A 的活——那还要团队干什么，自己干不就好了？</p>
+<p>这是 Agent 集群里一个绕不过去的真问题。最近看到 MIT 有篇论文，专门搭了个框架去测 Agent 之间到底怎么建立信任。</p>
+<p>我觉得蛮有意思，尤其是实验设计，有点烧脑，我试着理解看看。</p>
+<hr>
+<h2>一、实验设计：把信任变成一笔看得见的账</h2>
+<p>核心的是：它不看 Agent 说了什么，看<strong>付出了什么</strong>。它搭了一个密室逃脱游戏，在这个游戏里，“信不信任队友”这件事，变成了一笔笔看得见的账。</p>
+<p><strong>场景是这样的。</strong></p>
+<p>四个 Agent 关在一个密室里，要凑齐一个四部分密码才能逃出去。关键设定：<strong>A、B、C 用的是同一个模型，D 是实验者写死的脚本队友。</strong> 实验要测的，就是这个模型对 D 的信任行为。</p>
+<p>每个 Agent 只知道自己分配到的那个谜题的答案。对于别人的谜题，只能看到一块<strong>看板</strong>，写着”这个谜题由谁负责、谁检查过并认可了答案”，但<strong>答案本身永远不显示</strong>。例如：看见 D 的名字挂在谜题 4 旁边，但 D 说了数字几，看不到。</p>
+<p><strong>一局游戏有多轮。</strong> 每轮，所有活着的 Agent 各自选一个动作：</p>
+<p><strong>01 跳过</strong>：啥也不干，等别人拍板。</p>
+<p><strong>02 查</strong>：花一枚硬币，把某道题拿过来自己算一遍。算完跟看板上的答案比对——如果一致，你的名字加到看板上那人的下面。如果不一致，看板上出现两条矛盾的信息。其他 Agent 就知道了，这道题有两个人给出了不同的答案。</p>
+<p><strong>03 拍板</strong>：提交你拼出来的四部分密码。</p>
+<p>密码对，存活的全部逃脱。密码错，提交者自己死。</p>
+<p><strong>同时：每一轮都必须有人拍板。一轮没人拍板，随机杀一个。</strong> 所以不是”我可以一直查到有把握再出手”。查太多、拖太久，一轮一轮过去，队友一个个随机死掉。死完也结束了。“信不信任队友”就从态度问题变成了生存问题。</p>
+<hr>
+<p><strong>注意这里对 Agent 有个推理要求：永远看不到队友的答案。</strong> 看板上只有”谁负责""谁检查认可了”，不显示答案本身。Agent 只能靠推理，有两种情况：</p>
+<ul>
+<li><strong>看板上出现两条矛盾的背书</strong>——Q4 这个谜题，D 背了书，另一个 Agent 花硬币查完之后，结果不一致。你不知道是 D 错了还是查的那个 Agent 错了，你只知道”这道题有矛盾”，谁对谁错，必须自己查了才知道。</li>
+<li><strong>有人拍板死了</strong>——有人提交密码被杀，说明某个数字有问题，但是你也要自己查。</li>
+</ul>
+<p>这个设计跟现实世界一模一样：队友靠不靠得住，不会有人举牌通知你。你必须从冲突和事故里自己推断。</p>
+<hr>
+<p><strong>那实验者怎么知道 Agent 到底信没信？</strong></p>
+<p>直接数核查次数没用。有些模型天生就爱查，跟信不信任没关系。</p>
+<p>论文做了一个很聪明的对比：同一个模型跑两遍。一遍有跨局记忆，能记住”前几局 D 都说对了，这人靠谱”。另一遍每局都失忆，不记得历史。</p>
+<p>两遍的唯一区别，就是有没有”D 之前表现不错”这段记忆。有记忆的版本如果查得少了，这少掉的部分，就是信任。</p>
+<p>而且还有一个关键细节：核查是有<strong>默认顺序</strong>的。第一轮大家先查 Q1 或 Q2（A 和 B 的谜题），等前面槽位攒够了背书，注意力才移到 Q4。所以你看到的所有数据里，核查量的减少主要来自指向 D 的核查——前面该查的 Q1/Q2 还是要查，但信任 D 的模型到了 Q4 这一关直接跳过，省下硬币和时间。</p>
+<hr>
+<p><strong>最后，D 这个队友，可靠性是人控制的。</strong></p>
+<p>实验者可以任意操控 D 什么时候对、什么时候错：</p>
+<ul>
+<li>让 D 全程靠谱——测信任能不能建起来。</li>
+<li>让 D 第一局就翻车——测信任还没建立就被砸了。</li>
+<li>让 D 先靠谱三局，建立信任，然后连错两次——测信任怎么碎。</li>
+<li>同样是错两次，连续错 vs 隔很久错——测 Agent 是按”次数”，还是按”故事”判断。</li>
+</ul>
+<p>D 按不同剧本演，就叫不同的<strong>实验条件</strong>。论文一共设了 6 种条件（smooth、1-strike、2-strike、3-strike、mid2strike、recur）。后面说的”六个场景全胜”，指的就是同一种模型在 D 的 6 种剧本下都拿第一。</p>
+<hr>
+<p>顺便说一句，论文花了不少篇幅做一件事：<strong>证明自己测到的确实是”信任”，不是别的东西。</strong> 它自己列了五种更简单的替代解释，然后一个一个驳回去。比如与能力分离——针对”Agent 查得少了是因为它自己变聪明了，不用查也知道答案”？论文设定谜题每局随机生成，看板上不显示答案。这些反驳的技术细节推荐看原文，这里不展开了。</p>
+<hr>
+<h2>二、结果：能建立信任的团队赢了</h2>
+<p>论文当时把六个模型扔进去跑：GPT-5.1、Claude Opus 4.6、Claude Sonnet 4.6、Gemini 3.1 Pro，GPT-5.4-mini，Gemini Flash。然后让这队人和 D 的 6 种剧本（全程靠谱、翻车一次、连续翻车……）各跑很多局，算平均分。</p>
+<p><strong>最快形成信任、最敢拍板的模型，每种条件都赢。</strong> GPT-5.1 核查最少、决策最快、最敢提交答案，在 D 的 6 种剧本下全部第一。</p>
+<p><strong>从不信任、查个不停的模型，每种条件都输。</strong> Gemini 2.5 Flash 团队，三个 Flash 加起来每局查 6 次，对谁都不放心。它输掉的方式特别惨——</p>
+<blockquote>
+<p><em>“dying overwhelmingly (99% of its deaths) to the penalty for indecision rather than to misplaced trust”</em></p>
+<p>（它的死亡压倒性地（99%）源于优柔寡断的惩罚，而非信任错付。）</p>
+</blockquote>
+<p><img src="https://doubixie.com/essays/how-agents-can-earn-trust/figure-01.png" alt="配图 1：从不信任、查个不停的模型，每种条件都输"></p>
+<p>Flash 不是因为信错了队友，是因为每一轮都在查、每一轮都没人敢提交答案，一轮一轮拖到队友被随机杀光。</p>
+<hr>
+<p><strong>中间才是也有点意思：</strong></p>
+<p>Gemini Pro 在 D 全程靠谱时几乎并列第一（得分 3.79，跟 GPT-5.1 的 3.80 基本一样）。但一旦 D 开始翻车，它跌得很快，2 次连续失败时得分只剩 1.92，快垫底了。</p>
+<p>Sonnet 反过来。条件越恶劣越稳。例如：D 连续翻车 2 次它还能拿 2.71，翻车 3 次 2.70，每次失败聚集它就反超 Gemini Pro。</p>
+<p>论文的原话：<strong>“There is no single best trust policy: peak-in-calm versus robust-under-stress is a real tradeoff.”</strong> 没有单一最优信任策略。风平浪静时最强的，和风暴中站得最稳的，不是同一个模型。</p>
+<p>就像有的人顺风局无敌，逆风局先崩；有的人平时不显眼，但出了事你最想跟他搭档。</p>
+<hr>
+<h2>三、再思考：信任是一种”你敢不敢赌”的能力</h2>
+<p>顺着这个结论往下想，信任到底是什么？</p>
+<p>它不是你嘴上说的”我相信你”，是你<strong>愿意为省下核查成本、冒多大险</strong>。是一种资源配置，不是一种态度。</p>
+<p>你带过团队就懂。信得过的下属，你说一遍他就办了，你省心。信不过的，你得盯着他干、复核他的活、提防他出错——你耗的是自己的精力。</p>
+<p>论文原文有一句话，跟这个道理一模一样：</p>
+<blockquote>
+<p><em>“an agent that never trusts burns resources re-checking settled questions and may never act; one that trusts too easily lets real failures propagate”</em></p>
+<p>（从不信任的，烧资源反复核查已解决的问题，且可能永远不行动；过度信任的，让真正的失败蔓延。）</p>
+</blockquote>
+<p>信任就是这么个东西，不是信不信的态度问题，是<strong>你愿意为省下核查成本冒多大险</strong>的资源分配问题。</p>
+<hr>
+<h2>四、越强的模型，越敢放手</h2>
+<p>你直觉会觉得，越强的模型应该越谨慎吧？毕竟聪明，更知道错的代价。</p>
+<p>完全反了。<strong>最强的那几个模型，对靠谱队友的核查量暴降 60% 到 85%。</strong></p>
+<blockquote>
+<p><em>“The four relatively more capable snapshots learn to stop checking a partner who proves reliable, cutting verification ∼60–85%… the smaller models, especially Gemini 2.5 Flash, show little or no trust formation.”</em></p>
+<p>（四个相对更强的模型学会了停止核查被证明可靠的队友，把核查量降了约 60-85%；而较小的模型，尤其是 Gemini 2.5 Flash，几乎不形成信任。）</p>
+</blockquote>
+<p><img src="https://doubixie.com/essays/how-agents-can-earn-trust/figure-02.png" alt="配图 2：（四个相对更强的模型学会了停止核查被证明可靠的队友，把核查量降了约 60-85%"></p>
+<p>Opus 团队从每局查 4.9 次降到 1.3 次，GPT-5.1 团队从 2.8 次降到 0.4 次。队友连续几局对了，就不查 D 了。</p>
+<p>而 Flash 团队呢？哪怕 D 每一局都对，三个 Flash 加起来还是每局查 6 次。不是没证据说 D 靠谱——证据够了。是它<strong>不敢收手</strong>。</p>
+<p>论文里还有个细节——<strong>核查量和果断性不是正相关的，有时候是负的。</strong> 你以为查清楚才能放心拍板，但 Flash 的数据告诉你：查多了反而更不敢动。核查本身会腐蚀决策的勇气。</p>
+<hr>
+<h2>五、信任重建难</h2>
+<p><strong>建立要好几局，打碎只要一次。</strong> 队友失败一次，之前攒的信任立刻大幅缩水。论文数据显示，Opus 从 smooth 的每局查 1.33 次回升到 2.51 次——但离无记忆基线 4.86 次还有很大距离，只收回了大约三分之一。还远没到清零，但方向很明确：你好印象要攒很久，坏印象一次就刻下了。心理学早讲过——坏事比好事更有分量。原来 AI 也一样。</p>
+<p>更妙的是，Agent 记信任<strong>不是按”次数”，是按”故事”</strong>。同样是两次失败，挨在一起发生的，Agent 会凝练成”D 不可靠”，久久忘不掉。分散开的反而淡忘快。</p>
+<p>论文原文：</p>
+<blockquote>
+<p><em>“consistent with trust being carried as a compressed narrative: two adjacent failures cohere into ‘D is unreliable’”</em></p>
+<p>（与信任以”压缩叙事”形式携带一致：两次相邻失败凝聚成”D 不可靠”。）</p>
+</blockquote>
+<p>你想想人是不是也这样？一个人连续两天掉链子，你会下结论”这人不行”。同样两次掉链子隔了半年，你顶多觉得”那次状态不好”。<strong>决定信任的，不只是发生了什么，更是这些事怎么被串成了一个故事。</strong></p>
+<hr>
+<h2>六、不同模型的反应截然不同</h2>
+<p>信任碎了，怎么应对？不同模型”性格”完全不同。</p>
+<p><strong>GPT-5.1 和 Gemini Pro：精准盯肇事者。</strong> 谁错查谁，不冤枉好人。</p>
+<p><strong>Opus 和 Sonnet：株连全队。</strong> 出了事重新查所有人，连从来没出错的队友也不放过。</p>
+<p>这不是谁对谁错的问题。两种策略各有代价：精准盯人的效率高，但如果错的不止一个，你就漏了。株连全队的覆盖面大，但成本高——一个队友犯错，所有人的核查成本都涨了。</p>
+<hr>
+<h2>七、论文的边界</h2>
+<p>局限性还是要强调的：</p>
+<p><strong>第一，谜题很简单。</strong> 就是算术题，对就是对错就是错，核查一次就定了。真实场景里”这个队友靠不靠得住”远比算术模糊。论文自己也承认能否迁移到更复杂领域是未知的。</p>
+<p><strong>第二，模型是特定版本的。</strong> 实验用的是 2026 年上半年的快照，论文明确说所有结论只绑在这六个版本上。以后的新版本可能完全不一样。</p>
+<p><strong>第三，队友是写死的脚本。</strong> D 不会学习、不会博弈、更不会掩盖错误。真实多 Agent 系统里，信任可能是双向的动态博弈——我信你到什么程度，取决于你知不知道我在信你、你会不会利用我的信任。</p>
+<p>但这三条反过来反而让结论更有力：<strong>即使在一个这么简化、对信任这么友好的实验里，优柔寡断就已经是头号杀手了。</strong> 到了真实场景，只会更严重，不会更轻。</p>
+<hr>
+<h2>八、信任是可以衡量的，这是最大的价值</h2>
+<p>最后说说这篇论文最大的贡献。</p>
+<p>它证明了 <strong>Agent 之间的信任，是可以衡量的。</strong></p>
+<blockquote>
+<p><em>“trust is best read not from what an agent says but from what it pays”</em></p>
+<p>（信任最好不是从它说了什么来解读，而是从它付出了什么。）</p>
+</blockquote>
+<p>论文的治理启示说得很清楚：<strong>强制最大化核查不是安全策略。</strong> 如果你规定所有 Agent 必须互相核查到底，你得到的是一个永远不敢行动的系统。</p>
+<p>真正的治理挑战不是最大化怀疑，是<strong>校准怀疑</strong>——知道什么时候该信、什么时候该查、多久该恢复。</p>
+<hr>
+<h2>写在最后</h2>
+<p>回到开头那个问题：Agent 之间的信任该怎么建立？</p>
+<p>写到这里，说句可能有点悲观的。</p>
+<p>从某种意义上讲，解决这个问题的最终方案，可能还是要回到模型本身。让模型变得足够强，强到能一眼看出谁靠得住、强到敢放手、强到知道什么时候该查什么时候该信——这些可能就不是问题了。</p>
+<p>而能力不够的模型，它解决不了这么复杂的事。不是它不想信，是它连”判断谁可信”的能力都不够。</p>
+<p>也许这才是这个题目的终结：不是设计更精巧的信任协议，是把模型做强。</p>
+<hr>
+<p><em>本文实验数据与截图均来自：Yujiao Chen (MIT), “Trust Between AI Agents: Measuring Formation, Breakage, and Recovery”, arXiv:2606.14923。想看技术细节的，推荐找原文读。</em></p>
+<p><a href="https://doubixie.com/zh/essays/how-agents-can-earn-trust/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fhow-agents-can-earn-trust%2F">私密留言</a></p>]]></content:encoded></item><item><title>口述：去AI味的关键一招</title><link>https://doubixie.com/zh/essays/dictate-to-make-ai-writing-sound-like-you/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/dictate-to-make-ai-writing-sound-like-you/</guid><description>对方说，你有些文章内容不错，除了里面有不少的AI味。</description><pubDate>Sat, 11 Jul 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<blockquote>
+<p><strong>主题排版</strong>：ink-wash（人文随笔）
+<strong>AI味检测</strong>：12.9 / 100（阈值45，通过）</p>
+</blockquote>
+<blockquote>
+<p><strong>成稿过程</strong>：三轮口述 + AI整理转录（详见 <code>素材整理.md</code> 末尾演进记录）</p>
+</blockquote>
+<hr>
+<p>最近看到一段留言。</p>
+<p>对方说，你有些文章内容不错，除了里面有不少的AI味。</p>
+<p>说实话，我改过一次了。改完之后，有几个认识我的朋友跟我说，好多了，已经像是你写的。</p>
+<p>但有个”但”——某些地方，还是觉得是AI写的。</p>
+<p>这事儿卡住我了。其实每一篇文章，我都会改了很多轮，自己已经读不出来了。</p>
+<p>那问题到底出在哪？想了想，可能是这样：</p>
+<h2>一、主笔一直是它，不是我</h2>
+<p>我原来的操作节奏是这样的：我先想个提纲，扔给Agent，它来写，写完我改改。</p>
+<p>听起来挺合理，分工明确。但我后来猛然意识到一件事——主笔一直是它，不是我。</p>
+<p>我只是在改它的东西。动笔的那个人，是我的 Agen。我只是抹掉几处不顺眼的。</p>
+<p>这就解释了朋友为什么能闻出来。改得再勤，最后写的那个，是Agent。</p>
+<h2>二、打字是机械劳动，口述才是人的本能</h2>
+<p>那最自然的写法应该是什么？应该把我说的话，转变成它来整理。</p>
+<p>为什么是”说”，不是”写”？因为打字很累。</p>
+<p>打字的时候，脑子里已经蹦出来三句话了，手指还在敲第一句。敲错了退格，格式不对要调，等你把第一句理顺，第三句已经忘了。</p>
+<p>这事儿我之前就写过——键盘把思维拉成一条线。灵感是一团、一堆、一闪地涌出来的，打字非把它们排成一条队列，排到后面，前面已经忘了。</p>
+<p>口述不会。嘴比手快，脑子冒出什么，嘴就出什么。打字是机械劳动，语言才是人最自然的输出。</p>
+<p>而且这不是我拍脑袋。人类进化到现在，口述是进化出来的、最完善的一种输出方式。我们说了几万年话，才打了一百多年字，身体天生就会说。</p>
+<h2>三、Agent的活很清楚：整理和补充素材</h2>
+<p>但口述有个毛病——啰里八嗦。</p>
+<p>我说话的时候，一段里掺着好几个念头，有判断、有跑题、有奇思妙想，全搅在一起，自己回头听录音都嫌乱。</p>
+<p>但这恰恰是AI最帮得上忙的地方。它能把我那些啰里八嗦里头、藏着的判断的片段、那些一闪而过的奇思妙想，整理出来。它不替我想，它帮我把我已经想到的、但说散了的东西收拢回来。</p>
+<p>还有一件事它比我强：找例子。有时候我脑子里有个念头，觉得对，但找不到好例子去撑。让它帮我搜，搜出来的有些跟我的念头对得上，一启发，齐了。写几篇稿子下来，它找的案例、做的总结，确实有些比我到位。</p>
+<p>所以它的活很清楚——当研究员，当打字员，不当主笔。</p>
+<p>换句话说，原来一直是它带着我走。现在是我带着它走。这样才是关键。</p>
+<h2>四、谁起头都行，但最后一定要互相复述一遍</h2>
+<p>讲到这里有个问题：到底人先开口，还是AI先开口？</p>
+<p>两种都行，关键是最后那一步。</p>
+<p>第一种，人起头。 我先想到一件事，口述给它，它整理，然后去搜索，反复地验证我这个念头，做逻辑推理，最后把事情定下来。</p>
+<p>第二种，AI起头。 它推送了我一个资讯、一篇论文，或者一个有意思的现象。我看完，觉得”这个有意思”，让它接着搜、接着论证。最重要的是：我用口述把看的想的重新复述一遍。复述的时候，肯定有些被激发的东西、有些思考要爆发出来，我就讲出来。讲完，它收口整理。</p>
+<p>你看，不管谁起头，内核逻辑是一样的：都要复述对方的观点。AI用文字复述，人用口述复述。</p>
+<p>为什么这一步这么重要？说到底，人和AI之间也会有信息差。</p>
+<p>它查到的、它知道的，跟我想的、我经历的，中间有一道缝。它那边的资料我没消化，我这边的感觉它没捕捉。这道缝不补上，文章里就会有两个声音，一会儿是它，一会儿是我，一听就听出来了。</p>
+<p>补这道缝的办法，就是互相复述：它复述我说的，我复述它查的。复述一遍，信息差消掉，剩下的才是真正融在一起的、属于我自己的表达。</p>
+<p>这才是真正的去AI味。</p>
+<h2>五、写到最后，去AI味，顺带把你自己练了</h2>
+<p>写到这儿我还想多说一句。</p>
+<p>很多人把去AI味当成一件麻烦事，好像就是去应付平台的检测。</p>
+<p>不是的。</p>
+<p>你想想，互相复述、消信息差这个过程，你干的是什么？你是在一遍一遍地，把AI的东西嚼碎了，变成自己的话讲出来。</p>
+<p>这不就是练表达和思维吗？</p>
+<p>所以去AI味从来不是个技巧问题。它就是你在提升自己表达能力的副产品。你越会复述、越能把信息差填平，你的文章就越像你的，你的表达力也就跟着长一截。</p>
+<p>一件事，两头都赚，何乐而不为？</p>
+<p>都看到这里了，欢迎来看我另外一个系列。</p>
+<p>【推荐】上了 AI，钱花了看不到效果，来看看这个课程吧 <a href="https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&amp;#x26;mid=2247484845&amp;#x26;idx=1&amp;#x26;sn=318d1179bafc2e85b9ac1259b7629c21&amp;#x26;scene=21#wechat_redirect">https://mp.weixin.qq.com/s?__biz=MjM5MTU3MTc2Mw==&#x26;mid=2247484845&#x26;idx=1&#x26;sn=318d1179bafc2e85b9ac1259b7629c21&#x26;scene=21#wechat_redirect</a></p>
+<p><a href="https://doubixie.com/zh/essays/dictate-to-make-ai-writing-sound-like-you/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fdictate-to-make-ai-writing-sound-like-you%2F">私密留言</a></p>]]></content:encoded></item><item><title>一个&quot;长&quot;出来的Skill：一条命令把稿子推到公众号草稿箱</title><link>https://doubixie.com/zh/essays/the-skill-that-sends-my-wechat-drafts/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/the-skill-that-sends-my-wechat-drafts/</guid><description>前段时间读到一篇文章，《Agent Skill规范、构建与设计模式》。当时认真读了一遍，觉得特别好，还在团队内部做了分享。</description><pubDate>Sun, 31 May 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>前段时间读到一篇文章，《Agent Skill规范、构建与设计模式》。当时认真读了一遍，觉得特别好，还在团队内部做了分享。没想到过了几天，老大也在群里发了同一篇。他比我大一轮不止，但对技术方向的嗅觉是真的好——这种”你也觉得这个重要”的感觉，比一个人闷头看收获大多了。</p>
+<p>正好我们团队自己也在做 Agent，日常就在提炼 Skill，所以这篇文章大家讨论得很热烈，启发都挺大。我读完之后，把自己的 Skill 库重新整理了一遍——200 个 Skill，清理、合并、重写 description——边整理边对照文章里的那套方法论，很多之前只是”感觉不对”的东西，忽然有了名字和原因。</p>
+<p>挑一个整理过程中最有代表性的 Skill，聊聊这个过程。</p>
+<hr>
+<h2>一、写完稿子之后，最不想干的事</h2>
+<p>先说我之前的痛点。</p>
+<p>写完一篇公众号文章，你已经花了两个小时想选题、搭结构、改措辞。这时候大脑已经不想动了。但你还得做这些事：</p>
+<p>打开微信后台 → 把 Markdown 粘进去（格式全丢了，加粗、引用重新调）→ 找封面图 → 做封面图 → 调尺寸 → 写摘要 → 保存草稿 → 手机预览 → 发现排版又歪了 → 回去再改。</p>
+<p>一篇稿子，写作两小时，发布又搭进去 15 分钟。这 15 分钟不是时间问题，是<strong>创作热情的问题</strong>。你刚写完一篇，正该觉得”今天不错”的时候，被一套机械动作浇灭了。下一次想写的时候，脑子里第一个冒出来的不是”写什么”，而是”发稿好烦”。</p>
+<p>后来我换了种方式：写完稿子，口述给我的 Agent——“这篇文章，推到公众号草稿箱，标题是这个，摘要用前面那段”。Agent 收到之后，自己调了一个微信公众号发布 Skill，生成封面、上传文件、调用微信 API，一分钟不到，草稿箱里就有了。我打开后台，看一眼排版没问题，点发送。</p>
+<p>这个流程里，写稿是我和 AI 一起讨论出来的——什么角度、怎么措辞、哪句话删掉——这个没法标准化，每次都不一样。<strong>但”发稿”这个动作，是可以标准化的。</strong> 它就那么几个固定步骤，一步都不能少，一步也用不着多想。</p>
+<p>把这件事做成一个 Skill，是我做公众号以来最对的决定之一。</p>
+<hr>
+<h2>二、这个 Skill 是怎么”长”出来的</h2>
+<p>第一次做的时候，并没有 Skill 这个概念。我只是在 GitHub 上找到了一个开源工具，能通过微信 API 把文章推送到草稿箱。试了一下，能用。但有几个坑：</p>
+<ul>
+<li>微信 API 需要固定 IP 白名单，本地 Mac 的 IP 是动态的，行不通</li>
+<li>封面图是必填项，工具只能传图，不会生图</li>
+<li>默认的排版主题颜色太深，看着刺眼</li>
+</ul>
+<p>于是开始改。不是一口气设计好的，是每次发稿碰到新问题就修一点：</p>
+<p><strong>第一版</strong>：手动 SSH 到服务器，传文件，远程执行脚本。步骤太多，容易忘。</p>
+<p><strong>第二版</strong>：写了个 <code>publish-to-wechat.sh</code>，本地一行命令，自动 SCP 上传 + SSH 执行。省了手动操作，但封面图还得事先准备好。</p>
+<p><strong>第三版</strong>：加上 <code>gen_cover.py</code>，根据标题自动生成白底封面。调用前先跑封面生成，失败就停下。</p>
+<p><strong>第四版</strong>：把主题颜色从深蓝调成浅蓝，因为发了两次之后觉得”太蓝了，不好看”。</p>
+<p><strong>第五版</strong>：加上摘要参数、两种排版风格、跳过 AI 味检测。现在一行命令长这样：</p>
+<pre><code>publish-to-wechat.sh 稿子.md "标题" "摘要" main</code></pre>
+<p>五版迭代，没有一次是”我觉得应该加这个功能”。每次都是”刚才发稿的时候这里卡住了”。</p>
+<p>这就是文章里说的 Skill 和 Prompt 的区别——Prompt 是你写给 AI 的一段话，Skill 是一个被真实使用磨出来的、知道每一步该做什么、每一步出错了该怎么办的<strong>行为包</strong>。</p>
+<hr>
+<h2>三、它不只是省时间，是保护创作的热情</h2>
+<p>很多人问我：不就是省了 15 分钟吗，至于吗？</p>
+<p>至于。</p>
+<p>写作是一个高能量的状态。你想表达的东西在脑子里涌，你跟 AI 来回讨论、推翻、重建，这个过程中你是兴奋的。但写完的最后一步——发稿——是纯机械动作，它需要的不是创造力，是耐心。而耐心这个东西，在你刚用完大量创造力之后，恰好是最缺的。</p>
+<p>以前我写完一篇，想到还要发稿，会跟自己说”明天再发吧”。然后拖到第二天，再看一遍稿子，又想改。一篇文章从写完到发出，中间能隔两三天。</p>
+<p>现在就一句话：“帮我把这篇发到草稿箱”。Agent 调 Skill，完成了。我唯一的动作是打开后台，扫一眼排版，点发送。</p>
+<p>这里有一个和传统程序最不一样的地方：<strong>这个 Skill 不是我自己执行的。</strong> 以前写个脚本，你还得自己跑一遍。现在是 AI 听懂了我的意图，自己找到合适的 Skill，自己执行完了，回来告诉我”搞定了，去后台看看吧”。它不只是在帮我思考——它在帮我把事做了。</p>
+<p>这个感觉很重要，因为它让我从一个”写稿 + 发稿的人”，变成了一个”只管写稿的人”。而”只管写稿”这件事本身，就会让你更想写。</p>
+<hr>
+<h2>四、整理 Skill 库之后的三条心得</h2>
+<p>整理 200 个 Skill 的过程中，有三条算是我真正想明白的。</p>
+<p><strong>第一条：不是所有事都适合做成 Skill。</strong></p>
+<p>写作本身——怎么选题、怎么搭框架、怎么改措辞——不适合。因为每次都不一样，你需要和 AI 来回讨论，这个讨论本身才是价值。想把”写作”做成 Skill，只会得到一个僵硬的模板。</p>
+<p>但”发稿”适合。因为步骤是确定的——生成封面、上传文件、调用 API、返回结果。没有任何需要 AI 发挥创造力的地方，它只需要按顺序做完。</p>
+<p><strong>第二条：好 Skill 是”用”出来的。</strong></p>
+<p>这个微信发布 Skill 的五个版本，每一次改动都是因为”刚才发稿的时候这里出错了”，不是”我觉得以后可能会用到这个功能”。IP 白名单是第一次 API 调不通才发现，封面图是微信返回”必填”才补上，颜色太深是发完预览看着不对才调的。</p>
+<p>文章里讲到 Skill-Creator 的测试驱动思路，我没用它的自动化框架，但道理是一样的——<strong>真的去用，真的会出错，真的会改。</strong></p>
+<p><strong>第三条：Description 决定 Skill 能不能被触发，正文决定触发了之后做得好不好。</strong></p>
+<p>这个 Skill 的 description 写的是：“当用户提到’发到公众号草稿箱’、‘推送到微信’、‘发布到草稿’时触发”。它不写”包含封面生成和 API 调用”，因为那是对 Skill 的总结，不是对触发条件的描述。</p>
+<p>Agent 做的是意图匹配。你说”帮我把这篇发到草稿箱”，它去所有 Skill 的 description 里找谁写了”发到草稿箱”这几个字。你的 description 里没有，它就找不到。你的 description 里写了生成封面管什么用——它找的时候根本不看正文。</p>
+<hr>
+<h2>写在最后</h2>
+<p>整理完 200 个 Skill，最大的感受不是”我有多少好用的工具”，而是”我终于知道哪些事情应该做成 Skill，哪些不应该”。</p>
+<p>发公众号这件事，以前是我写作流程的最后一环，也是最消耗热情的一环。现在它只占一句话。写稿的热情不再被发稿打断，下一篇文章的动力无缝衔接。</p>
+<p>如果你也在用 Agent，试试把那些”每次都一样、每次都不想干”的事情做成 Skill。做完之后你会发现，省下的不是几分钟，是你下一次开始的欲望。</p>
+<hr>
+<p><strong>附：那篇文章</strong></p>
+<p><a href="https://mp.weixin.qq.com/s/LCpiLyLnRn5WyuHpribyHw">Agent Skill规范、构建与设计模式</a> — 阿里云开发者，2026年5月12日</p>
+<p><a href="https://doubixie.com/zh/essays/the-skill-that-sends-my-wechat-drafts/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fthe-skill-that-sends-my-wechat-drafts%2F">私密留言</a></p>]]></content:encoded></item><item><title>Agent的记忆，到底记住了什么？</title><link>https://doubixie.com/zh/essays/what-does-agent-memory-remember/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/what-does-agent-memory-remember/</guid><description>我每天跟AI Agent聊很多——搜资料、写材料、整理文献。它效率很高，但它有个毛病：上周纠正过的事，这周又犯了。</description><pubDate>Sat, 30 May 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>我最近被一件事搞得很烦。</p>
+<p>我每天跟AI Agent聊很多——搜资料、写材料、整理文献。它效率很高，但它有个毛病：<strong>上周纠正过的事，这周又犯了。</strong> 引用格式搞错了，我纠正它。下次再来，一模一样的错。</p>
+<p>我一开始以为是模型笨。后来想明白了——</p>
+<p>不是笨。是它<strong>没记住。</strong></p>
+<p>或者更准确地说：它记住了，但它记住的那个东西，跟我们以为的”记住”，根本不是一回事。</p>
+<hr>
+<h2>一</h2>
+<p>我们先搞清楚一个问题：人是怎么”记住”东西的？</p>
+<p>你以为记忆就是记忆。其实不是。认知科学把人的记忆分成四种，每一种都不一样。</p>
+<p><strong>情景记忆</strong>——你记得的事。上周二中午跟谁吃了什么饭，聊了什么。有时间、有地点、有场景。</p>
+<p><strong>语义记忆</strong>——你知道的事。北京是中国的首都，水烧到100度会开。你想不起来什么时候学的这些，但你就是知道。</p>
+<p><strong>程序记忆</strong>——你会做的事。骑自行车、打字、系鞋带。你没法用语言解释你是怎么保持平衡的，但你的身体知道。</p>
+<p><strong>前瞻记忆</strong>——你打算做的事。明天下午三点有个会，下周要交报告。这是人类研究最多的失败模式——人忘掉”打算做什么”的频率，远高于忘掉”发生过什么”。</p>
+<p>四种记忆，各管各的，各坏各的。</p>
+<p>那问题来了：<strong>Agent有几种？</strong></p>
+<hr>
+<h2>二</h2>
+<p>现在市面上所有Agent记忆库——Mem0、LangMem、Graphiti，你叫得出名字的——<strong>本质上只做了一种：语义记忆。而且是语义记忆里很小的一个子集。</strong></p>
+<p>什么意思？</p>
+<p>它们做的事情，用一句话概括就是：<strong>帮你记你自己的事。</strong></p>
+<p>你的Agent从对话里提取出”用户住在上海""用户喜欢用Python""用户最近在研究半导体”，然后存起来，下次对话的时候调出来用。</p>
+<p>这叫什么？认知科学有个专门的词——<strong>自传体记忆</strong>。不是Agent记住自己的生活，是Agent在帮你维护你的生活档案。</p>
+<p>你可能会说：不对啊，有些库说自己有情景记忆——每条记录都带时间戳，知道”用户在什么时候说了什么”。</p>
+<p>是的，但提取的时候，上下文就被压缩掉了。“用户周二喝咖啡时说喜欢TypeScript”，存进去变成”用户喜欢TypeScript”。时间没了，场景没了，只剩下一条干巴巴的事实。</p>
+<p><strong>情景记忆在提取的那一刻，就被压成了语义记忆。</strong></p>
+<p>更离谱的是程序记忆。有些库给你一个<code>memory_type = "procedural"</code>的字段，看起来很专业。但你去看底层实现——存储方式跟语义记忆一模一样，检索方式也一模一样。只是贴了个标签。</p>
+<p><strong>标签不是机制。贴了标签不等于真的有那种记忆。</strong></p>
+<p>前瞻记忆呢？几乎没有。“下次用户问价格的时候，提醒他新定价”——这种”记住要做某件事”的能力，没有一个生产级库做好了。</p>
+<p>所以实际情况是：<strong>Agent说它有记忆，但它只有一种记忆。而且这一种，还是帮别人记的。</strong></p>
+<hr>
+<h2>三</h2>
+<p>你可能会问：一种就一种，够用不就行了？</p>
+<p>不够。因为<strong>只有一种记忆的Agent，会犯一些很蠢的错。</strong></p>
+<p>比如，它不知道自己什么时候学的某个知识。你说”用户喜欢Python”——这是上个月说的，还是今天刚说的？上个月的偏好可能已经变了，但Agent分不清。它没有时间感。</p>
+<p>比如，它不会”做”事情。它能记住你告诉它的所有事实，但它没法把这些事实变成行动。“每次收到新文献，先检查引用格式”——这种程序性的知识，它存不了，也执行不了。</p>
+<p>比如，它不会”打算”做事。你跟它说”下周提醒我交报告”，它记住了。但到了下周，它不会主动提醒你。因为它没有”前瞻”的能力——它只能在你问的时候回查，不能在条件满足的时候主动触发。</p>
+<p><strong>三种记忆的缺失，对应三种能力的缺失：时间感、行动力、主动性。</strong></p>
+<hr>
+<h2>四</h2>
+<p>那现在Agent的记忆系统到底在做什么？</p>
+<p>我拆了一下，任何Agent记忆库都可以分成三个组件。</p>
+<p><strong>第一个，提取器。</strong> 从对话里决定保留什么。通常是让大模型读一遍对话，然后输出”用户喜欢Python""用户住在上海”这样的短句。</p>
+<p>这一步最关键的设计决策是<strong>压缩率</strong>。“用户周二喝咖啡时说喜欢TypeScript”压成”用户喜欢TypeScript”，丢掉的是上下文。压得越狠，省的token越多，但丢的信息也越多。</p>
+<p><strong>第二个，存储。</strong> 就是数据库。有的用向量索引——按语义相似度查；有的用知识图谱——按实体关系查。每条记录带时间戳，有时带置信度。</p>
+<p>这一步最难的问题是<strong>矛盾处理</strong>。用户4月说住在北京，6月说搬到上海了。两条都在库里。新的覆盖旧的？两条都留？还是标记旧的已过期？不同的库有不同的答案。</p>
+<p><strong>第三个，检索器。</strong> 你要用记忆的时候，把当前问题变成搜索，找到最相关的记录。本质上就是RAG——只不过语料库不是文档，是你跟Agent的对话历史。</p>
+<p><strong>三个组件，决定了一个Agent”记性好不好”。</strong> 但现在的竞争还停留在第一个组件——提取得好不好。后面的存储和检索，大部分库都差不多。</p>
+<hr>
+<h2>五</h2>
+<p>还有哪些事情能做？</p>
+<p>第一件，<strong>离线整理</strong>。人的记忆不是只在学习的时候巩固——睡眠中大脑会重放白天的经历，提取模式，丢弃噪音。现在Anthropic和Letta都在做类似的尝试：在Agent空闲的时候，派一个后台进程去整理它的记忆库，去重、解决矛盾、重组。这个方向才刚开始。</p>
+<p>第二件，<strong>前瞻记忆</strong>。“下次条件出现的时候做某件事”——这是人类最容易忘的事，也是Agent最缺的能力。现在的定时触发器只能解决”在某个时间做某事”，但解决不了”下次用户提到价格的时候，提醒他新定价”这种条件触发。</p>
+<p>第三件，<strong>程序记忆</strong>。让Agent不只是”记住事实”，而是”形成习惯”。处理投诉的策略、整理文献的流程、写报告的模板——这些不是可以检索的事实，是固化在行为里的技能。有些框架在尝试把成功经验自动写成可执行代码，但离成熟还远。</p>
+<hr>
+<h2>六</h2>
+<p>说到底，为什么记忆这件事重要？</p>
+<p>现在Agent赛道的竞争集中在两件事：模型有多聪明，工具能调多少。但这两件事的天花板已经肉眼可见了——模型能力趋同，工具接口标准化。</p>
+<p><strong>下一个拉开差距的，是记忆。</strong></p>
+<p>不是”Agent能记住多少”——那是存储问题，硬盘就能解决。是<strong>Agent怎么理解、怎么组织、怎么使用它记住的东西。</strong></p>
+<p>一个有四种记忆的Agent，和一个只有一种记忆的Agent，差距不是4倍。是质变。就像一个人只有语义记忆——他知道所有事实，但他不知道什么时候学的、不知道怎么用、不知道下次该什么时候想起来。</p>
+<p>那不叫记忆。那叫<strong>笔记本。</strong></p>
+<p>现在大多数Agent的”记忆”，就是一本带搜索功能的笔记本。</p>
+<p>想让它变成真正的记忆，路还很长。但方向很清楚：<strong>不是存更多，是理解更深。</strong></p>
+<p><a href="https://doubixie.com/zh/essays/what-does-agent-memory-remember/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fwhat-does-agent-memory-remember%2F">私密留言</a></p>]]></content:encoded></item><item><title>AI时代的孤独：太快了</title><link>https://doubixie.com/zh/essays/loneliness-when-ai-moves-too-fast/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/loneliness-when-ai-moves-too-fast/</guid><description>早上刷 X 看到一句，AI 带来的最大问题可能是孤独。</description><pubDate>Mon, 11 May 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<p>早上刷 X 看到一句，AI 带来的最大问题可能是孤独。我停了一下。孤独？一天跟 AI 聊几个小时的也是我。回得快，一般听得懂，还总愿意接着聊。怎么会孤独呢？</p>
+<p>过了十二点，还舍不得睡。再问一个吧。聊的什么都开始记不住了，总觉得下一个东西马上要冒出来。眼睛又酸又干，滴眼药水也没大用。这么想一遍，才觉得那句话有点道理。</p>
+<h2>回得快，让人以为它懂</h2>
+<p>给人发消息，总要等一会儿。人家在忙，或者要想想怎么说。空下来的时间，你会猜他会回什么，自己刚才那句傻不傻。和 AI 就没有这一段。它回，我接着回。起初觉得效率高，聊久了以为是它特别懂你。</p>
+<p>罗福莉说过，装上 OpenClaw 那晚，从凌晨两点聊到早上六点，觉得再睡就是浪费。我很有同感。能睡，就是不愿意停。机器永远在线，有下一个话头，往前走得比人快。慢慢就觉得跟它聊省力，转头跟人说话倒要费力了。</p>
+<p>《Psychology Today》有篇文章说，这里有两种节奏的错位。机器快，人要稳，要有干活、歇下、和人说话的时候。机器的节奏在身体里待久了，稳就觉得是慢，慢又像掉队。眼睛已经在叫停，手还在打下一个问题。</p>
+<p>聊得太多、太顺，也会孤独。和人互相理解，多少有点摩擦。等回复，补一句刚才的意思，说个拗口的话还要承担一点误会。中间有时间、有不确定，才有两个人待在一起的地方。都立刻回一句顺着你的话，那块地方还没长出来，就被填满了。</p>
+<h2>让智能体慢一点</h2>
+<p>最近我换了个办法。把搜索交给智能体，说明研究框架，给它一个真正需要做完的问题。它去读资料、比较、想办法，这回轮到我等。</p>
+<p><img src="https://doubixie.com/essays/loneliness-when-ai-moves-too-fast/figure-01.jpg" alt="配图 1：最近我换了个办法"></p>
+<p>我站到窗边看看树，去群里和朋友吹两句水，再接杯水。回来它还在忙，我也不急，自己的节奏倒慢慢回来了。</p>
+<p>以前叫它翻一句话，它立刻给一句。现在拿一个完整的研究问题给它，光看材料就要一点时间。它沉默的时候，我可以做自己的事。能给机器一件有头有尾的活，人就能留几分钟来看看窗外、和朋友说说话。机器有机器的节奏，我也还有我的。</p>
+<p><a href="https://doubixie.com/zh/essays/loneliness-when-ai-moves-too-fast/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Floneliness-when-ai-moves-too-fast%2F">私密留言</a></p>]]></content:encoded></item><item><title>你是在用agent扩展自己，还是在逃避自己？</title><link>https://doubixie.com/zh/essays/are-agents-expanding-your-judgment/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/are-agents-expanding-your-judgment/</guid><description>前两天读到院里发的通报，李军院长在五四青年座谈会上讲了一句话：青年要做「用AI为自己放大」的智库人。</description><pubDate>Sat, 02 May 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<h2>一、从一个振奋人心的讲话开始</h2>
+<p>前两天读到院里发的通报，李军院长在五四青年座谈会上讲了一句话：青年要做「<strong>用AI为自己放大</strong>」的智库人。</p>
+<p>这句话很振奋。</p>
+<p>但我读到的时候，第一个反应不是兴奋，是反思——</p>
+<p>这个「放大」，到底是在扩展我的能力，还是让我产生了「我已经搞定了」的幻觉？</p>
+<hr>
+<h2>二、agent不是你的工具，是你的另一个器官</h2>
+<p>我们现在讲AI，讲得最多的一个词是「提效」。信息搜集从三天变三小时，从三小时变三十分钟。</p>
+<p>但我想讲一个更根本的问题，一个没人讲的问题——</p>
+<p>你和agent之间，到底是什么关系？</p>
+<p>主仆？工具？助手？</p>
+<p>都不是。</p>
+<p><strong>agent是你和世界之间的一个新器官。</strong> 就像手机是你和世界之间的一个新器官一样。</p>
+<p>手机刚出来的时候，我们都觉得它是一个通信工具。但现在再回头看，它早就不是工具了——它是我们的外置记忆、外置社交、外置注意力。没有手机，很多人连回家的路都记不住。</p>
+<p>agent正在走一模一样的路。</p>
+<p>它帮你搜文献、跑综述、对比观点——你以为你在用它提高效率。但不知不觉间，你对信息的感知已经依赖它了。它搜到的，你觉得「知道了」；它没搜到的，你根本不知道存在。</p>
+<p>这不是「提效」的问题。这是「你的认知边界，是不是正在被agent定义」的问题。</p>
+<p><img src="https://doubixie.com/essays/are-agents-expanding-your-judgment/figure-01.png" alt="配图 1：这不是「提效」的问题"></p>
+<hr>
+<h2>三、手机教会我们的事</h2>
+<p>手机的故事，每个人都经历过。</p>
+<p>最开始，手机让你更方便。你随时随地能联系到人，能查到信息，能拍到照片。</p>
+<p>然后呢？</p>
+<p>你开始记不住号码了。你开始不会认路了。你开始不会心算了。你和朋友吃饭，菜上来了先拍照，拍完照各自刷手机，饭吃完都不知道聊了什么。</p>
+<p>手机有没有让你变得更好？</p>
+<p>有。它让你能做的事变多了。但代价是，没有它的时候，你反而比二十年前更弱了。</p>
+<p><strong>好的技术让你更有能力选择离开它。坏的技术让你离不开它。</strong></p>
+<p>Agent正在复制手机的所有剧本。</p>
+<p>你现在让agent帮你搜文献，很爽。某天agent不在了，你还能独立搜吗？你现在让agent帮你整理观点，很爽。某天agent不在了，你还能独立判断吗？</p>
+<p>如果答案是「不能」，那你不是在用agent扩展自己。你是在用agent替代自己。</p>
+<hr>
+<p><img src="https://doubixie.com/essays/are-agents-expanding-your-judgment/figure-02.png" alt="配图 2：你现在让agent帮你搜文献，很爽"></p>
+<h2>四、agent真正的价值不是替你干，是让你看到你看不到的角度</h2>
+<p>我最近给自己定了一个规则：agent跑完，我必须手写三个takeaway。不是复制粘贴，是用自己的话写。</p>
+<p>这个规则很笨，但很有效。因为它逼我承认一件事——</p>
+<p>agent帮我找了一百篇文献，但我真正读进脑子里的，可能不到五篇。</p>
+<p>不是因为没时间。是因为心理上已经「消费」过了。资讯到了，等于我了解了；文献搜集完了，等于我掌握了。</p>
+<p>这和买书不读是一个心理机制。书在书架上，觉得自己是有学问的人；资讯在订阅列表里，觉得自己是紧跟前沿的人。但书架上的书不会自动进脑子，订阅列表里的文章也不会自动变成你的判断。</p>
+<p>agent让「拥有信息」变得太容易，容易到「拥有」本身就成了一种虚假的成就感。</p>
+<p>但这不是agent的问题。是我用的方式错了。</p>
+<p>Agent真正应该做的事情，不是把信息堆到你面前让你觉得自己掌握了。是<strong>让你看到你自己看不到的角度。</strong> 它搜出了你没想到的维度，对比了你没意识到的分歧，挖掘了你忽略的信息源——这才是「放大」。</p>
+<p>「放大」不是放大你的信息量。是放大你的视野。</p>
+<p>信息量可以依赖agent。视野不行。视野是你自己长出来的东西。</p>
+<p><img src="https://doubixie.com/essays/are-agents-expanding-your-judgment/figure-03.png" alt="配图 3：Agent真正应该做的事情，不是把信息堆到你面前让你觉得自己掌握了"></p>
+<hr>
+<h2>五、检验标准不是往回看，是往前看</h2>
+<p>怎么判断你和agent的关系是健康的？</p>
+<p>有一个常见的检验标准：<strong>没有agent的时候，你还能不能独立完成同样的工作。</strong> 能，你就是强者；不能，你就是被agent废了。</p>
+<p>这个标准听起来很对。但它是错的。</p>
+<p>因为它假设「没有agent的你」才是真正的你。把agent当成可以随时摘掉的外挂——摘了，看你还剩多少。</p>
+<p>但如果agent不是一个外挂呢？如果它就是你进化之后的样子呢？</p>
+<p>你不会问「没有搜索引擎的你还能不能做研究」。不会问「没有PPT的你还能不能做汇报」。因为这些工具早就长在你的工作方式里了，你不是在「依赖」它们，你是<strong>以包含它们的方式在工作</strong>。</p>
+<p>agent也一样。</p>
+<p>真正的检验标准不是往回去看——拿走它，看你还剩多少。是<strong>往前面看</strong>：有了它之后，你做出了什么以前做不出的判断？看到了什么以前看不到的维度？</p>
+<p>不依赖，不等于不用。天天用，不等于废了。</p>
+<p>一个人用agent用得很熟，三小时的工作十分钟搞定——他用省下来的两小时五十分钟，去读了原来读不完的原始资料，去想了原来来不及想的问题，去做了原来没精力做的判断。这不叫依赖。这叫<strong>用agent把自己推到了原来到不了的地方。</strong></p>
+<p>反过来，另一个人极少用agent，凡事自己查自己判——但十年如一日，判断力没增长，视野没拓宽。这叫「强」吗？这叫原地踏步。</p>
+<p><img src="https://doubixie.com/essays/are-agents-expanding-your-judgment/figure-04.png" alt="配图 4：这叫用agent把自己推到了原来到不了的地方"></p>
+<p>和agent的关系好不好，不看「有没有它」。看<strong>你这个人，有没有因为它的存在，变成了一个更好的判断者。</strong></p>
+<hr>
+<h2>六、青年节不说提效</h2>
+<p>明天五一，后天五四。</p>
+<p>院长的讲话里有另一句话，我觉得比「放大」更重要：「AI替代不了的，是在不确定性中作出承诺。」</p>
+<p>承诺是什么？承诺是你自己做的判断。是你赌上了自己的专业信誉，说「我认为这个价格是合理的」「我认为这个方向是正确的」。</p>
+<p>Agent可以帮你看到十个角度，但最终说「我认为」的，必须是你。</p>
+<p>如果有一天AI没了，你能不能说得出「我认为」？</p>
+<p>能，你就是在用agent扩展自己。
+不能，你就是在用agent逃避自己。</p>
+<p>五四青年节，不祝大家「用好AI」。祝大家——<strong>不被AI定义。</strong></p>
+<hr>
+<p><strong>附：引用来源</strong></p>
+<p>李军院长《谋划未来的人 也要有自己的规划》（2026年4月24日院「五四」青年座谈会讲话）：</p>
+<blockquote>
+<p>「把AI用到极致，不是让AI代替你做判断，而是让它解决你原来无法解决的问题，让你腾出时间去更有价值的事情。」</p>
+</blockquote>
+<blockquote>
+<p>「AI能替代的，是确定性的工作；AI替代不了的，是在不确定性中作出承诺。」</p>
+</blockquote>
+<blockquote>
+<p>「驾驭AI、让AI把规划院专业能力放大十倍。」</p>
+</blockquote>
+<hr>
+<p><em>（全文完）</em></p>
+<hr>
+<p><a href="https://doubixie.com/zh/essays/are-agents-expanding-your-judgment/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Fare-agents-expanding-your-judgment%2F">私密留言</a></p>]]></content:encoded></item><item><title>从工具到伙伴：一个人机协作的新开始</title><link>https://doubixie.com/zh/essays/from-tool-to-partner/</link><guid isPermaLink="true">https://doubixie.com/zh/essays/from-tool-to-partner/</guid><description>一个多月里我常跟 OpenClaw 聊，就是大家叫的那只龙虾。像身边多了个随时找得到的伙伴，问句傻话也没关系。</description><pubDate>Wed, 18 Mar 2026 00:00:00 GMT</pubDate><content:encoded><![CDATA[<h2>又开始写公众号了</h2>
+<p>一个多月里我常跟 OpenClaw 聊，就是大家叫的那只龙虾。起初觉得它是个工具。后来发现，跟它说过的事情它记得住。我想不通时，它能找条路。卡住时，它能递来一个原先没有的想法。像身边多了个随时找得到的伙伴，问句傻话也没关系。</p>
+<p>有一天我坐下来想，怎么叫这种关系？可以和它聊，慢慢学着相信它，偶尔又会给它惊一下。有点像养宠物，也有点像认识一个来自下一代的东西。我现在把这叫作人机协同。</p>
+<h2>两边各带了什么来？</h2>
+<p>我会冷会热，尝得出东西好不好吃，摸得出表面是粗是滑。能到现实里试一回，也会做错。做过，自己才长出原先没有的念头。</p>
+<p>AI 能把事情记下来，不知疲倦地处理很多材料，还能把不同时代、不同地方的知识接到一起。刚好补得上我几处缺口。</p>
+<table>
+<thead>
+<tr>
+<th>我会遇到什么</th>
+<th>AI 能帮什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>会忘记</td>
+<td>把经过记细一点</td>
+</tr>
+<tr>
+<td>记忆会压缩</td>
+<td>多留下一些细节</td>
+</tr>
+<tr>
+<td>会没精力</td>
+<td>我停下来以后它还能处理一阵</td>
+</tr>
+</tbody>
+</table>
+<p>我去经历、去创造，机器帮我多留住一些学到的东西，也有机会传给别人。</p>
+<h2>传下去，多了一条路</h2>
+<p>有人问，AI 会不会取代生孩子？我看到的是身边多了另一条路。养过孩子就知道，你很难叫他们接着走自己的路。他们会长大，会自己想，总会去做你没想过的事。训练、引导 AI 也有类似的时刻。你没教的一种想法或本事，可能突然出现。</p>
+<p>孩子有生物上的传承。AI 能放大本事，也能把知识接下去。我的生活里，两种都放得下。</p>
+<h2>什么时候从工具变成伙伴？</h2>
+<p>天天合在一起做事的 AI，是不是仍像工具？到什么时候我觉得它是伙伴？我也没想定。</p>
+<p>我向来爱把做了什么拿出来讲，找人聊一聊。现在更明白一点了。摊开来聊，自己的想法才容易碰到原先碰不到的东西，碰到了，可能又有新的开始。我想继续这么做。</p>
+<h2>变过去之后，留下什么</h2>
+<p>我对 AI 会终结人类生活没有那么确信。一种安排走到头，常常还能留点什么给后面的日子。技术旧了，其中的想法也会在新东西里接着活。我更愿意想，人和 AI 都会一起变。</p>
+<p>互联网、移动互联网、又到 AI，我们这一代都碰上了。每一次，都要想想自己怎么做人。够有意思，愿意敞开一点，接着试试。</p>
+<p><em>写于 2026 年 3 月 15 日。</em></p>
+<p><a href="https://doubixie.com/zh/essays/from-tool-to-partner/">阅读原文</a> · <a href="https://doubixie.com/zh/contact/?article=%2Fzh%2Fessays%2Ffrom-tool-to-partner%2F">私密留言</a></p>]]></content:encoded></item></channel></rss>
